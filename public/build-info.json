@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "gitSha": "38918bdd1ad37b39527d9aa53511c0529f0a9d56",
-  "builtAt": "2026-09-08T16:37:29.852Z",
+  "gitSha": "4f555ef34c09274909868f72ed99f19670bad3b2",
+  "builtAt": "2026-12-08T17:13:12.467Z",
   "branch": null,
   "deployment": {
     "provider": "local",
@@ -10,6 +10,6 @@
   "releases": {
     "hanseatic": "hse-93858ddbe5f0da50",
     "hanseaticSchemaVersion": 2,
-    "geo": "geo-bbc6dcb4c547a108"
+    "geo": "geo-6119a6295e783783"
   }
 }

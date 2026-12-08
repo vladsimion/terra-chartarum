@@ -29,6 +29,15 @@ essays, per-room depth, registry totals, and the current geo release.
 
 ## Publication calendar
 
+> **Frozen on 8 December 2026.** This site is the archived first edition of Terra
+> Chartarum (successor ADRs 0001 and 0005: no further content changes). Nothing below
+> publishes any more. The six queued essays not yet released (The Geography of Power
+> onwards) were moved to the unscheduled date `2099-01-01`, and the two scheduled
+> workflows (`scheduled-release.yml`, `scheduled-reports.yml`) were removed, so the
+> archive stays at the twelve essays it showed on that day. Unpublished essays move to
+> the successor at https://terra-chartarum.org/ as drafts (successor ADR 0026). The
+> calendar is kept as a record of what was planned.
+
 Held essays are **scheduled, not shelved**. Nine carry real `releaseAt` dates and
 publish one a month on the 1st; essays produced by a research programme release on
 the 15th when their gates close, at most one a month.
@@ -86,11 +95,10 @@ are programme output awaiting their gates and carry the `targetRelease` dates ab
 authoring template and never releases. The last two carry no target, which is the
 correct reading of both - neither is waiting on a date.
 
-A dated release does not publish itself - the gate is evaluated at build time and
-Cloudflare Pages builds on push. [`.github/workflows/scheduled-release.yml`](../.github/workflows/scheduled-release.yml)
-fires a Pages deploy hook on the 1st and the 15th so the calendar runs without a manual
-push. It needs the `CLOUDFLARE_DEPLOY_HOOK_URL` repository secret; until that exists it
-reports what would have published and exits cleanly.
+A dated release did not publish itself: the gate is evaluated at build time and
+Cloudflare Pages builds on push. Until the freeze, a scheduled workflow fired a Pages
+deploy hook on the 1st and the 15th so the calendar ran without a manual push; it was
+removed with the freeze.
 
 ## Wave 1 - anchor each under-served room (complete)
 

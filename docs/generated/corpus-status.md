@@ -33,13 +33,13 @@ Geo release: `geo-6119a6295e783783`.
 
 | Essay                                              | Primary room | Release     | Target     |
 | -------------------------------------------------- | ------------ | ----------- | ---------- |
-| The Geography of Power                             | city         | 2026-12-01  | -          |
-| Palimpsest Landscapes                              | archive      | 2027-01-01  | -          |
-| The Cartography of Empire                          | border       | 2027-02-01  | -          |
-| When Maps Create Countries                         | border       | 2027-03-01  | -          |
-| Invisible Maps of Migration                        | road         | 2027-04-01  | -          |
-| Classification Is Cartography                      | theatre      | 2027-05-01  | -          |
 | Terra Incognita · The Continent Before It Was Seen | theatre      | unscheduled | 2026-10-15 |
 | Maps for a Crusade                                 | road         | unscheduled | 2027-01-15 |
 | The Parcel and the Bulldozer                       | city         | unscheduled | -          |
+| Classification Is Cartography                      | theatre      | unscheduled | -          |
+| Invisible Maps of Migration                        | road         | unscheduled | -          |
+| Palimpsest Landscapes                              | archive      | unscheduled | -          |
 | Anatomy of a Native Essay                          | map          | unscheduled | -          |
+| The Cartography of Empire                          | border       | unscheduled | -          |
+| The Geography of Power                             | city         | unscheduled | -          |
+| When Maps Create Countries                         | border       | unscheduled | -          |
