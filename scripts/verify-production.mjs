@@ -1,6 +1,6 @@
 import { setTimeout as sleep } from 'node:timers/promises';
 
-const origin = (process.env.PRODUCTION_ORIGIN ?? 'https://terra-chartarum.pages.dev').replace(
+const origin = (process.env.PRODUCTION_ORIGIN ?? 'https://terra-chartarum.org').replace(
   /\/$/,
   '',
 );
