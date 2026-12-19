@@ -37,14 +37,22 @@ test.describe('the released essay renders', () => {
     expect(ids.filter((id) => beats.includes(id))).toEqual(beats);
   });
 
-  test('the cleared witness names its source, rights and review boundary', async ({ page }) => {
+  test('each cleared witness names its source, rights and review boundary', async ({ page }) => {
     await page.goto(ESSAY);
-    const witness = page.locator('figure.document-witness');
-    await expect(witness).toHaveCount(1);
-    await expect(witness.locator('img')).toHaveAttribute('alt', /Decree 194/);
-    await expect(witness.locator('a')).toHaveAttribute('href', /commons\.wikimedia\.org/);
-    await expect(witness.locator('figcaption')).toContainText('PD-RO-exempt');
-    await expect(witness.locator('figcaption')).toContainText('remain withheld');
+    const witnesses = page.locator('figure.document-witness');
+    await expect(witnesses).toHaveCount(2);
+
+    const notitia = witnesses.nth(0);
+    await expect(notitia.locator('img')).toHaveAttribute('alt', /Macedonia and Dacia/);
+    await expect(notitia.locator('a')).toHaveAttribute('href', /archive\.org/);
+    await expect(notitia.locator('figcaption')).toContainText('Or. III.2–3');
+    await expect(notitia.locator('figcaption')).toContainText('no known restrictions');
+
+    const decree = witnesses.nth(1);
+    await expect(decree.locator('img')).toHaveAttribute('alt', /Decree 194/);
+    await expect(decree.locator('a')).toHaveAttribute('href', /commons\.wikimedia\.org/);
+    await expect(decree.locator('figcaption')).toContainText('PD-RO-exempt');
+    await expect(decree.locator('figcaption')).toContainText('remain withheld');
   });
 
   test('at least three distinct careers of the name are selectable', async ({ page }) => {
