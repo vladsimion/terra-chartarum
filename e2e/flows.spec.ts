@@ -697,14 +697,12 @@ test.describe('flow: phone chrome', () => {
     await expect(back).toBeHidden();
 
     // Outside the Lapidarium (the Trench, below) it does not show.
-    await page
-      .locator('#trench')
-      .evaluate((el) =>
-        window.scrollTo({
-          top: el.getBoundingClientRect().top + window.scrollY,
-          behavior: 'instant',
-        }),
-      );
+    await page.locator('#trench').evaluate((el) =>
+      window.scrollTo({
+        top: el.getBoundingClientRect().top + window.scrollY,
+        behavior: 'instant',
+      }),
+    );
     await expect(back).toBeHidden();
   });
 });
