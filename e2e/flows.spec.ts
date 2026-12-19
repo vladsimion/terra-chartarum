@@ -674,4 +674,35 @@ test.describe('flow: phone chrome', () => {
     }).toPass();
     await expect(back).toBeHidden();
   });
+
+  test('the Lapidarium timeline has a way back up from the stelae', async ({ page }) => {
+    test.skip(!isReleased('dacia'), 'dacia is not in this build');
+    await page.goto('/essays/dacia/');
+
+    const track = page.locator('#museum .atl-track').first();
+    const back = page.getByRole('button', { name: 'Back to the timeline' });
+    await expect(back).toBeHidden();
+
+    // Follow a stone down to its stela, as a reader would.
+    await page.locator('#museum a.atl-node[href="#stela-russia"] .atl-dot').click();
+    await expect(back).toBeVisible();
+
+    await back.click();
+    await expect(async () => {
+      const box = await track.boundingBox();
+      const vh = page.viewportSize()!.height;
+      expect(box!.y).toBeGreaterThanOrEqual(0);
+      expect(box!.y).toBeLessThan(vh / 2);
+    }).toPass();
+    await expect(back).toBeHidden();
+
+    // Outside the Lapidarium (the Trench, below) it does not show.
+    await page.locator('#trench').evaluate((el) =>
+      window.scrollTo({
+        top: el.getBoundingClientRect().top + window.scrollY,
+        behavior: 'instant',
+      }),
+    );
+    await expect(back).toBeHidden();
+  });
 });

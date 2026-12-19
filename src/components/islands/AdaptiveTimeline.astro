@@ -4,8 +4,9 @@
  *
  * Non-linearly compressed timeline for point events, reusing the atlas's
  * square-root compression so ancient centuries don't crush the recent past.
- * Static HTML/CSS - zero client JS. Events with an `href` become focusable
- * links.
+ * Static HTML/CSS. Events with an `href` become focusable links. The only
+ * script is the optional "back to the timeline" button (`returnLabel`), for
+ * timelines whose stones jump the reader down the page.
  *
  * Two layouts, chosen by the figure's own width (a container query, so it
  * follows the column rather than the viewport):
@@ -31,9 +32,15 @@ interface Props {
   compress?: boolean;
   ticks?: number[];
   caption?: string;
+  /**
+   * Short visible label for a floating "back to the timeline" button, e.g.
+   * "Timeline". It shows once the timeline has scrolled off the top while the
+   * reader is still inside the timeline's section. Leave it out for no button.
+   */
+  returnLabel?: string;
 }
 
-const { events, from, to, compress = true, ticks, caption } = Astro.props;
+const { events, from, to, compress = true, ticks, caption, returnLabel } = Astro.props;
 
 const sorted = [...events].sort((a, b) => a.year - b.year);
 const minY = from ?? Math.min(...sorted.map((e) => e.year));
@@ -131,7 +138,79 @@ const listGap = (i: number) =>
     </div>
   </div>
   {caption && <figcaption>{caption}</figcaption>}
+  {
+    returnLabel && (
+      <button
+        type="button"
+        class="atl-return"
+        data-atl-return
+        aria-label={`Back to the ${returnLabel.toLowerCase()}`}
+        hidden
+      >
+        <span aria-hidden="true">↑</span>
+        {returnLabel}
+      </button>
+    )
+  }
 </figure>
+
+<script>
+  import { prefersReducedMotion } from '../../lib/scrollytelling';
+
+  /*
+   * "Back to the timeline". Each stone links down to its stela, so a reader
+   * who follows one lands far below the figure. The button shows while the
+   * timeline is off the top of the screen and the reader is still in the
+   * timeline's own section (the stelae it indexes); outside it, it hides.
+   */
+  function bindReturn(figure: HTMLElement) {
+    const button = figure.querySelector<HTMLButtonElement>('[data-atl-return]');
+    if (!button || figure.dataset.atlReturnReady) return;
+    figure.dataset.atlReturnReady = '1';
+    const track = figure.querySelector<HTMLElement>('.atl-track') ?? figure;
+    const scope = figure.closest<HTMLElement>('section') ?? figure.parentElement ?? figure;
+
+    let queued = false;
+    const update = () => {
+      queued = false;
+      const chrome =
+        parseFloat(
+          getComputedStyle(document.documentElement).getPropertyValue('--essay-chrome-h'),
+        ) || 0;
+      const t = track.getBoundingClientRect();
+      const sc = scope.getBoundingClientRect();
+      button.hidden = !(t.bottom < chrome && sc.bottom > window.innerHeight * 0.4);
+    };
+    const onScroll = () => {
+      if (!figure.isConnected) {
+        window.removeEventListener('scroll', onScroll);
+        window.removeEventListener('resize', onScroll);
+        return;
+      }
+      if (!queued) {
+        queued = true;
+        requestAnimationFrame(update);
+      }
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+    update();
+
+    button.addEventListener('click', () => {
+      track.scrollIntoView({
+        behavior: prefersReducedMotion() ? 'auto' : 'smooth',
+        block: 'start',
+      });
+      // Take keyboard focus along, so the next Tab lands on the first stone.
+      if (!track.hasAttribute('tabindex')) track.setAttribute('tabindex', '-1');
+      track.focus({ preventScroll: true });
+    });
+  }
+
+  const boot = () => document.querySelectorAll<HTMLElement>('.atl').forEach((el) => bindReturn(el));
+  boot();
+  document.addEventListener('astro:page-load', boot);
+</script>
 
 <style>
   .atl {
@@ -333,6 +412,37 @@ const listGap = (i: number) =>
   a.atl-node:hover .atl-name,
   a.atl-node:focus-visible .atl-name {
     text-decoration-color: var(--accent);
+  }
+  .atl-track {
+    /* The return button lands the timeline below the pinned header + bar. */
+    scroll-margin-top: calc(var(--essay-chrome-h, 0px) + 1rem);
+  }
+  .atl-track:focus {
+    outline: none;
+  }
+  /* Same look and place as the Scrollytelling return button. */
+  .atl-return {
+    position: fixed;
+    right: clamp(1rem, 4vw, 2.5rem);
+    bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+    z-index: 30;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.55rem 0.85rem;
+    font-family: var(--font-mono);
+    font-size: var(--step--1);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink);
+    background: var(--panel);
+    border: 1px solid var(--gold);
+    border-radius: var(--radius);
+    box-shadow: 0 4px 16px rgb(0 0 0 / 0.45);
+    cursor: pointer;
+  }
+  .atl-return[hidden] {
+    display: none;
   }
   figcaption {
     margin-top: 1rem;
