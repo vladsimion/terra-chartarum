@@ -5,7 +5,17 @@
  * Non-linearly compressed timeline for point events, reusing the atlas's
  * square-root compression so ancient centuries don't crush the recent past.
  * Static HTML/CSS - zero client JS. Events with an `href` become focusable
- * links; labels alternate above/below the axis to reduce collisions.
+ * links.
+ *
+ * Two layouts, chosen by the figure's own width (a container query, so it
+ * follows the column rather than the viewport):
+ * - wide (≥ 48rem): a horizontal axis. Labels are packed into lanes above and
+ *   below it at build time, so close events (1300 / 1311, 1700 / 1716 / 1771)
+ *   step out to a further lane on a stem instead of printing over each other.
+ *   They used to alternate one row above / one below, which only separated
+ *   neighbours, not clusters of three or more.
+ * - narrow: a vertical list down a rule, one event per row, spaced by the same
+ *   square-root scale. Thirteen labels cannot share one 300px line legibly.
  */
 interface Event {
   year: number;
@@ -39,15 +49,55 @@ const pos = (year: number) => {
 
 const fmt = (y: number) => (y < 0 ? `${Math.abs(y)} BC` : `AD ${y}`);
 const tickYears = ticks ?? [minY, maxY];
+
+/*
+ * Lane packing for the wide layout, done once at build time against the
+ * narrowest band the wide layout can have (48rem container less the 1.5rem
+ * gutters = 720px): positions are percentages, so labels only move further
+ * apart as the band grows, and a packing that holds at 720px holds above it.
+ * Widths are estimated from the label text (names are kept on one line in this
+ * layout). 10.5px a character is above the widest measured average for the
+ * display face at this size, so the estimate errs wide.
+ */
+const BAND_PX = 720;
+const CHAR_PX = 10.5;
+const LABEL_PAD_PX = 12;
+const GAP_PX = 10;
+const LANE_ORDER = [0, 1, 2, 3, 4, 5].flatMap((k) => [
+  { side: 'above' as const, lane: k },
+  { side: 'below' as const, lane: k },
+]);
+const placed: Record<string, Array<[number, number]>> = {};
+const layout = sorted.map((e) => {
+  const p = pos(e.year) / 100;
+  const chars = Math.max(e.label.length, fmt(e.year).length * 0.8);
+  const w = Math.min(chars * CHAR_PX + LABEL_PAD_PX, BAND_PX);
+  // Same anchoring as the CSS: the label's left edge sits at p*B - p*W.
+  const left = p * BAND_PX - p * w;
+  const right = left + w;
+  const slot =
+    LANE_ORDER.find(({ side, lane }) =>
+      (placed[`${side}${lane}`] ?? []).every(([l, r]) => right + GAP_PX <= l || left >= r + GAP_PX),
+    ) ?? LANE_ORDER[LANE_ORDER.length - 1];
+  (placed[`${slot.side}${slot.lane}`] ??= []).push([left, right]);
+  return { ...slot, p: pos(e.year) };
+});
+const lanesAbove = Math.max(0, ...layout.filter((l) => l.side === 'above').map((l) => l.lane + 1));
+const lanesBelow = Math.max(0, ...layout.filter((l) => l.side === 'below').map((l) => l.lane + 1));
+
+// Narrow layout: extra space before each row, in proportion to its step along
+// the compressed scale, so long gaps still read as long.
+const listGap = (i: number) =>
+  i === 0 ? 0 : Math.max(0, (layout[i]!.p - layout[i - 1]!.p) * 0.22).toFixed(2);
 ---
 
 <figure class="atl">
-  <div class="atl-track">
+  <div class="atl-track" style={`--lanes-above:${lanesAbove}; --lanes-below:${lanesBelow}`}>
     <div class="atl-band">
       <div class="atl-axis" aria-hidden="true">
         {
           tickYears.map((t) => (
-            <span class="atl-tick" style={`left:${pos(t)}%; --anchor:-${pos(t)}%`}>
+            <span class="atl-tick" style={`--p:${pos(t)}%; --anchor:-${pos(t)}%`}>
               <span class="atl-tick-label">{fmt(t)}</span>
             </span>
           ))
@@ -55,13 +105,13 @@ const tickYears = ticks ?? [minY, maxY];
       </div>
       {
         sorted.map((e, i) => {
-          const above = i % 2 === 0;
-          const p = pos(e.year);
-          const style = `left:${p}%; --anchor:-${p}%; --accent:${e.accent ?? 'var(--gold)'}`;
+          const { side, lane, p } = layout[i]!;
+          const style = `--p:${p}%; --anchor:-${p}%; --lane:${lane}; --list-gap:${listGap(i)}rem; --accent:${e.accent ?? 'var(--gold)'}`;
           const inner = (
             <>
+              <span class={`atl-stem ${side}`} aria-hidden="true" />
               <span class="atl-dot" />
-              <span class={`atl-label ${above ? 'above' : 'below'}`}>
+              <span class={`atl-label ${side}`}>
                 <span class="atl-year">{fmt(e.year)}</span>
                 <span class="atl-name">{e.label}</span>
               </span>
@@ -86,67 +136,50 @@ const tickYears = ticks ?? [minY, maxY];
 <style>
   .atl {
     margin: 2rem 0;
+    container-type: inline-size;
   }
+
+  /* ---------- Narrow: a vertical list down a rule (the default) ---------- */
   .atl-track {
     position: relative;
-    height: 8.5rem;
+    padding: 1.1rem 1rem 1.1rem 0;
     border: 1px solid var(--line);
     border-radius: var(--radius);
     background: var(--panel);
   }
-  /*
-   * One band is the scale for everything on it (KAN-432). Ticks used to be
-   * placed inside .atl-axis, which was inset 1.5rem, while nodes were placed
-   * against the track's padding box, which is not - so the same year drew its
-   * tick and its dot 24px apart, and the outermost dots floated past the ends
-   * of the rule they annotate. Both now share this band, so `left: X%` means
-   * one position, and the 1.5rem gutter is slack the labels can lean into.
-   */
   .atl-band {
-    position: absolute;
-    inset: 0 1.5rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding-left: 2.4rem;
   }
   .atl-axis {
     position: absolute;
-    inset: 0;
-    top: 50%;
-  }
-  .atl-axis::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    right: 0;
-    top: 0;
-    height: 1px;
+    top: 0.5rem;
+    bottom: 0.5rem;
+    left: 1.25rem;
+    width: 1px;
     background: var(--line);
   }
+  /* Every row carries its own year, so the scale ticks are not needed here. */
   .atl-tick {
-    position: absolute;
-    top: 0;
-    transform: translateX(-50%);
-  }
-  .atl-tick-label {
-    position: absolute;
-    top: 0.4rem;
-    left: 50%;
-    transform: translateX(var(--anchor, -50%));
-    font-family: var(--font-mono);
-    font-size: 0.62rem;
-    letter-spacing: 0.08em;
-    color: var(--ink-muted);
-    white-space: nowrap;
+    display: none;
   }
   .atl-node {
-    position: absolute;
-    top: 50%;
-    transform: translate(-50%, -50%);
-    width: 0;
+    position: relative;
     display: block;
+    margin-top: calc(0.55rem + var(--list-gap, 0rem));
+  }
+  .atl-node:first-of-type {
+    margin-top: 0;
+  }
+  .atl-stem {
+    display: none;
   }
   .atl-dot {
     position: absolute;
-    top: 0;
-    left: 0;
+    left: -1.15rem;
+    top: 0.62rem;
     transform: translate(-50%, -50%);
     width: 0.85rem;
     height: 0.85rem;
@@ -155,6 +188,133 @@ const tickYears = ticks ?? [minY, maxY];
     border: 2px solid var(--accent);
     transition: transform var(--dur-fast) var(--ease-out);
   }
+  .atl-label {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    column-gap: 0.7rem;
+    row-gap: 0.1rem;
+  }
+  .atl-year {
+    font-family: var(--font-mono);
+    font-size: 0.6rem;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    min-width: 4.6em;
+  }
+  .atl-name {
+    font-family: var(--font-display);
+    font-size: var(--step--1);
+    color: var(--ink);
+    line-height: 1.15;
+  }
+
+  /* ---------- Wide: horizontal axis, labels packed into lanes ---------- */
+  @container (min-width: 48rem) {
+    .atl-track {
+      --lane-h: 2.35rem;
+      --gap-h: 0.9rem;
+      --above-h: calc(var(--gap-h) + var(--lanes-above) * var(--lane-h) + 0.4rem);
+      --below-h: calc(var(--gap-h) + var(--lanes-below) * var(--lane-h) + 1.6rem);
+      padding: 0;
+      height: calc(var(--above-h) + var(--below-h));
+    }
+    /*
+     * One band is the scale for everything on it (KAN-432): ticks and nodes
+     * share it, so `left: X%` is one position for both, and the 1.5rem gutter
+     * is slack the labels can lean into.
+     */
+    .atl-band {
+      position: absolute;
+      inset: 0 1.5rem;
+      display: block;
+      padding: 0;
+    }
+    .atl-axis {
+      top: var(--above-h);
+      bottom: auto;
+      left: 0;
+      right: 0;
+      width: auto;
+      height: 1px;
+    }
+    .atl-tick {
+      display: block;
+      position: absolute;
+      left: var(--p);
+      top: 0;
+      width: 1px;
+      height: 0.4rem;
+      background: var(--line);
+    }
+    /* Tick labels sit along the bottom edge, below every lane. */
+    .atl-tick-label {
+      position: absolute;
+      top: calc(var(--below-h) - 1.25rem);
+      left: 0;
+      transform: translateX(var(--anchor, -50%));
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+    .atl-node {
+      position: absolute;
+      left: var(--p);
+      top: var(--above-h);
+      margin: 0;
+      width: 0;
+    }
+    .atl-dot {
+      left: 0;
+      top: 0;
+    }
+    /* A stem joins the dot to a label set out in a further lane. */
+    .atl-stem {
+      display: block;
+      position: absolute;
+      left: 0;
+      width: 1px;
+      height: calc(var(--gap-h) + var(--lane) * var(--lane-h) - 0.2rem);
+      background: color-mix(in srgb, var(--accent) 45%, transparent);
+    }
+    .atl-stem.above {
+      bottom: 0;
+    }
+    .atl-stem.below {
+      top: 0;
+    }
+    .atl-label {
+      position: absolute;
+      left: 0;
+      /*
+       * Anchored by where the node sits on the band rather than centred
+       * (KAN-432), so the first and last labels stay inside the track: the
+       * label's left edge sits at p*B - p*W and its right at p*B + (1-p)*W.
+       */
+      transform: translateX(var(--anchor, -50%));
+      width: max-content;
+      display: grid;
+      gap: 0.1rem;
+      text-align: center;
+      padding: 0 0.2rem;
+      background: var(--panel);
+    }
+    .atl-label.above {
+      bottom: calc(var(--gap-h) + var(--lane) * var(--lane-h) - 0.2rem);
+    }
+    .atl-label.below {
+      top: calc(var(--gap-h) + var(--lane) * var(--lane-h) - 0.2rem);
+    }
+    .atl-year {
+      min-width: 0;
+    }
+    .atl-name {
+      white-space: nowrap;
+    }
+  }
+
   a.atl-node:hover .atl-dot,
   a.atl-node:focus-visible .atl-dot {
     transform: translate(-50%, -50%) scale(1.4);
@@ -166,54 +326,12 @@ const tickYears = ticks ?? [minY, maxY];
     outline: 2px solid var(--gold);
     outline-offset: 2px;
   }
-  .atl-label {
-    position: absolute;
-    left: 0;
-    /*
-     * Anchor the label by where its node sits on the band rather than always
-     * centring it (KAN-432). Centring pushed the last node's label half its
-     * width past the right edge - 27px of sideways scroll on /essays/dacia/,
-     * 63px on /essays/maps-that-age/, a WCAG 1.4.10 reflow failure - and hid
-     * the first node's label off the left edge, where nothing could scroll to
-     * it. Sliding the anchor linearly from 0% at the band's left end to -100%
-     * at its right end keeps the label inside the band at both ends while
-     * leaving mid-track labels within a few pixels of centred. The label's
-     * left edge sits at p*B - p*W and its right at p*B + (1-p)*W, so both stay
-     * inside the band whenever the label is no wider than the band. The 11rem
-     * cap below holds that: the band is 238px at a 320px viewport, the width
-     * WCAG 1.4.10 reflow is measured at, and only grows from there. No label
-     * is clipped or truncated; only the point it hangs from moves.
-     */
-    transform: translateX(var(--anchor, -50%));
-    width: max-content;
-    max-width: 11rem;
-    text-align: center;
-    display: grid;
-    gap: 0.1rem;
-  }
-  .atl-label.above {
-    bottom: 0.9rem;
-  }
-  .atl-label.below {
-    top: 0.9rem;
-  }
-  .atl-year {
-    font-family: var(--font-mono);
-    font-size: 0.6rem;
-    letter-spacing: 0.08em;
-    color: var(--accent);
-  }
-  .atl-name {
-    font-family: var(--font-display);
-    font-size: var(--step--1);
-    color: var(--ink);
-    line-height: 1.15;
-  }
   a.atl-node .atl-name {
     text-decoration: underline transparent;
     transition: text-decoration-color var(--dur-fast);
   }
-  a.atl-node:hover .atl-name {
+  a.atl-node:hover .atl-name,
+  a.atl-node:focus-visible .atl-name {
     text-decoration-color: var(--accent);
   }
   figcaption {
