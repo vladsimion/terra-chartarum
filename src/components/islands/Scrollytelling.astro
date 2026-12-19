@@ -12,7 +12,8 @@
  *
  * Reduced-motion aware: under `prefers-reduced-motion` the graphic stops being
  * sticky (the piece reads as plain stacked figures + prose) and cross-fades
- * become instant.
+ * become instant. Below the two-column breakpoint (52rem) it reads the same
+ * way, since a pinned graphic in a single column ends up under the steps.
  */
 interface Props {
   /** Which side the sticky graphic sits on at wide widths. */
@@ -149,6 +150,33 @@ const { align = 'right', label = 'Scrollytelling' } = Astro.props;
     }
   }
 
+  /*
+   * Narrow layout: one column, so a pinned graphic would sit under the steps and
+   * the semi-transparent step cards would scroll across its labels (a tall
+   * figure such as the Dacia core fills most of a phone screen). Below the
+   * two-column breakpoint the piece reads as stacked figures + prose instead.
+   */
+  @media not all and (min-width: 52rem) {
+    .scrolly-graphic {
+      position: static;
+      max-height: none;
+    }
+    .scrolly-graphic :global([data-scrolly-figure]) {
+      grid-area: auto;
+      opacity: 1;
+      transition: none;
+    }
+    .scrolly-steps {
+      gap: 1.5rem;
+      padding: 0;
+    }
+    .scrolly-steps :global([data-scrolly-step]) {
+      max-width: none;
+      opacity: 1;
+      transition: none;
+    }
+  }
+
   @media (prefers-reduced-motion: reduce) {
     .scrolly-graphic {
       position: static;
@@ -157,6 +185,7 @@ const { align = 'right', label = 'Scrollytelling' } = Astro.props;
     .scrolly-graphic :global([data-scrolly-figure]) {
       /* Show every figure in flow; nothing depends on the active cross-fade. */
       position: static;
+      grid-area: auto;
       opacity: 1;
       transition: none;
     }
