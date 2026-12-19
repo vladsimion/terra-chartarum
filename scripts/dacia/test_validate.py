@@ -1152,6 +1152,7 @@ def test_witness_planned_into_the_page_needs_a_resolved_reproduction(dataset):
         row["production_role"] = "production_fallback"
         row["rights_status"] = "no_known_restrictions"
         row["repository_object_id"] = "seeck-1876"
+        row["resolution_status"] = "unverified"
 
     edit(dataset, "nomen_errans_witnesses", mutate)
     refuses("production role requires sufficient resolution")
@@ -1163,6 +1164,7 @@ def test_witness_planned_into_the_page_needs_an_object_identifier(dataset):
         row["production_role"] = "production_fallback"
         row["rights_status"] = "no_known_restrictions"
         row["resolution_status"] = "sufficient"
+        row["repository_object_id"] = "pending"
 
     edit(dataset, "nomen_errans_witnesses", mutate)
     refuses("production role requires a repository object identifier")
