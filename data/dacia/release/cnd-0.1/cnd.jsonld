@@ -3319,9 +3319,9 @@
         "referent_kind": "settlement",
         "referent_label": "Cluj-Napoca",
         "referent_place_id": "plc-napoca",
-        "review_date": "",
-        "review_state": "normalized",
-        "reviewer": "",
+        "review_date": "2026-12-19",
+        "review_state": "reviewed",
+        "reviewer": "Vlad Simion",
         "source_id": "src-decret-cs-nr194-1974"
       },
       {

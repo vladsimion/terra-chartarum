@@ -14,7 +14,7 @@
   "inputs": {
     "data/dacia/attestations.csv": "92b28a1452441fbbdebdad342486fee23dcff8279b15c4c9f77f466fefa6b18e",
     "data/dacia/name-use-edges.csv": "8002b65728feb768c83005cc7e5fb6657d38bd46d817b7a30e0d762f39c5fc22",
-    "data/dacia/name-uses.csv": "b8371d9bb804d52f9dcb8f1946eab61285ecb37b066473bf6bcc80549058a2e4",
+    "data/dacia/name-uses.csv": "dee4041682d98d383d7105c5ba9a213a8a5f1052e460bdc0d57e253e2de23d32",
     "data/dacia/places.csv": "c5a2ed3917e1d42db72d388df2a5abe3d5b7b3513612e861864a21f8d0a83e76",
     "data/dacia/sources.csv": "fe5ac74dde020df1b3f5f74e3c640fc8d8e481d3248be5cd9959ed67dd452d43",
     "data/dacia/transcriptions.csv": "5f9725c77027044eba2ba5fa4e828aa811534874e49cd1004c266c87db1e8ec9"
@@ -31,8 +31,8 @@
       "sha256": "59445409637f229ade5fd3f6902fcbd12b885d5f035168540192ea4f3ff833a9"
     },
     "data/dacia/release/cnd-0.1/cnd.jsonld": {
-      "bytes": 296539,
-      "sha256": "7a02120a9cb742e2084da6a921a09eec84768dee9cdbc26315d6f93149121657"
+      "bytes": 296558,
+      "sha256": "910935b074222d915cda2bfa10db0d10abc9b030cdc50343aab5fd292047592c"
     },
     "data/dacia/release/cnd-0.1/name-use-edges.csv": {
       "bytes": 5579,
@@ -43,12 +43,12 @@
       "sha256": "e1c0a1d8c35d7a4f6ec26a93ce587841318b5ebd306f3ef77ab8ed8884bfba58"
     },
     "data/dacia/release/cnd-0.1/name-uses.csv": {
-      "bytes": 6939,
-      "sha256": "7d38bfcb9b0f9695a14717d62db154831e518bf0c446e4a2cc9272464caa4eb7"
+      "bytes": 6958,
+      "sha256": "c1932a94a5382ad0f49de2aedba79ef9614db6059420fef812def81b366b859f"
     },
     "data/dacia/release/cnd-0.1/name-uses.parquet": {
-      "bytes": 6531,
-      "sha256": "5d27d4fdf522f62edd8256c69359a8cd97ddb7be00a90883370b21b6e19b5515"
+      "bytes": 6545,
+      "sha256": "5da3e4f900911db367d6d5db3235808e7256e22ac23b84d82cf2d7aa0bb7accf"
     },
     "data/dacia/release/cnd-0.1/places.csv": {
       "bytes": 31525,
