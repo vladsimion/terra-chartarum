@@ -218,11 +218,12 @@ test.describe('the migration map and relationship gate', () => {
     await expect(page.locator(`${MIGRATION} .nm-flow-gate`)).toContainText(
       'Every line above resolves to a human-reviewed relationship row.',
     );
-    // The two edges whose endpoint use is still below review are counted in the
-    // figure's description and given no line, which is the gate working rather
-    // than the ledger being short.
+    // The edges whose endpoint use is still below review (five in the ledger
+    // since it grew past the original two) are counted in the figure's
+    // description and given no line, which is the gate working rather than the
+    // ledger being short.
     await expect(page.locator(`${MIGRATION} #nm-flow-desc`)).toContainText(
-      '2 recorded lines remain withheld',
+      '5 recorded lines remain withheld',
     );
   });
 
