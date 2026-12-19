@@ -545,7 +545,7 @@ test.describe('flow: Cities Remember publication', () => {
 
 test.describe('flow: adaptive timeline reflow', () => {
   // Every published essay that renders an AdaptiveTimeline. The component
-  // centred each label on its node, so the last node's label hung half its
+  // once centred each label on its node, so the last node's label hung half its
   // width past the right edge of the track and the page scrolled sideways -
   // 27px on dacia, 63px on maps-that-age - while the first node's label was
   // cut off on the left, where no scroll could reach it (KAN-432). Labels are
@@ -579,6 +579,8 @@ test.describe('flow: adaptive timeline reflow', () => {
           const t = el.getBoundingClientRect();
           for (const label of el.querySelectorAll('.atl-label, .atl-tick-label')) {
             const l = label.getBoundingClientRect();
+            // The narrow list layout hides the scale ticks; nothing to contain.
+            if (l.width === 0 && l.height === 0) continue;
             const text = (label.textContent ?? '').trim();
             if (l.left < t.left - 1 || l.right > t.right + 1) out.push(`outside track: ${text}`);
             for (const kid of label.children) {
@@ -590,6 +592,30 @@ test.describe('flow: adaptive timeline reflow', () => {
         return out;
       });
       expect(escapees).toEqual([]);
+
+      // Legible, not stacked: no two labels in a timeline cover each other.
+      // Labels used to alternate one row above / one below the axis, so three
+      // close events (1700 / 1716 / 1771 on dacia) printed over each other.
+      const collisions = await page.evaluate(() => {
+        const out: string[] = [];
+        for (const el of document.querySelectorAll('.atl-track')) {
+          const labels = [...el.querySelectorAll('.atl-label')].map((l) => ({
+            r: l.getBoundingClientRect(),
+            t: (l.textContent ?? '').trim(),
+          }));
+          for (let i = 0; i < labels.length; i++) {
+            for (let j = i + 1; j < labels.length; j++) {
+              const a = labels[i]!.r;
+              const b = labels[j]!.r;
+              const x = Math.min(a.right, b.right) - Math.max(a.left, b.left);
+              const y = Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top);
+              if (x > 1 && y > 1) out.push(`${labels[i]!.t} / ${labels[j]!.t}`);
+            }
+          }
+        }
+        return out;
+      });
+      expect(collisions).toEqual([]);
     });
   }
 });
