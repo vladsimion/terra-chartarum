@@ -20,9 +20,14 @@ interface Props {
   align?: 'left' | 'right';
   /** Accessible label for the scrollytelling region. */
   label?: string;
+  /**
+   * Short visible label for the "back to the graphic" button shown while the
+   * graphic is not pinned (narrow screens, reduced motion), e.g. "Core".
+   */
+  returnLabel?: string;
 }
 
-const { align = 'right', label = 'Scrollytelling' } = Astro.props;
+const { align = 'right', label = 'Scrollytelling', returnLabel = 'Figure' } = Astro.props;
 ---
 
 <section class="scrolly" data-scrolly data-align={align} aria-label={label}>
@@ -32,6 +37,16 @@ const { align = 'right', label = 'Scrollytelling' } = Astro.props;
   <div class="scrolly-steps">
     <slot />
   </div>
+  <button
+    type="button"
+    class="scrolly-return"
+    data-scrolly-return
+    aria-label={`Back to the ${returnLabel.toLowerCase()}`}
+    hidden
+  >
+    <span aria-hidden="true">↑</span>
+    {returnLabel}
+  </button>
 </section>
 
 <script>
@@ -66,6 +81,62 @@ const { align = 'right', label = 'Scrollytelling' } = Astro.props;
     createScrollSpy(steps, { onActivate: setActive });
     // Seed the first step so the graphic is never blank before the first scroll.
     setActive(0);
+
+    bindReturn(root);
+  }
+
+  /*
+   * "Back to the graphic". Where the graphic is not pinned (one column on a
+   * phone, or reduced motion) it scrolls away above the steps, and the steps'
+   * own links point back into it, so readers need a way up. The button shows
+   * only while the graphic is off the top of the screen and the steps are still
+   * in view; where the graphic is sticky it never shows.
+   */
+  function bindReturn(root: HTMLElement) {
+    const graphic = root.querySelector<HTMLElement>('[data-scrolly-graphic]');
+    const stepsEl = root.querySelector<HTMLElement>('.scrolly-steps');
+    const button = root.querySelector<HTMLButtonElement>('[data-scrolly-return]');
+    if (!graphic || !stepsEl || !button) return;
+
+    let queued = false;
+    const update = () => {
+      queued = false;
+      if (getComputedStyle(graphic).position === 'sticky') {
+        button.hidden = true;
+        return;
+      }
+      const chrome =
+        parseFloat(
+          getComputedStyle(document.documentElement).getPropertyValue('--essay-chrome-h'),
+        ) || 0;
+      const g = graphic.getBoundingClientRect();
+      const s = stepsEl.getBoundingClientRect();
+      button.hidden = !(g.bottom < chrome && s.bottom > window.innerHeight * 0.4);
+    };
+    const onScroll = () => {
+      if (!root.isConnected) {
+        window.removeEventListener('scroll', onScroll);
+        window.removeEventListener('resize', onScroll);
+        return;
+      }
+      if (!queued) {
+        queued = true;
+        requestAnimationFrame(update);
+      }
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+    update();
+
+    button.addEventListener('click', () => {
+      graphic.scrollIntoView({
+        behavior: prefersReducedMotion() ? 'auto' : 'smooth',
+        block: 'start',
+      });
+      // Take keyboard focus along, so the next Tab lands in the graphic.
+      if (!graphic.hasAttribute('tabindex')) graphic.setAttribute('tabindex', '-1');
+      graphic.focus({ preventScroll: true });
+    });
   }
 
   const boot = () =>
@@ -108,6 +179,36 @@ const { align = 'right', label = 'Scrollytelling' } = Astro.props;
     display: block;
     max-width: 100%;
     height: auto;
+  }
+  .scrolly-graphic:focus {
+    outline: none;
+  }
+  /* The return button lands the graphic below the pinned header + essay bar. */
+  .scrolly-graphic {
+    scroll-margin-top: calc(var(--essay-chrome-h, 0px) + 1rem);
+  }
+  .scrolly-return {
+    position: fixed;
+    right: clamp(1rem, 4vw, 2.5rem);
+    bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+    z-index: 30;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.55rem 0.85rem;
+    font-family: var(--font-mono);
+    font-size: var(--step--1);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink);
+    background: var(--panel);
+    border: 1px solid var(--gold);
+    border-radius: var(--radius);
+    box-shadow: 0 4px 16px rgb(0 0 0 / 0.45);
+    cursor: pointer;
+  }
+  .scrolly-return[hidden] {
+    display: none;
   }
   .scrolly-steps {
     display: grid;

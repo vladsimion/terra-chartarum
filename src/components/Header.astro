@@ -18,8 +18,18 @@ const path = Astro.url.pathname;
       <span class="brand-mark" aria-hidden="true">✦</span>
       <span class="brand-name">Terra Chartarum</span>
     </a>
+    <button
+      type="button"
+      class="menu-toggle"
+      data-menu-toggle
+      aria-expanded="false"
+      aria-controls="primary-nav-list"
+    >
+      <span class="menu-ico" aria-hidden="true">☰</span>
+      <span>Menu</span>
+    </button>
     <nav aria-label="Primary">
-      <ul>
+      <ul id="primary-nav-list" data-menu-list>
         {
           PRIMARY_NAV.map((item) => (
             <li>
@@ -37,6 +47,40 @@ const path = Astro.url.pathname;
     <SiteSearch />
   </div>
 </header>
+
+<script>
+  // Phone menu. Below 640px the primary list folds behind a Menu button so the
+  // header stays one row; above it the button is hidden and the list is always
+  // shown. The header re-renders on every view transition (see the note above),
+  // so the toggle re-binds on astro:page-load.
+  function bindMenu() {
+    const header = document.querySelector<HTMLElement>('.site-header');
+    const toggle = header?.querySelector<HTMLButtonElement>('[data-menu-toggle]');
+    if (!header || !toggle || toggle.dataset.bound) return;
+    toggle.dataset.bound = '1';
+
+    const setOpen = (open: boolean) => {
+      toggle.setAttribute('aria-expanded', String(open));
+      header.toggleAttribute('data-menu-open', open);
+    };
+    toggle.addEventListener('click', () =>
+      setOpen(toggle.getAttribute('aria-expanded') !== 'true'),
+    );
+    header.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && header.hasAttribute('data-menu-open')) {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+    document.addEventListener('click', (e) => {
+      if (header.hasAttribute('data-menu-open') && !header.contains(e.target as Node)) {
+        setOpen(false);
+      }
+    });
+  }
+  bindMenu();
+  document.addEventListener('astro:page-load', bindMenu);
+</script>
 
 <style>
   .site-header {
@@ -104,12 +148,61 @@ const path = Astro.url.pathname;
     color: var(--ink);
     border-bottom-color: var(--gold);
   }
+  .menu-toggle {
+    display: none;
+  }
+  /*
+   * Phones: one row - brand mark, Menu, Search. The seven links wrapped into
+   * three rows here (~116px), which with the essay bar below kept about a
+   * quarter of a phone screen pinned over every essay. The list now opens as a
+   * panel under the header, absolutely placed so the header's measured height
+   * (--header-h, --essay-chrome-h) does not change when it opens.
+   */
   @media (max-width: 640px) {
     .brand-name {
       display: none;
     }
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      margin-left: auto;
+      padding: 0.4rem 0.7rem;
+      font-family: var(--font-mono);
+      font-size: var(--step--2);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink);
+      background: transparent;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      cursor: pointer;
+    }
+    .menu-toggle[aria-expanded='true'] {
+      border-color: var(--gold);
+    }
+    nav {
+      flex: 0 0 auto;
+    }
     nav ul {
-      gap: 0.3rem 0.7rem;
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      flex-direction: column;
+      gap: 0;
+      padding: 0.5rem clamp(1rem, 4vw, 2.5rem) 0.9rem;
+      background: var(--canvas);
+      border-bottom: 1px solid var(--line);
+    }
+    .site-header[data-menu-open] nav ul {
+      display: flex;
+    }
+    nav li a {
+      display: block;
+      padding-block: 0.7rem;
+      font-size: var(--step--1);
     }
   }
 </style>
