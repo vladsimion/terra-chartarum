@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test';
+import { test, expect, type Page } from '@playwright/test';
 
 import { partitionEssays } from '../scripts/lib/essay-release.mjs';
 
@@ -13,6 +13,17 @@ function isReleased(slug: string): boolean {
   return partitionEssays().released.some((essay) => essay.slug === slug);
 }
 
+/**
+ * On phones the primary list sits behind a Menu button. Open it when the button
+ * is showing; at desktop widths the button is hidden and the list is always out.
+ */
+async function openPrimaryNav(page: Page) {
+  const toggle = page.getByRole('banner').getByRole('button', { name: 'Menu' });
+  if ((await toggle.isVisible()) && (await toggle.getAttribute('aria-expanded')) !== 'true') {
+    await toggle.click();
+  }
+}
+
 // Core user flows (KAN-54 / ATLAS-603). These run on every engine in the
 // Playwright config - Chromium, Firefox, WebKit - and on two mobile viewports
 // (Pixel 5, iPhone 13), so they double as the cross-browser / responsive QA
@@ -24,23 +35,32 @@ test.describe('flow: primary navigation', () => {
   test('header nav reaches Essays, Rooms and Atlas from the home page', async ({ page }) => {
     await page.goto('/');
 
-    // The primary nav is present and usable at every viewport (it reflows rather
-    // than collapsing into a menu, so the links stay directly clickable).
+    // The primary nav is present and usable at every viewport. On phones its
+    // list folds behind a Menu button, which is opened before each click.
     const nav = page.getByRole('navigation', { name: 'Primary' });
-    await expect(nav).toBeVisible();
+    await expect(nav).toBeAttached();
 
+    await openPrimaryNav(page);
     await nav.getByRole('link', { name: 'Essays' }).click();
     await page.waitForURL(/\/essays\/?$/);
     await expect(page.getByRole('heading', { level: 1, name: 'Visual essays' })).toBeVisible();
 
+    await openPrimaryNav(page);
     await nav.getByRole('link', { name: 'Rooms' }).click();
     await page.waitForURL(/\/rooms\/?$/);
     await expect(page.getByRole('heading', { level: 1, name: 'The Seven Rooms' })).toBeVisible();
-    await expect(nav.getByRole('link', { name: 'Rooms' })).toHaveAttribute('aria-current', 'page');
+    await expect(
+      // includeHidden: on phones the list is folded behind the Menu button.
+      nav.getByRole('link', { name: 'Rooms', includeHidden: true }),
+    ).toHaveAttribute('aria-current', 'page');
 
     await page.goto('/rooms/city/');
-    await expect(nav.getByRole('link', { name: 'Rooms' })).toHaveAttribute('aria-current', 'page');
+    await expect(
+      // includeHidden: on phones the list is folded behind the Menu button.
+      nav.getByRole('link', { name: 'Rooms', includeHidden: true }),
+    ).toHaveAttribute('aria-current', 'page');
 
+    await openPrimaryNav(page);
     await nav.getByRole('link', { name: 'Atlas' }).click();
     await page.waitForURL(/\/atlas\/?$/);
     await expect(page.locator('h1').first()).toBeVisible();
@@ -53,6 +73,7 @@ test.describe('flow: primary navigation', () => {
 
   test('every primary link is on screen without a horizontal scroll (KAN-65)', async ({ page }) => {
     await page.goto('/');
+    await openPrimaryNav(page);
 
     const nav = page.getByRole('navigation', { name: 'Primary' });
     const links = nav.getByRole('link');
@@ -250,6 +271,7 @@ test.describe('flow: site search', () => {
     await page.goto('/');
 
     const header = page.getByRole('banner');
+    await openPrimaryNav(page);
     await header
       .getByRole('navigation', { name: 'Primary' })
       .getByRole('link', { name: 'Rooms' })
@@ -570,4 +592,60 @@ test.describe('flow: adaptive timeline reflow', () => {
       expect(escapees).toEqual([]);
     });
   }
+});
+
+test.describe('flow: phone chrome', () => {
+  test('on a phone the header is one row and the menu opens and closes', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto('/essays/venice-sicily/');
+
+    const header = page.locator('.site-header');
+    const toggle = page.getByRole('banner').getByRole('button', { name: 'Menu' });
+    const essays = page
+      .getByRole('navigation', { name: 'Primary' })
+      .getByRole('link', { name: 'Essays' });
+
+    await expect(toggle).toBeVisible();
+    await expect(essays).toBeHidden();
+    const closedHeight = (await header.boundingBox())!.height;
+    // One row: brand mark, Menu, Search. It was three rows (~116px) before.
+    expect(closedHeight).toBeLessThan(80);
+    // The essay bar sits on one row too.
+    expect((await page.locator('.essay-bar').boundingBox())!.height).toBeLessThan(60);
+
+    await toggle.click();
+    await expect(toggle).toHaveAttribute('aria-expanded', 'true');
+    await expect(essays).toBeVisible();
+    // The list opens over the page, so the pinned offsets do not jump.
+    expect((await header.boundingBox())!.height).toBeCloseTo(closedHeight, 0);
+
+    await page.keyboard.press('Escape');
+    await expect(toggle).toHaveAttribute('aria-expanded', 'false');
+    await expect(essays).toBeHidden();
+  });
+
+  test('the Trench core has a way back up once it scrolls away', async ({ page }) => {
+    test.skip(!isReleased('dacia'), 'dacia is not in this build');
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto('/essays/dacia/');
+
+    const graphic = page.locator('.scrolly-graphic').first();
+    const back = page.getByRole('button', { name: 'Back to the core' });
+    await expect(back).toBeHidden();
+
+    // Scroll into the strata, well past the core. Instant: global.css is smooth.
+    await page.locator('#stratum-ptolemy').evaluate((el) => {
+      const top = el.getBoundingClientRect().top + window.scrollY - 200;
+      window.scrollTo({ top, behavior: 'instant' });
+    });
+    await expect(back).toBeVisible();
+
+    await back.click();
+    await expect(async () => {
+      const box = await graphic.boundingBox();
+      expect(box!.y).toBeGreaterThanOrEqual(0);
+      expect(box!.y).toBeLessThan(844 / 2);
+    }).toPass();
+    await expect(back).toBeHidden();
+  });
 });

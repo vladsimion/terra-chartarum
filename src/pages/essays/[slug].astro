@@ -165,7 +165,9 @@ const essayChromeScript = `(function () {
 >
   <div class="essay-bar" style={`--accent:${accent}`}>
     <div class="shell bar-inner">
-      <a class="back" href="/essays/">← Atlas of essays</a>
+      <a class="back" href="/essays/"
+        ><span aria-hidden="true">←</span> <span class="back-text">Atlas of essays</span></a
+      >
       <span class="crumb" aria-hidden="true">/</span>
       <span class="crumb-title" transition:name={`essay-${essay.slug}`}>{data.title}</span>
       <RoomBadge room={data.room} variant="solid" />
@@ -286,6 +288,29 @@ const essayChromeScript = `(function () {
      * pass; it affected published essays too, not only Antarctica.
      */
     min-width: 0;
+  }
+  /*
+   * Phones: one row - back arrow, title, pager. The full back label, the crumb
+   * and the room badge pushed the pager onto a second row, so the two pinned
+   * bars together took about a quarter of the screen. The back link keeps its
+   * full accessible name; only the visible label folds to the arrow.
+   */
+  @media (max-width: 640px) {
+    .bar-inner {
+      flex-wrap: nowrap;
+    }
+    .back-text {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
+    .bar-inner > .crumb,
+    .bar-inner > :global(.room-badge) {
+      display: none;
+    }
   }
   .pager {
     margin-left: auto;
