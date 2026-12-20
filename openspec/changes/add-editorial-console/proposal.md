@@ -77,4 +77,6 @@ record is `design.md`.
   `terra-chartarum-proposals`.
 - Cost: none. GitHub, Cloudflare Pages and Cloudflare Access are used on their
   free plans.
-- Tracking: one KAN epic with one task per build step (KAN has no Story type).
+- Tracking: KAN-575 (epic), with one task per build step: KAN-576 (groundwork),
+  KAN-577 (read-only console), KAN-578 (ticks, dates, proposals), KAN-579
+  (stages and programme states).
