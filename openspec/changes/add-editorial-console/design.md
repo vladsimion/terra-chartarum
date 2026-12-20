@@ -40,6 +40,7 @@ fact keeping one home and no running cost. Non-goals: see `proposal.md`.
 ## Decisions
 
 ### Scope and architecture
+
 - **D1 (Q1) Target.** The console controls this edition, the live site.
 - **D3 (Q3) Where it lives.** A separate static build (`admin/`) in this
   repository, deployed as its own Cloudflare Pages project, for example
@@ -63,6 +64,7 @@ fact keeping one home and no running cost. Non-goals: see `proposal.md`.
   become cards, and controls are sized for touch.
 
 ### Release control
+
 - **D7 (Q7) The essay switch.** `releaseAt` stays the only switch: a date on or
   before today is live, a later date is scheduled, `2099-01-01` is held.
 - **D10 (Q10, amended by the editor) Dates and scheduling.** The console sets
@@ -92,6 +94,7 @@ fact keeping one home and no running cost. Non-goals: see `proposal.md`.
   uses, each with its own tick box, unticked by default.
 
 ### Relations and records
+
 - **D8 (Q8) Map records as data.** The maps move from `src/lib/corpus.ts` to
   `data/maps/<id>.yaml`, one file each, keeping their comments. `getCorpus()`
   reads them and validates them with the existing schema.
@@ -107,6 +110,7 @@ fact keeping one home and no running cost. Non-goals: see `proposal.md`.
   public always. The bibliography is a read-only index.
 
 ### Flow
+
 - **D11 (Q11) Stages.** Every essay, planned ones from the wave backlogs
   included, has a manifest. The console shows and moves `stage`, and
   `editorial:validate` refuses a stage the essay does not meet.
@@ -135,6 +139,7 @@ fact keeping one home and no running cost. Non-goals: see `proposal.md`.
   `concept`.
 
 ### Seeing what is in place
+
 - **D27 (Q27) Dashboard.** Counts of essays and maps live, scheduled, held and
   withdrawn; releases in the next eight weeks; essays by stage; programmes by
   state; room health (live essays and maps per room); the last build result.
@@ -144,9 +149,10 @@ fact keeping one home and no running cost. Non-goals: see `proposal.md`.
   restart conditions.
 - **D31 (Q31) History.** Each record shows its history from the git log. The
   console writes plain commit messages, for example `Withdraw essay
-  maps-that-age: rights query`.
+maps-that-age: rights query`.
 
 ### Change proposals
+
 - **D34 (Q34) A proposal** on an essay or a map names a passage (a section
   chosen from the essay's headings, plus the quoted words), the proposed
   change, a reason and optionally a source. Saving it does not touch the
@@ -164,6 +170,7 @@ fact keeping one home and no running cost. Non-goals: see `proposal.md`.
   link to it.
 
 ### Delivery
+
 - **D33, D38 (Q33, Q38) Order.** (1) Groundwork in the site. (2) A read-only
   console. (3) Ticks, release dates and proposals. (4) Stage and programme-state
   changes. Each step is usable on its own.
@@ -212,6 +219,7 @@ pull request.
 ## Open Questions
 
 None from the grill. To confirm while building:
+
 - the exact Cloudflare Pages deploy hook and the cron hour;
 - whether MDX front matter can be rewritten while preserving the body byte for
   byte (a test with the 22 essays decides).
