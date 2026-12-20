@@ -1,8 +1,10 @@
 # Design
 
-Decisions from the grill of 20 December 2026. Each was put to the editor with
-a recommended answer and accepted, apart from the amendment noted under D10.
-Numbers follow the grill's questions (Q1–Q38).
+Decisions from the grill of 20 December 2026 (Q1–Q38) and its extension the
+same afternoon (Q39–Q50), which set out to cover all eight areas of the
+"Control Room" outline the editor liked. Each was put to the editor with a
+recommended answer and accepted, apart from the amendment noted under D10.
+Numbers follow the grill's questions.
 
 ## Context
 
@@ -169,11 +171,70 @@ maps-that-age: rights query`.
   declined. An accepted proposal gets a KAN ticket, and the issue closes with a
   link to it.
 
+### Extension: the eight areas (Q39–Q50)
+
+The outline's eight areas are Dashboard, Corpus Registry, Editorial, Rooms,
+Relationships, Integrity, Publication Calendar and Configuration. With the
+decisions below each one is covered. Corpus, Integrity and Relationships stop
+short of their fully scholarly form (place, source, collection and dataset
+records; citation and verification checks; typed links with confidence and
+evidence), which is deferred until a programme needs it.
+
+- **D39 (Q39) Rooms stay in code.** `src/data/rooms.ts` remains the home of
+  the seven rooms, shown read-only. A room's page in the console reorders its
+  essays by editing their existing `order` field. The order of the rooms is
+  fixed.
+- **D40 (Q40) Configuration through proposals.** Proposals may target a room
+  (summary or intro text), navigation (`src/data/navigation.ts`) and site pages
+  (About, Colophon). The console still edits no text (D16).
+- **D41 (Q41) Calendar and deadlines.** A calendar page shows past and
+  scheduled releases by month. A manifest may carry one `due: {on, label}`; it
+  appears on the calendar and, once overdue, on the needs-attention list.
+- **D42 (Q42) Private preview.** A third Cloudflare Pages project builds the
+  whole site from `main` with `SHOW_UNRELEASED=1`, behind the same Cloudflare
+  Access policy. Branch previews keep the release gate, so no held essay
+  appears on a public address.
+- **D43 (Q43) Editorial workspace.** Each essay has six tabs: Content (link to
+  its private preview, word count), References (bibliography it uses),
+  Relationships (maps, programme, rooms), Publication (dates, rooms,
+  withdrawal), History and Proposals.
+- **D44 (Q44) Integrity page.** Checks computed by the console from the files
+  at each build (missing rights statements, open uncertainties, maps no live
+  essay links to, bibliography entries nothing cites, essays with no programme),
+  plus a pass or fail line per build validator from the last build, linked to
+  its log. The validators are not rewritten: `main` cannot hold their errors.
+- **D45 (Q45) Knowledge graph.** Read-only, built at the console's build from
+  existing links: essays, maps, cartographers, bibliography entries, rooms,
+  programmes and layers as nodes; `essaySlug`, `relatedEssaySlugs`,
+  `relatedMapIds`, `cartographerId`, bibliography keys, rooms, `programme` and
+  `/collection/<id>/` links as edges. Each record shows its neighbours, which
+  can be followed. Saved queries start with the D44 checks, cartographers in
+  several rooms, and rooms with few live essays. The graph downloads as CSV and
+  JSON. Typed links with evidence are deferred.
+- **D46 (Q46) Cartographers and layers** are indexed and in the graph,
+  read-only; they move to data files only if editing them is wanted later.
+- **D47 (Q47) Two roles.** The editor has write access to this repository and
+  every control; a contributor has none, and sees everything read-only plus the
+  proposal form. The console reads the role from the permissions GitHub reports
+  for the person's token. A ruleset on `main` lets only the editor push; it is
+  the real lock, the hidden buttons a convenience. Adding a contributor means
+  adding their email to Cloudflare Access and inviting them to the proposals
+  repository.
+- **D49 (Q49) What contributors see.** Everything the editor sees, held work
+  and every proposal included: GitHub cannot hide one issue from another in a
+  repository. Anything that must stay private from contributors stays out of
+  the console.
+- **D50 (Q50) New-essay proposals.** A proposal may be of the kind "new essay"
+  (title, question, room, optional programme). Accepted, it becomes a manifest
+  at stage `concept` (D26).
+
 ### Delivery
 
-- **D33, D38 (Q33, Q38) Order.** (1) Groundwork in the site. (2) A read-only
-  console. (3) Ticks, release dates and proposals. (4) Stage and programme-state
-  changes. Each step is usable on its own.
+- **D33, D38, D48 (Q33, Q38, Q48) Order.** (1) Groundwork in the site. (2) A
+  read-only console. (3) Ticks, release dates and proposals. (4) Stage and
+  programme-state changes. (5) Calendar, private preview, workspace, integrity
+  page and graph. (6) Roles, and proposals for rooms, navigation, site pages and
+  new essays. Each step is usable on its own.
 
 ## Alternatives considered
 
@@ -195,6 +256,12 @@ maps-that-age: rights query`.
   console. Rejected: states would be changed outside the console.
 - **Proposals in Jira or in this repository's issues.** Rejected: Jira needs a
   server to reach from a static page, and this repository's issues are public.
+- **Editing room texts directly from the console** (to cover Configuration).
+  Rejected for proposals (D40), keeping D16.
+- **Rewriting the validators to emit findings.** Rejected: thirteen scripts in
+  two languages, for errors `main` cannot hold.
+- **Showing held essays on branch previews.** Rejected: `pages.dev` preview
+  addresses are public.
 
 ## Risks / Trade-offs
 
@@ -206,6 +273,11 @@ maps-that-age: rights query`.
 - **Moving 59 maps is a large one-off diff.** Mitigation: a test asserts that
   the YAML records produce the same `getCorpus()` output as the array they
   replace, before the array is deleted.
+- **Contributors see unpublished work.** Accepted (D49): contributors are
+  people the editor trusts with it.
+- **The private preview leaks if its Access policy is removed.** Mitigation:
+  the preview sends `X-Robots-Tag: noindex`, is linked from nowhere public, and
+  its Access protection is checked by opening it signed out when it is set up.
 - **The daily build fails silently.** Mitigation: the dashboard shows the last
   build, and a scheduled essay past its date but not live is flagged.
 

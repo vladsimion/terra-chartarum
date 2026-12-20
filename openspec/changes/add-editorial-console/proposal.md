@@ -43,9 +43,16 @@ record is `design.md`.
   a needs-attention list, release dates and ticks with safety checks, the
   editing of relations, stage and programme-state changes, and each record's
   history from git.
-- **Change proposals.** A proposed change to an essay's or a map's text is
-  filed as an issue in a new private repository. Claude reviews proposals on
-  request, and an accepted proposal becomes a KAN ticket.
+- **Change proposals.** A proposed change to an essay's or a map's text, to a
+  room's texts, to navigation or a site page, or a new essay idea, is filed as
+  an issue in a new private repository. Claude reviews proposals on request,
+  and an accepted proposal becomes a KAN ticket (a new essay becomes a manifest
+  at stage `concept`).
+- **The eight areas, extended.** A calendar with optional manifest deadlines;
+  a private preview of the whole site with held essays; a six-tab workspace per
+  essay; an integrity page; a read-only knowledge graph of the existing links,
+  with saved queries and a download for R; and two roles, editor and
+  contributor, enforced by GitHub permissions.
 
 ## Non-goals
 
@@ -53,11 +60,15 @@ record is `design.md`.
   console stay static.
 - The console never edits essay bodies (MDX text), section-level room tags or
   links inside essay text.
-- No user roles: there is one editor.
+- No user database: the editor and contributor roles come from GitHub
+  permissions.
 - No per-room release: a record is live or it is not, and its rooms say where
   it appears.
 - Cartographers, Atlas layers, the series page and the Dacia programme page
-  are not editable in version 1 (shown read-only later).
+  are not editable (cartographers and layers are shown read-only).
+- Not yet: place, source, collection and dataset records; citation and
+  verification checks; typed links with confidence and evidence. Deferred until
+  a programme needs them.
 - The successor build (terra-chartarum-next) is not changed.
 
 ## Impact
@@ -72,11 +83,14 @@ record is `design.md`.
   validation. A daily scheduled build.
 - Pages: a withdrawn page for essays and maps. Withdrawn records excluded from
   rooms, the collection, the Atlas, search, RSS and the sitemap.
-- New: the `admin/` console build and its Cloudflare project, a Cloudflare
-  Access application, a fine-grained GitHub token, and the private repository
-  `terra-chartarum-proposals`.
+- New: the `admin/` console build and its Cloudflare project, a private
+  preview project, a Cloudflare Access application covering both, a
+  fine-grained GitHub token per person, the private repository
+  `terra-chartarum-proposals`, and a ruleset on `main`. A manifest may carry
+  `due`.
 - Cost: none. GitHub, Cloudflare Pages and Cloudflare Access are used on their
   free plans.
 - Tracking: KAN-575 (epic), with one task per build step: KAN-576 (groundwork),
   KAN-577 (read-only console), KAN-578 (ticks, dates, proposals), KAN-579
-  (stages and programme states).
+  (stages and programme states), KAN-580 (calendar, preview, workspace,
+  integrity, graph), KAN-581 (roles, wider proposals).

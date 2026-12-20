@@ -110,3 +110,97 @@ tables shown as cards and touch-sized controls.
 
 - **WHEN** the console is opened on a phone
 - **THEN** every action is reachable without horizontal scrolling
+
+### Requirement: A calendar shows releases and deadlines
+
+The console SHALL show past and scheduled releases by month. A manifest MAY carry
+`due: {on, label}`; it SHALL appear on the calendar, and an overdue `due` SHALL
+appear on the needs-attention list.
+
+#### Scenario: An overdue deadline
+
+- **WHEN** a manifest's `due.on` is in the past and its stage has not moved since
+- **THEN** the essay appears on the needs-attention list with the `due` label
+
+### Requirement: Held essays can be previewed privately
+
+A private preview deployment SHALL build the whole site from `main` with held
+essays shown, behind the same Cloudflare Access policy as the console, and
+SHALL send `X-Robots-Tag: noindex`. Branch preview deployments SHALL keep the
+release gate.
+
+#### Scenario: Previewing a held essay
+
+- **WHEN** the editor opens a held essay's Content tab
+- **THEN** it links to the essay on the private preview, and the same address on
+  a branch preview returns 404
+
+### Requirement: Each essay has an editorial workspace
+
+Each essay SHALL have tabs for Content, References, Relationships, Publication,
+History and Proposals.
+
+#### Scenario: Opening an essay
+
+- **WHEN** the editor opens an essay in the console
+- **THEN** the six tabs are shown, with the bibliography it uses under References
+  and its maps, programme and rooms under Relationships
+
+### Requirement: An integrity page lists gaps and the last build's validators
+
+The console SHALL list, from the files at each build: maps with no rights
+statement, maps with open uncertainties, maps no live essay links to,
+bibliography entries no live record cites, and essays with no programme. It
+SHALL also show a pass or fail line for each build validator from the last
+build, linked to its log.
+
+#### Scenario: An uncited bibliography entry
+
+- **WHEN** no live essay or map lists a bibliography entry
+- **THEN** the entry appears on the integrity page
+
+### Requirement: The corpus can be explored as a read-only graph
+
+The console SHALL derive a graph at each build from the existing links between
+essays, maps, cartographers, bibliography entries, rooms, programmes and
+layers. Each record's page SHALL show its neighbours and let the editor follow
+them. Saved queries SHALL include the integrity checks, cartographers in several
+rooms, and rooms with few live essays. The graph SHALL be downloadable as CSV and
+JSON. The graph SHALL NOT be edited directly; links change only through the
+record fields.
+
+#### Scenario: Following a map's links
+
+- **WHEN** the editor opens a map
+- **THEN** its essays, cartographer, bibliography entries, related maps and rooms
+  are listed, and opening the cartographer lists that cartographer's other maps
+
+#### Scenario: Downloading the graph
+
+- **WHEN** the editor downloads the graph
+- **THEN** a nodes file and an edges file are provided in CSV and in JSON
+
+### Requirement: Essays can be reordered within a room
+
+A room's page in the console SHALL let the editor reorder its essays by editing
+their existing `order` field, in one commit. The order of the rooms SHALL NOT be
+editable.
+
+#### Scenario: Moving an essay up in a room
+
+- **WHEN** the editor moves an essay above another in a room
+- **THEN** one commit changes the `order` of the essays concerned, and the room
+  page lists them in the new order
+
+### Requirement: Roles come from GitHub permissions
+
+The console SHALL treat a person whose token has write access to this repository
+as the editor, with every control, and anyone else as a contributor, who sees
+everything read-only and may file proposals. A ruleset on `main` SHALL allow only
+the editor to push.
+
+#### Scenario: A contributor opens the console
+
+- **WHEN** a contributor signs in with a token that cannot write to this repository
+- **THEN** no release, relation, stage or programme control is shown, and the
+  proposal form is available
