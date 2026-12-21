@@ -1,0 +1,25 @@
+id: age-ort2-1588
+releaseAt: '2026-12-21'
+room: archive
+secondaryRooms:
+  - map
+title: Typus Orbis Terrarum, plate 2, state 2.3
+year: 1588
+essaySlug: maps-that-age
+region: Antwerp
+coords: [4.4, 51.22]
+blurb: A recut South American coastline makes geographic revision visible inside the renewed but familiar plate.
+cartographer: Abraham Ortelius
+cartographerId: ortelius
+state: Ort 2, state 2.3
+medium: Copper engraving
+bibliography:
+  - vandenbroecke-ort2
+relatedMapIds:
+  - age-ort2-1587
+  - age-ort3-1613
+tags:
+  - plate state
+  - coastline revision
+  - world map
+  - atlas

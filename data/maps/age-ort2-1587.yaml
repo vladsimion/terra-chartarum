@@ -1,0 +1,33 @@
+id: age-ort2-1587
+releaseAt: '2026-12-21'
+room: archive
+secondaryRooms:
+  - map
+  - theatre
+title: Typus Orbis Terrarum, plate 2, state 2.1
+year: 1587
+essaySlug: maps-that-age
+region: Antwerp
+coords: [4.4, 51.22]
+blurb: The short-lived second plate renews the familiar composition while preserving corner clouds and an initial 1586 date.
+cartographer: Abraham Ortelius
+cartographerId: ortelius
+state: Ort 2, state 2.1
+medium: Copper engraving, hand-coloured
+bibliography:
+  - vandenbroecke-ort2
+  - nuti-2003
+relatedMapIds:
+  - age-ort1-1584
+  - age-ort2-1588
+  - age-ort3-1613
+images:
+  - src: https://commons.wikimedia.org/wiki/Special:FilePath/Typus%20Orbis%20Terrarum.jpg?width=1600
+    alt: Replacement-plate Typus Orbis Terrarum reproduction catalogued as 1587
+    credit: Fundação Biblioteca Nacional, Brazil, via Wikimedia Commons
+    license: Public domain
+tags:
+  - plate state
+  - replacement plate
+  - world map
+  - atlas

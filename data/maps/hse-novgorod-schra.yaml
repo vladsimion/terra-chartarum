@@ -1,0 +1,34 @@
+id: hse-novgorod-schra
+releaseAt: '2026-12-21'
+room: archive
+secondaryRooms:
+  - road
+  - city
+title: Second Novgorod Schra, Riga copy
+year: 1295
+essaySlug: the-league-that-left-no-map
+region: Novgorod / Riga
+coords: [31.2742, 58.5215]
+blurb: A sixty-four-article rule text makes Peterhof’s internal discipline visible without turning the merchant compound into territory.
+edition: Riga copy dated before 1298; selected documentary phase AD 1295
+medium: Manuscript ordinance
+recordScope: object
+custody: institutional
+objectType: documentary
+sourceObjectId: hse-obj-novgorod-peterhof
+repository: Latvian State Historical Archives
+repositoryId: Fonds 673, Directory 4, Box 18, no. 7
+sourceUrl: https://www.hansemuseum.eu/records/die-zweite-nowgoroder-schra-kontorordnung-von-1295/
+rightsStatement: Archive image in copyright; metadata and evidence published without image
+attribution: Latvian State Historical Archives
+publicationStatus: reference_only
+bibliography:
+  - unesco-hanse-documents-2017
+relatedMapIds:
+  - hse-rudimentum-lubeck
+tags:
+  - Hanseatic
+  - Novgorod
+  - Peterhof
+  - ordinance
+  - reference only

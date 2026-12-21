@@ -1,0 +1,21 @@
+id: trade-bianco-1436
+releaseAt: '2026-12-21'
+room: road
+secondaryRooms:
+  - map
+title: Portolan leaves from the Andrea Bianco atlas
+year: 1436
+essaySlug: invisible-maps-trade
+region: Venice
+coords: [12.34, 45.44]
+blurb: Andrea Bianco’s atlas binds portolan leaves, tables and cosmographic material into one Venetian working manuscript.
+cartographer: Andrea Bianco
+cartographerId: andrea-bianco
+bibliography:
+  - campbell-1987
+  - lane-1973
+tags:
+  - atlas
+  - portolan
+  - Venice
+  - trade

@@ -1,0 +1,35 @@
+id: city-nolli-1748
+releaseAt: '2026-12-21'
+room: city
+secondaryRooms:
+  - map
+  - archive
+roomAnchor: true
+title: Nuova Pianta di Roma
+year: 1748
+essaySlug: cities-remember
+region: Rome
+coords: [12.4828, 41.8933]
+blurb: Nolli’s ichnographic plan joins streets and accessible interiors in a white field whose public-private grammar remains inspectable.
+cartographer: Giambattista Nolli and collaborators
+cartographerId: giambattista-nolli
+scale: Approximately 1:2,900
+medium: Copper engraving on twelve sheets
+provenance: Public-domain institutional witnesses
+bibliography:
+  - tice-steiner-nolli
+relatedMapIds:
+  - city-forma-urbis
+  - city-bufalini-1551
+  - city-turgot-paris
+images:
+  - src: /images/cities-remember/nolli-sheet-01.jpg
+    alt: One engraved sheet of Giambattista Nolli’s 1748 plan of Rome
+    credit: Public-domain reproduction via Wikimedia Commons
+    license: Public domain
+tags:
+  - Rome
+  - survey
+  - figure-ground
+  - public interior
+  - georeferencing

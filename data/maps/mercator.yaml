@@ -1,0 +1,24 @@
+id: mercator
+releaseAt: '2026-12-21'
+room: map
+coveragePath: /geo/coverage.geojson#mercator
+title: Mercator Projection
+year: 1569
+essaySlug: cartography
+region: Duisburg
+coords: [6.76, 51.43]
+blurb: Rhumb lines made straight - navigation bought with area.
+cartographer: Gerardus Mercator
+cartographerId: mercator
+bibliography:
+  - snyder-1993
+  - brotton-2012
+# A projection, not a sheet (KAN-392). The 1569 wall map that first carried
+# it is an object and a small number of impressions survive, but this
+# record is titled and written as the projection, and the two should not be
+# silently merged - the essay argues about the projection's properties.
+recordScope: concept
+uncertainties:
+  - field: edition
+    question: The year given is that of the Nova et Aucta wall map, but this record describes the projection rather than that object. Whether the catalogue should also carry the wall map as its own record is undecided.
+    wouldResolve: An editorial decision, and if the wall map is added, a chosen impression among the few that survive.

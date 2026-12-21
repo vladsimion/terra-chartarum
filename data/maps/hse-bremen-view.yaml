@@ -1,0 +1,37 @@
+id: hse-bremen-view
+releaseAt: '2026-12-21'
+room: city
+secondaryRooms:
+  - road
+title: Bremen, from the four-city Civitates plate
+year: 1593
+essaySlug: the-league-that-left-no-map
+region: Bremen
+coords: [8.8017, 53.0793]
+blurb: Bremen appears as a river prospect on a sheet whose Lüneburg panel also names the salt economy behind a major corridor.
+cartographer: Georg Braun and Frans Hogenberg
+cartographerId: georg-braun
+edition: Civitates Orbis Terrarum, vol. I (first published 1572), p. 23a; cited from the 1593 issue
+medium: Engraved four-city plate
+provenance: Universitätsbibliothek Heidelberg, braun1593bd1, canvas 0072
+objectType: city_view
+sourceObjectId: hse-obj-bremen-view
+repository: Universitätsbibliothek Heidelberg
+repositoryId: braun1593bd1 p. 23a (canvas 0072)
+sourceUrl: https://digi.ub.uni-heidelberg.de/diglit/braun1593bd1/0072
+rightsStatement: Public Domain Mark 1.0
+attribution: Universitätsbibliothek Heidelberg
+publicationStatus: published_witness
+bibliography:
+  - loc-civitates
+relatedMapIds:
+  - hse-hamburg-view
+  - hse-cologne-view
+relatedEssaySlugs:
+  - cities-remember
+tags:
+  - Hanseatic
+  - Bremen
+  - Lüneburg
+  - salt
+  - city view

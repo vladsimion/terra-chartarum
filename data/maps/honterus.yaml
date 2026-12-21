@@ -1,0 +1,12 @@
+id: honterus
+releaseAt: '2026-12-21'
+room: border
+coveragePath: /geo/coverage.geojson#honterus
+title: Honterus' Transylvania
+year: 1532
+essaySlug: dacia
+region: Transylvania
+coords: [25.6, 45.65]
+blurb: A humanist maps his own Carpathian homeland.
+cartographer: Johannes Honterus
+cartographerId: honterus

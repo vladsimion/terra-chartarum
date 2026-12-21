@@ -1,6 +1,7 @@
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { partitionEssays } from './lib/essay-release.mjs';
+import { partitionMaps } from './lib/map-records.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const DIST = resolve(ROOT, 'dist');
@@ -120,6 +121,71 @@ if (existsSync(DIST)) {
       offering.length === 0,
       `held essay '${essay.slug}' is offered as '${essay.title}' by a link or button in ` +
         `${offering.slice(0, 3).join(', ')}${offering.length > 3 ? ` (+${offering.length - 3} more)` : ''}`,
+    );
+  }
+
+  // Withdrawal (KAN-576): a withdrawn essay or map keeps one page at its
+  // address - marked noindex, giving the date and reason - and leaves every
+  // listing: search, the sitemap and the collection.
+  const { withdrawn: withdrawnEssays } = partitionEssays();
+  const maps = partitionMaps();
+  const searchDocs = existsSync(searchIndexPath)
+    ? JSON.parse(readFileSync(searchIndexPath, 'utf8'))
+    : [];
+  const withdrawnPages = [
+    ...withdrawnEssays.map((essay) => ({
+      label: `withdrawn essay '${essay.slug}'`,
+      route: `essays/${essay.slug}/`,
+      type: 'essay',
+      id: essay.slug,
+      on: essay.withdrawn.on,
+    })),
+    ...maps.withdrawn.map((map) => ({
+      label: `withdrawn map '${map.id}'`,
+      route: `collection/${map.id}/`,
+      type: 'map',
+      id: map.id,
+      on: map.withdrawn.on,
+    })),
+  ];
+  for (const page of withdrawnPages) {
+    const file = resolve(DIST, page.route, 'index.html');
+    check(existsSync(file), `${page.label} has no withdrawn page at /${page.route}`);
+    if (existsSync(file)) {
+      const html = readFileSync(file, 'utf8');
+      check(/<meta name="robots" content="noindex/.test(html), `${page.label} is not noindex`);
+      check(
+        html.includes('data-withdrawn='),
+        `${page.label} serves the record, not its withdrawn page`,
+      );
+      check(html.includes(`datetime="${page.on}"`), `${page.label} does not state its date`);
+    }
+    check(!sitemap.includes(`${ORIGIN}/${page.route}`), `${page.label} appears in the sitemap`);
+    check(
+      !searchDocs.some((doc) => doc.type === page.type && doc.id === page.id),
+      `${page.label} is in the search index`,
+    );
+  }
+  check(
+    !existsSync(resolve(DIST, 'embed')) ||
+      withdrawnEssays.every((essay) => !existsSync(resolve(DIST, `embed/${essay.slug}`))),
+    'a withdrawn essay still ships its legacy embed payload',
+  );
+
+  // A held map leaves no trace either: no record page, no sitemap entry, no
+  // search entry (D13).
+  for (const map of maps.held) {
+    check(
+      !existsSync(resolve(DIST, `collection/${map.id}/index.html`)),
+      `held map '${map.id}' was built into dist/collection/`,
+    );
+    check(
+      !sitemap.includes(`${ORIGIN}/collection/${map.id}/`),
+      `held map '${map.id}' appears in the sitemap`,
+    );
+    check(
+      !searchDocs.some((doc) => doc.type === 'map' && doc.id === map.id),
+      `held map '${map.id}' is in the search index`,
     );
   }
 

@@ -1,0 +1,28 @@
+id: religion-rudimentum
+releaseAt: '2026-12-21'
+room: archive
+secondaryRooms:
+  - theatre
+title: World map in the Rudimentum Novitiorum
+year: 1475
+essaySlug: invisible-maps-religion
+region: Lübeck
+coords: [10.69, 53.87]
+blurb: An incunable combines universal history, genealogical apparatus and printed world maps in one book.
+cartographer: Unknown; printed by Lucas Brandis
+publisher: Lucas Brandis
+edition: Rudimentum Novitiorum, 5 August 1475
+medium: Woodcut in a printed book
+provenance: Library of Congress, Lessing J. Rosenwald Collection
+bibliography:
+  - loc-rudimentum
+  - woodward-1987-mappaemundi
+relatedMapIds:
+  - religion-to-1472
+  - religion-bunting
+tags:
+  - incunable
+  - world history
+  - woodcut
+  - diagram
+  - print

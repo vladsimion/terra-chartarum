@@ -1,0 +1,33 @@
+id: religion-ebstorf
+releaseAt: '2026-12-21'
+room: theatre
+secondaryRooms:
+  - map
+  - archive
+title: Ebstorf world map
+year: 1235
+essaySlug: invisible-maps-religion
+region: Ebstorf
+coords: [10.54, 53.05]
+blurb: Known through photographs and facsimiles, the monumental world was figured within the body of Christ.
+cartographer: Unknown
+medium: Lost medieval manuscript map; facsimile witness
+condition: Original destroyed in Hanover in 1943
+bibliography:
+  - woodward-1987-mappaemundi
+  - edson-1997
+relatedMapIds:
+  - religion-beatus
+  - religion-psalter
+  - hereford
+images:
+  - src: https://commons.wikimedia.org/wiki/Special:FilePath/Ebstorfer%20Weltkarte%202.jpg?width=1600
+    alt: Public-domain facsimile of the Ebstorf world map
+    credit: Wikimedia Commons facsimile tradition
+    license: Public domain
+tags:
+  - mappamundi
+  - body of Christ
+  - east-up
+  - facsimile
+  - lost map

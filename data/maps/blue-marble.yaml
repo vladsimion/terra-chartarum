@@ -1,0 +1,22 @@
+id: blue-marble
+releaseAt: '2026-12-21'
+room: map
+secondaryRooms:
+  - earth
+coveragePath: /geo/coverage.geojson#blue-marble
+title: The Blue Marble
+year: 1972
+essaySlug: cartography
+region: Global
+coords: [0, 0]
+blurb: Earth seen whole, from outside - the photographic map.
+# A real object - a frame of film exposed by the Apollo 17 crew - held by
+# the agency that flew it. The record does not say which frame, so it names
+# a work rather than a witness (KAN-392).
+recordScope: work
+custody: institutional
+repository: NASA
+uncertainties:
+  - field: edition
+    question: The record identifies no frame number and no version. The photograph circulates in several orientations and crops, and the one this project reproduces is not pinned to any of them.
+    wouldResolve: The NASA image catalogue entry for the Apollo 17 frame, which would fix the identifier, the original orientation and the reuse terms together.

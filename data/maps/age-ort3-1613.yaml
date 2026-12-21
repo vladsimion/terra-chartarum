@@ -1,0 +1,27 @@
+id: age-ort3-1613
+releaseAt: '2026-12-21'
+room: archive
+secondaryRooms:
+  - map
+  - theatre
+title: Typus Orbis Terrarum, plate 3, state 3.2
+year: 1613
+essaySlug: maps-that-age
+region: Antwerp
+coords: [4.4, 51.22]
+blurb: A posthumous state adds Le Maire Strait and removes the old date while retaining the Ortelian world-map identity.
+cartographer: Abraham Ortelius workshop and successors
+cartographerId: ortelius
+state: Ort 3, state 3.2
+medium: Copper engraving
+bibliography:
+  - vandenbroecke-ort3
+  - vandenbroecke-1996
+relatedMapIds:
+  - age-ort2-1587
+  - age-ort2-1588
+tags:
+  - plate state
+  - posthumous revision
+  - world map
+  - atlas

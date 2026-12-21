@@ -1,0 +1,14 @@
+id: ortelius
+releaseAt: '2026-12-21'
+room: theatre
+secondaryRooms:
+  - map
+coveragePath: /geo/coverage.geojson#ortelius
+title: Ortelius Theatrum
+year: 1570
+essaySlug: speculum
+region: Antwerp
+coords: [4.4, 51.22]
+blurb: The first modern atlas - the world bound as a book.
+cartographer: Abraham Ortelius
+cartographerId: ortelius

@@ -1,0 +1,14 @@
+# Speculum Chartarum
+
+id: ptolemy
+releaseAt: '2026-12-21'
+room: theatre
+secondaryRooms:
+  - map
+coveragePath: /geo/coverage.geojson#ptolemy
+title: Ptolemy Geographia
+year: 150
+essaySlug: speculum
+region: Alexandria
+coords: [29.92, 31.2]
+blurb: Coordinates for 8,000 places - cartography as a table of numbers.

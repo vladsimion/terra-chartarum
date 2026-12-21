@@ -1,6 +1,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { extname, join, relative, resolve } from 'node:path';
 import ts from 'typescript';
+import { parse as parseYaml } from 'yaml';
 
 function issue(kind, message) {
   return { kind, message };
@@ -186,6 +187,13 @@ export function loadRegistry(definition, root) {
       throw new Error(`${source.path}: '${source.property}' is not an array`);
     }
     return records.map((record) => ({ ...record, __source: source.path }));
+  }
+  // One record per file, e.g. data/maps/<id>.yaml (KAN-576).
+  if (source.format === 'yaml-files') {
+    return filesUnder(absolutePath, ['.yaml'], root).map((path) => ({
+      ...parseYaml(readFileSync(resolve(root, path), 'utf8')),
+      __source: path,
+    }));
   }
   if (source.format === 'content-files') {
     return filesUnder(absolutePath, source.extensions, root).map((path) => ({

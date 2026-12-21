@@ -1,0 +1,33 @@
+id: city-bufalini-1551
+releaseAt: '2026-12-21'
+room: city
+secondaryRooms:
+  - map
+  - archive
+title: Pianta di Roma
+year: 1551
+essaySlug: cities-remember
+region: Rome
+coords: [12.4964, 41.9028]
+blurb: Bufalini’s large printed plan joins ancient enclosure, papal Rome and surveyed urban fabric on a continuous surface.
+cartographer: Leonardo Bufalini
+cartographerId: leonardo-bufalini
+medium: Woodcut plan on multiple sheets
+provenance: Institutional witnesses including the Accademia delle Scienze di Torino
+bibliography:
+  - stanford-forma-urbis
+  - tice-steiner-nolli
+relatedMapIds:
+  - city-forma-urbis
+  - city-nolli-1748
+images:
+  - src: https://commons.wikimedia.org/wiki/Special:FilePath/Mappa%20di%20Roma%2C%201551%20-%20Archivio%20Accademia%20delle%20Scienze%20Torino%2C%20Millon%2066%2028%20328.jpg?width=1600
+    alt: Leonardo Bufalini’s 1551 printed plan of Rome
+    credit: Accademia delle Scienze di Torino via Wikimedia Commons
+    license: Public Domain Mark
+tags:
+  - Rome
+  - survey
+  - woodcut
+  - wall
+  - urban plan

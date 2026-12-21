@@ -1,0 +1,44 @@
+id: religion-bunting
+releaseAt: '2026-12-21'
+room: theatre
+secondaryRooms:
+  - archive
+  - city
+title: The world in a clover leaf
+year: 1581
+essaySlug: invisible-maps-religion
+region: Magdeburg
+coords: [11.63, 52.13]
+blurb: Bünting arranges three continents as a Christian emblem whose leaves meet at Jerusalem.
+cartographer: Heinrich Bünting
+cartographerId: heinrich-bunting
+edition: Itinerarium Sacrae Scripturae, 1581 edition
+medium: Woodcut in a printed book
+# `unlocated`, not `institutional`: the record names no holding institution
+# because no particular impression has been traced. The image below is a
+# Commons reproduction of *an* impression, and the Itinerarium was reprinted
+# for decades, so the edition line is a statement about the work and not
+# about the sheet reproduced here (KAN-391).
+custody: unlocated
+bibliography:
+  - woodward-1987-mappaemundi
+  - harley-2001
+relatedMapIds:
+  - religion-to-1472
+  - religion-rudimentum
+  - hereford
+uncertainties:
+  - field: edition
+    question: The reproduction used here is not tied to an identified copy, and the clover-leaf woodcut recurs across the Itinerarium reprints. Whether it comes from the 1581 edition this record names is untested.
+    wouldResolve: Matching the reproduction to a specific copy in an institutional collection, then collating the woodcut against the edition census.
+images:
+  - src: https://commons.wikimedia.org/wiki/Special:FilePath/1581%20Clover%20Leaf%20World%20Map%20by%20Heinrich%20Buenting.jpg?width=1600
+    alt: Heinrich Bünting clover-leaf world map centred on Jerusalem
+    credit: Wikimedia Commons
+    license: Public domain
+tags:
+  - clover leaf
+  - Jerusalem
+  - emblem
+  - woodcut
+  - print

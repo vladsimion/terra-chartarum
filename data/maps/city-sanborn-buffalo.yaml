@@ -1,0 +1,28 @@
+id: city-sanborn-buffalo
+releaseAt: '2026-12-21'
+room: archive
+secondaryRooms:
+  - city
+  - map
+title: Sanborn fire insurance map of Buffalo, volume 1
+year: 1899
+essaySlug: cities-remember
+region: Buffalo
+coords: [-78.8784, 42.8864]
+blurb: A 110-sheet insurance volume remembers blocks as materials, uses and hazards selected for commercial risk assessment.
+cartographer: Sanborn Map Company
+publisher: Sanborn–Perris Map Company
+edition: Buffalo, New York, volume 1, 1899
+medium: Colour lithographed fire-insurance atlas
+provenance: Library of Congress, Geography and Map Division
+bibliography:
+  - loc-sanborn-guide
+relatedMapIds:
+  - city-agas-london
+  - city-nolli-1748
+tags:
+  - Buffalo
+  - fire insurance
+  - risk
+  - block
+  - revision

@@ -1,6 +1,9 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { URL } from 'node:url';
+import { readEssayReleases, showUnreleased, today } from './lib/essay-release.mjs';
+import { readMapRecords } from './lib/map-records.mjs';
+import { duplicateHeadlines, mapsTakenOutUnderLiveEssays } from './lib/release-rules.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const DATA_ROOT = resolve(ROOT, 'data/editorial');
@@ -55,12 +58,14 @@ function validatePackage(file) {
   const stage = STAGES.indexOf(manifest.stage);
 
   check(stage >= 0, `${label}: unknown stage '${manifest.stage}'`, errors);
-  check(ROOM_SLUGS.has(manifest.room), `${label}: invalid primary room`, errors);
-  check(
-    (manifest.secondaryRooms ?? []).every((room) => ROOM_SLUGS.has(room)),
-    `${label}: invalid secondary room`,
-    errors,
-  );
+  // An essay's rooms have one home, its front matter (D12).
+  for (const field of ['room', 'secondaryRooms']) {
+    check(
+      !(field in manifest),
+      `${label}: manifest carries '${field}'; an essay's rooms live only in its front matter (src/content/essays/${manifest.slug}.mdx)`,
+      errors,
+    );
+  }
   check((manifest.thesis ?? '').length >= 80, `${label}: thesis is not substantive`, errors);
   check((manifest.whyThisSite ?? '').length >= 80, `${label}: why-this-site angle missing`, errors);
 
@@ -520,6 +525,34 @@ function validateProgrammeStream() {
   return errors;
 }
 
+/**
+ * Release states the build refuses (D14, D17 / KAN-576): a held or withdrawn
+ * map used by a live essay, and two live headlines in one primary room.
+ */
+function validateReleaseState() {
+  const cutoff = today();
+  const live = (record) => !record.withdrawn && (showUnreleased() || record.releaseAt <= cutoff);
+  const essays = readEssayReleases().map((essay) => ({
+    ...essay,
+    id: essay.slug,
+    live: live(essay),
+    body: readFileSync(resolve(ROOT, 'src/content/essays', essay.file), 'utf8')
+      .split(/^---$/m)
+      .slice(2)
+      .join('---'),
+  }));
+  const maps = readMapRecords().map((map) => ({
+    ...map,
+    live: live(map),
+    state: map.withdrawn ? 'withdrawn' : live(map) ? 'live' : 'held',
+  }));
+  return [
+    ...mapsTakenOutUnderLiveEssays(essays, maps),
+    ...duplicateHeadlines('essay', essays),
+    ...duplicateHeadlines('map', maps),
+  ].map((message) => `release: ${message}`);
+}
+
 if (!existsSync(DATA_ROOT)) {
   console.log('Editorial QA: no packages registered.');
   process.exit(0);
@@ -536,6 +569,7 @@ const errors = [
   ...validateWaveTwoBacklog(),
   ...validateWaveThreeBacklog(),
   ...validateProgrammeStream(),
+  ...validateReleaseState(),
 ];
 if (errors.length) {
   console.error(`Editorial QA failed (${errors.length}):`);

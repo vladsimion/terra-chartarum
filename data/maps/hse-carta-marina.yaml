@@ -1,0 +1,41 @@
+id: hse-carta-marina
+releaseAt: '2026-12-21'
+room: road
+secondaryRooms:
+  - map
+  - theatre
+title: Carta Marina et descriptio septemtrionalium terrarum
+year: 1539
+essaySlug: the-league-that-left-no-map
+region: Northern Europe
+coords: [18.0686, 59.3293]
+blurb: Olaus Magnus makes the northern seas dense with places, creatures and movement as Hanseatic institutions enter a later phase.
+cartographer: Olaus Magnus
+cartographerId: olaus-magnus
+publisher: Olaus Magnus, Venice
+dimensions: Image area 125 × 170 cm
+medium: Printed map
+provenance: Uppsala University Library, Alvin record 88495
+objectType: printed_map
+sourceObjectId: hse-obj-carta-marina
+repository: Uppsala University Library
+repositoryId: alvin-record:88495
+sourceUrl: https://www.alvin-portal.org/alvin/view.jsf?pid=alvin-record:88495
+rightsStatement: Public Domain Mark; no known copyright
+attribution: Uppsala University Library
+publicationStatus: published_witness
+bibliography:
+  - citation: Uppsala University Library. Olaus Magnus, Carta Marina et descriptio septemtrionalium terrarum. Venice, 1539. Alvin record 88495.
+    url: https://www.alvin-portal.org/alvin/view.jsf?pid=alvin-record:88495
+    author: Magnus, Olaus
+    year: 1539
+relatedMapIds:
+  - hse-rudimentum-lubeck
+relatedEssaySlugs:
+  - invisible-maps-trade
+tags:
+  - Hanseatic
+  - Baltic
+  - North Sea
+  - printed map
+  - northern Europe

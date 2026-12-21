@@ -1,0 +1,14 @@
+# Terra Sigillata (Dacia)
+
+id: peutinger
+releaseAt: '2026-12-21'
+room: border
+secondaryRooms:
+  - road
+coveragePath: /geo/coverage.geojson#peutinger
+title: Tabula Peutingeriana
+year: 400
+essaySlug: dacia
+region: Roman Empire
+coords: [12.49, 41.9]
+blurb: The road as the unit of space - Dacia stretched along an itinerary.

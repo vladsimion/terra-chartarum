@@ -12,6 +12,7 @@ import {
 
 const complete = HistoricalMapSchema.parse({
   id: 'complete',
+  releaseAt: '2026-01-01',
   title: 'Complete map',
   year: 1500,
   essaySlug: 'live-essay',
@@ -28,6 +29,7 @@ const complete = HistoricalMapSchema.parse({
 
 const sparse = HistoricalMapSchema.parse({
   id: 'sparse',
+  releaseAt: '2026-01-01',
   title: 'Sparse map',
   year: 1600,
   essaySlug: 'held-essay',
@@ -100,6 +102,7 @@ describe('analyseCollectionCompleteness', () => {
 describe('physical observation is separated from bibliographic inference (KAN-391)', () => {
   const base = {
     id: 'test-object',
+    releaseAt: '2026-01-01',
     title: 'A sheet',
     year: 1600,
     essaySlug: 'cartography',

@@ -1,0 +1,27 @@
+id: trade-vesconte-1321
+releaseAt: '2026-12-21'
+room: road
+secondaryRooms:
+  - map
+title: Western Mediterranean from a portolan atlas
+year: 1321
+essaySlug: invisible-maps-trade
+region: Western Mediterranean
+coords: [7, 40]
+blurb: A western Mediterranean atlas leaf extends Vesconte’s navigational grammar across a second maritime field.
+cartographer: Pietro Vesconte
+cartographerId: pietro-vesconte
+bibliography:
+  - campbell-1987
+relatedMapIds:
+  - trade-vesconte-1311
+images:
+  - src: https://commons.wikimedia.org/wiki/Special:FilePath/West%20Mediterranean%20from%20Vesconte%20c.1321%20(Lyon)%20atlas.jpg?width=1400
+    alt: Western Mediterranean portolan atlas leaf by Pietro Vesconte
+    credit: Bibliothèque municipale de Lyon via Wikimedia Commons
+    license: Public domain
+tags:
+  - portolan
+  - navigation
+  - trade
+  - western Mediterranean

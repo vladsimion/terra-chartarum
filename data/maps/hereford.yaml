@@ -1,0 +1,48 @@
+id: hereford
+releaseAt: '2026-12-21'
+room: theatre
+secondaryRooms:
+  - map
+  - city
+roomAnchor: true
+coveragePath: /geo/coverage.geojson#hereford
+title: Hereford Mappa Mundi
+year: 1300
+essaySlug: invisible-maps-religion
+region: Hereford
+coords: [-2.72, 52.06]
+blurb: An east-up, encyclopedic Christian world gathered around Jerusalem on a single monumental skin.
+cartographer: Richard of Haldingham (traditional attribution)
+dimensions: Approximately 158 × 133 cm; geographic circle 132 cm in diameter
+medium: Ink and pigments on a single sheet of vellum
+# `repository` rather than `provenance` (KAN-391): the cathedral is where
+# the map is, and provenance is how it got there. The record knows the
+# first and not the second, and saying so in the provenance field claimed
+# an ownership history it does not have.
+custody: institutional
+repository: Hereford Cathedral
+bibliography:
+  - woodward-1987-mappaemundi
+  - edson-1997
+  - hereford-cathedral
+uncertainties:
+  - field: attribution
+    question: The map names "Richard de Haldingham e de Lafford" as the author of its making, but whether that names the designer, the scribe or the donor, and which Richard he was, is not settled.
+    wouldResolve: The Hereford Cathedral scholarly literature on the legend and the Lincoln prebendary records behind the two candidate identifications.
+relatedMapIds:
+  - religion-ebstorf
+  - religion-psalter
+  - religion-matthew-paris
+relatedEssaySlugs:
+  - cartography
+images:
+  - src: /images/invisible-maps-religion/hereford.jpg
+    alt: Hereford Mappa Mundi, an east-up world map centred on Jerusalem
+    credit: Public-domain reproduction via Wikimedia Commons
+    license: Public domain
+tags:
+  - mappamundi
+  - Jerusalem
+  - east-up
+  - sacred centre
+  - manuscript

@@ -25,10 +25,11 @@ if (showUnreleased()) {
   process.exit(0);
 }
 
-const { held } = partitionEssays();
+// A withdrawn essay keeps a withdrawn page at its address, not its payload.
+const { held, withdrawn } = partitionEssays();
 const pruned = [];
 
-for (const { slug, embedPath } of held) {
+for (const { slug, embedPath } of [...held, ...withdrawn]) {
   if (!embedPath) continue;
   // /embed/<slug>/index.html -> dist/embed/<slug>
   const dir = resolve(DIST, embedPath.replace(/^\//, '').replace(/\/[^/]*$/, ''));

@@ -1,0 +1,29 @@
+id: city-forma-urbis
+releaseAt: '2026-12-21'
+room: archive
+secondaryRooms:
+  - city
+  - map
+title: Forma Urbis Romae
+year: 210
+essaySlug: cities-remember
+region: Rome
+coords: [12.4875, 41.8921]
+blurb: The Severan marble plan survives in 1,186 known fragments, turning the mapped city into an evidence problem of joins, proposed locations and absences.
+cartographer: Unknown Severan-period surveyors and stonecutters
+scale: Approximately 1:240
+dimensions: Approximately 18.1 × 13 m when mounted
+medium: Incised marble slabs
+condition: Fragmentary; known through 1,186 surviving pieces
+provenance: Museo della Forma Urbis, Rome
+bibliography:
+  - stanford-forma-urbis
+relatedMapIds:
+  - city-bufalini-1551
+  - city-nolli-1748
+tags:
+  - Rome
+  - fragment
+  - marble plan
+  - evidence state
+  - architecture

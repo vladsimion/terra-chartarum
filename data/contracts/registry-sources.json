@@ -21,9 +21,8 @@
       "idField": "id",
       "idPattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
       "source": {
-        "format": "typescript-array",
-        "path": "src/lib/corpus.ts",
-        "variable": "RAW"
+        "format": "yaml-files",
+        "path": "data/maps"
       }
     },
     {

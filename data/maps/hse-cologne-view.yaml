@@ -1,0 +1,37 @@
+id: hse-cologne-view
+releaseAt: '2026-12-21'
+room: city
+secondaryRooms:
+  - road
+  - archive
+title: Cologne, from Civitates Orbis Terrarum, volume I
+year: 1593
+essaySlug: the-league-that-left-no-map
+region: Cologne
+coords: [6.9603, 50.9375]
+blurb: The Rhine city’s plate names a league of seventy-two cities and four principal cities, a claim kept distinct from the four Kontore.
+cartographer: Georg Braun and Frans Hogenberg
+cartographerId: georg-braun
+edition: Civitates Orbis Terrarum, vol. I (first published 1572), p. 38a; cited from the 1593 issue
+medium: Engraved bird’s-eye city plan
+provenance: Universitätsbibliothek Heidelberg, braun1593bd1, canvas 0103
+objectType: city_view
+sourceObjectId: hse-obj-koln-view
+repository: Universitätsbibliothek Heidelberg
+repositoryId: braun1593bd1 p. 38a (canvas 0103)
+sourceUrl: https://digi.ub.uni-heidelberg.de/diglit/braun1593bd1/0103
+rightsStatement: Public Domain Mark 1.0
+attribution: Universitätsbibliothek Heidelberg
+publicationStatus: published_witness
+bibliography:
+  - loc-civitates
+relatedMapIds:
+  - hse-london-view
+  - hse-bremen-view
+relatedEssaySlugs:
+  - cities-remember
+tags:
+  - Hanseatic
+  - Cologne
+  - city view
+  - Rhine

@@ -16,8 +16,9 @@ TypeScript, Tailwind, and a CSS custom-property design-token layer.
 > Lane/O'Connell chronology verification (KAN-154) are complete and enforced by
 > the VMN validation gate.
 
-Live and held corpus counts are generated from the same release gate as the site:
-[`docs/generated/corpus-status.md`](docs/generated/corpus-status.md).
+Live and held corpus counts are computed from the same release gate as the site at
+each build, published at [`/data/corpus-status.json`](https://terra-chartarum.org/data/corpus-status.json);
+nothing about release state is checked in.
 
 ## The essays
 

@@ -1,0 +1,26 @@
+id: trade-loc-portolan
+releaseAt: '2026-12-21'
+room: road
+secondaryRooms:
+  - border
+title: Portolan chart of the Mediterranean and Black Seas
+year: 1335
+essaySlug: invisible-maps-trade
+region: Mediterranean and Black Seas
+coords: [18, 37]
+blurb: An anonymous vellum chart turns the Mediterranean and Black Seas into a continuous field of named coasts and bearings.
+bibliography:
+  - campbell-1987
+  - harley-2001
+relatedMapIds:
+  - carta-pisana
+images:
+  - src: https://commons.wikimedia.org/wiki/Special:FilePath/Portolan%20chart%20of%20the%20Mediterranean%20Sea%20ca.%201320-1350%20-%20manuscript%20chart%20of%20the%20Mediterranean%20and%20Black%20seas%20on%20vellum.%20LOC%202003630429.jpg?width=1600
+    alt: Anonymous portolan chart of the Mediterranean and Black Seas
+    credit: Library of Congress, Geography and Map Division
+    license: Public domain
+tags:
+  - portolan
+  - navigation
+  - trade
+  - Black Sea

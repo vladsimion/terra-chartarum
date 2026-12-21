@@ -1,0 +1,34 @@
+id: hse-bergen-court-books
+releaseAt: '2026-12-21'
+room: archive
+secondaryRooms:
+  - city
+  - road
+title: Bergen Kontor court books, 1633–1759
+year: 1633
+essaySlug: the-league-that-left-no-map
+region: Bergen
+coords: [5.3221, 60.39299]
+blurb: Nine court books record internal jurisdiction, fees, fire safety, office holders and price lists across Bryggen’s long afterlife.
+medium: Manuscript court books
+recordScope: work
+custody: institutional
+objectType: documentary
+sourceObjectId: hse-obj-bergen-court-books
+repository: Archive of the Hanseatic City of Lübeck
+repositoryId: 5.1-1.4 Bergenfahrer, 1039–1047
+sourceUrl: https://media.unesco.org/sites/default/files/webform/mow001/documents-on-the-history-of-the-hanse_nom_en_0.pdf
+rightsStatement: Archive material in copyright; metadata and evidence published without image
+attribution: Archive of the Hanseatic City of Lübeck
+publicationStatus: reference_only
+bibliography:
+  - unesco-hanse-documents-2017
+  - unesco-bryggen
+relatedMapIds:
+  - hse-carta-marina
+tags:
+  - Hanseatic
+  - Bergen
+  - Bryggen
+  - court books
+  - reference only

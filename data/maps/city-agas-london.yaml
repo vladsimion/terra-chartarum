@@ -1,0 +1,36 @@
+id: city-agas-london
+releaseAt: '2026-12-21'
+room: city
+secondaryRooms:
+  - archive
+  - theatre
+title: Civitas Londinum (the Agas map)
+year: 1561
+essaySlug: cities-remember
+region: London
+coords: [-0.093, 51.511]
+blurb: A bird’s-eye woodcut tradition makes early modern London searchable as streets, gates, buildings and river traffic.
+cartographer: Anonymous woodcut-map tradition
+medium: Woodcut-derived bird’s-eye city view
+# The record's own maker field says "tradition", which is the admission
+# that this is a work and not a witness (KAN-392). The surviving
+# impressions are later than the date recorded here, and the digital
+# edition the essay actually uses is a third thing again.
+recordScope: work
+custody: institutional
+repository: London Metropolitan Archives
+bibliography:
+  - moeml-agas
+uncertainties:
+  - field: date
+    question: The year recorded is for the lost original state of the woodcut. The impressions that survive are later, and the essay works from the University of Victoria digital edition rather than from any of them.
+    wouldResolve: Recording the impression the digital edition was made from, and dating this record to that impression instead of to the conjectured first state.
+relatedMapIds:
+  - city-civitates-1572
+  - city-turgot-paris
+tags:
+  - London
+  - bird’s-eye view
+  - wall
+  - digital edition
+  - city view

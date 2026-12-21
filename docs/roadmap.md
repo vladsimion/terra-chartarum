@@ -23,9 +23,10 @@ this page current when waves are re-groomed.
 
 ## Current corpus
 
-The release-aware inventory is generated from the same content gate as the site.
-See the [current corpus status](generated/corpus-status.md) for live and held
-essays, per-room depth, registry totals, and the current geo release.
+The release-aware inventory is computed from the same content gate as the site at
+each build. See [`/data/corpus-status.json`](https://terra-chartarum.org/data/corpus-status.json)
+for live and held essays, per-room depth, registry totals, and the current geo
+release.
 
 ## Publication calendar
 
@@ -241,7 +242,5 @@ captures items 1–2 at proposal time so an epic can be generated from a filed i
 ## Keeping this roadmap honest
 
 - Re-groom at each wave retro; move completed epics out of the wave tables.
-- Run `npm run reports:write` whenever an essay or registry changes; the production
-  build rejects stale generated reports.
 - If a topic changes room or priority, change it here **and** on the Jira epic - the
   two must not drift.

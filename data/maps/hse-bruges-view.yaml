@@ -1,0 +1,39 @@
+id: hse-bruges-view
+releaseAt: '2026-12-21'
+room: city
+secondaryRooms:
+  - road
+  - archive
+title: Bruges, from Civitates Orbis Terrarum, volume I
+year: 1593
+essaySlug: the-league-that-left-no-map
+region: Bruges
+coords: [3.2247, 51.2093]
+blurb: A circular city portrait describes Bruges as having once been a flourishing emporium without fixing a single date for decline.
+cartographer: Georg Braun and Frans Hogenberg
+cartographerId: georg-braun
+edition: Civitates Orbis Terrarum, vol. I (first published 1572), p. 16a; cited from the 1593 issue
+medium: Engraved bird’s-eye city plan
+provenance: Universitätsbibliothek Heidelberg, braun1593bd1, canvas 0058
+objectType: city_view
+sourceObjectId: hse-obj-bruges-kontor
+repository: Universitätsbibliothek Heidelberg
+repositoryId: braun1593bd1 p. 16a (canvas 0058)
+sourceUrl: https://digi.ub.uni-heidelberg.de/diglit/braun1593bd1/0058
+rightsStatement: Public Domain Mark 1.0
+attribution: Universitätsbibliothek Heidelberg
+publicationStatus: published_witness
+bibliography:
+  - loc-civitates
+  - unesco-hanse-documents-2017
+relatedMapIds:
+  - hse-london-view
+  - hse-lubeck-view
+relatedEssaySlugs:
+  - cities-remember
+tags:
+  - Hanseatic
+  - Bruges
+  - Kontor
+  - city view
+  - emporium

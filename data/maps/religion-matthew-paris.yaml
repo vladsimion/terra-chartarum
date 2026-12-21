@@ -1,0 +1,48 @@
+id: religion-matthew-paris
+releaseAt: '2026-12-21'
+room: road
+secondaryRooms:
+  - theatre
+  - city
+title: Itinerary from London toward Jerusalem
+year: 1255
+essaySlug: invisible-maps-religion
+region: England to the Holy Land
+coords: [-0.34, 51.75]
+blurb: Matthew Paris turns pilgrimage into a vertical sequence of cities, seas and stations rather than a uniform surface.
+cartographer: Matthew Paris
+cartographerId: matthew-paris
+medium: Ink and pigments on parchment
+# Shelfmark and folio are repository identity, not provenance (KAN-391).
+# They are also the join to `data/crusades/source-audit.csv`, where this
+# same manuscript is `cru-mp-royal-14-c-vii` and is still `candidate` /
+# `unverified` - so the catalogue must not read as more settled than the
+# audit row it points at.
+custody: institutional
+repository: British Library, London
+repositoryId: Royal MS 14 C VII
+sourceObjectId: cru-mp-royal-14-c-vii
+bibliography:
+  - bl-royal-14-c-vii
+  - edson-1997
+relatedMapIds:
+  - religion-madaba
+  - hereford
+uncertainties:
+  - field: state
+    question: Which folios carry the itinerary in this witness is recorded here as fol. 2 and has not been checked against the manuscript; the Crusades source audit carries the same volume with its locator still marked pending.
+    wouldResolve: The British Library catalogue entry and digitised foliation for Royal MS 14 C VII, which would settle the locator for both records at once.
+  - field: attribution
+    question: Matthew Paris left more than one itinerary copy, and the Corpus Christi College manuscripts carry versions that differ from this one. Which witness this record should stand on is a choice the essay has not yet had to make.
+    wouldResolve: Collation of Royal MS 14 C VII against CCCC MS 26 and CCCC MS 16, both already registered in the Crusades source audit.
+images:
+  - src: /images/invisible-maps-religion/matthew-paris.jpg
+    alt: Matthew Paris itinerary from London toward the Holy Land arranged as a vertical route
+    credit: British Library via Wikimedia Commons
+    license: CC0 / public domain
+tags:
+  - itinerary
+  - pilgrimage
+  - Jerusalem
+  - route
+  - manuscript

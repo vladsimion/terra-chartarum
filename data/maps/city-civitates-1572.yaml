@@ -1,0 +1,29 @@
+id: city-civitates-1572
+releaseAt: '2026-12-21'
+room: theatre
+secondaryRooms:
+  - city
+  - archive
+title: Civitates Orbis Terrarum
+year: 1572
+essaySlug: cities-remember
+region: Cologne and a world of cities
+coords: [6.9603, 50.9375]
+blurb: Braun and Hogenberg’s six-volume atlas makes hundreds of urban plans and prospects available as a repeatable comparative genre.
+cartographer: Georg Braun, Frans Hogenberg and collaborators
+cartographerId: georg-braun
+engraver: Frans Hogenberg and collaborators
+medium: Engraved and printed city atlas; many copies hand-coloured
+provenance: Library of Congress, Geography and Map Division
+bibliography:
+  - loc-civitates
+relatedMapIds:
+  - city-schedel-nuremberg
+  - trade-barbari-1500
+  - city-agas-london
+tags:
+  - city atlas
+  - prospect
+  - comparison
+  - print
+  - urban identity

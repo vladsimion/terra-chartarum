@@ -1,0 +1,33 @@
+id: city-schedel-nuremberg
+releaseAt: '2026-12-21'
+room: theatre
+secondaryRooms:
+  - city
+  - archive
+title: Nuremberg in the Liber Chronicarum
+year: 1493
+essaySlug: cities-remember
+region: Nuremberg
+coords: [11.0767, 49.4521]
+blurb: A coloured chronicle-page view remembers Nuremberg through wall, gate, church towers and concentrated civic profile.
+cartographer: Workshop of Michael Wolgemut and Wilhelm Pleydenwurff
+publisher: Anton Koberger
+edition: Liber Chronicarum, Nuremberg, 1493
+medium: Hand-coloured woodcut in a printed book
+provenance: Bavarian State Library witness; Library of Congress WDL delivery
+bibliography:
+  - loc-nuremberg-chronicle
+relatedMapIds:
+  - trade-barbari-1500
+  - city-civitates-1572
+images:
+  - src: /images/cities-remember/nuremberg-chronicle.jpg
+    alt: Coloured view of walled Nuremberg in the 1493 Nuremberg Chronicle
+    credit: Bavarian State Library via Library of Congress World Digital Library
+    license: Public domain; free to use and reuse
+tags:
+  - Nuremberg
+  - city view
+  - incunable
+  - wall
+  - civic portrait

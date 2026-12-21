@@ -1,6 +1,7 @@
 import { defineCollection, z } from 'astro:content';
 import { ROOM_SLUGS } from '../data/rooms';
 import { HandbookDocFields } from '../lib/handbook';
+import { WithdrawnSchema } from '../lib/withdrawal';
 
 // Canonical meta-lens dimensions (see registry.ts crosswalk, §5 of the plan).
 export const CANONICAL_DIMENSIONS = [
@@ -78,6 +79,16 @@ const essays = defineCollection({
     targetRelease: z
       .string()
       .regex(/^\d{4}-\d{2}-\d{2}$/)
+      .optional(),
+    // Taken down after publication (editorial console D2, see
+    // ../lib/withdrawal.ts). The essay leaves every listing; its address keeps a
+    // withdrawn page with this date and reason.
+    withdrawn: WithdrawnSchema.optional(),
+    // The research programme this essay belongs to (D24): the code of one
+    // record in data/programmes/. Checked by `editorial:validate`.
+    programme: z
+      .string()
+      .regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/)
       .optional(),
     // Harmonized meta-lens scores, normalized 0-1 (additive, optional).
     metaScores: z.record(z.enum(CANONICAL_DIMENSIONS), z.number().min(0).max(1)).optional(),

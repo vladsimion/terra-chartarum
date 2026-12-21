@@ -7,6 +7,7 @@
  */
 import { readFileSync, readdirSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { parse } from 'yaml';
 
 const ESSAYS = resolve(import.meta.dirname, '../../src/content/essays');
 
@@ -50,17 +51,42 @@ export function readEssayReleases() {
       if (!title) throw new Error(`${file}: missing title`);
       const updatedAt = frontmatter.match(/^updatedAt: '?(\d{4}-\d{2}-\d{2})'?\s*$/m)?.[1] ?? null;
       const embedPath = frontmatter.match(/^embedPath: '?(\S+?)'?\s*$/m)?.[1] ?? null;
-      return { slug, title, releaseAt, updatedAt, embedPath };
+      // Nested and rare, so read with a YAML parser rather than a line match.
+      const fields = parse(frontmatter) ?? {};
+      const withdrawn = fields.withdrawn ?? null;
+      if (withdrawn && !(/^\d{4}-\d{2}-\d{2}$/.test(withdrawn.on ?? '') && withdrawn.reason)) {
+        throw new Error(`${file}: withdrawn needs an 'on' date (YYYY-MM-DD) and a 'reason'`);
+      }
+      return {
+        slug,
+        title,
+        releaseAt,
+        updatedAt,
+        embedPath,
+        withdrawn,
+        room: fields.room ?? null,
+        secondaryRooms: fields.secondaryRooms ?? [],
+        roomAnchor: fields.roomAnchor === true,
+        programme: fields.programme ?? null,
+        file,
+      };
     });
 }
 
-/** Slugs split by whether their release date has arrived. */
+/**
+ * Essays split as the site's gate splits them (src/lib/release.ts `isPublic`):
+ * released (date arrived, not withdrawn), held (date not arrived) and
+ * withdrawn (taken down after publication; each keeps a withdrawn page).
+ */
 export function partitionEssays(now = new Date()) {
   const all = readEssayReleases();
-  if (showUnreleased()) return { released: all, held: [] };
+  const withdrawn = all.filter((essay) => essay.withdrawn);
+  const rest = all.filter((essay) => !essay.withdrawn);
+  if (showUnreleased()) return { released: rest, held: [], withdrawn };
   const cutoff = today(now);
   return {
-    released: all.filter((essay) => essay.releaseAt <= cutoff),
-    held: all.filter((essay) => essay.releaseAt > cutoff),
+    released: rest.filter((essay) => essay.releaseAt <= cutoff),
+    held: rest.filter((essay) => essay.releaseAt > cutoff),
+    withdrawn,
   };
 }

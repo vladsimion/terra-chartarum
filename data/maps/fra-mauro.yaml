@@ -1,0 +1,29 @@
+id: fra-mauro
+releaseAt: '2026-12-21'
+room: road
+secondaryRooms:
+  - theatre
+coveragePath: /geo/coverage.geojson#fra-mauro
+title: Fra Mauro world map
+year: 1459
+essaySlug: venice-sicily
+region: Venice
+coords: [12.34, 45.44]
+blurb: Venice's encyclopaedic world, drawn south-up.
+cartographer: Fra Mauro
+cartographerId: fra-mauro
+bibliography:
+  - harley-2001
+  - brotton-2012
+relatedEssaySlugs:
+  - invisible-maps-trade
+images:
+  - src: https://commons.wikimedia.org/wiki/Special:FilePath/FraMauroDetailedMap.jpg?width=1600
+    alt: Detailed south-up world map made by Fra Mauro
+    credit: Biblioteca Nazionale Marciana via Wikimedia Commons
+    license: Public domain
+tags:
+  - world map
+  - Venice
+  - trade
+  - cosmography
