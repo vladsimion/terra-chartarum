@@ -1,0 +1,18 @@
+id: eratosthenes
+releaseAt: '2026-12-21'
+room: map
+coveragePath: /geo/coverage.geojson#eratosthenes
+title: Eratosthenes' World
+year: -220
+essaySlug: cartography
+region: Alexandria
+coords: [29.92, 31.2]
+blurb: 'A measured earth: the first grid of parallels and meridians.'
+# No artefact (KAN-392). Eratosthenes' map is known from Strabo's account
+# of it; every image under this title is a modern reconstruction, and the
+# audit was asking this record for its plate state.
+recordScope: concept
+uncertainties:
+  - field: attribution
+    question: Nothing drawn by Eratosthenes survives. What this record stands for is the reconstructed geography reported by later writers, not a document.
+    wouldResolve: 'Nothing can: the resolution is editorial, naming which modern reconstruction the essay follows and citing the ancient testimony it rests on.'

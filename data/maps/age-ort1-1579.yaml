@@ -1,0 +1,37 @@
+id: age-ort1-1579
+releaseAt: '2026-12-21'
+room: archive
+secondaryRooms:
+  - map
+  - theatre
+roomAnchor: true
+title: Typus Orbis Terrarum, plate 1, state 1.4
+year: 1579
+essaySlug: maps-that-age
+region: Antwerp
+coords: [4.4, 51.22]
+blurb: The repaired crack and reworked clouds make this high-resolution impression the essay’s witness to managed age.
+cartographer: Abraham Ortelius
+cartographerId: ortelius
+engraver: Frans Hogenberg
+edition: Theatrum Orbis Terrarum, 1579
+state: Ort 1, state 1.4
+medium: Copper engraving, hand-coloured
+condition: Crack partly mended; cloud linework reworked
+bibliography:
+  - vandenbroecke-ort1
+  - nuti-2003
+relatedMapIds:
+  - age-ort1-1575
+  - age-ort1-1584
+  - age-ort2-1587
+images:
+  - src: https://commons.wikimedia.org/wiki/Special:FilePath/Ortelius%20verdenskart%201579%20(12085012186).jpg?width=1600
+    alt: Hand-coloured Ortelius world map printed in 1579
+    credit: National Library of Norway via Flickr Commons and Wikimedia Commons
+    license: No known copyright restrictions
+tags:
+  - plate state
+  - repair
+  - wear
+  - world map

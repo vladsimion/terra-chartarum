@@ -1,0 +1,42 @@
+id: hse-rudimentum-lubeck
+releaseAt: '2026-12-21'
+room: archive
+secondaryRooms:
+  - road
+  - theatre
+title: Rudimentum Novitiorum world map, Lübeck copy witness
+year: 1475
+essaySlug: the-league-that-left-no-map
+region: Lübeck
+coords: [10.6866, 53.8655]
+blurb: A world map printed in Lübeck names northern regions but does not draw the commercial institution around its press.
+cartographer: Unknown; printed by Lucas Brandis
+publisher: Lucas Brandis
+edition: Rudimentum Novitiorum, ff. 85v–86r, 5 August 1475
+medium: Double-page woodcut in a printed book
+provenance: Bayerische Staatsbibliothek, München, bsb00031549
+objectType: printed_book
+sourceObjectId: hse-obj-rudimentum-mappa
+repository: Bayerische Staatsbibliothek, München
+repositoryId: bsb00031549
+sourceUrl: https://www.digitale-sammlungen.de/en/view/bsb00031549
+rightsStatement: Public Domain Mark 1.0
+attribution: München, Bayerische Staatsbibliothek
+publicationStatus: published_witness
+bibliography:
+  - citation: 'Bayerische Staatsbibliothek. Rudimentum Novitiorum. Lübeck: Lucas Brandis, 1475, ff. 85v–86r. BSB bsb00031549.'
+    url: https://www.digitale-sammlungen.de/en/view/bsb00031549
+    year: 1475
+    title: Rudimentum Novitiorum
+  - wubs-mrozewicz-2013-hanse
+relatedMapIds:
+  - religion-rudimentum
+  - hse-carta-marina
+relatedEssaySlugs:
+  - invisible-maps-religion
+tags:
+  - Hanseatic
+  - Lübeck
+  - incunable
+  - world map
+  - absence

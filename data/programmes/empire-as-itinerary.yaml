@@ -1,0 +1,9 @@
+# Research programme record (editorial console D21-D25, KAN-576). The only
+# home of this programme's state; Confluence keeps the dossier narrative.
+code: empire-as-itinerary
+title: 'The Empire as Itinerary: Tabula Peutingeriana'
+state: parked
+restart_condition: 'The scholarly-edition route is settled and one witness is rights-cleared.'
+dossier: https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/19857410
+jira_epic: KAN-442
+note: 'Parked 2026-08-28: gated on an unscoped scholarly edition and witness image rights.'

@@ -268,7 +268,10 @@ cutting the qualification that keeps a claim honest.
   authority.
 - No use of colour as the sole carrier of meaning.
 - No essential claims about cultures, nations, religions or mobile peoples.
-- No publication-stage manifest without approved outline and narrative review.
+- No publication-stage manifest without approved outline and narrative review. The
+  one exception is the closed list of essays that predate editorial packages
+  (`packageWaived` in `scripts/lib/manifests.mjs`, KAN-576): their manifests record
+  the stage they reached, and a new essay cannot join that list.
 - No broken section anchors or cross-links.
 
 ## Worked cohesion examples - KAN-275

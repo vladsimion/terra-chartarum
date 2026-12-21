@@ -1,0 +1,26 @@
+# La Rotta e il Catasto (Venice vs Sicily)
+
+id: carta-pisana
+releaseAt: '2026-12-21'
+room: road
+coveragePath: /geo/coverage.geojson#carta-pisana
+title: Carta Pisana
+year: 1290
+essaySlug: venice-sicily
+region: Mediterranean
+coords: [9.5, 41]
+blurb: The oldest surviving portolan - the sea as a web of bearings.
+bibliography:
+  - campbell-1987
+  - harley-2001
+relatedEssaySlugs:
+  - invisible-maps-trade
+images:
+  - src: https://commons.wikimedia.org/wiki/Special:FilePath/Carte%20Pisane%20Portolan.jpg?width=1600
+    alt: Carta Pisana, a portolan chart of the Mediterranean
+    credit: Bibliothèque nationale de France via Wikimedia Commons
+    license: Public domain
+tags:
+  - portolan
+  - navigation
+  - trade

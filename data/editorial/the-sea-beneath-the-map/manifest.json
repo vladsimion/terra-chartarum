@@ -1,0 +1,16 @@
+{
+  "slug": "the-sea-beneath-the-map",
+  "title": "The Sea Beneath the Map",
+  "subtitle": "Soundings, Depth and the Discovery of the Ocean Floor",
+  "stage": "concept",
+  "room": "earth",
+  "thesis": "Early charts mapped the sea chiefly as a surface crossed between coasts. Mariners and hydrographers gradually mapped what lay below: shoals, banks, reefs, soundings, contours and finally geological structures. The essay introduces vertical geography and traces the sea's transformation from connective surface to measured volume.",
+  "whyThisSite": "A surface/depth reveal that lowers the sea surface to expose underwater relief, historical soundings set against interpolated contours, and a comparison of navigational, imperial hydrographic and scientific knowledge. Can reuse Venetian and Hanseatic port data.",
+  "concept": {
+    "ref": "E-NEW-02",
+    "source": "https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/11993089",
+    "difficulty": "Medium-high",
+    "priority": "Medium",
+    "logged": "2026-08-06"
+  }
+}

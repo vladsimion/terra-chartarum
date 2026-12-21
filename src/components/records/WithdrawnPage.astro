@@ -1,0 +1,87 @@
+---
+// The page left at a withdrawn record's address (editorial console D2 / D29,
+// KAN-576): what it was, when it was withdrawn and why, and the way back into
+// the rooms. `noindex` so search engines drop the address; it is also kept out
+// of the sitemap (astro.config.mjs).
+import PortalLayout from '../../layouts/PortalLayout.astro';
+import type { WithdrawnNotice } from '../../lib/withdrawal';
+
+interface Props {
+  notice: WithdrawnNotice;
+}
+const { notice } = Astro.props;
+const noun = notice.kind === 'essay' ? 'essay' : 'catalogue record';
+---
+
+<PortalLayout
+  title={`Withdrawn: ${notice.title}`}
+  description={`${notice.title}: this ${noun} was withdrawn on ${notice.onLabel}.`}
+  noindex
+>
+  <section class="shell withdrawn" data-withdrawn={notice.kind}>
+    <p class="eyebrow">Withdrawn · {noun}</p>
+    <h1>{notice.title}</h1>
+    <p class="when">
+      Withdrawn on <time datetime={notice.on}>{notice.onLabel}</time>.
+    </p>
+    <p class="reason">Reason: {notice.reason}</p>
+    <nav aria-label="Rooms">
+      <ul class="withdrawn-actions">
+        {
+          notice.links.map((link) => (
+            <li>
+              <a class="withdrawn-btn" href={link.href}>
+                {link.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </section>
+  {
+    /* Inline, so these rules ship only on a withdrawn page: the essay and map
+       routes import this component alongside the record, and a bundled style
+       would be added to every record page. Unscoped as a result, hence the
+       prefixed class names. */
+  }
+  <style is:inline>
+    .withdrawn {
+      padding-block: clamp(4rem, 12vw, 8rem);
+      max-width: 55ch;
+    }
+    .withdrawn h1 {
+      font-size: var(--step-4);
+      margin: 0.4rem 0 1rem;
+    }
+    .withdrawn p {
+      color: var(--ink-muted);
+      font-size: var(--step-1);
+      margin: 0 0 1rem;
+    }
+    .withdrawn-actions {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      list-style: none;
+      padding: 0;
+      margin: 2rem 0 0;
+    }
+    .withdrawn-btn {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: var(--step--1);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 0.6rem 1.2rem;
+      min-height: 44px;
+      border: 1px solid var(--gold);
+      border-radius: var(--radius);
+      color: var(--gold);
+    }
+    .withdrawn-btn:hover {
+      background: var(--gold);
+      color: var(--canvas);
+    }
+  </style>
+</PortalLayout>

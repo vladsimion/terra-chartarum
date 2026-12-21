@@ -1,0 +1,41 @@
+id: religion-madaba
+releaseAt: '2026-12-21'
+room: city
+secondaryRooms:
+  - theatre
+  - road
+title: Madaba mosaic map, Jerusalem detail
+year: 570
+essaySlug: invisible-maps-religion
+region: Madaba and the Holy Land
+coords: [35.79, 31.72]
+blurb: A sixth-century church-floor mosaic enlarges Jerusalem into a legible sacred city and destination.
+cartographer: Unknown Byzantine mosaicists
+medium: Floor mosaic
+# A church floor. Not held, not moveable, and the one audit criterion that
+# asks what is on the back is a category error here rather than an
+# outstanding task - which is precisely what `custody` now lets the report
+# say (KAN-391).
+custody: institutional
+repository: Church of Saint George, Madaba
+bibliography:
+  - woodward-1987-mappaemundi
+  - edson-1997
+relatedMapIds:
+  - hereford
+  - religion-matthew-paris
+uncertainties:
+  - field: date
+    question: The mosaic is dated to the second half of the sixth century on stylistic and topographical grounds; the year recorded here is a midpoint of that range and not a documented date.
+    wouldResolve: The excavation and epigraphic literature on the Church of Saint George pavement, which argues the bounds from the buildings the mosaic does and does not depict.
+images:
+  - src: https://commons.wikimedia.org/wiki/Special:FilePath/Madaba%20map.jpg?width=1600
+    alt: Surviving portion of the Madaba mosaic map with Jerusalem represented in detail
+    credit: Wikimedia Commons
+    license: Public domain
+tags:
+  - mosaic
+  - Jerusalem
+  - sacred centre
+  - city
+  - pilgrimage

@@ -1,0 +1,14 @@
+id: waldseemuller
+releaseAt: '2026-12-21'
+room: theatre
+secondaryRooms:
+  - map
+coveragePath: /geo/coverage.geojson#waldseemuller
+title: Waldseemüller World Map
+year: 1507
+essaySlug: speculum
+region: Saint-Dié
+coords: [6.94, 48.28]
+blurb: The map that first wrote "America".
+cartographer: Martin Waldseemüller
+cartographerId: waldseemuller

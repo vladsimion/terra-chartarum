@@ -1,0 +1,16 @@
+{
+  "slug": "around-the-map",
+  "title": "Around the Map",
+  "subtitle": "Titles, Scales, Dedications and the Knowledge Outside the Geography",
+  "stage": "concept",
+  "room": "map",
+  "thesis": "The apparatus around a mapped territory (titles, dedications, privileges, scales, legends, imprints, heraldry and descriptive panels) often reveals intended audience, authority, market and political purpose more clearly than the geography itself.",
+  "whyThisSite": "A reusable map anatomy viewer identifying title, dedication, heraldry, scale, imprint, text, figures and mapped geography, built on DeepZoom and SVG annotation zones, later reused on Collection pages. No new GIS is needed.",
+  "concept": {
+    "ref": "M-NEW-02",
+    "source": "https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/11993089",
+    "difficulty": "Low",
+    "priority": "Very high",
+    "logged": "2026-08-06"
+  }
+}

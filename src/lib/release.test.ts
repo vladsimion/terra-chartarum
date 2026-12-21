@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { UNSCHEDULED, isReleased, today, validateTargetRelease } from './release';
+import { UNSCHEDULED, isPublic, isReleased, today, validateTargetRelease } from './release';
 
 // Staged essay release (KAN-263). The gate decides what the build contains, so
 // its boundaries are worth pinning: an essay must appear ON its release date,
@@ -77,5 +77,24 @@ describe('validateTargetRelease', () => {
       expect(validateTargetRelease(UNSCHEDULED, target)).toBeNull();
       expect(isReleased(UNSCHEDULED, at('2030-01-01'))).toBe(false);
     }
+  });
+});
+
+describe('isPublic (KAN-576)', () => {
+  it('is public once released and not withdrawn', () => {
+    expect(isPublic({ releaseAt: '2026-08-30' }, false, at('2026-08-30'))).toBe(true);
+    expect(isPublic({ releaseAt: '2026-08-30' }, false, at('2026-08-29'))).toBe(false);
+  });
+
+  it('keeps a withdrawn record out whatever its date', () => {
+    const withdrawn = { on: '2027-01-10', reason: 'rights query' };
+    expect(isPublic({ releaseAt: '2025-01-01', withdrawn }, false, at('2027-02-01'))).toBe(false);
+  });
+
+  it('shows held records for local authoring, but never withdrawn ones', () => {
+    expect(isPublic({ releaseAt: UNSCHEDULED }, true)).toBe(true);
+    expect(
+      isPublic({ releaseAt: UNSCHEDULED, withdrawn: { on: '2027-01-10', reason: 'x' } }, true),
+    ).toBe(false);
   });
 });

@@ -1,0 +1,16 @@
+{
+  "slug": "colour-is-never-innocent",
+  "title": "Colour Is Never Innocent",
+  "subtitle": "How Maps Learned to Classify the World in Colour",
+  "stage": "concept",
+  "room": "map",
+  "thesis": "Colour is not decoration applied after knowledge is produced. It is one of the mechanisms through which categories become visible, persuasive and apparently natural, moving from illumination and hand-coloured print to territorial wash, geology, ethnography, statistics and politics.",
+  "whyThisSite": "A colour on/off comparison of coloured and uncoloured impressions of the same plates, a reclassification tool that changes class count and method, and a DeepZoom pigment microscope. Reuses image comparison and DeepZoom.",
+  "concept": {
+    "ref": "M-NEW-01",
+    "source": "https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/11993089",
+    "difficulty": "Low-medium",
+    "priority": "Very high",
+    "logged": "2026-08-06"
+  }
+}

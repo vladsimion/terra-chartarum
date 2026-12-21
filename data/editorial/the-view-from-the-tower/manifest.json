@@ -1,0 +1,16 @@
+{
+  "slug": "the-view-from-the-tower",
+  "title": "The View from the Tower",
+  "subtitle": "Why Early Cities Were Mapped as Pictures",
+  "stage": "concept",
+  "room": "city",
+  "thesis": "Profiles, prospects and bird's-eye views were not failed plans. They answered different questions: how a city appeared, which monuments defined it, how it was approached and what civic identity it performed. The essay contrasts city-as-measured-fabric with city-as-staged-image.",
+  "whyThisSite": "Annotated monuments, a historical view synchronised with a modern basemap, optional sightline reconstruction, and pictorial hierarchy set against measured footprint. DeepZoom, annotation and landmark matching are enough; it reuses the existing city-view corpus.",
+  "concept": {
+    "ref": "C-NEW-02",
+    "source": "https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/11993089",
+    "difficulty": "Medium",
+    "priority": "High",
+    "logged": "2026-08-06"
+  }
+}

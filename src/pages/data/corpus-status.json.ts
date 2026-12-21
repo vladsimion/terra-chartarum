@@ -6,13 +6,14 @@ import { getCartographers } from '../../lib/cartographers';
 import { getCorpus } from '../../lib/corpus';
 import { GEO_LAYERS } from '../../lib/geo';
 import { GEO_RELEASE } from '../../lib/geo-release';
-import { isReleased } from '../../lib/release';
+import { isPublic } from '../../lib/release';
 import { getToponyms } from '../../lib/toponyms';
 
 export async function GET(_context: APIContext) {
   const essays = await getCollection('essays');
-  const live = essays.filter((essay) => isReleased(essay.data.releaseAt));
-  const held = essays.filter((essay) => !isReleased(essay.data.releaseAt));
+  const live = essays.filter((essay) => isPublic(essay.data));
+  const withdrawn = essays.filter((essay) => essay.data.withdrawn);
+  const held = essays.filter((essay) => !essay.data.withdrawn && !isPublic(essay.data));
   const byRoom = ROOMS.map((room) => ({
     slug: room.slug,
     title: room.title,
@@ -25,10 +26,11 @@ export async function GET(_context: APIContext) {
 
   const body = {
     schemaVersion: 1,
-    releasePolicy: 'releaseAt <= build date',
+    releasePolicy: 'releaseAt <= build date, not withdrawn',
     counts: {
       essaysLive: live.length,
       essaysHeld: held.length,
+      essaysWithdrawn: withdrawn.length,
       maps: getCorpus().length,
       cartographers: getCartographers().length,
       bibliography: getFullBibliography().length,

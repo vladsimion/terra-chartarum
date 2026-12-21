@@ -1,0 +1,36 @@
+id: hse-hamburg-view
+releaseAt: '2026-12-21'
+room: city
+secondaryRooms:
+  - road
+title: Hamburg, from Civitates Orbis Terrarum, volume I
+year: 1593
+essaySlug: the-league-that-left-no-map
+region: Hamburg
+coords: [9.9937, 53.5511]
+blurb: A river city is made visible as a civic body while the commercial relationships extending beyond it remain implicit.
+cartographer: Georg Braun and Frans Hogenberg
+cartographerId: georg-braun
+edition: Civitates Orbis Terrarum, vol. I (first published 1572), p. 24a; the Hamburg cartouche is dated M.D.LXXII, and this copy is the 1593 issue
+medium: Engraved city view
+provenance: Universitätsbibliothek Heidelberg, braun1593bd1, canvas 0074
+objectType: city_view
+sourceObjectId: hse-obj-hamburg-view
+repository: Universitätsbibliothek Heidelberg
+repositoryId: braun1593bd1 p. 24a (canvas 0074)
+sourceUrl: https://digi.ub.uni-heidelberg.de/diglit/braun1593bd1/0074
+rightsStatement: Public Domain Mark 1.0
+attribution: Universitätsbibliothek Heidelberg
+publicationStatus: published_witness
+bibliography:
+  - loc-civitates
+relatedMapIds:
+  - hse-lubeck-view
+  - hse-bremen-view
+relatedEssaySlugs:
+  - cities-remember
+tags:
+  - Hanseatic
+  - Hamburg
+  - city view
+  - river port

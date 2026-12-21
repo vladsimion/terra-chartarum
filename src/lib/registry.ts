@@ -1,6 +1,6 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { CANONICAL_DIMENSIONS } from '../content/config';
-import { isReleased, showUnreleased } from './release';
+import { isPublic, showUnreleased } from './release';
 
 export type Essay = CollectionEntry<'essays'>;
 export type CanonicalDimension = (typeof CANONICAL_DIMENSIONS)[number];
@@ -292,10 +292,13 @@ export async function getAllEssays(): Promise<Essay[]> {
  */
 export async function getEssays(): Promise<Essay[]> {
   const essays = await getCollection('essays');
-  const visible = showUnreleased()
-    ? essays
-    : essays.filter((essay) => isReleased(essay.data.releaseAt));
+  const visible = essays.filter((essay) => isPublic(essay.data, showUnreleased()));
   return visible.sort(byOrderThenTitle);
+}
+
+/** Essays taken down after publication; each keeps a withdrawn page (D2). */
+export async function getWithdrawnEssays(): Promise<Essay[]> {
+  return (await getCollection('essays')).filter((essay) => essay.data.withdrawn);
 }
 
 export async function getFeaturedEssays(): Promise<Essay[]> {

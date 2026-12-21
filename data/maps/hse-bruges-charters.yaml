@@ -1,0 +1,33 @@
+id: hse-bruges-charters
+releaseAt: '2026-12-21'
+room: archive
+secondaryRooms:
+  - city
+  - road
+title: Bruges privilege charters, 1458–1502
+year: 1458
+essaySlug: the-league-that-left-no-map
+region: Bruges
+coords: [3.2247, 51.2093]
+blurb: A charter group records building, staple and excise privileges as negotiated access inside a host city.
+medium: Privilege charters
+recordScope: work
+custody: institutional
+objectType: charter
+sourceObjectId: hse-obj-bruges-charters
+repository: City Archives of Bruges
+repositoryId: Political charters, 1st series 1016, 1160, 1434; 2nd series 1617
+sourceUrl: https://media.unesco.org/sites/default/files/webform/mow001/documents-on-the-history-of-the-hanse_nom_en_0.pdf
+rightsStatement: Public-domain objects; direct repository surrogate not yet secured
+attribution: City Archives of Bruges
+publicationStatus: reference_only
+bibliography:
+  - unesco-hanse-documents-2017
+relatedMapIds:
+  - hse-bruges-view
+tags:
+  - Hanseatic
+  - Bruges
+  - privilege
+  - charter
+  - reference only

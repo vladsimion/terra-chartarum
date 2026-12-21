@@ -1,0 +1,34 @@
+id: city-turgot-paris
+releaseAt: '2026-12-21'
+room: theatre
+secondaryRooms:
+  - city
+  - map
+title: Plan de Turgot
+year: 1739
+essaySlug: cities-remember
+region: Paris
+coords: [2.3522, 48.8566]
+blurb: Twenty sectional plates assemble an oblique, building-by-building performance of eighteenth-century Paris.
+cartographer: Louis Bretez
+cartographerId: louis-bretez
+engraver: Claude Lucas
+publisher: Michel-Étienne Turgot, prévôt des marchands
+edition: Plan de Paris, 1739
+medium: Copper engraving in twenty plates plus key map
+bibliography:
+  - boutier-2007
+relatedMapIds:
+  - city-agas-london
+  - city-nolli-1748
+images:
+  - src: https://commons.wikimedia.org/wiki/Special:FilePath/Turgot%20map%20of%20Paris%20-%20Norman%20B.%20Leventhal%20Map%20Center.jpg?width=1600
+    alt: The twenty sectional plates of the oblique Turgot plan of Paris assembled as one view
+    credit: Norman B. Leventhal Map Center via Wikimedia Commons
+    license: Public domain
+tags:
+  - Paris
+  - perspective plan
+  - building
+  - urban spectacle
+  - engraving

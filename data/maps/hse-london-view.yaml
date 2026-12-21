@@ -1,0 +1,40 @@
+id: hse-london-view
+releaseAt: '2026-12-21'
+room: city
+secondaryRooms:
+  - road
+  - archive
+title: London and the Stilliards, from Civitates Orbis Terrarum
+year: 1593
+essaySlug: the-league-that-left-no-map
+region: London
+coords: [-0.1278, 51.5074]
+blurb: The London plate pairs an urban view with a text naming the Steelyard, four Kontore and a confederated society of cities.
+cartographer: Georg Braun and Frans Hogenberg
+cartographerId: georg-braun
+edition: Civitates Orbis Terrarum, vol. I (first published 1572), p. Aa; cited from the 1593 issue
+medium: Engraved city view with descriptive text
+provenance: Universitätsbibliothek Heidelberg, braun1593bd1, canvas 0026
+objectType: city_view
+sourceObjectId: hse-obj-london-steelyard
+repository: Universitätsbibliothek Heidelberg
+repositoryId: braun1593bd1 p. Aa (canvas 0026)
+sourceUrl: https://digi.ub.uni-heidelberg.de/diglit/braun1593bd1/0026
+rightsStatement: Public Domain Mark 1.0
+attribution: Universitätsbibliothek Heidelberg
+publicationStatus: published_witness
+bibliography:
+  - loc-civitates
+  - unesco-hanse-documents-2017
+relatedMapIds:
+  - hse-lubeck-view
+  - hse-bruges-view
+  - city-agas-london
+relatedEssaySlugs:
+  - cities-remember
+tags:
+  - Hanseatic
+  - London
+  - Steelyard
+  - Kontor
+  - city view

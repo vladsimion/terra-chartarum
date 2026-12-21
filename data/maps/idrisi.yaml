@@ -1,0 +1,27 @@
+id: idrisi
+releaseAt: '2026-12-21'
+room: road
+coveragePath: /geo/coverage.geojson#idrisi
+title: Al-Idrisi's Tabula Rogeriana
+year: 1154
+essaySlug: venice-sicily
+region: Sicily
+coords: [13.36, 38.12]
+blurb: Made at the Norman court of Palermo for Roger II.
+cartographer: Muhammad al-Idrisi
+cartographerId: al-idrisi
+bibliography:
+  - harley-2001
+  - citation: S. Maqbul Ahmad, "Cartography of al-Sharīf al-Idrīsī", in The History of Cartography, vol. 2.1 (1992), 156–174.
+    author: Ahmad, S. Maqbul
+    year: 1992
+    title: Cartography of al-Sharīf al-Idrīsī
+# The work, not a witness (KAN-392). What was made at Palermo in 1154 does
+# not survive; the Tabula Rogeriana is known through later manuscript
+# copies, and this record has not chosen one. That is outstanding work
+# rather than a category error, so the physical criteria stay open.
+recordScope: work
+uncertainties:
+  - field: date
+    question: The year recorded is that of the lost original. Every surviving witness is a later copy, and the record does not say which copy stands behind it or how much later that copy is.
+    wouldResolve: Choosing a manuscript witness and recording its repository, shelfmark and date, after which the year on this record has to be read against it.

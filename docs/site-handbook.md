@@ -59,9 +59,10 @@ The seven rooms are:
 
 ### Current production-gated inventory
 
-Counts, held essays, per-room depth, and the geo release are generated from the
-same registries and release gate as the site. Read the
-[generated corpus status](generated/corpus-status.md) rather than copying totals
+Counts, held essays, per-room depth, and the geo release are computed from the
+same registries and release gate as the site at each build, and published at
+`/data/corpus-status.json` (map record completeness at
+`/data/collection-completeness.json`). Read those rather than copying totals
 into another document.
 
 There are additional essay files in the repository that are held from normal
@@ -609,8 +610,6 @@ npm install --cache ./.npm-cache --no-audit --no-fund
 | `npm run format:check`          | Check Prettier formatting                                                                        |
 | `npm run format`                | Apply Prettier formatting                                                                        |
 | `npm run geo:validate`          | Verify geo catalogue, files, checksums, and manifest                                             |
-| `npm run reports:write`         | Rebuild generated corpus and collection-completeness reports                                     |
-| `npm run reports:check`         | Fail when generated publication reports do not match the current build                           |
 | `make vmn-validate`             | Validate compiled VMN schema, geometry, time, provenance, joins, and coastlines                  |
 
 ### Before opening a pull request
@@ -958,14 +957,12 @@ The audit recommendations requested for this release are now implemented:
 - VMN chronology verification is complete: 51 page-level ledger rows are tied
   to Lane and O'Connell locators, corrections are reflected in the authority
   tables, and `make vmn-validate` enforces the evidence contract.
-- Corpus counts and room depth are generated into
-  [`docs/generated/corpus-status.md`](generated/corpus-status.md); the production
-  build rejects stale reports.
+- Corpus counts and room depth are computed at each build and published at
+  `/data/corpus-status.json`.
 - The home page offers story, subject, and map/place entry paths.
 - Essays and versioned Atlas datasets export BibTeX, RIS, and Chicago citations.
-- [`docs/generated/collection-completeness.md`](generated/collection-completeness.md)
-  reports eight metadata criteria without blocking publication for an honest
-  unknown.
+- `/data/collection-completeness.json` reports eight metadata criteria without
+  blocking publication for an honest unknown.
 - Atlas views can be copied and restored with query, essay, region, coverage,
   year, zoom, layers, toponyms, focused feature, and hash state.
 - Punctuation policy and legacy `/embed/` path comments now match their
@@ -1052,11 +1049,13 @@ well-sourced publication.
 
 ## Drift prevention
 
-`npm run build` now compares two committed, generated reports with the current
-static build. Any essay release, room reassignment, registry change, geo release,
-or catalogue enrichment that changes their facts fails until
-`npm run reports:write` intentionally refreshes them. This keeps editorial prose
-from becoming a competing source of corpus truth.
+Corpus status is computed, never checked in (KAN-576). The two reports that
+used to be committed under `docs/generated/` made every release a two-file
+change and failed the build when the second file was forgotten; they are gone.
+The same facts are computed from the records at each build
+(`/data/corpus-status.json`, `/data/collection-completeness.json`) and, in the
+editorial console, on its dashboard. Editorial prose still must not become a
+competing source of corpus truth: link to those, do not copy totals.
 
 The executable contracts remain authoritative:
 
@@ -1071,24 +1070,22 @@ The executable contracts remain authoritative:
 
 Use this handbook as the overview and these files for detail:
 
-| Document                                                                            | Subject                                      |
-| ----------------------------------------------------------------------------------- | -------------------------------------------- |
-| [`README.md`](../README.md)                                                         | Project overview and quick commands          |
-| [`SPECS.md`](../SPECS.md)                                                           | Product and architecture specification       |
-| [`CONTRIBUTING.md`](../CONTRIBUTING.md)                                             | Contribution workflow                        |
-| [`starter/README.md`](../starter/README.md)                                         | Native essay starter kit                     |
-| [`docs/roadmap.md`](roadmap.md)                                                     | Editorial waves and candidate backlog        |
-| [`docs/generated/corpus-status.md`](generated/corpus-status.md)                     | Release-aware corpus and registry counts     |
-| [`docs/generated/collection-completeness.md`](generated/collection-completeness.md) | Collection metadata coverage                 |
-| [`docs/editorial/style-guide.md`](editorial/style-guide.md)                         | Editorial voice and style                    |
-| [`docs/essay-definition-of-done.md`](essay-definition-of-done.md)                   | Essay merge bar                              |
-| [`docs/component-library.md`](component-library.md)                                 | Shared island API and conventions            |
-| [`docs/design-tokens.md`](design-tokens.md)                                         | Palette, typography, spacing, and motion     |
-| [`docs/geo-layers.md`](geo-layers.md)                                               | Layer release and Atlas integration          |
-| [`docs/geo-interoperability.md`](geo-interoperability.md)                           | Linked Places and external geo use           |
-| [`docs/analytics-privacy.md`](analytics-privacy.md)                                 | Analytics configuration and privacy decision |
-| [`docs/launch-runbook.md`](launch-runbook.md)                                       | Deployment, smoke tests, and rollback        |
-| [`docs/vmn/README.md`](vmn/README.md)                                               | VMN pipeline and QA overview                 |
-| [`docs/vmn/data-dictionary.md`](vmn/data-dictionary.md)                             | VMN field and temporal contracts             |
-| [`docs/vmn/source-log.md`](vmn/source-log.md)                                       | VMN provenance policy and sources            |
-| [`docs/vmn/deep-links.md`](vmn/deep-links.md)                                       | Essay-to-Atlas URL and ID contracts          |
+| Document                                                          | Subject                                      |
+| ----------------------------------------------------------------- | -------------------------------------------- |
+| [`README.md`](../README.md)                                       | Project overview and quick commands          |
+| [`SPECS.md`](../SPECS.md)                                         | Product and architecture specification       |
+| [`CONTRIBUTING.md`](../CONTRIBUTING.md)                           | Contribution workflow                        |
+| [`starter/README.md`](../starter/README.md)                       | Native essay starter kit                     |
+| [`docs/roadmap.md`](roadmap.md)                                   | Editorial waves and candidate backlog        |
+| [`docs/editorial/style-guide.md`](editorial/style-guide.md)       | Editorial voice and style                    |
+| [`docs/essay-definition-of-done.md`](essay-definition-of-done.md) | Essay merge bar                              |
+| [`docs/component-library.md`](component-library.md)               | Shared island API and conventions            |
+| [`docs/design-tokens.md`](design-tokens.md)                       | Palette, typography, spacing, and motion     |
+| [`docs/geo-layers.md`](geo-layers.md)                             | Layer release and Atlas integration          |
+| [`docs/geo-interoperability.md`](geo-interoperability.md)         | Linked Places and external geo use           |
+| [`docs/analytics-privacy.md`](analytics-privacy.md)               | Analytics configuration and privacy decision |
+| [`docs/launch-runbook.md`](launch-runbook.md)                     | Deployment, smoke tests, and rollback        |
+| [`docs/vmn/README.md`](vmn/README.md)                             | VMN pipeline and QA overview                 |
+| [`docs/vmn/data-dictionary.md`](vmn/data-dictionary.md)           | VMN field and temporal contracts             |
+| [`docs/vmn/source-log.md`](vmn/source-log.md)                     | VMN provenance policy and sources            |
+| [`docs/vmn/deep-links.md`](vmn/deep-links.md)                     | Essay-to-Atlas URL and ID contracts          |

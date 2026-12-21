@@ -1,0 +1,8 @@
+# Research programme record (editorial console D21-D25, KAN-576). The only
+# home of this programme's state; Confluence keeps the dossier narrative.
+code: tc-cosmography
+title: 'TC Cosmography Expansion'
+state: active
+dossier: https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/3375115
+jira_epic: KAN-80
+note: 'Umbrella programme for the seven-room taxonomy, the editorial programme and the publication architecture. It has no single epic; KAN-80 opens its expansion tranche (KAN-80 to KAN-137).'

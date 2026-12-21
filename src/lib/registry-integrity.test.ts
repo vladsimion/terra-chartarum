@@ -1,6 +1,10 @@
+import { mkdtempSync, mkdirSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
   auditRegistryGraph,
+  loadRegistry,
   parseCsv,
   parseTypescriptArray,
   validateSharedContract,
@@ -32,6 +36,19 @@ describe('registry integrity', () => {
       'fixture.ts',
     );
     expect(rows).toMatchObject([{ id: 'a', refs: ['b'], year: -10 }]);
+  });
+
+  it('reads one record per YAML file, each labelled with its file (KAN-576)', () => {
+    const root = mkdtempSync(join(tmpdir(), 'registry-yaml-'));
+    mkdirSync(join(root, 'maps'));
+    writeFileSync(join(root, 'maps', 'b.yaml'), '# a comment\nid: b\nrefs: [a]\n');
+    writeFileSync(join(root, 'maps', 'a.yaml'), 'id: a\nyear: -10\n');
+    writeFileSync(join(root, 'maps', 'notes.txt'), 'ignored');
+    const rows = loadRegistry({ source: { format: 'yaml-files', path: 'maps' } }, root);
+    expect(rows).toEqual([
+      { id: 'a', year: -10, __source: 'maps/a.yaml' },
+      { id: 'b', refs: ['a'], __source: 'maps/b.yaml' },
+    ]);
   });
 
   it('fails duplicate IDs and unresolved required foreign keys', () => {

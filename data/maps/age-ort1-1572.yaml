@@ -1,0 +1,32 @@
+id: age-ort1-1572
+releaseAt: '2026-12-21'
+room: archive
+secondaryRooms:
+  - map
+title: Typus Orbis Terrarum, plate 1, 1572 impression
+year: 1572
+essaySlug: maps-that-age
+region: Antwerp
+coords: [4.4, 51.22]
+blurb: A 1572 impression keeps the early plate visible across the atlas’s rapid first sequence of language editions.
+cartographer: Abraham Ortelius
+cartographerId: ortelius
+engraver: Frans Hogenberg
+state: Ort 1, early state
+medium: Copper engraving
+bibliography:
+  - vandenbroecke-ort1
+  - loc-ortelius
+relatedMapIds:
+  - age-ort1-1571
+  - age-ort1-1575
+images:
+  - src: https://commons.wikimedia.org/wiki/Special:FilePath/1572%20Typus%20Orbis%20Terrarum%20Ortelius.jpg?width=1600
+    alt: Typus Orbis Terrarum world map in a 1572 impression
+    credit: Wikimedia Commons
+    license: Public domain
+tags:
+  - plate state
+  - world map
+  - atlas
+  - copper engraving

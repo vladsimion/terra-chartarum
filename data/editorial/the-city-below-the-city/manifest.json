@@ -1,0 +1,16 @@
+{
+  "slug": "the-city-below-the-city",
+  "title": "The City Below the City",
+  "subtitle": "Sewers, Tunnels, Pipes and the Cartography of Urban Invisibility",
+  "stage": "concept",
+  "room": "city",
+  "thesis": "Urban life depends on a second city beneath the first: water pipes, sewers, drains, cellars, catacombs, transport tunnels, buried rivers, utilities and archaeological layers. The essay explores how these are mapped, who is permitted to see the maps and why subterranean systems become visible during crisis, excavation or war.",
+  "whyThisSite": "A vertical city section showing surface, archaeology, utilities, transport and geology, a movable excavation line, and a comparison of the geographic and the schematic Underground. Needs a new vertical-section design; treated as a flagship essay.",
+  "concept": {
+    "ref": "C-NEW-01",
+    "source": "https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/11993089",
+    "difficulty": "High",
+    "priority": "Strategic / later",
+    "logged": "2026-08-06"
+  }
+}

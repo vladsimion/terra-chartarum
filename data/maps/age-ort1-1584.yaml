@@ -1,0 +1,27 @@
+id: age-ort1-1584
+releaseAt: '2026-12-21'
+room: archive
+secondaryRooms:
+  - map
+title: Typus Orbis Terrarum, plate 1, state 1.5
+year: 1584
+essaySlug: maps-that-age
+region: Antwerp
+coords: [4.4, 51.22]
+blurb: A newly added date coexists with progressively fading hachuring near the end of the first plate’s working life.
+cartographer: Abraham Ortelius
+cartographerId: ortelius
+engraver: Frans Hogenberg
+state: Ort 1, state 1.5
+medium: Copper engraving
+condition: Date added beside the engraver’s signature; hachuring worn
+bibliography:
+  - vandenbroecke-ort1
+relatedMapIds:
+  - age-ort1-1579
+  - age-ort2-1587
+tags:
+  - plate state
+  - wear
+  - date
+  - world map

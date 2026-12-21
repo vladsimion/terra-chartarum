@@ -2,8 +2,6 @@
   "slug": "invisible-maps-trade",
   "title": "Invisible Maps of Trade",
   "stage": "publish",
-  "room": "road",
-  "secondaryRooms": ["border", "city"],
   "thesis": "A portolan chart did not merely picture Mediterranean trade: by reducing land to a named coast and sea to a routable field, it made a commercial network appear natural while concealing the jurisdictions, labour, coercion and negotiated privileges that kept that network moving.",
   "whyThisSite": "Terra Chartarum can read the chart beside the VMN authority tables, route paths and commodity vocabulary, letting the reader compare the elegant visual promise of frictionless movement with the dated political arrangements beneath every call.",
   "minimumDraftWords": 3000,

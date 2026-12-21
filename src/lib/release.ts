@@ -1,10 +1,11 @@
 /**
  * Staged essay release (KAN-263).
  *
- * The site is fully static: Cloudflare Pages rebuilds only on a push to `main`.
- * The gate below is therefore evaluated once, at build time - an essay whose
- * `releaseAt` date has passed stays invisible until the next build. Releasing
- * an essay is deliberate: edit its date, commit, push.
+ * The site is fully static: Cloudflare Pages rebuilds on a push to `main` and
+ * every morning through a deploy hook (.github/workflows/daily-build.yml,
+ * KAN-576). The gate below is evaluated once, at build time - a record whose
+ * `releaseAt` date has arrived goes live with that day's build. Maps pass the
+ * same gate (`isPublic`), and a withdrawn record is out whatever its date.
  *
  * `releaseAt` is distinct from `publishedAt`, which is the essay's editorial
  * date of record and only orders the RSS feed.
@@ -13,7 +14,13 @@
 /** The date an essay carries when it has no scheduled release. */
 export const UNSCHEDULED = '2099-01-01';
 
-const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
+export const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
+
+/** A record taken down after publication (editorial console D2). */
+export interface Withdrawal {
+  on: string;
+  reason: string;
+}
 
 /** Today's date as `YYYY-MM-DD`, in the build machine's local timezone. */
 export function today(now: Date = new Date()): string {
@@ -68,4 +75,19 @@ export function validateTargetRelease(
 
 export function showUnreleased(): boolean {
   return typeof process !== 'undefined' && process.env?.SHOW_UNRELEASED === '1';
+}
+
+/**
+ * Whether a record - an essay or a map - belongs on the public site: its
+ * release date has arrived (or `showHeld` is set, for local authoring) and it
+ * has not been withdrawn. Withdrawal wins over everything: a withdrawn record
+ * leaves every listing and keeps only its withdrawn page.
+ */
+export function isPublic(
+  record: { releaseAt: string; withdrawn?: Withdrawal },
+  showHeld = false,
+  now: Date = new Date(),
+): boolean {
+  if (record.withdrawn) return false;
+  return showHeld || isReleased(record.releaseAt, now);
 }

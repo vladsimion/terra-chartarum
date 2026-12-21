@@ -1,0 +1,27 @@
+id: trade-vesconte-1311
+releaseAt: '2026-12-21'
+room: road
+secondaryRooms:
+  - map
+title: Eastern Mediterranean portolan
+year: 1311
+essaySlug: invisible-maps-trade
+region: Eastern Mediterranean
+coords: [23, 38]
+blurb: Pietro Vesconte’s signed chart presents the eastern Mediterranean as an ordered sequence of coasts and crossings.
+cartographer: Pietro Vesconte
+cartographerId: pietro-vesconte
+bibliography:
+  - campbell-1987
+relatedMapIds:
+  - trade-vesconte-1321
+images:
+  - src: https://commons.wikimedia.org/wiki/Special:FilePath/1311%20portolan%20of%20Pietro%20Vesconte.jpg?width=1400
+    alt: Pietro Vesconte portolan chart dated 1311
+    credit: Archivio di Stato di Firenze via Wikimedia Commons
+    license: Public domain
+tags:
+  - portolan
+  - navigation
+  - trade
+  - eastern Mediterranean

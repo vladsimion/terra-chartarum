@@ -1,0 +1,32 @@
+id: religion-to-1472
+releaseAt: '2026-12-21'
+room: theatre
+secondaryRooms:
+  - archive
+  - map
+title: T–O map in the first printed Etymologiae
+year: 1472
+essaySlug: invisible-maps-religion
+region: Augsburg
+coords: [10.9, 48.37]
+blurb: A small woodcut transmits an inherited tripartite world as a portable printed diagram.
+cartographer: After Isidore of Seville
+publisher: Günther Zainer
+edition: Etymologiae, Augsburg, 1472
+medium: Woodcut in a printed book
+bibliography:
+  - woodward-1987-mappaemundi
+relatedMapIds:
+  - religion-rudimentum
+  - religion-bunting
+images:
+  - src: https://commons.wikimedia.org/wiki/Special:FilePath/T%20and%20O%20map%20Guntherus%20Ziner%201472.jpg?width=1200
+    alt: Circular T–O world diagram printed by Günther Zainer in 1472
+    credit: Wikimedia Commons
+    license: Public domain
+tags:
+  - T-O map
+  - woodcut
+  - incunable
+  - diagram
+  - east-up

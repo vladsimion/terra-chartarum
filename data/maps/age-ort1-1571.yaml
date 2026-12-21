@@ -1,0 +1,31 @@
+id: age-ort1-1571
+releaseAt: '2026-12-21'
+room: archive
+secondaryRooms:
+  - map
+title: Typus Orbis Terrarum, plate 1, early impression
+year: 1571
+essaySlug: maps-that-age
+region: Antwerp
+coords: [4.4, 51.22]
+blurb: A high-resolution early impression provides a second witness to the plate before its documented corner repair.
+cartographer: Abraham Ortelius
+cartographerId: ortelius
+engraver: Frans Hogenberg
+state: Ort 1, early state
+medium: Copper engraving
+bibliography:
+  - vandenbroecke-ort1
+relatedMapIds:
+  - age-ort1-1570
+  - age-ort1-1572
+images:
+  - src: https://commons.wikimedia.org/wiki/Special:FilePath/Typus%20orbis%20terrarum%20-%20Franciscus%20Hogenbergus%2C%20sculpsit%20-%20btv1b8446648x.jpg?width=1600
+    alt: Early Typus Orbis Terrarum impression engraved by Frans Hogenberg
+    credit: Bibliothèque nationale de France via Wikimedia Commons
+    license: Public domain
+tags:
+  - plate state
+  - world map
+  - atlas
+  - copper engraving

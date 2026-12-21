@@ -3,6 +3,7 @@ import mdx from '@astrojs/mdx';
 import tailwind from '@astrojs/tailwind';
 import sitemap from '@astrojs/sitemap';
 import { readEssayReleases } from './scripts/lib/essay-release.mjs';
+import { readMapRecords } from './scripts/lib/map-records.mjs';
 import rehypeProseTables from './src/lib/rehype-prose-tables.ts';
 
 // Production origin (KAN-56 / ATLAS-605). Drives canonical tags, absolute OG image URLs,
@@ -25,6 +26,17 @@ const essayLastmod = new Map(
     .map((essay) => [`${SITE}/essays/${essay.slug}/`, new Date(`${essay.updatedAt}T00:00:00Z`)]),
 );
 
+// Withdrawn essays and maps keep a `noindex` page at their address (KAN-576);
+// the sitemap must not offer it.
+const withdrawnUrls = new Set([
+  ...readEssayReleases()
+    .filter((essay) => essay.withdrawn)
+    .map((essay) => `${SITE}/essays/${essay.slug}/`),
+  ...readMapRecords()
+    .filter((map) => map.withdrawn)
+    .map((map) => `${SITE}/collection/${map.id}/`),
+]);
+
 // https://astro.build/config
 export default defineConfig({
   // Portable static output, deployed to Cloudflare Pages (output dir: dist).
@@ -36,6 +48,7 @@ export default defineConfig({
     // Pinned to 3.2.1: later 3.x depend on the `astro:routes:resolved` hook,
     // which Astro 4.16 doesn't emit (bump when moving to Astro 5). See KAN-22 (ATLAS-205).
     sitemap({
+      filter: (page) => !withdrawnUrls.has(page),
       serialize(item) {
         const lastmod = essayLastmod.get(item.url);
         return lastmod ? { ...item, lastmod } : item;

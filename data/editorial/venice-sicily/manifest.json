@@ -1,0 +1,7 @@
+{
+  "slug": "venice-sicily",
+  "stage": "publish",
+  "packageWaived": true,
+  "waiverNote": "Predates editorial packages (KAN-576): the stage is recorded as it stands, without a corpus, research or outline package. Live.",
+  "contentPath": "src/content/essays/venice-sicily.mdx"
+}

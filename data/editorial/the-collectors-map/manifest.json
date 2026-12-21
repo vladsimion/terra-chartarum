@@ -1,0 +1,16 @@
+{
+  "slug": "the-collectors-map",
+  "title": "The Collector's Map",
+  "subtitle": "How Ownership Changes What a Map Means",
+  "stage": "concept",
+  "room": "archive",
+  "thesis": "Maps pass through atlases, libraries, dealers, auctions, collections, frames, restorers and digitisation projects. Each transfer changes context and sometimes physical form. Collecting is itself cartographic: sheets are regrouped by region, maker, period and theme into new intellectual geographies.",
+  "whyThisSite": "An object biography timeline and a collection graph linking cartographer, publisher, region, theme, acquisition and essay, built on the editor's own collection, with unknown provenance kept visibly unknown. Makes the Collection pages central.",
+  "concept": {
+    "ref": "A-NEW-01",
+    "source": "https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/11993089",
+    "difficulty": "Low-medium",
+    "priority": "Very high",
+    "logged": "2026-08-06"
+  }
+}

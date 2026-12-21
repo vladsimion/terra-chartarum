@@ -1,0 +1,30 @@
+id: trade-barbari-1500
+releaseAt: '2026-12-21'
+room: city
+secondaryRooms:
+  - road
+title: View of Venice
+year: 1500
+essaySlug: invisible-maps-trade
+region: Venice
+coords: [12.34, 45.44]
+blurb: Jacopo de’ Barbari turns the lagoon into an inspectable city while the wider commercial network remains beyond the frame.
+cartographer: Jacopo de’ Barbari
+cartographerId: jacopo-de-barbari
+bibliography:
+  - lane-1934
+  - lane-1973
+  - mia-barbari
+relatedEssaySlugs:
+  - venice-sicily
+  - cities-remember
+images:
+  - src: https://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20de%27%20Barbari%20-%20View%20of%20Venice%20-%20Minneapolis%20Institute%20of%20Art.jpg?width=1600
+    alt: Jacopo de’ Barbari bird’s-eye View of Venice
+    credit: Minneapolis Institute of Art
+    license: Public Domain Mark
+tags:
+  - Venice
+  - city view
+  - print
+  - trade

@@ -1,0 +1,22 @@
+id: cassini
+releaseAt: '2026-12-21'
+room: map
+coveragePath: /geo/coverage.geojson#cassini
+title: Carte de Cassini
+year: 1744
+essaySlug: cartography
+region: France
+coords: [2.35, 48.85]
+blurb: Triangulation turns a kingdom into a survey.
+cartographer: César-François Cassini de Thury
+cartographerId: cassini
+bibliography:
+  - edney-2019
+# A multi-sheet survey published over decades, not a sheet (KAN-392). The
+# date recorded is the start of the undertaking; asking this record for its
+# dimensions asks for the dimensions of 182 different objects.
+recordScope: work
+uncertainties:
+  - field: edition
+    question: The Carte de Cassini is a sheet series issued across the second half of the eighteenth century. No sheet is named here, so the year, the scale and any physical description belong to the undertaking rather than to anything that can be measured.
+    wouldResolve: Naming the sheet or sheets the essay actually uses and cataloguing those as their own records, each with its own state and holding institution.
