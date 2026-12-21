@@ -36,7 +36,7 @@ failing test, then the change.
       `releaseAt` passes `npm run build`.
 - [x] 1.10 Add the daily scheduled build: a GitHub Actions cron that calls a
       Cloudflare Pages deploy hook stored as a repository secret.
-- [ ] 1.11 In Confluence, replace the state column of the programme index and
+- [x] 1.11 In Confluence, replace the state column of the programme index and
       each dossier's Status line with a pointer to the programme record.
 
 ## 2. A read-only console
