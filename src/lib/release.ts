@@ -1,10 +1,11 @@
 /**
  * Staged essay release (KAN-263).
  *
- * The site is fully static: Cloudflare Pages rebuilds only on a push to `main`.
- * The gate below is therefore evaluated once, at build time - an essay whose
- * `releaseAt` date has passed stays invisible until the next build. Releasing
- * an essay is deliberate: edit its date, commit, push.
+ * The site is fully static: Cloudflare Pages rebuilds on a push to `main` and
+ * every morning through a deploy hook (.github/workflows/daily-build.yml,
+ * KAN-576). The gate below is evaluated once, at build time - a record whose
+ * `releaseAt` date has arrived goes live with that day's build. Maps pass the
+ * same gate (`isPublic`), and a withdrawn record is out whatever its date.
  *
  * `releaseAt` is distinct from `publishedAt`, which is the essay's editorial
  * date of record and only orders the RSS feed.

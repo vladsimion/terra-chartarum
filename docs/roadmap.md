@@ -96,10 +96,12 @@ are programme output awaiting their gates and carry the `targetRelease` dates ab
 authoring template and never releases. The last two carry no target, which is the
 correct reading of both - neither is waiting on a date.
 
-A dated release did not publish itself: the gate is evaluated at build time and
+A dated release does not publish itself: the gate is evaluated at build time and
 Cloudflare Pages builds on push. Until the freeze, a scheduled workflow fired a Pages
 deploy hook on the 1st and the 15th so the calendar ran without a manual push; it was
-removed with the freeze.
+removed with the freeze. Since this edition went live again (#208), a daily build
+(`.github/workflows/daily-build.yml`, KAN-576) fires the deploy hook every morning, so
+a record whose `releaseAt` arrives goes live that day.
 
 ## Wave 1 - anchor each under-served room (complete)
 

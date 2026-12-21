@@ -1,0 +1,55 @@
+# Daily build (editorial console D10, KAN-576).
+#
+# The release gate (src/lib/release.ts) is a date comparison made once, at build
+# time, and Cloudflare Pages builds only on a push to `main`. Without a build on
+# the day itself, an essay or a map whose `releaseAt` arrives stays hidden until
+# the next push. This workflow asks Cloudflare for that build every morning, so a
+# scheduled date goes live on its day with no one pushing.
+#
+# It builds nothing itself: it calls a Cloudflare Pages deploy hook, and
+# Cloudflare builds `main` as it would after a push, with every build validator.
+# If that build fails, the previous deployment stays live.
+#
+# Requires one repository secret, CLOUDFLARE_DEPLOY_HOOK_URL. In the Cloudflare
+# dashboard: Workers & Pages -> terra-chartarum -> Settings -> Builds -> Deploy
+# hooks -> Add deploy hook, branch `main`. Add the generated URL in GitHub under
+# Settings -> Secrets and variables -> Actions. The hook needs no token, so
+# nothing here expires (the job #207 removed failed for want of one).
+#
+# The hook URL is a credential: anyone holding it can trigger a production
+# build. It belongs in the secret store only, never in a file, a commit message
+# or an issue.
+name: Daily build
+
+on:
+  schedule:
+    # 03:17 UTC, early morning in Europe. Off the hour, where GitHub delays
+    # scheduled runs least. A late run publishes the same set: the gate compares
+    # dates, and Cloudflare builds in UTC.
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: daily-build
+  cancel-in-progress: false
+
+jobs:
+  trigger:
+    name: Trigger the Cloudflare Pages build of main
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Call the deploy hook
+        env:
+          HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "::error::CLOUDFLARE_DEPLOY_HOOK_URL is not set, so no daily build ran and scheduled releases will wait for the next push. See the header of .github/workflows/daily-build.yml."
+            exit 1
+          fi
+          curl --fail-with-body --silent --show-error --retry 3 --retry-all-errors \
+            --max-time 30 -X POST "$HOOK"
+          echo
+          echo "Cloudflare accepted the build request for main."
