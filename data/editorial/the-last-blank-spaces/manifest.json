@@ -1,0 +1,8 @@
+{
+  "slug": "the-last-blank-spaces",
+  "title": "The Last Blank Spaces",
+  "stage": "concept",
+  "packageWaived": true,
+  "waiverNote": "Planned wave-3 essay (KAN-286); predates editorial packages (KAN-576). Its rooms, rationale and interactive pattern are in data/editorial/wave-3/backlog.json.",
+  "backlog": "data/editorial/wave-3/backlog.json"
+}

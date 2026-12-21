@@ -1,0 +1,16 @@
+{
+  "slug": "the-river-that-would-not-stay-put",
+  "title": "The River That Would Not Stay Put",
+  "subtitle": "Flood, Avulsion and the Cartographic Fiction of the Fixed River",
+  "stage": "concept",
+  "room": "earth",
+  "thesis": "Maps portray rivers as stable lines, yet rivers migrate, bifurcate, silt up, cut new channels, abandon ports and overturn cadastral and political arrangements. The essay explores the tension between the river as a moving ecological system and the river as a fixed cartographic object, with the Lower Danube and Danube Delta as the principal case study.",
+  "whyThisSite": "A channel-time slider over historic and modern channels, floodplain, ports, settlements, borders and navigation works, and a 'hold the border / hold the river' interaction where fixing one reveals the movement of the other. Reuses temporal Atlas layers, image comparison and georeferenced sheets.",
+  "concept": {
+    "ref": "E-NEW-01",
+    "source": "https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/11993089",
+    "difficulty": "Medium",
+    "priority": "High",
+    "logged": "2026-08-06"
+  }
+}

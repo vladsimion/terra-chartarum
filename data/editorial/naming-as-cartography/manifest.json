@@ -1,0 +1,8 @@
+{
+  "slug": "naming-as-cartography",
+  "title": "Naming as Cartography",
+  "stage": "concept",
+  "packageWaived": true,
+  "waiverNote": "Planned wave-3 essay (KAN-284); predates editorial packages (KAN-576). Its rooms, rationale and interactive pattern are in data/editorial/wave-3/backlog.json.",
+  "backlog": "data/editorial/wave-3/backlog.json"
+}

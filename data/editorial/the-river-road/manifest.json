@@ -1,0 +1,16 @@
+{
+  "slug": "the-river-road",
+  "title": "The River Road",
+  "subtitle": "The Danube as Route, Corridor and Sequence",
+  "stage": "concept",
+  "room": "road",
+  "thesis": "The Danube can be mapped as terrain, border or road. This essay treats it as a sequence structured by ports, tolls, fortresses, bridges, cataracts, direction and seasonality, distinct from The River That Would Not Stay Put, which studies physical instability.",
+  "whyThisSite": "A scrollable river strip organised by distance rather than north, with tributaries, ports and fortresses entering laterally and historical map fragments aligned to reaches. Reuses Dacia and Danube material without repeating national-border arguments.",
+  "concept": {
+    "ref": "R-NEW-02",
+    "source": "https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/11993089",
+    "difficulty": "Medium",
+    "priority": "Very high",
+    "logged": "2026-08-06"
+  }
+}

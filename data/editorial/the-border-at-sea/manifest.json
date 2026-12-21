@@ -1,0 +1,16 @@
+{
+  "slug": "the-border-at-sea",
+  "title": "The Border at Sea",
+  "subtitle": "How States Tried to Draw Lines on Water",
+  "stage": "concept",
+  "room": "border",
+  "thesis": "Maritime borders divide a moving medium whose resources, currents and users ignore political lines. The essay traces the development from coastal control and claimed seas to cannon-shot jurisdiction, territorial waters, fishing limits, continental shelves and exclusive economic zones.",
+  "whyThisSite": "A historically framed maritime-claim generator comparing cannon-shot range and 3, 12 and 200 nautical miles, while separating historic regimes from modern boundaries. A direct sequel to La Rotta e il Catasto and an extension of Terra Sigillata from land to sea.",
+  "concept": {
+    "ref": "B-NEW-01",
+    "source": "https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/11993089",
+    "difficulty": "High",
+    "priority": "Strategic / high-value",
+    "logged": "2026-08-06"
+  }
+}

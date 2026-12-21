@@ -4,6 +4,8 @@ import { URL } from 'node:url';
 import { readEssayReleases, showUnreleased, today } from './lib/essay-release.mjs';
 import { readMapRecords } from './lib/map-records.mjs';
 import { duplicateHeadlines, mapsTakenOutUnderLiveEssays } from './lib/release-rules.mjs';
+import { manifestCoverage, manifestRules } from './lib/manifests.mjs';
+import { readProgrammes, validateEssayProgrammes, validateProgramme } from './lib/programmes.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const DATA_ROOT = resolve(ROOT, 'data/editorial');
@@ -58,14 +60,21 @@ function validatePackage(file) {
   const stage = STAGES.indexOf(manifest.stage);
 
   check(stage >= 0, `${label}: unknown stage '${manifest.stage}'`, errors);
-  // An essay's rooms have one home, its front matter (D12).
-  for (const field of ['room', 'secondaryRooms']) {
-    check(
-      !(field in manifest),
-      `${label}: manifest carries '${field}'; an essay's rooms live only in its front matter (src/content/essays/${manifest.slug}.mdx)`,
-      errors,
-    );
-  }
+  const essayExists = ['md', 'mdx'].some((ext) =>
+    existsSync(resolve(ROOT, `src/content/essays/${manifest.slug}.${ext}`)),
+  );
+  errors.push(
+    ...manifestRules(manifest, {
+      essayExists,
+      stageIndex: stage,
+      draftIndex: STAGES.indexOf('draft'),
+      roomSlugs: ROOM_SLUGS,
+    }),
+  );
+  // A waived manifest records the stage of an essay that predates packages;
+  // the package checks below would only restate that it has none.
+  if (manifest.packageWaived) return errors;
+
   check((manifest.thesis ?? '').length >= 80, `${label}: thesis is not substantive`, errors);
   check((manifest.whyThisSite ?? '').length >= 80, `${label}: why-this-site angle missing`, errors);
 
@@ -563,8 +572,40 @@ const files = readdirSync(DATA_ROOT, { withFileTypes: true })
   .map((entry) => resolve(DATA_ROOT, entry.name, 'manifest.json'))
   .filter(existsSync);
 
+/** Every essay, planned or written, has a manifest (D11, D26). */
+function validateManifestCoverage() {
+  const wave3 = existsSync(WAVE_THREE_BACKLOG)
+    ? (JSON.parse(readFileSync(WAVE_THREE_BACKLOG, 'utf8')).entries ?? [])
+    : [];
+  const wave2 = existsSync(WAVE_TWO_BACKLOG)
+    ? (JSON.parse(readFileSync(WAVE_TWO_BACKLOG, 'utf8')).entries ?? [])
+    : [];
+  return manifestCoverage({
+    essaySlugs: readEssayReleases().map((essay) => essay.slug),
+    plannedSlugs: [...wave2, ...wave3].map((entry) => entry.slug),
+    manifests: files.map((file) => ({
+      dir: file.split('/').at(-2),
+      manifest: JSON.parse(readFileSync(file, 'utf8')),
+    })),
+  }).map((message) => `manifests: ${message}`);
+}
+
+/** Programme records and the essays that name them (D21-D24). */
+function validateProgrammes() {
+  const programmes = readProgrammes();
+  return [
+    ...programmes.flatMap(({ file, record }) => validateProgramme(record, file)),
+    ...validateEssayProgrammes(
+      readEssayReleases(),
+      new Set(programmes.map(({ record }) => record.code)),
+    ),
+  ].map((message) => `programmes: ${message}`);
+}
+
 const errors = [
   ...files.flatMap(validatePackage),
+  ...validateManifestCoverage(),
+  ...validateProgrammes(),
   ...validateReleasePolicy(),
   ...validateWaveTwoBacklog(),
   ...validateWaveThreeBacklog(),
@@ -577,4 +618,6 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(`Editorial QA passed: ${files.length} package(s).`);
+console.log(
+  `Editorial QA passed: ${files.length} manifest(s), ${readProgrammes().length} programme(s).`,
+);

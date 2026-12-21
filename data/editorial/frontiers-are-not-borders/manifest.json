@@ -1,0 +1,8 @@
+{
+  "slug": "frontiers-are-not-borders",
+  "title": "Frontiers Are Not Borders",
+  "stage": "concept",
+  "packageWaived": true,
+  "waiverNote": "Planned wave-3 essay (KAN-278); predates editorial packages (KAN-576). Its rooms, rationale and interactive pattern are in data/editorial/wave-3/backlog.json.",
+  "backlog": "data/editorial/wave-3/backlog.json"
+}

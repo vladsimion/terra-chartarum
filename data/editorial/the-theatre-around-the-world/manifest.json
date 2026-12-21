@@ -1,0 +1,16 @@
+{
+  "slug": "the-theatre-around-the-world",
+  "title": "The Theatre Around the World",
+  "subtitle": "Cartouches, Allegory and the Performance of Geographical Authority",
+  "stage": "concept",
+  "room": "theatre",
+  "thesis": "Cartouches are miniature theatres that frame territory through rulers, river gods, personified continents, merchants, commodities, trophies, instruments, flora, fauna and heraldry.",
+  "whyThisSite": "A cartouche disassembly tool classifying title, patronage, personification, commodities, military symbols, flora and fauna, instruments and heraldry, with a cross-corpus motif taxonomy as the long-term goal. Technically straightforward with DeepZoom and annotations.",
+  "concept": {
+    "ref": "T-NEW-02",
+    "source": "https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/11993089",
+    "difficulty": "Medium",
+    "priority": "High",
+    "logged": "2026-08-06"
+  }
+}

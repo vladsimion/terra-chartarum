@@ -1,0 +1,8 @@
+{
+  "slug": "the-problem-of-scale",
+  "title": "The Problem of Scale",
+  "stage": "concept",
+  "packageWaived": true,
+  "waiverNote": "Planned wave-3 essay (KAN-277); predates editorial packages (KAN-576). Its rooms, rationale and interactive pattern are in data/editorial/wave-3/backlog.json.",
+  "backlog": "data/editorial/wave-3/backlog.json"
+}

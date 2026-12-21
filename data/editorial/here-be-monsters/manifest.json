@@ -1,0 +1,16 @@
+{
+  "slug": "here-be-monsters",
+  "title": "Here Be Monsters?",
+  "subtitle": "Fear, Wonder and the Creatures at the Edge of Knowledge",
+  "stage": "concept",
+  "room": "theatre",
+  "thesis": "The cliche that old maps commonly said 'Here be dragons' is misleading, yet monsters, marvels and extraordinary peoples did play important roles. They could represent danger, inherited textual authority, commercial spectacle, moral order and uncertainty.",
+  "whyThisSite": "A creature index recording type, textual source, depicted location, visual lineage, function and reuse across editions, drawing on mappae mundi already in the collection (Hereford, Ebstorf, Psalter, Beatus). An accessible public entry into questions of authority and evidence.",
+  "concept": {
+    "ref": "T-NEW-01",
+    "source": "https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/11993089",
+    "difficulty": "Low-medium",
+    "priority": "Very high",
+    "logged": "2026-08-06"
+  }
+}

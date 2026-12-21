@@ -1,0 +1,16 @@
+{
+  "slug": "the-postal-world",
+  "title": "The Postal World",
+  "subtitle": "How Letters Made Distance Regular",
+  "stage": "concept",
+  "room": "road",
+  "thesis": "Postal networks converted geographical distance into scheduled time. Destinations became one post, three days, a weekly dispatch or a missed connection. The essay reconstructs a practical geography different from both territory and commercial shipping.",
+  "whyThisSite": "A historical journey planner showing route, stages, crossings, duration range and traveller type, with every time exposing its uncertainty and source basis, built on curated benchmark routes rather than complete continental routing.",
+  "concept": {
+    "ref": "R-NEW-01",
+    "source": "https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/11993089",
+    "difficulty": "Medium",
+    "priority": "Medium-high",
+    "logged": "2026-08-06"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "islands-of-uncertain-allegiance",
+  "title": "Islands of Uncertain Allegiance",
+  "subtitle": "How Cartography Turns Islands into Possessions",
+  "stage": "concept",
+  "room": "border",
+  "thesis": "Islands appear naturally bounded, but historically they were divided, tributary, autonomous, contested, seasonally occupied or nominally claimed. The essay shows how cartography exaggerates their political coherence, through Cyprus, Crete, Corfu and Sicily.",
+  "whyThisSite": "A sovereignty stack showing ruling regime, legal status, forts, trade network, population categories and claim against effective control, with controlled statuses. The Venetian Maritime Network possessions model is the technical precedent.",
+  "concept": {
+    "ref": "B-NEW-02",
+    "source": "https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/11993089",
+    "difficulty": "Medium",
+    "priority": "Very high",
+    "logged": "2026-08-06"
+  }
+}
