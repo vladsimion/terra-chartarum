@@ -106,9 +106,8 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
 
 ## Not moved here
 
-- **"Dacia" as a moving name (KAN-560).** The archived layer has eight stages and no
-  geometry, and overlaps the Nomen Errans data in `data/dacia/name-uses.csv`. Decide
-  how the two fit together before moving it.
+- **"Dacia" as a moving name (KAN-560).** Merged into the Corpus Nominum Daciae
+  instead: see [the Nomen Errans ledger](../dacia/nomen-errans-ledger.md#merged-from-the-archived-dacia-layer-kan-560).
 - **The research plans**, with the reading of each volume, stay in the archive:
   [princely seats](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/stage-3/princely-seats.md),
   [Vlach mentions](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/transylvania/romanian-emergence/wp4-vlach-mentions.md) and
