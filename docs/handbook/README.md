@@ -72,15 +72,23 @@ The register reviews _Terra Sigillata · Lapidarium Dacicum_. Here that essay is
 successor's revisions one at a time. The register's `changed` therefore does not mean changed
 here. These points were checked on 22 December 2026:
 
-| Item | Register | Here                                                                                                                                                                        |
-| ---- | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| A1   | rejected | Holds. The essay gives 1972 for Drobeta and 1974 for Cluj-Napoca. The decree is not yet cited.                                                                              |
-| A2   | open     | Applies. The essay says the label DACIA sits in Scandinavia. The review ranks this highest, because a section depends on it.                                                |
-| B1   | open     | Applies. VACAT is still defined as a "deliberate blank".                                                                                                                    |
-| B2   | changed  | Done in v1.4 (KAN-565). The section comparisons print their scores from 0 to 5, on screen and to screen readers.                                                            |
-| B3   | open     | Done in v1.4 (KAN-565) with the wording approved on 17 December 2026: a 2.5 anchor for every Seal and Reading. The VACAT anchor should be re-read if B1 redefines the term. |
-| B8   | open     | Applies. Ortelius still scores RASVRA 4.                                                                                                                                    |
-| C7   | changed  | Does not arise. These strata are not marked up as headings here.                                                                                                            |
+| Item             | Register | Here                                                                                                                                                                      |
+| ---------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| A1               | rejected | Holds. The essay gives 1972 for Drobeta and 1974 for Cluj-Napoca. The decree is not yet cited.                                                                            |
+| A2               | open     | Applies. The essay says the label DACIA sits in Scandinavia. The review ranks this highest, because a section depends on it.                                              |
+| B1               | open     | Applies. VACAT is still defined as a "deliberate blank". The author approved a new definition on 17 December 2026 (ledger row C001); porting it is KAN-564.               |
+| B2               | changed  | Done in v1.4 (KAN-565). The section comparisons print their scores from 0 to 5, on screen and to screen readers.                                                          |
+| B3               | open     | Done in v1.4 (KAN-565) with the wording approved on 17 December 2026: a 2.5 anchor for every Seal and Reading. The VACAT anchor was written for the new definition in B1. |
+| B4, B5, B6       | open     | Done in v1.6 (KAN-566): a worked example of the two instruments, what the signs borrow from the Leiden conventions, and why these thirteen maps.                          |
+| B7               | open     | Done in v1.6 (KAN-566): the thesis says "most maps", and names the exceptions (ledger row C011).                                                                          |
+| B8               | open     | Applies. Ortelius still scores RASVRA 4. The author approved 0 on 17 December 2026 (ledger row C010); porting it is KAN-564.                                              |
+| C1 to C6, C8, C9 | open     | Done in v1.6 (KAN-566): the reading path, from the abstract to the closing synthesis.                                                                                     |
+| C7               | changed  | Does not arise. These strata are not marked up as headings here.                                                                                                          |
+
+The register here is a copy from before the last revision work. The author's later
+approvals are in the frozen repository, on the branch `claude/tender-sagan-mx9adp`
+(commit `4c5b3e2`), in `docs/review/dacia-lapidarium-v2-changes.md`. Check that ledger
+before treating an item as undecided.
 
 The remaining items have not been compared. The reviewers' factual claims are
 leads: change the essay only once someone has read the source.

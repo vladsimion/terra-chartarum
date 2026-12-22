@@ -30,7 +30,7 @@ test.describe('native essay: Terra Sigillata', () => {
     await page.goto('/essays/dacia/');
 
     const head = page.locator('.essay-thesis');
-    await expect(head).toContainText('Each new map of Dacia takes from its predecessors');
+    await expect(head).toContainText('Most maps of Dacia take from their predecessors');
     for (const id of ['essay-versions', 'essay-notes', 'essay-open']) {
       await expect(head.locator(`a[href="#${id}"]`)).toBeVisible();
       await expect(page.locator(`h2#${id}`)).toHaveCount(1);
@@ -112,6 +112,22 @@ test.describe('native essay: Terra Sigillata', () => {
       return el.getBoundingClientRect().top - chrome;
     });
     expect(target, 'stratum heading lands below the sticky chrome').toBeGreaterThanOrEqual(0);
+  });
+
+  test('every stratum links back to its stone, and the closing synthesis has a heading (KAN-566)', async ({
+    page,
+  }) => {
+    await page.goto('/essays/dacia/');
+    const back = page.locator('[data-scrolly-step] a[href^="#stela-"]');
+    await expect(back).toHaveCount(13);
+    for (const href of await back.evaluateAll((els) => els.map((el) => el.getAttribute('href')))) {
+      await expect(page.locator(`h4${href}`), `${href} resolves to a stone`).toHaveCount(1);
+    }
+    await expect(
+      page
+        .locator('#sondaje')
+        .getByRole('heading', { name: 'What remains when the map disappears?' }),
+    ).toBeVisible();
   });
 
   test('core-column labels are large enough to read', async ({ page }) => {
