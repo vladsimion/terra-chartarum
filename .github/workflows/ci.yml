@@ -77,6 +77,9 @@ jobs:
       - name: 'Validator: antarctica'
         if: ${{ !cancelled() }}
         run: npm run antarctica:validate
+      - name: 'Validator: danube'
+        if: ${{ !cancelled() }}
+        run: npm run danube:validate
       - name: Build (static output)
         run: npm run build
       # These read dist/, so they follow the build.
@@ -252,6 +255,8 @@ jobs:
         run: python -m pytest scripts/crusades -q
       - name: Antarctic programme rule tests
         run: python -m pytest scripts/antarctica -q
+      - name: Danube lands rule tests (seats, Vlach mentions, river names)
+        run: python -m pytest scripts/danube-lands -q
       - name: Shared source-gap register rule tests
         run: python -m pytest scripts/lib -q
 

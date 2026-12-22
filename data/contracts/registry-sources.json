@@ -237,6 +237,94 @@
       }
     },
     {
+      "name": "dnl-sources",
+      "authority": "dnl",
+      "family": "source",
+      "idField": "source_id",
+      "idPattern": "^src-[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "source": {
+        "format": "csv",
+        "path": "data/danube-lands/sources.csv"
+      }
+    },
+    {
+      "name": "dnl-places",
+      "authority": "dnl",
+      "family": "place",
+      "idField": "place_id",
+      "idPattern": "^plc-[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "source": {
+        "format": "csv",
+        "path": "data/danube-lands/places.csv"
+      }
+    },
+    {
+      "name": "dnl-princes",
+      "authority": "dnl",
+      "family": "dataset",
+      "idField": "prince_id",
+      "idPattern": "^prs-[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "source": {
+        "format": "csv",
+        "path": "data/danube-lands/princes.csv"
+      }
+    },
+    {
+      "name": "dnl-evidence",
+      "authority": "dnl",
+      "family": "dataset",
+      "idField": "evidence_id",
+      "idPattern": "^evidence-[0-9]{6}$",
+      "source": {
+        "format": "csv",
+        "path": "data/danube-lands/evidence.csv"
+      }
+    },
+    {
+      "name": "dnl-residence-intervals",
+      "authority": "dnl",
+      "family": "period",
+      "idField": "interval_id",
+      "idPattern": "^ri-[0-9]{4}$",
+      "source": {
+        "format": "csv",
+        "path": "data/danube-lands/residence-intervals.csv"
+      }
+    },
+    {
+      "name": "dnl-vlach-mentions",
+      "authority": "dnl",
+      "family": "event",
+      "idField": "mention_id",
+      "idPattern": "^vm-[0-9]{4}$",
+      "source": {
+        "format": "csv",
+        "path": "data/danube-lands/vlach-mentions.csv"
+      }
+    },
+    {
+      "name": "dnl-hydronym-forms",
+      "authority": "dnl",
+      "family": "event",
+      "idField": "form_id",
+      "idPattern": "^hf-[0-9]{4}$",
+      "source": {
+        "format": "csv",
+        "path": "data/danube-lands/hydronym-forms.csv"
+      }
+    },
+    {
+      "name": "dnl-hydronym-derivations",
+      "authority": "dnl",
+      "family": "dataset",
+      "idField": "derivation_id",
+      "idPattern": "^hd-[0-9]{4}$",
+      "source": {
+        "format": "csv",
+        "path": "data/danube-lands/hydronym-derivations.csv"
+      }
+    },
+    {
       "name": "hse-places",
       "authority": "hse",
       "family": "place",
@@ -530,6 +618,60 @@
       "from": "cnd-name-use-edges",
       "field": "evidence_attestation_id",
       "to": ["cnd-attestations"]
+    },
+    {
+      "from": "dnl-evidence",
+      "field": "source_id",
+      "to": ["dnl-sources"],
+      "required": true
+    },
+    {
+      "from": "dnl-evidence",
+      "field": "target_id",
+      "to": ["dnl-residence-intervals", "dnl-vlach-mentions", "dnl-hydronym-derivations"],
+      "required": true
+    },
+    {
+      "from": "dnl-residence-intervals",
+      "field": "place_id",
+      "to": ["dnl-places", "cnd-places"],
+      "required": true
+    },
+    {
+      "from": "dnl-residence-intervals",
+      "field": "prince_id",
+      "to": ["dnl-princes"],
+      "required": true
+    },
+    {
+      "from": "dnl-vlach-mentions",
+      "field": "place_id",
+      "to": ["dnl-places", "cnd-places"],
+      "required": true
+    },
+    {
+      "from": "dnl-vlach-mentions",
+      "field": "derived_evidence",
+      "to": ["dnl-evidence"],
+      "split": "\\|"
+    },
+    {
+      "from": "dnl-hydronym-forms",
+      "field": "river_id",
+      "to": ["dnl-places", "cnd-places"],
+      "required": true
+    },
+    {
+      "from": "dnl-hydronym-forms",
+      "field": "source_id",
+      "to": ["dnl-sources"],
+      "required": true
+    },
+    {
+      "from": "dnl-hydronym-derivations",
+      "field": "river_id",
+      "to": ["dnl-places", "cnd-places"],
+      "required": true
     },
     {
       "from": "hse-place-phases",

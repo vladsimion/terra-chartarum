@@ -1,0 +1,9 @@
+derivation_id,river_id,path,note
+hd-0001,plc-timis,direct,"Inherited from the Thraco-Dacian form, read as *Timiš*. Drăganu 1933 leaves this and hd-0002 open (evidence-000140)."
+hd-0002,plc-timis,via_slavic,Through a Slavic Timiš. Drăganu 1933 leaves this and hd-0001 open (evidence-000141).
+hd-0003,plc-cris,direct,"The Romanian form is older than the Hungarian and needs no intermediary; the etymon is left open. Drăganu 1933 (evidence-000142). Whether ""direct"" fits a claim that leaves the etymon open is for the editor."
+hd-0004,plc-cris,via_slavic,"Through a Slavic Križ or Kris, if an intermediary is needed. Drăganu 1933 (evidence-000143)."
+hd-0005,plc-mures,via_slavic,From *Mariš* through a Slavic Moriš; Hungarian Maros comes from the same Slavic form. Drăganu 1933 (evidence-000144).
+hd-0006,plc-mures,via_hungarian,"A re-borrowing from the Hungarian administration's form, about the 13th century, replacing an inherited *Mariș*. Drăganu 1933 does not exclude it, after arguing for hd-0005 (evidence-000145)."
+hd-0007,plc-olt,other,"Inherited as Alt from A'lŭtus, passed to the Hungarians and Saxons, then re-borrowed from Hungarian as Olt; a Slavic population may have helped the change on the lower course. Drăganu 1933 (evidence-000146)."
+hd-0008,plc-somes,via_slavic,"Either a Thracian *Sam* assimilated by the Slavs to som, or (Drăganu's preference) a Slavic name, som with the suffix -eš; either way older than Hungarian Szamos. Drăganu 1933 (evidence-000147)."
