@@ -3,6 +3,7 @@
  * console index at build time. The last build result is the one item that
  * cannot be known here: the page asks GitHub for it when it opens.
  */
+import { isOverdue } from './calendar';
 import {
   ESSAY_STATES,
   RELEASE_STATES,
@@ -164,6 +165,16 @@ export function needsAttention(index: ConsoleIndex): AttentionGroup[] {
           essay.releaseAt
             ? essayItem(essay, `${essay.releaseAt} · stage ${essay.stage ?? 'none'}`)
             : essayItem(essay, null),
+        ),
+    },
+    {
+      id: 'overdue',
+      title: 'Overdue',
+      explain: 'The deadline has passed and the stage has not moved since.',
+      items: index.essays
+        .filter((essay) => isOverdue(essay, index.today))
+        .map((essay) =>
+          essayItem(essay, `${essay.due!.label} · due ${essay.due!.on} · stage ${essay.stage}`),
         ),
     },
     {

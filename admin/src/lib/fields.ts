@@ -2,8 +2,8 @@
  * The field editor (KAN-578 task 3.2): changes named top-level fields of a
  * record and nothing else.
  *
- * A record is either a map (`data/maps/<id>.yaml`, all YAML) or an essay
- * (`.md`/`.mdx`, YAML front matter over a body). The edit works on lines, not
+ * A record is a map or a programme (all YAML), an essay (`.md`/`.mdx`, YAML
+ * front matter over a body) or a manifest (JSON). The edit works on lines, not
  * on a parsed document written back out, so untouched fields, comments and the
  * essay body keep their exact bytes. Every edit is then checked: the body must
  * be identical, every other field must parse to the same value, the edited
@@ -11,9 +11,9 @@
  * check throws; nothing is ever written on a guess.
  */
 import { Lexer, parse } from 'yaml';
-import type { Withdrawal } from './model';
+import type { Due, Withdrawal } from './model';
 
-export type RecordKind = 'essay' | 'map';
+export type RecordKind = 'essay' | 'map' | 'manifest' | 'programme';
 
 /** New values by field. `null` removes the field. */
 export interface FieldEdits {
@@ -30,6 +30,16 @@ export interface FieldEdits {
   secondaryRooms?: string[];
   relatedEssaySlugs?: string[];
   bibliography?: string[];
+  /** Essays: the place among all essays; a room page sorts by it (D39). */
+  order?: number;
+  /** Manifests (JSON). */
+  stage?: string;
+  due?: Due | null;
+  /** Programmes. */
+  state?: string;
+  restart_condition?: string | null;
+  dossier?: string;
+  jira_epic?: string;
 }
 
 type Key = keyof FieldEdits;
@@ -37,7 +47,7 @@ type Key = keyof FieldEdits;
 const LISTS = new Set<Key>(['secondaryRooms', 'relatedEssaySlugs', 'bibliography']);
 
 /** Where a field goes when the record lacks it: after the first of these it has. */
-const AFTER: Record<Key, string[]> = {
+const AFTER: Partial<Record<Key, string[]>> = {
   releaseAt: ['id'],
   targetRelease: ['releaseAt'],
   withdrawn: ['releaseAt'],
@@ -46,15 +56,20 @@ const AFTER: Record<Key, string[]> = {
   roomAnchor: ['secondaryRooms', 'room'],
   essaySlug: ['year'],
   relatedEssaySlugs: ['essaySlug'],
+  order: ['accent', 'yearTo'],
+  state: ['title'],
+  restart_condition: ['state'],
+  dossier: ['restart_condition', 'state'],
+  jira_epic: ['dossier', 'restart_condition', 'state'],
   bibliography: ['medium', 'state', 'edition', 'cartographerId', 'cartographer', 'blurb', 'coords'],
 };
 
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 
-/** An essay's front matter and the rest; a map is all front matter. */
+/** An essay's front matter and the rest; a map or a programme is all front matter. */
 export function splitRecord(kind: RecordKind, source: string) {
   if (source.includes('\r')) throw new Error('The file has Windows line endings; edit it by hand.');
-  if (kind === 'map') return { head: '', yaml: source, tail: '' };
+  if (kind !== 'essay') return { head: '', yaml: source, tail: '' };
   const end = source.indexOf('\n---\n', 3);
   if (!source.startsWith('---\n') || end < 0) throw new Error('The essay has no front matter.');
   return { head: '---\n', yaml: source.slice(4, end + 1), tail: source.slice(end + 1) };
@@ -75,9 +90,13 @@ function quoted(text: string): string {
 }
 
 const RESERVED = new Set(['true', 'false', 'null', 'yes', 'no', 'on', 'off', 'y', 'n']);
-/** A slug or key, plain when it can only be read as a string. */
+/** A slug, key, ticket or address, plain when it can only be read as a string. */
 const slug = (text: string) =>
-  /^[a-z][a-z0-9-]*$/.test(text) && !RESERVED.has(text) ? text : quoted(text);
+  (/^[a-z][a-z0-9-]*$/.test(text) && !RESERVED.has(text)) ||
+  /^[A-Z][A-Z0-9]*-\d+$/.test(text) ||
+  /^https:\/\/[\w./~%?=&:-]*[\w/]$/.test(text)
+    ? text
+    : quoted(text);
 
 function fieldLines(key: Key, value: Exclude<FieldEdits[Key], null | undefined>, kind: RecordKind) {
   if (Array.isArray(value)) {
@@ -86,9 +105,10 @@ function fieldLines(key: Key, value: Exclude<FieldEdits[Key], null | undefined>,
       : [`${key}:`, ...value.map((entry) => `  - ${slug(entry)}`)];
   }
   if (typeof value === 'object') {
+    if (!('reason' in value)) throw new Error(`${key} is not a field of this record.`);
     return [`${key}:`, `  on: ${quoted(value.on)}`, `  reason: ${quoted(value.reason)}`];
   }
-  if (typeof value === 'boolean') return [`${key}: ${value}`];
+  if (typeof value !== 'string') return [`${key}: ${value}`];
   return [`${key}: ${DATE.test(value) ? quoted(value) : slug(value)}`];
 }
 
@@ -194,8 +214,48 @@ function verify(before: string, after: string, edits: FieldEdits) {
   }
 }
 
+/** The lines of one top-level field of a JSON file Prettier has formatted, `[from, to)`. */
+function locateJson(lines: string[], key: string): [number, number] | null {
+  const from = lines.findIndex((line) => line.startsWith(`  "${key}": `));
+  if (from < 0) return null;
+  let to = from + 1;
+  while (to < lines.length && !/^(?: {2}"|\})/.test(lines[to])) to += 1;
+  return [from, to];
+}
+
+/** A manifest with its stage or deadline changed. Both sit among other fields, never last. */
+function editManifest(source: string, edits: FieldEdits): string {
+  let lines = source.split('\n');
+  for (const [key, value] of Object.entries(edits)) {
+    if (value === undefined) continue;
+    const at = locateJson(lines, key);
+    const after = locateJson(lines, 'stage');
+    if (!after) throw new Error('The manifest is not laid out as expected; edit it by hand.');
+    const [from, to] = at ?? [after[1], after[1]];
+    const text = JSON.stringify(value, null, 2).split('\n').join('\n  ');
+    const next = value === null ? [] : `  "${key}": ${text},`.split('\n');
+    lines = [...lines.slice(0, from), ...next, ...lines.slice(to)];
+  }
+  const edited = lines.join('\n');
+  const wanted = { ...JSON.parse(source), ...edits } as Record<string, unknown>;
+  for (const key of Object.keys(wanted)) if (wanted[key] === null) delete wanted[key];
+  const sorted = (value: Record<string, unknown>) =>
+    JSON.stringify(Object.entries(value).sort(([a], [b]) => (a < b ? -1 : 1)));
+  let got: Record<string, unknown>;
+  try {
+    got = JSON.parse(edited);
+  } catch {
+    throw new Error('The manifest is not laid out as expected; edit it by hand.');
+  }
+  if (sorted(got) !== sorted(wanted)) {
+    throw new Error('The edit did not come out as asked; nothing was changed.');
+  }
+  return edited;
+}
+
 /** The record with the given fields changed, or an error; never a partial edit. */
 export function editRecord(kind: RecordKind, source: string, edits: FieldEdits): string {
+  if (kind === 'manifest') return editManifest(source, edits);
   const { head, yaml, tail } = splitRecord(kind, source);
   let lines = yaml.split('\n');
   for (const [name, value] of Object.entries(edits)) {
@@ -218,7 +278,7 @@ export function editRecord(kind: RecordKind, source: string, edits: FieldEdits):
       }
       lines = [...lines.slice(0, from), ...next, ...lines.slice(to)];
     } else if (value !== null && value !== false && !(Array.isArray(value) && !value.length)) {
-      const anchor = AFTER[key].map((name) => locate(lines, name)).find(Boolean);
+      const anchor = (AFTER[key] ?? []).map((name) => locate(lines, name)).find(Boolean);
       if (!anchor) throw new Error(`No place found for '${key}'; edit the file by hand.`);
       lines = [
         ...lines.slice(0, anchor[1]),

@@ -1,9 +1,9 @@
 ---
 /** The bibliography registry, read-only (task 2.3, D6), with the maps that cite each work. */
-import Console from '../layouts/Console.astro';
-import StateBadge from '../components/StateBadge.astro';
-import { consoleData } from '../lib/load';
-import { fileUrl } from '../lib/links';
+import Console from '../../layouts/Console.astro';
+import StateBadge from '../../components/StateBadge.astro';
+import { consoleData } from '../../lib/load';
+import { fileUrl } from '../../lib/links';
 
 const { index } = await consoleData();
 const entries = [...index.bibliography].sort(
@@ -25,7 +25,9 @@ const citing = (id: string) =>
         const maps = citing(entry.id);
         return (
           <li class="card" id={entry.id}>
-            <span class="card-title">{entry.citation}</span>
+            <a class="card-title" href={`/bibliography/${entry.id}/`}>
+              {entry.citation}
+            </a>
             <span class="meta">
               <code>{entry.id}</code>
               {entry.url && <a href={entry.url}>source</a>}

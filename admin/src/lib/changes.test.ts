@@ -1,6 +1,23 @@
 import { describe, expect, it } from 'vitest';
-import { mapsOnlyUsedBy, planRelations, planRelease, type RelationChange } from './changes';
-import type { EditableRecord, EssayRecord, MapRecord } from './records';
+import {
+  mapsOnlyUsedBy,
+  planDue,
+  planNewEssay,
+  planOrder,
+  planProgramme,
+  planRelations,
+  planRelease,
+  planStage,
+  slugify,
+  type RelationChange,
+} from './changes';
+import type {
+  EditableRecord,
+  EssayRecord,
+  ManifestRecord,
+  MapRecord,
+  ProgrammeRecord,
+} from './records';
 
 const TODAY = '2026-12-22';
 const HELD = '2099-01-01';
@@ -16,6 +33,7 @@ const essay = (id: string, over: Partial<EssayRecord> = {}): EssayRecord => ({
   secondaryRooms: [],
   roomAnchor: false,
   targetRelease: null,
+  order: 0,
   links: [],
   essayLinks: [],
   ...over,
@@ -289,5 +307,183 @@ describe('planRelations (D16, D17)', () => {
       "'old'",
     );
     expect(blocked(m, {})).toEqual(['Nothing changes.']);
+  });
+});
+
+describe('planStage (task 4.1)', () => {
+  const stages = ['concept', 'draft', 'publish'];
+  const manifest: ManifestRecord = {
+    kind: 'manifest',
+    id: 'a',
+    title: null,
+    path: 'data/editorial/a/manifest.json',
+    stage: 'concept',
+    due: { on: '2027-01-10', label: 'first draft' },
+    problems: { concept: [], draft: [], publish: ['a: no cross-links'] },
+  };
+  const move = (stage: string, over: Partial<ManifestRecord> = {}, clearDue = false) =>
+    planStage({ ...manifest, ...over }, essay('a'), { stage, clearDue }, stages, TODAY);
+
+  it('changes one field', () => {
+    const plan = move('draft');
+    expect(plan.blockers).toEqual([]);
+    expect(plan.message).toBe('Move essay a to stage draft (was concept)');
+    expect(written(plan)).toEqual([['a', { stage: 'draft' }]]);
+  });
+
+  it('clears the deadline in the same commit when asked', () => {
+    expect(written(move('draft', {}, true))).toEqual([['a', { stage: 'draft', due: null }]]);
+  });
+
+  it('refuses a stage the build would refuse, the same stage and an unknown one', () => {
+    expect(move('publish').blockers).toEqual(['a: no cross-links']);
+    expect(move('concept').blockers).toHaveLength(1);
+    expect(move('nowhere').blockers).toHaveLength(1);
+  });
+
+  it('says when it could not check what the stage requires', () => {
+    const plan = move('publish', { problems: null });
+    expect(plan.blockers).toEqual([]);
+    expect(plan.notes.join()).toContain('was not checked here');
+  });
+
+  it('warns that a live essay stays live below publish', () => {
+    expect(move('draft').notes.join()).toContain('This essay is live');
+  });
+
+  it('sets and clears a deadline', () => {
+    expect(planDue(manifest, { on: '2027-02-30', label: ' ' }).blockers).toHaveLength(2);
+    expect(planDue(manifest, manifest.due).blockers).toEqual(['Nothing changes.']);
+    expect(written(planDue(manifest, null))).toEqual([['a', { due: null }]]);
+    expect(planDue(manifest, { on: '2027-02-01', label: 'maps' }).message).toBe(
+      'Set essay a deadline 2027-02-01: maps',
+    );
+  });
+});
+
+describe('planProgramme (task 4.2)', () => {
+  const programme: ProgrammeRecord = {
+    kind: 'programme',
+    id: 'ada-kaleh',
+    title: 'Ada Kaleh',
+    path: 'data/programmes/ada-kaleh.yaml',
+    state: 'active',
+    restartCondition: null,
+    dossier: 'https://example.atlassian.net/wiki/1',
+    jiraEpic: 'KAN-510',
+  };
+  const change = (state: string, over = {}, record = programme) =>
+    planProgramme(record, {
+      state,
+      restartCondition: '',
+      dossier: record.dossier ?? '',
+      jiraEpic: record.jiraEpic ?? '',
+      ...over,
+    });
+
+  it('asks for a restart condition before parking', () => {
+    expect(change('parked').blockers.join()).toContain('restart_condition');
+    const plan = change('parked', { restartCondition: 'A reader is found.' });
+    expect(plan.blockers).toEqual([]);
+    expect(written(plan)).toEqual([
+      ['ada-kaleh', { state: 'parked', restart_condition: 'A reader is found.' }],
+    ]);
+  });
+
+  it('drops the restart condition when the programme restarts', () => {
+    const parked = { ...programme, state: 'parked', restartCondition: 'x' };
+    expect(written(change('active', { restartCondition: 'x' }, parked))).toEqual([
+      ['ada-kaleh', { state: 'active', restart_condition: null }],
+    ]);
+  });
+
+  it('needs a dossier and an epic from registered on, and takes them here', () => {
+    const concept = { ...programme, state: 'concept', dossier: null, jiraEpic: null };
+    expect(change('registered', {}, concept).blockers).toHaveLength(2);
+    const plan = change('registered', { dossier: programme.dossier, jiraEpic: 'kan-510' }, concept);
+    expect(plan.blockers).toEqual([]);
+    expect(written(plan)[0][1]).toEqual({
+      state: 'registered',
+      dossier: programme.dossier,
+      jira_epic: 'KAN-510',
+    });
+  });
+
+  it('refuses to change nothing', () => {
+    expect(change('active').blockers).toEqual(['Nothing changes.']);
+  });
+});
+
+describe('planOrder (D39, task 5.6)', () => {
+  const records = [
+    essay('one', { order: 4 }),
+    essay('two', { order: 9 }),
+    essay('three', { order: 20 }),
+    essay('other', { room: 'city', order: 10 }),
+  ];
+
+  it('lets the essays of a room trade their numbers, so other rooms keep their place', () => {
+    const plan = planOrder(records, 'map', ['two', 'one', 'three']);
+    expect(plan.blockers).toEqual([]);
+    expect(written(plan)).toEqual([
+      ['two', { order: 4 }],
+      ['one', { order: 9 }],
+    ]);
+  });
+
+  it('separates essays that share a number', () => {
+    const same = [essay('a', { order: 1 }), essay('b', { order: 1 })];
+    expect(written(planOrder(same, 'map', ['b', 'a']))).toEqual([['a', { order: 2 }]]);
+  });
+
+  it('refuses the same order, and a list that is not the room', () => {
+    expect(planOrder(records, 'map', ['one', 'two', 'three']).blockers).toHaveLength(1);
+    expect(planOrder(records, 'map', ['one', 'two']).blockers).toHaveLength(1);
+    expect(planOrder(records, 'map', ['one', 'two', 'other']).blockers).toHaveLength(1);
+  });
+});
+
+describe('planNewEssay (D50, task 6.5)', () => {
+  const idea = {
+    slug: 'the-sea-road',
+    title: 'The Sea Road',
+    room: 'road',
+    programme: null,
+    thesis: 'q'.repeat(80),
+    whyThisSite: 'w'.repeat(80),
+  };
+  const plan = (over = {}) =>
+    planNewEssay([{ id: 'taken' }], ['road'], ['crusades'], { ...idea, ...over }, 12, TODAY);
+
+  it('creates one manifest at stage concept', () => {
+    const { blockers, creates, edits } = plan({ programme: 'crusades' });
+    expect(blockers).toEqual([]);
+    expect(edits).toEqual([]);
+    expect(creates![0].path).toBe('data/editorial/the-sea-road/manifest.json');
+    expect(JSON.parse(creates![0].content)).toMatchObject({
+      slug: 'the-sea-road',
+      stage: 'concept',
+      room: 'road',
+      programme: 'crusades',
+    });
+  });
+
+  it('refuses a taken or malformed address, an unknown room or programme, and thin texts', () => {
+    for (const over of [
+      { slug: 'taken' },
+      { slug: '../x' },
+      { slug: '' },
+      { room: 'sea' },
+      { programme: 'nobody' },
+      { thesis: 'short' },
+      { whyThisSite: 'short' },
+      { title: ' ' },
+    ]) {
+      expect([over, plan(over).blockers.length]).toEqual([over, 1]);
+    }
+  });
+
+  it('makes an address of a title', () => {
+    expect(slugify("L\u2019\u00c9chelle: the Map's Edge ")).toBe('lechelle-the-maps-edge');
   });
 });

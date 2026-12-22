@@ -7,6 +7,7 @@
  */
 import { readFileSync, readdirSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { URL } from 'node:url';
 import { parse } from 'yaml';
 
 const ESSAYS = resolve(import.meta.dirname, '../../src/content/essays');
@@ -15,6 +16,24 @@ const ESSAYS = resolve(import.meta.dirname, '../../src/content/essays');
 export function today(now = new Date()) {
   const pad = (n) => String(n).padStart(2, '0');
   return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+}
+
+/** The Cloudflare Pages project behind Access that may show held essays (D42). */
+export const PRIVATE_PREVIEW_PROJECT = 'terra-chartarum-preview';
+
+/**
+ * Refuses held essays on any other Cloudflare Pages project: `pages.dev`
+ * addresses are public unless Access covers them. `editorial:validate` calls it
+ * at the start of every build.
+ */
+export function assertPreviewIsPrivate(env = process.env) {
+  if (env.SHOW_UNRELEASED !== '1' || !env.CF_PAGES) return;
+  const host = env.CF_PAGES_URL ? new URL(env.CF_PAGES_URL).hostname : '';
+  if (!host.endsWith(`.${PRIVATE_PREVIEW_PROJECT}.pages.dev`)) {
+    throw new Error(
+      `SHOW_UNRELEASED=1 is set on ${host || 'an unnamed Pages project'}; only ${PRIVATE_PREVIEW_PROJECT}, behind Cloudflare Access, may show held essays`,
+    );
+  }
 }
 
 /**

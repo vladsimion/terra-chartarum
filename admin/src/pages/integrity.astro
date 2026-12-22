@@ -1,0 +1,27 @@
+---
+/** Gaps in the records, and the last build's validators (D44, task 5.4). */
+import Console from '../layouts/Console.astro';
+import Queries from '../components/Queries.astro';
+import { savedQueries } from '../lib/graph';
+import { REPOSITORY } from '../lib/links';
+import { consoleData } from '../lib/load';
+
+const { index } = await consoleData();
+const checks = savedQueries(index).filter((query) => query.integrity);
+---
+
+<Console title="Integrity" section="integrity">
+  <section aria-labelledby="validators" data-validators data-repository={REPOSITORY}>
+    <h2 id="validators">Validators of the last build</h2>
+    <div data-body aria-live="polite"><p class="muted">Asking GitHub…</p></div>
+  </section>
+  <Queries queries={checks} />
+</Console>
+
+<script>
+  import { mountValidators } from '../ui/validators';
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-validators]')) {
+    void mountValidators(root);
+  }
+</script>

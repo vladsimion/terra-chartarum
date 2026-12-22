@@ -1,0 +1,24 @@
+---
+/** One cartographer and what is linked to them (D46, task 5.7). */
+import Console from '../../layouts/Console.astro';
+import Neighbours from '../../components/Neighbours.astro';
+import { PUBLIC_SITE } from '../../lib/links';
+import { consoleData } from '../../lib/load';
+import { lifespan, type ConsoleCartographer } from '../../lib/model';
+
+export async function getStaticPaths() {
+  return (await consoleData()).index.cartographers.map((person) => ({
+    params: { id: person.id },
+    props: { person },
+  }));
+}
+const { person } = Astro.props as { person: ConsoleCartographer };
+---
+
+<Console title={person.name} section="cartographers">
+  <p class="muted">
+    {lifespan(person)}
+    <a href={`${PUBLIC_SITE}/cartographers/${person.id}/`}>/cartographers/{person.id}/</a>
+  </p>
+  <Neighbours id={`cartographer:${person.id}`} />
+</Console>

@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { manifestCoverage, manifestRules } from '../../scripts/lib/manifests.mjs';
+import { packageProblems } from '../../scripts/lib/package-rules.mjs';
 
 // Every essay has a manifest (D11, D26 / KAN-576).
 
@@ -68,5 +69,27 @@ describe('manifestRules', () => {
       [],
     );
     expect(manifestRules({ slug: 'x', room: 'sea' }, planned)[0]).toContain('invalid primary room');
+  });
+
+  it('accepts one dated, named deadline (D41)', () => {
+    const due = (value: unknown) => manifestRules({ slug: 'x', due: value }, ctx());
+    expect(due({ on: '2027-01-10', label: 'first draft' })).toEqual([]);
+    for (const wrong of [
+      null,
+      '2027-01-10',
+      { on: '2027-01-10' },
+      { on: '2027-02-30', label: 'x' },
+      { on: 'soon', label: 'x' },
+      { on: '2027-01-10', label: ' ' },
+    ]) {
+      expect(due(wrong)).toHaveLength(1);
+    }
+  });
+});
+
+describe('packageProblems', () => {
+  it('does not take a missing path for the repository root', () => {
+    const problems = packageProblems({ slug: 'x', stage: 'draft' }).join();
+    expect(problems).toContain('draft file does not exist');
   });
 });

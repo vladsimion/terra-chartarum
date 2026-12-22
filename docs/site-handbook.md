@@ -446,7 +446,9 @@ Rendering mode and publication state are separate:
 
 New essays are scaffolded with `releaseAt: '2099-01-01'`. A normal build excludes
 them from essay routes, galleries, feeds, search, room pages, and links that use
-the release-aware registry. `SHOW_UNRELEASED=1` is for local authoring only.
+the release-aware registry. `SHOW_UNRELEASED=1` is for local authoring and the
+private preview (`docs/editorial-console.md`); any other Cloudflare Pages build
+refuses it.
 
 ## Technical architecture
 

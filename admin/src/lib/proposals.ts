@@ -3,7 +3,7 @@
  * by record and by status. Filing one never touches this repository.
  */
 import { GitHubError, type GitHub } from './github';
-import type { RecordKind } from './fields';
+import { JIRA } from './links';
 
 export const PROPOSALS_REPOSITORY = 'vladsimion/terra-chartarum-proposals';
 
@@ -17,11 +17,21 @@ const COLOURS: Record<Status, string> = {
   declined: 'b0a68f',
 };
 
+/** What a proposal can be about (D34, D40), or a new essay (D50). */
+export const TARGETS = ['essay', 'map', 'room', 'navigation', 'page', 'new-essay'] as const;
+export type Target = (typeof TARGETS)[number];
+
+/** Where the console shows a target. */
+export function targetHref(kind: Target, id: string): string {
+  if (kind === 'essay' || kind === 'map' || kind === 'room') return `/${kind}s/${id}/`;
+  return kind === 'new-essay' ? '/essays/#propose' : '/site/';
+}
+
 export const statusLabel = (status: Status) => `status:${status}`;
-export const recordLabel = (kind: RecordKind, id: string) => `${kind}:${id}`;
+export const recordLabel = (kind: Target, id: string) => `${kind}:${id}`;
 
 export interface Draft {
-  kind: RecordKind;
+  kind: Exclude<Target, 'new-essay'>;
   id: string;
   /** A heading of the essay or a field of the map. */
   section: string;
@@ -39,7 +49,7 @@ export interface Proposal {
   createdAt: string;
   status: Status;
   /** The record it is about, from its label; null on an issue filed by hand. */
-  record: { kind: RecordKind; id: string } | null;
+  record: { kind: Target; id: string } | null;
 }
 
 interface Issue {
@@ -82,9 +92,64 @@ export function issueFrom(draft: Draft) {
   };
 }
 
+/** A new essay, as proposed (D50). `room` is a slug, `programme` a code or empty. */
+export interface EssayIdea {
+  title: string;
+  question: string;
+  room: string;
+  programme: string;
+  reason: string;
+}
+
+export function ideaProblems(idea: EssayIdea): string[] {
+  return [
+    !idea.title.trim() && 'Give a title.',
+    !idea.question.trim() && 'Give the question it asks.',
+    !idea.room && 'Choose a room.',
+    !idea.reason.trim() && 'Say why it belongs on this site.',
+  ].filter((problem) => problem !== false);
+}
+
+/** Every new-essay proposal has this label, whatever its title. */
+export const NEW_ESSAY_LABEL = recordLabel('new-essay', 'concept');
+
+export function issueFromIdea(idea: EssayIdea) {
+  const line = (text: string) => text.trim().replace(/\s+/g, ' ');
+  const parts = [
+    `**New essay:** ${line(idea.title)}`,
+    `**Room:** ${idea.room}`,
+    ...(idea.programme ? [`**Programme:** ${idea.programme}`] : []),
+    `### Question\n\n${line(idea.question)}`,
+    `### Why this site\n\n${line(idea.reason)}`,
+  ];
+  return {
+    title: `new essay: ${line(idea.title)}`.slice(0, 200),
+    body: `${parts.join('\n\n')}\n`,
+    labels: [NEW_ESSAY_LABEL, statusLabel('open')],
+  };
+}
+
+/** The idea back out of its issue, which may have been edited on GitHub; gaps are empty. */
+export function readIdea(body: string): EssayIdea {
+  const text = body.replaceAll('\r', '');
+  const field = (name: string) =>
+    text.match(new RegExp(`^\\*\\*${name}:\\*\\*[ \\t]*(.*)$`, 'm'))?.[1].trim() ?? '';
+  const section = (name: string) =>
+    (text.split(new RegExp(`^### ${name}[ \\t]*$`, 'm'))[1] ?? '').split(/^### /m)[0].trim();
+  return {
+    title: field('New essay'),
+    room: field('Room'),
+    programme: field('Programme'),
+    question: section('Question'),
+    reason: section('Why this site'),
+  };
+}
+
 export function readIssue(issue: Issue): Proposal {
   const names = issue.labels.map(({ name }) => name);
-  const record = names.map((name) => name.match(/^(essay|map):(.+)$/)).find(Boolean);
+  const record = names
+    .map((name) => name.match(/^([a-z-]+):(.+)$/))
+    .find((match) => match && TARGETS.includes(match[1] as Target));
   return {
     number: issue.number,
     title: issue.title,
@@ -92,7 +157,7 @@ export function readIssue(issue: Issue): Proposal {
     url: issue.html_url,
     createdAt: issue.created_at.slice(0, 10),
     status: STATUSES.find((status) => names.includes(statusLabel(status))) ?? 'open',
-    record: record ? { kind: record[1] as RecordKind, id: record[2] } : null,
+    record: record ? { kind: record[1] as Target, id: record[2] } : null,
   };
 }
 
@@ -107,8 +172,10 @@ async function ensureLabel(github: GitHub, name: string, color: string) {
   }
 }
 
-export async function fileProposal(github: GitHub, draft: Draft): Promise<Proposal> {
-  const issue = issueFrom(draft);
+export async function fileProposal(
+  github: GitHub,
+  issue: ReturnType<typeof issueFrom>,
+): Promise<Proposal> {
   await ensureLabel(github, issue.labels[0], 'c9b98a');
   await ensureLabel(github, issue.labels[1], COLOURS.open);
   return readIssue(await github.json<Issue>('POST', path('issues'), issue));
@@ -132,6 +199,8 @@ export async function openProposals(github: GitHub, label?: string): Promise<Pro
 export type Decision =
   | { status: 'reviewed' }
   | { status: 'accepted'; ticket: string }
+  /** A new essay needs no ticket: its manifest is the work (D50). */
+  | { status: 'accepted'; manifest: { slug: string; url: string } }
   | { status: 'declined'; reason: string };
 
 export const isTicket = (text: string) => /^KAN-[1-9]\d*$/.test(text);
@@ -144,11 +213,15 @@ export const isTicket = (text: string) => /^KAN-[1-9]\d*$/.test(text);
 export async function decide(github: GitHub, proposal: Proposal, decision: Decision) {
   const { number } = proposal;
   if (decision.status === 'accepted') {
-    if (!isTicket(decision.ticket)) throw new Error('Give the KAN ticket, for example KAN-600.');
-    const link = `https://vladsimion.atlassian.net/browse/${decision.ticket}`;
-    await github.json('POST', path(`issues/${number}/comments`), {
-      body: `Accepted: [${decision.ticket}](${link}).`,
-    });
+    let link: string;
+    if ('manifest' in decision) {
+      const { slug, url } = decision.manifest;
+      link = `[${slug}](${url}), at stage concept`;
+    } else {
+      if (!isTicket(decision.ticket)) throw new Error('Give the KAN ticket, for example KAN-600.');
+      link = `[${decision.ticket}](${JIRA}${decision.ticket})`;
+    }
+    await github.json('POST', path(`issues/${number}/comments`), { body: `Accepted: ${link}.` });
   } else if (decision.status === 'declined' && decision.reason.trim()) {
     await github.json('POST', path(`issues/${number}/comments`), {
       body: `Declined: ${decision.reason.trim()}`,
