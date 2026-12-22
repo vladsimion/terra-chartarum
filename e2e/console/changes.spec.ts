@@ -513,6 +513,45 @@ test('the six tabs work by keyboard and by address', async ({ page }) => {
   await expect(page.getByRole('tabpanel', { name: 'Proposals' })).toBeVisible();
 });
 
+test('a page whose script did not load says so', async ({ page, request }) => {
+  await github(page);
+  const missing = await request.get('/_astro/of-an-earlier-build.js');
+  expect(missing.status()).toBe(404);
+  // What a browser keeps when a build renames a script.
+  await page.route('**/_astro/role.*.js', (route) =>
+    route.fulfill({ status: 200, contentType: 'text/html', body: '<!doctype html>' }),
+  );
+  await page.goto('/essays/dacia/');
+  await expect(page.getByRole('alert')).toContainText('The script of this page did not load');
+  await expect(page.getByText('Loading…')).toHaveCount(0);
+});
+
+test('declining a proposal closes its issue with the reason', async ({ page }) => {
+  const issue = {
+    number: 1,
+    title: 'essay dacia: Intro',
+    body: 'text',
+    html_url: 'https://github.com/x/1',
+    created_at: '2026-12-22T00:00:00Z',
+    labels: [{ name: 'essay:dacia' }, { name: 'status:open' }],
+  };
+  const writes = await github(page, { issues: [issue] });
+  await page.goto('/essays/dacia/#proposals');
+  await page.getByText('essay dacia: Intro (open)').click();
+  await page.getByLabel('Reason for declining (optional)').fill('a test');
+  await page.getByRole('button', { name: 'Decline' }).click();
+  await expect(page.getByText('No open proposals.')).toBeVisible();
+  expect(writes.map(({ body }) => body)).toContainEqual({ body: 'Declined: a test' });
+  expect(writes.at(-1)).toMatchObject({
+    method: 'PATCH',
+    body: {
+      labels: ['essay:dacia', 'status:declined'],
+      state: 'closed',
+      state_reason: 'not_planned',
+    },
+  });
+});
+
 test('the integrity page shows each validator with a link to its log', async ({ page }) => {
   await github(page, { token: false });
   await page.goto('/integrity/');

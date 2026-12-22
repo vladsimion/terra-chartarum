@@ -1,6 +1,9 @@
 # The console sits behind Cloudflare Access; these keep it out of any index
 # and out of frames even if that protection were removed (design D3).
+# No-cache: each build can rename its scripts, so a browser asks again before
+# it uses a copy, and a wrong answer lasts for one page view.
 /*
+  Cache-Control: private, no-cache
   X-Robots-Tag: noindex, nofollow
   X-Frame-Options: DENY
   Referrer-Policy: no-referrer

@@ -1,0 +1,12 @@
+---
+/**
+ * Without this page Cloudflare Pages answers any missing address with the
+ * dashboard and status 200, a script of an earlier build included, and a
+ * browser then keeps that answer as the script.
+ */
+import Console from '../layouts/Console.astro';
+---
+
+<Console title="Not found">
+  <p>There is no such page. <a href="/">Go to the dashboard</a>.</p>
+</Console>
