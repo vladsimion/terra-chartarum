@@ -1,0 +1,12 @@
+---
+// Names the cause of a VACAT verdict, inline, in the verdict it opens (KAN-564).
+import { silenceCauseLabel, type SilenceState } from '../lib/silence-cause';
+
+interface Props {
+  state: SilenceState;
+}
+
+const label = silenceCauseLabel(Astro.props.state);
+---
+
+<em>{label}</em>

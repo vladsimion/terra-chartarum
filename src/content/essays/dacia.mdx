@@ -121,7 +121,23 @@ stillOpen:
   - >-
     The holder of the one known print of the Honterus map has not been confirmed; the
     essay says "likely Budapest".
+  - >-
+    Four VACAT verdicts name no cause yet: Cantemir, the Russian staff map, the Charta and
+    the secret century. The essay's text does not say why these maps leave space blank.
+  - >-
+    Four RASVRA verdicts cite no source yet: the Josephine survey 4.5, the Russian staff map
+    4, the secret century 5 and the present survey 2.5. Each describes secrecy or distortion,
+    but the rule asks for the erasure to be shown.
 changelog:
+  - version: v1.7
+    on: '2026-12-22'
+    note: >-
+      VACAT now means unrepresented space, whatever the reason, not a deliberate blank, and each
+      verdict of 1 or more names its cause or says that none is named yet. RASVRA scores only an
+      erasure that is shown: nine maps that strike nothing out fall to 0 (Ptolemy, Peutinger,
+      Hereford, Vesconte, Honterus, Ortelius, Cantacuzino, Cantemir and the Charta; Ortelius falls
+      from 4). The comparison of Hereford and Vesconte follows. The test pits no longer say that
+      the people outlasted the writers, which these maps cannot show.
   - version: v1.6
     on: '2026-12-22'
     note: >-
@@ -162,6 +178,7 @@ import CompareSlider from '../../components/islands/CompareSlider.astro';
 import CorpusRef from '../../components/CorpusRef.astro';
 import RadarChart from '../../components/islands/RadarChart.astro';
 import Scrollytelling from '../../components/islands/Scrollytelling.astro';
+import SilenceCause from '../../components/SilenceCause.astro';
 import Section from '../../components/Section.astro';
 import SqueezeToggle from '../../components/islands/SqueezeToggle.astro';
 
@@ -227,14 +244,23 @@ first. Then take the ladder down.
 
 **SEX·LECTIONES** - the Six Readings. Laboratory protocol, used in the museum.
 
-| Sign | Reading                            | What it asks                                                    |
-| ---- | ---------------------------------- | --------------------------------------------------------------- |
-| ‖    | **ORDINATIO** (_the layout_)       | the geometric armature - projection, graticule, scale           |
-| A·B  | **LITTERAE** (_the letters_)       | letterforms and toponymy - who names the land, in what tongue   |
-| [ ]  | **RESTITVTIO** (_the restoration_) | restored or inherited content - the copying chain               |
-| ⟨ ⟩  | **CORRECTIO** (_the correction_)   | instrumental correction - what was measured, verified, improved |
-| ⟦ ⟧  | **RASVRA** (_the erasure_)         | erasure - what was struck out, censored, classified             |
-| vac. | **VACAT** (_it is empty_)          | deliberate blank - terra incognita, voids, omission             |
+| Sign | Reading                            | What it asks                                                                        |
+| ---- | ---------------------------------- | ----------------------------------------------------------------------------------- |
+| ‖    | **ORDINATIO** (_the layout_)       | the geometric armature - projection, graticule, scale                               |
+| A·B  | **LITTERAE** (_the letters_)       | letterforms and toponymy - who names the land, in what tongue                       |
+| [ ]  | **RESTITVTIO** (_the restoration_) | restored or inherited content - the copying chain                                   |
+| ⟨ ⟩  | **CORRECTIO** (_the correction_)   | instrumental correction - what was measured, verified, improved                     |
+| ⟦ ⟧  | **RASVRA** (_the erasure_)         | erasure - what was struck out, censored, classified or distorted, where it is shown |
+| vac. | **VACAT** (_it is empty_)          | unrepresented space - what the map leaves blank, for a cause named at each verdict  |
+
+A blank is not always a choice. Each VACAT verdict of 1 or more opens with its cause: the
+place lies outside the map's frame (_outside frame_), its makers never surveyed it
+(_non-survey_), the map's purpose did not ask for it (_non-request_), its omission is itself
+evidence (_meaningful silence_), or the part that showed it does not survive
+(_non-survival_). Where the essay cannot yet say, the verdict says so. Suppression,
+censorship and classification are not blanks: they are RASVRA, and score above 0 only where
+the erasure is shown. Four of those verdicts still lack a source; they are listed under
+[what is still open](#essay-open).
 
 The brackets come from the Leiden conventions, the epigraphers' shared code: [ ] marks
 letters lost and restored by the editor, ⟨ ⟩ letters the cutter omitted or miscut and the
@@ -413,14 +439,14 @@ _Nota._ Ptolemy's "map" of Dacia is a table. Every drawing of it - Byzantine,
 Renaissance, modern - is a reconstruction from the numbers, which is why the numbers
 outlived every sheet.
 
-| Reading    | Score | Verdict                                                          |
-| ---------- | ----- | ---------------------------------------------------------------- |
-| ORDINATIO  | 4     | the graticule precedes the ground; places hang from coordinates  |
-| LITTERAE   | 3.5   | Dacian -dava endings survive inside Greek transliteration        |
-| RESTITVTIO | 3.5   | itineraries and Marinus, edited; the maps are later restorations |
-| CORRECTIO  | 3     | he audits Marinus, then goes unaudited for a millennium          |
-| RASVRA     | 0.5   | nothing struck out - there was nothing yet to strike             |
-| VACAT      | 3.5   | north of the Carpathians the catalogue thins to hearsay          |
+| Reading    | Score | Verdict                                                                                      |
+| ---------- | ----- | -------------------------------------------------------------------------------------------- |
+| ORDINATIO  | 4     | the graticule precedes the ground; places hang from coordinates                              |
+| LITTERAE   | 3.5   | Dacian -dava endings survive inside Greek transliteration                                    |
+| RESTITVTIO | 3.5   | itineraries and Marinus, edited; the maps are later restorations                             |
+| CORRECTIO  | 3     | he audits Marinus, then goes unaudited for a millennium                                      |
+| RASVRA     | 0     | nothing struck out - there was nothing yet to strike                                         |
+| VACAT      | 3.5   | <SilenceCause state="non_survey" />: north of the Carpathians the catalogue thins to hearsay |
 
 <h4 id="stela-peutinger">II · TABVLA PEVTINGERIANA · SEGM. VII–VIII</h4>
 
@@ -511,14 +537,14 @@ _Nota._ Pompeii (destroyed A.D. 79) and Constantinople (founded 330) share the s
 
 - a palimpsest of centuries that copying flattened into one sheet.
 
-| Reading    | Score | Verdict                                                          |
-| ---------- | ----- | ---------------------------------------------------------------- |
-| ORDINATIO  | 1     | geometry surrenders to parchment - a province four fingers tall  |
-| LITTERAE   | 3     | road-Latin with vulgar spellings; the grammar of travel survives |
-| RESTITVTIO | 5     | a copy of a copy of imperial files                               |
-| CORRECTIO  | 1     | miles checked, shapes never                                      |
-| RASVRA     | 1     | little erased; much simply off the road                          |
-| VACAT      | 4.5   | away from the cursus publicus, nothing earns drawing             |
+| Reading    | Score | Verdict                                                                                    |
+| ---------- | ----- | ------------------------------------------------------------------------------------------ |
+| ORDINATIO  | 1     | geometry surrenders to parchment - a province four fingers tall                            |
+| LITTERAE   | 3     | road-Latin with vulgar spellings; the grammar of travel survives                           |
+| RESTITVTIO | 5     | a copy of a copy of imperial files                                                         |
+| CORRECTIO  | 1     | miles checked, shapes never                                                                |
+| RASVRA     | 0     | little erased; much simply off the road                                                    |
+| VACAT      | 4.5   | <SilenceCause state="non_request" />: away from the cursus publicus, nothing earns drawing |
 
 ### AVLA II · NOMEN ERRANS · THE WANDERING NAME · c. 1300
 
@@ -614,14 +640,14 @@ _Nota._ The Dominicans' _Provincia Daciae_ (1228) covered Scandinavia - so in ch
 Latin "Dacia" meant Denmark for centuries, while papal files called the real country the
 Diocese of Cumania (1227/28) and _terra Blacorum_.
 
-| Reading    | Score | Verdict                                                                |
-| ---------- | ----- | ---------------------------------------------------------------------- |
-| ORDINATIO  | 0.5   | ordered by theology: east up, Jerusalem centred                        |
-| LITTERAE   | 2     | names as pure signifiers, loosed from the ground                       |
-| RESTITVTIO | 5     | wholly inherited; correction unthinkable where the source is scripture |
-| CORRECTIO  | 0     | nothing verified - verification is not the genre                       |
-| RASVRA     | 1     | no erasure; accumulation is the method                                 |
-| VACAT      | 5     | the lower Danube dissolves into rumour at the rim                      |
+| Reading    | Score | Verdict                                                                                |
+| ---------- | ----- | -------------------------------------------------------------------------------------- |
+| ORDINATIO  | 0.5   | ordered by theology: east up, Jerusalem centred                                        |
+| LITTERAE   | 2     | names as pure signifiers, loosed from the ground                                       |
+| RESTITVTIO | 5     | wholly inherited; correction unthinkable where the source is scripture                 |
+| CORRECTIO  | 0     | nothing verified - verification is not the genre                                       |
+| RASVRA     | 0     | no erasure; accumulation is the method                                                 |
+| VACAT      | 5     | <SilenceCause state="non_survey" />: the lower Danube dissolves into rumour at the rim |
 
 ### AVLA III · LITORA · THE COASTS · 1311
 
@@ -718,14 +744,14 @@ _Nota._ Moncastro and Cetatea Albă are one fortress in two ledgers - Genoese an
 Moldavian names for the same white castle on the Dniester liman. Vicina, richest port of
 the lower Danube, is still missing: its exact site remains debated.
 
-| Reading    | Score | Verdict                                                   |
-| ---------- | ----- | --------------------------------------------------------- |
-| ORDINATIO  | 2.5   | no graticule - the web of bearings is its own geometry    |
-| LITTERAE   | 3     | Genoese exonyms pinned perpendicular to a foreign shore   |
-| RESTITVTIO | 1     | pilots' charts, not scholars' copies                      |
-| CORRECTIO  | 5     | every voyage a proofreading; the coast converges on truth |
-| RASVRA     | 0.5   | nothing struck; inland was never written                  |
-| VACAT      | 5     | precision at the rim, blank parchment behind it           |
+| Reading    | Score | Verdict                                                                               |
+| ---------- | ----- | ------------------------------------------------------------------------------------- |
+| ORDINATIO  | 2.5   | no graticule - the web of bearings is its own geometry                                |
+| LITTERAE   | 3     | Genoese exonyms pinned perpendicular to a foreign shore                               |
+| RESTITVTIO | 1     | pilots' charts, not scholars' copies                                                  |
+| CORRECTIO  | 5     | every voyage a proofreading; the coast converges on truth                             |
+| RASVRA     | 0     | nothing struck; inland was never written                                              |
+| VACAT      | 5     | <SilenceCause state="non_request" />: precision at the rim, blank parchment behind it |
 
 ### AVLA IV · RENASCENTIA · RECOVERY BY PRINT · 1532 - 1595
 
@@ -842,7 +868,7 @@ that he set south at the top is repeated more often than it is proven.
 | LITTERAE   | 4.5   | three peoples' names on one woodcut; Saxon first      |
 | RESTITVTIO | 2     | some Lazarus in the bones; mostly his own valleys     |
 | CORRECTIO  | 3     | corrected by eyewitness, not by instrument            |
-| RASVRA     | 1     | nothing suppressed inside the ring                    |
+| RASVRA     | 0     | nothing suppressed inside the ring                    |
 | VACAT      | 0.5   | inside the mountains, hardly room for emptiness       |
 
 <h4 id="stela-ortelius">VI · ORTELIVS · DACIARVM MOESIARVMQVE VETVS DESCRIPTIO</h4>
@@ -945,14 +971,14 @@ _Nota._ Ortelius died in 1598 with the expanded Peutinger plates literally in pr
 appeared that December. The Parergon's title says it plainly: _vetus descriptio_ - the
 old description, the present declined.
 
-| Reading    | Score | Verdict                                                       |
-| ---------- | ----- | ------------------------------------------------------------- |
-| ORDINATIO  | 3.5   | a modern trapezoid graticule lent to a vanished province      |
-| LITTERAE   | 4     | toponymy frozen fourteen centuries before the coastline       |
-| RESTITVTIO | 5     | maximal - every town a citation; the map is its own apparatus |
-| CORRECTIO  | 2     | geometry current, content deliberately stale                  |
-| RASVRA     | 4     | the Ottoman present struck from the frame                     |
-| VACAT      | 1.5   | little blank; antiquity fills what the present vacated        |
+| Reading    | Score | Verdict                                                                                                             |
+| ---------- | ----- | ------------------------------------------------------------------------------------------------------------------- |
+| ORDINATIO  | 3.5   | a modern trapezoid graticule lent to a vanished province                                                            |
+| LITTERAE   | 4     | toponymy frozen fourteen centuries before the coastline                                                             |
+| RESTITVTIO | 5     | maximal - every town a citation; the map is its own apparatus                                                       |
+| CORRECTIO  | 2     | geometry current, content deliberately stale                                                                        |
+| RASVRA     | 0     | nothing struck out; the present is left outside, not erased                                                         |
+| VACAT      | 1.5   | <SilenceCause state="outside_frame" />: the Ottoman present lies outside an antique frame; antiquity fills the land |
 
 ### AVLA V · PRINCIPES · THE PRINCES' MAPS · 1700 - 1737
 
@@ -1048,14 +1074,14 @@ _Nota._ Seen through the press by Chrysanthos Notaras - Cantacuzino's disciple, 
 Patriarch of Jerusalem - and likely dedicated to Constantin Brâncoveanu. The villages
 were set down by the men who collected their tithes.
 
-| Reading    | Score | Verdict                                                           |
-| ---------- | ----- | ----------------------------------------------------------------- |
-| ORDINATIO  | 2.5   | the graticule is posited more than imposed                        |
-| LITTERAE   | 4.5   | Romanian places wrapped in Greek letters - a transliteration veil |
-| RESTITVTIO | 2     | the frame from Venice; the content from tithe-rolls               |
-| CORRECTIO  | 2.5   | checked against administration, not instruments                   |
-| RASVRA     | 0.5   | nothing struck out                                                |
-| VACAT      | 1     | dense to the mountain line                                        |
+| Reading    | Score | Verdict                                                            |
+| ---------- | ----- | ------------------------------------------------------------------ |
+| ORDINATIO  | 2.5   | the graticule is posited more than imposed                         |
+| LITTERAE   | 4.5   | Romanian places wrapped in Greek letters - a transliteration veil  |
+| RESTITVTIO | 2     | the frame from Venice; the content from tithe-rolls                |
+| CORRECTIO  | 2.5   | checked against administration, not instruments                    |
+| RASVRA     | 0     | nothing struck out                                                 |
+| VACAT      | 1     | <SilenceCause state="outside_frame" />: dense to the mountain line |
 
 <h4 id="stela-cantemir">VIII · CANTEMIR · PRINCIPATVS MOLDAVIAE</h4>
 
@@ -1149,8 +1175,8 @@ through the press.
 | LITTERAE   | 4.5   | eight hundred Moldavian names dressed in Latin for Berlin |
 | RESTITVTIO | 1     | borrowed little; the prince was his own archive           |
 | CORRECTIO  | 1.5   | richer than any predecessor, confirmed by no instrument   |
-| RASVRA     | 0.5   | nothing suppressed                                        |
-| VACAT      | 1     | scarcely a blank ținut                                    |
+| RASVRA     | 0     | nothing suppressed                                        |
+| VACAT      | 1     | _cause not yet named_: scarcely a blank ținut             |
 
 ### AVLA VI · IMPERIA · THE EMPIRES MEASVRE · 1769 - 1835
 
@@ -1263,14 +1289,14 @@ _Nota._ Roughly 280 manuscript sheets for Transylvania alone, with written milit
 commentary on every road and ford. The Second Survey (1806–69) added triangulation -
 measured everything twice, and classified it both times.
 
-| Reading    | Score | Verdict                                                              |
-| ---------- | ----- | -------------------------------------------------------------------- |
-| ORDINATIO  | 4     | one scale, one key, hundreds of sheets - the state acquires a format |
-| LITTERAE   | 4     | toponyms standardised in German; locals consulted, then overruled    |
-| RESTITVTIO | 0.5   | inherited almost nothing; walked every valley                        |
-| CORRECTIO  | 4.5   | plane-table verified; triangulation waits for the Second Survey      |
-| RASVRA     | 4.5   | classified at birth                                                  |
-| VACAT      | 1     | blank only where the surveyor's horse could not go                   |
+| Reading    | Score | Verdict                                                                                 |
+| ---------- | ----- | --------------------------------------------------------------------------------------- |
+| ORDINATIO  | 4     | one scale, one key, hundreds of sheets - the state acquires a format                    |
+| LITTERAE   | 4     | toponyms standardised in German; locals consulted, then overruled                       |
+| RESTITVTIO | 0.5   | inherited almost nothing; walked every valley                                           |
+| CORRECTIO  | 4.5   | plane-table verified; triangulation waits for the Second Survey                         |
+| RASVRA     | 4.5   | classified at birth                                                                     |
+| VACAT      | 1     | <SilenceCause state="non_survey" />: blank only where the surveyor's horse could not go |
 
 <h4 id="stela-russia">X · RVSSIAN GENERAL STAFF · THE PRINCIPALITIES</h4>
 
@@ -1360,7 +1386,7 @@ mapping for half a century.
 | RESTITVTIO | 2     | old roads verified against new triangles               |
 | CORRECTIO  | 4.5   | the first sheet against which residuals could be taken |
 | RASVRA     | 4     | a general staff's product, shared sparingly            |
-| VACAT      | 1.5   | little blank; much restricted                          |
+| VACAT      | 1.5   | _cause not yet named_: little blank; much restricted   |
 
 ### AVLA VII · NATIO · THE NATION PRINTS · 1864
 
@@ -1444,8 +1470,8 @@ România in 1862; the Latin alphabet was decreed the same year.
 | LITTERAE   | 4.5   | ROMÂNIA set in Latin type, first time on an official sheet        |
 | RESTITVTIO | 3.5   | built openly on the occupiers' surveys - inheritance acknowledged |
 | CORRECTIO  | 3.5   | the borrowed base verified and updated in the field               |
-| RASVRA     | 1     | little struck; this map wants to be seen                          |
-| VACAT      | 1     | dense, public, taught in schools                                  |
+| RASVRA     | 0     | little struck; this map wants to be seen                          |
+| VACAT      | 1     | _cause not yet named_: dense, public, taught in schools           |
 
 ### AVLA VIII · SAECVLVM SECRETVM · THE SECRET CENTVRY · 1916 - 1989
 
@@ -1530,7 +1556,7 @@ ellipsoid.
 | RESTITVTIO | 3     | every prior survey compiled - and impounded                                |
 | CORRECTIO  | 5     | error hunted to the decimetre, in classified ink                           |
 | RASVRA     | 5     | two cartographies: one true and locked, one public and false               |
-| VACAT      | 2     | even the blanks now carry official stamps                                  |
+| VACAT      | 2     | _cause not yet named_: even the blanks now carry official stamps           |
 
 ### AVLA IX · PRAESENS · THE PRESENT SVRVEY · 2026
 
@@ -1727,20 +1753,20 @@ empty for different reasons? **Drag the seam.**
 Each Δ is a difference between two interpretive readings, not between two measurements: every
 score is the verdict argued on its stone above, on the 0–5 scale of the Finds shed.
 
-| Reading    | Herefordia | Vesconte | Δ    | What divides them                          |
-| ---------- | ---------- | -------- | ---- | ------------------------------------------ |
-| ORDINATIO  | 0.5        | 2.5      | +2   | their geometric armatures part ways        |
-| LITTERAE   | 2          | 3        | +1   | they name the land in different tongues    |
-| RESTITVTIO | 5          | 1        | −4   | one inherits; the other walks              |
-| CORRECTIO  | 0          | 5        | +5   | one is verified; the other merely asserted |
-| RASVRA     | 1          | 0.5      | −0.5 | what is suppressed divides them            |
-| VACAT      | 5          | 5        | 0    | their emptiness is alike                   |
+| Reading    | Herefordia | Vesconte | Δ   | What divides them                          |
+| ---------- | ---------- | -------- | --- | ------------------------------------------ |
+| ORDINATIO  | 0.5        | 2.5      | +2  | their geometric armatures part ways        |
+| LITTERAE   | 2          | 3        | +1  | they name the land in different tongues    |
+| RESTITVTIO | 5          | 1        | −4  | one inherits; the other walks              |
+| CORRECTIO  | 0          | 5        | +5  | one is verified; the other merely asserted |
+| RASVRA     | 0          | 0        | 0   | neither strikes anything out               |
+| VACAT      | 5          | 5        | 0   | their emptiness is alike                   |
 
-The collation returns a verdict the chronology hides. On five of six readings these two
-sheets are opposites; on the sixth they are identical. Both leave the interior of this
-country blank - one because scripture had already answered the question, the other
-because no pilot had thought to ask it. **Emptiness is the only reading they share, and
-they arrive at it by opposite roads.**
+The collation returns a verdict the chronology hides. On four of six readings these two
+sheets are opposites; on the other two they agree. Neither strikes anything out, and both
+leave the interior of this country blank - one because scripture had already answered the
+question, the other because no pilot had thought to ask it. **Neither hides the land; both
+leave it empty, and they arrive at that emptiness by opposite roads.**
 
 </Section>
 
@@ -1999,7 +2025,8 @@ material, re-set with antiquarian care - spolia by design rather than by thrift.
 
 _Field note._ The layer's most informative feature is what is missing. Contemporary
 material was screened out before deposition; the excavator finds Trajan's bridge but not a
-single Ottoman sherd. Erasure of the present, executed as scholarship.
+single Ottoman sherd. Not an erasure: the present was never in the frame. Selection,
+executed as scholarship.
 
 _On the wall:_ [stela VI](#stela-ortelius).
 
@@ -2404,7 +2431,7 @@ Four pits, one pattern. A name survives in one of three ways: because an empire 
 down (Apulum, Napoca), because a road ran through it (Drubetis, Sarmategte), or because a
 later state decided to dig it up and re-attach it (Cluj-**Napoca**, 1974;
 **Drobeta**-Turnu Severin, 1972). A name tells you who was writing, not who was living
-there, and the people living there mostly outlasted the writers.
+there.
 
 ### What remains when the map disappears?
 
