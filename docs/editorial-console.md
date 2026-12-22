@@ -217,19 +217,26 @@ cannot do them.
 
 ## The private preview (task 5.2)
 
-**Not set up yet.** A third Pages project builds the whole site from `main` with
-held essays shown, behind Access (D42). The build refuses `SHOW_UNRELEASED=1` in
-any Pages project other than `terra-chartarum-preview`, so a mistake cannot publish
-held essays from the public one. Create the Access application first, so that the
-project is never open:
+Done on 22 December 2026: <https://preview.terra-chartarum.org>, Pages project
+`terra-chartarum-preview`, Access application "Terra Chartarum private preview" with
+its own "Editor only" policy. Signed out, its three kinds of address redirect to the
+Access sign-in, and a branch preview of the public site returned 404 for every held
+essay.
 
-1. **Access.** Add a self-hosted application covering
-   `terra-chartarum-preview.pages.dev`, `*.terra-chartarum-preview.pages.dev` and
-   `preview.terra-chartarum.org`, with the console's policy.
-2. **Pages project** named exactly `terra-chartarum-preview`, from this repository:
-   production branch `main`, preview deployments off, build command
+The project builds the whole site from `main` with held essays shown (D42). The build refuses `SHOW_UNRELEASED=1` in
+any Pages project other than `terra-chartarum-preview`, so a mistake cannot publish
+held essays from the public one. To rebuild it, in this order, so that it is never
+open:
+
+1. **Pages project** named exactly `terra-chartarum-preview`, from this repository,
+   with all deployments off: production branch `main`, build command
    `npm run preview:private:build`, output `dist`. That command sets
    `SHOW_UNRELEASED=1` itself and writes `X-Robots-Tag: noindex` for every page.
-3. **Custom domain** `preview.terra-chartarum.org`; the essay pages link there.
+2. **Access.** Add a self-hosted application covering `preview.terra-chartarum.org`,
+   `terra-chartarum-preview.pages.dev` and `*.terra-chartarum-preview.pages.dev`,
+   with the editor as its only member. Cloudflare refuses the `pages.dev` addresses
+   until the project exists.
+3. **Custom domain** `preview.terra-chartarum.org`; the essay pages link there. Then
+   turn production deployments on, and leave previews off.
 4. **Check it.** Signed out, all three addresses show the Access sign-in. A branch
    preview of the public site still returns 404 for a held essay.

@@ -80,7 +80,7 @@ failing test, then the change.
 
 - [x] 5.1 Add optional `due: {on, label}` to manifests; the calendar page by
       month; overdue items on the needs-attention list.
-- [ ] 5.2 Create the private preview Cloudflare Pages project (`SHOW_UNRELEASED=1`,
+- [x] 5.2 Create the private preview Cloudflare Pages project (`SHOW_UNRELEASED=1`,
       `X-Robots-Tag: noindex`) under the console's Access application; verify
       signed out that it refuses access, and that a branch preview still returns
       404 for a held essay.
