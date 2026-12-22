@@ -54,16 +54,17 @@ failing test, then the change.
 
 ## 3. Ticks, release dates and proposals
 
-- [ ] 3.1 Token settings: paste a fine-grained token, store it in the browser,
-      show its expiry; commit through the GitHub contents API.
-- [ ] 3.2 A field editor that changes only the targeted front-matter or YAML
+- [x] 3.1 Token settings: paste a fine-grained token, store it in the browser,
+      show its expiry; commit through the GitHub Git data API (one commit for
+      several files, which the contents API cannot make).
+- [x] 3.2 A field editor that changes only the targeted front-matter or YAML
       lines. Verify on all 22 essays that the body is unchanged byte for byte
       and that comments survive.
-- [ ] 3.3 Release date, hold, withdraw (with reason) and restore for essays
+- [x] 3.3 Release date, hold, withdraw (with reason) and restore for essays
       and maps, with plain commit messages.
-- [ ] 3.4 The safety checks of D14 and D15 before committing.
-- [ ] 3.5 Relation editing (D16), with the headline swap in one commit (D17).
-- [ ] 3.6 Show each commit's check result after a change.
+- [x] 3.4 The safety checks of D14 and D15 before committing.
+- [x] 3.5 Relation editing (D16), with the headline swap in one commit (D17).
+- [x] 3.6 Show each commit's check result after a change.
 - [ ] 3.7 Create the private repository `terra-chartarum-proposals` and its
       labels; the proposal form on essays and maps; open proposals on the
       record and the dashboard; statuses (D34–D37).

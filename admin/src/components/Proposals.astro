@@ -1,0 +1,32 @@
+---
+/**
+ * Change proposals (D34-D37). On a record: its open proposals and the form to
+ * file one. Without a record, on the dashboard: every open proposal.
+ */
+interface Props {
+  kind?: 'essay' | 'map';
+  id?: string;
+  /** Headings of the essay, or fields of the map. */
+  passages?: string[];
+}
+const { kind, id, passages = [] } = Astro.props;
+---
+
+<section
+  aria-labelledby="proposals"
+  data-proposals
+  data-kind={kind}
+  data-id={id}
+  data-passages={JSON.stringify(passages)}
+>
+  <h2 id="proposals">{kind ? 'Proposals' : 'Open proposals'}</h2>
+  <div data-body aria-live="polite"><p class="muted">Loading…</p></div>
+</section>
+
+<script>
+  import { mountProposals } from '../ui/proposals';
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-proposals]')) {
+    void mountProposals(root);
+  }
+</script>

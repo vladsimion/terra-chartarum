@@ -68,6 +68,8 @@ jobs:
             command: npx playwright test --shard=3/3
           - label: held preview
             command: npm run test:e2e:held
+          - label: editorial console
+            command: npm run test:e2e:console
     steps:
       - name: Checkout
         uses: actions/checkout@v7

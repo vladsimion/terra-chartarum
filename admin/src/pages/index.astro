@@ -2,6 +2,7 @@
 /** The dashboard (D27). */
 import Console from '../layouts/Console.astro';
 import LastBuild from '../components/LastBuild.astro';
+import Proposals from '../components/Proposals.astro';
 import { UPCOMING_DAYS, needsAttention, summarise } from '../lib/dashboard';
 import { consoleData } from '../lib/load';
 import { STATE_LABELS } from '../lib/links';
@@ -82,6 +83,8 @@ const attention = needsAttention(index);
       </ul>
     )
   }
+
+  <Proposals />
 
   <h2>Essays by stage</h2>
   <ul class="stats">

@@ -44,14 +44,18 @@ if (existsSync(DIST)) {
       'search index essay ids differ from the published content collection',
     );
 
-    const cities = searchDocs.find(
-      (document) => document.type === 'essay' && document.id === 'cities-remember',
-    );
-    check(cities?.url === '/essays/cities-remember/', 'Cities Remember has no indexed route');
-    check(
-      JSON.stringify(cities?.rooms) === JSON.stringify(['city', 'archive', 'theatre']),
-      'Cities Remember search facets do not expose City, Archive and Theatre',
-    );
+    // Each released essay's route and rooms, as its front matter gives them now:
+    // both can be changed from the editorial console (KAN-578).
+    for (const essay of released) {
+      const found = searchDocs.find(
+        (document) => document.type === 'essay' && document.id === essay.slug,
+      );
+      check(found?.url === `/essays/${essay.slug}/`, `'${essay.slug}' has no indexed route`);
+      check(
+        JSON.stringify(found?.rooms) === JSON.stringify([essay.room, ...essay.secondaryRooms]),
+        `'${essay.slug}' search facets do not list its rooms`,
+      );
+    }
   }
 
   const sitemap = readdirSync(DIST)
@@ -190,8 +194,9 @@ if (existsSync(DIST)) {
   }
 
   const citiesHtmlPath = resolve(DIST, 'essays/cities-remember/index.html');
-  check(existsSync(citiesHtmlPath), 'Cities Remember HTML was not generated');
-  if (existsSync(citiesHtmlPath)) {
+  const citiesReleased = essaySlugs.includes('cities-remember');
+  check(!citiesReleased || existsSync(citiesHtmlPath), 'Cities Remember HTML was not generated');
+  if (citiesReleased && existsSync(citiesHtmlPath)) {
     const html = readFileSync(citiesHtmlPath, 'utf8');
     check(
       html.includes(`<link rel="canonical" href="${ORIGIN}/essays/cities-remember/">`),

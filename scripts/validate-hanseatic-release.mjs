@@ -5,10 +5,6 @@ const ROOT = resolve(import.meta.dirname, '..');
 const readJson = (path) => JSON.parse(readFileSync(resolve(ROOT, path), 'utf8'));
 const release = readJson('data/release/hanseatic.json');
 const generated = readJson('src/data/hanseatic/generated/manifest.json');
-const essay = readFileSync(
-  resolve(ROOT, 'src/content/essays/the-league-that-left-no-map.mdx'),
-  'utf8',
-);
 const failures = [];
 const expectedTickets = Array.from({ length: 21 }, (_, index) => `KAN-${295 + index}`);
 const expectedEpics = {
@@ -37,8 +33,11 @@ if (release.schemaVersion !== 1 || release.status !== 'qa_complete') {
 if (release.release !== generated.release) {
   failures.push(`Release id '${release.release}' does not match generated '${generated.release}'`);
 }
-if (release.releaseAt !== '2026-08-08' || !essay.includes(`releaseAt: '${release.releaseAt}'`)) {
-  failures.push('Release date does not match the published essay gate');
+// The release record keeps the date the dataset was first published. The essay's
+// own `releaseAt` is the editor's switch (D7), so it is not compared here: holding
+// or re-dating the essay from the console must not fail the build (KAN-578).
+if (release.releaseAt !== '2026-08-08') {
+  failures.push('The Hanseatic release record does not carry its publication date');
 }
 if (JSON.stringify(release.tickets) !== JSON.stringify(expectedTickets)) {
   failures.push('Release ticket order/scope is incomplete');

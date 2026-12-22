@@ -30,9 +30,10 @@ const { held, withdrawn } = partitionEssays();
 const pruned = [];
 
 for (const { slug, embedPath } of [...held, ...withdrawn]) {
-  if (!embedPath) continue;
-  // /embed/<slug>/index.html -> dist/embed/<slug>
-  const dir = resolve(DIST, embedPath.replace(/^\//, '').replace(/\/[^/]*$/, ''));
+  // /embed/<slug>/index.html -> dist/embed/<slug>. An essay since rewritten as a
+  // native one has no embedPath, but its old document still ships (KAN-578).
+  const embed = embedPath ?? `/embed/${slug}/index.html`;
+  const dir = resolve(DIST, embed.replace(/^\//, '').replace(/\/[^/]*$/, ''));
   if (!dir.startsWith(`${DIST}/`)) throw new Error(`${slug}: embedPath escapes dist/`);
   if (!existsSync(dir)) continue;
   rmSync(dir, { recursive: true, force: true });

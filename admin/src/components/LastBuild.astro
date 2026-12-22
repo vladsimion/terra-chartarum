@@ -3,8 +3,8 @@
  * The last build result (D27) and, when it failed, a needs-attention entry
  * (D28). The console is static, so it asks GitHub when the page opens: the
  * check runs on the latest commit of `main` (CI and the Cloudflare Pages
- * build) and the latest daily scheduled build. Read without a token, from the
- * public repository; step 3 adds the editor's token.
+ * build) and the latest daily scheduled build. It uses the editor's token when
+ * this browser has one (D18), and works without, as the repository is public.
  */
 import { REPOSITORY } from '../lib/links';
 ---
@@ -17,71 +17,52 @@ import { REPOSITORY } from '../lib/links';
 </div>
 
 <script>
-  type CheckRun = { name: string; status: string; conclusion: string | null; html_url: string };
+  import { summariseChecks } from '../lib/checks';
+  import { GitHub } from '../lib/github';
+  import { readToken } from '../lib/token';
+  import { h, link } from '../ui/dom';
+
   type Run = { conclusion: string | null; status: string; html_url: string; created_at: string };
 
-  const FAILED = new Set([
-    'failure',
-    'timed_out',
-    'cancelled',
-    'action_required',
-    'startup_failure',
-  ]);
-
   for (const box of document.querySelectorAll<HTMLElement>('[data-last-build]')) {
-    const repo = box.dataset.repository;
+    const repo = box.dataset.repository!;
     const status = box.querySelector<HTMLElement>('[data-status]')!;
     const failures = box.querySelector<HTMLElement>('[data-failures]')!;
     const daily = box.querySelector<HTMLElement>('[data-daily]')!;
-    const api = (path: string) =>
-      fetch(`https://api.github.com/repos/${repo}/${path}`, {
-        headers: { Accept: 'application/vnd.github+json' },
-      }).then((response) => {
-        if (!response.ok) throw new Error(String(response.status));
-        return response.json();
-      });
+    const anonymous = new GitHub(null);
+    const github = new GitHub(readToken()?.token ?? null);
+    const failed = () => document.dispatchEvent(new CustomEvent('console:build-failed'));
 
-    api('commits/main/check-runs?per_page=100')
-      .then(({ check_runs: runs }: { check_runs: CheckRun[] }) => {
-        const failed = runs.filter((run) => run.conclusion && FAILED.has(run.conclusion));
-        const pending = runs.filter((run) => run.status !== 'completed');
-        if (failed.length) {
-          status.textContent = `Failed: ${failed.length} of ${runs.length} checks`;
-          box.dataset.result = 'failed';
-          failures.hidden = false;
-          for (const run of failed) {
-            const item = document.createElement('li');
-            const link = document.createElement('a');
-            link.href = run.html_url;
-            link.textContent = run.name;
-            item.append(link);
-            failures.append(item);
-          }
-          document.dispatchEvent(new CustomEvent('console:build-failed'));
-        } else if (pending.length) {
-          status.textContent = `Running: ${pending.length} of ${runs.length} checks still going`;
-          box.dataset.result = 'running';
-        } else {
-          status.textContent = `Passed: all ${runs.length} checks`;
-          box.dataset.result = 'passed';
-        }
+    github
+      .checks(repo, 'main')
+      // An expired token must not hide a public result.
+      .catch(() => anonymous.checks(repo, 'main'))
+      .then((runs) => {
+        const summary = summariseChecks(runs);
+        status.textContent = summary.text;
+        box.dataset.result = summary.result;
+        failures.hidden = summary.failed.length === 0;
+        failures.append(...summary.failed.map((run) => h('li', {}, link(run.html_url, run.name))));
+        // Nothing newer can have replaced the head of main, so stopped is not built.
+        if (['failed', 'superseded'].includes(summary.result)) failed();
       })
-      .catch((error) => {
+      .catch((error: Error) => {
         status.textContent = `Could not ask GitHub (${error.message}). Open the repository's Actions tab.`;
       });
 
-    api('actions/workflows/daily-build.yml/runs?per_page=1')
-      .then(({ workflow_runs: runs }: { workflow_runs: Run[] }) => {
-        const [run] = runs;
+    const runs = `repos/${repo}/actions/workflows/daily-build.yml/runs?per_page=1`;
+    github
+      .json<{ workflow_runs: Run[] }>('GET', runs)
+      .catch(() => anonymous.json<{ workflow_runs: Run[] }>('GET', runs))
+      .then(({ workflow_runs: [run] }) => {
         if (!run) {
           daily.textContent = 'Daily build: no run yet.';
           return;
         }
         const result = run.status === 'completed' ? run.conclusion : run.status;
         daily.textContent = `Daily build ${run.created_at.slice(0, 10)}: ${result}`;
-        if (run.conclusion && FAILED.has(run.conclusion)) {
-          document.dispatchEvent(new CustomEvent('console:build-failed'));
-        }
+        if (['failure', 'timed_out', 'cancelled', 'startup_failure'].includes(result ?? ''))
+          failed();
       })
       .catch(() => {
         daily.textContent = '';

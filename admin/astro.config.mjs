@@ -8,8 +8,10 @@ export default defineConfig({
   output: 'static',
   outDir: './dist',
   // No `site`: the console has no canonical public address and no sitemap.
-  build: { format: 'directory' },
+  build: { format: 'directory', inlineStylesheets: 'never' },
   vite: {
+    // No inline scripts, so public/_headers can forbid them: the page holds a token.
+    build: { assetsInlineLimit: 0 },
     // The pages read the site's loaders and records from the repository root.
     server: { fs: { allow: ['..'] } },
   },
