@@ -367,3 +367,19 @@ def test_a_reviewed_relationship_reaches_the_flow_from_the_ledger():
     assert emitted["to"] == relation["to_name_use"]
     assert emitted["kindLabel"] == "Revival"
     assert emitted["confidenceLabel"] == "Medium"
+
+
+def test_the_committed_manifests_are_what_the_generator_writes():
+    """Hashes catch an edited table; this catches an edited generator (KAN-508).
+
+    `outputs` is left out: Parquet bytes depend on the installed pyarrow.
+    """
+    v1 = build.build_v1_outputs()
+    for directory, built in (
+        (build.RELEASE_DIR, build.build_manifest(build.build_outputs())),
+        (build.V1_RELEASE_DIR, build.build_v1_manifest(v1)),
+    ):
+        fresh = json.loads(built)
+        committed = json.loads((directory / "manifest.json").read_bytes())
+        assert fresh.pop("outputs").keys() == committed.pop("outputs").keys()
+        assert fresh == committed

@@ -23,13 +23,16 @@ Run with `make dacia` (needs the venv from `make vmn-venv`), then
 from __future__ import annotations
 
 import csv
-import hashlib
 import json
 import re
 import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(REPO / "scripts" / "lib"))
+import release_manifest  # noqa: E402
+from release_manifest import canonical_json, sha256_bytes  # noqa: E402
+
 DATA = REPO / "data" / "dacia"
 RELEASE_DIR = DATA / "release" / "cnd-0.1"
 V1_CONTRACT = DATA / "reference" / "cnd-v1-release.json"
@@ -62,6 +65,7 @@ NOMEN_ERRANS_ESSAY = "nomen-errans"
 NOMEN_ERRANS_PUBLIC_STATES = {"reviewed", "approved", "published"}
 GIS = DATA / "gis"
 REFERENCE = DATA / "reference"
+DEBT = REFERENCE / "verification-debt.csv"
 
 # The Atlas takes one render hint per layer, so the Roman baseline ships as
 # two assets - points and lines - compiled from one table (KAN-341).
@@ -101,15 +105,6 @@ def read_table(name: str) -> list[dict[str, str]]:
     with (DATA / f"{name}.csv").open(encoding="utf-8", newline="") as handle:
         rows = [{k: (v or "").strip() for k, v in row.items()} for row in csv.DictReader(handle)]
     return sorted(rows, key=lambda r: r[KEY_COLUMN[name]])
-
-
-def sha256_bytes(payload: bytes) -> str:
-    return hashlib.sha256(payload).hexdigest()
-
-
-def canonical_json(payload) -> bytes:
-    """Sorted keys, no stray whitespace, trailing newline. Byte-stable."""
-    return (json.dumps(payload, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode("utf-8")
 
 
 def csv_bytes(rows: list[dict[str, str]], fieldnames: list[str]) -> bytes:
@@ -1449,39 +1444,48 @@ def build_v1_outputs() -> dict[Path, bytes]:
     return outputs
 
 
+def open_debts(subjects: set[str] | None = None) -> list[dict[str, str]]:
+    """Unresolved verification debt as manifest limits, optionally for some trenches only."""
+    rows = [r for r in _read_reference("verification-debt") if subjects is None or r["subject_id"] in subjects]
+    return release_manifest.known_limits(rows, "debt_id", "resolved")
+
+
 def build_v1_manifest(outputs: dict[Path, bytes]) -> bytes:
     qa = json.loads(outputs[V1_RELEASE_DIR / "qa.json"])
-    inputs = [
-        *(DATA / f"{name}.csv" for name in TABLES),
-        V1_CONTRACT,
-        V1_QA_AUDIT,
-        V1_MIGRATIONS,
-    ]
-    return canonical_json({
-        "schemaVersion": 1,
-        "release": qa["candidate"],
-        "releaseStatus": qa["releaseStatus"],
-        "counts": {name: len(read_table(name)) for name in TABLES},
-        "coverage": qa["coverage"],
-        "blockers": qa["blockers"],
-        "licenceSummary": {
-            "metadata": "CC BY 4.0",
-            "upstream": "Per-source rights_statement; source imagery is not redistributed",
+    return release_manifest.build(
+        root=REPO,
+        schema_version=1,
+        release=qa["candidate"],
+        licence=LICENCE,
+        tables={name: read_table(name) for name in TABLES},
+        rights={"sources": "rights_statement"},
+        # The candidate ships the name corpus only: trench A's attestations and
+        # trench C's name uses, not the GIS layers or the other trenches.
+        limits=open_debts({"ccd-a", "ccd-c"}),
+        inputs=[
+            *(DATA / f"{name}.csv" for name in TABLES),
+            V1_CONTRACT,
+            V1_QA_AUDIT,
+            V1_MIGRATIONS,
+            DEBT,
+        ],
+        outputs=outputs,
+        programme={
+            "releaseStatus": qa["releaseStatus"],
+            "coverage": qa["coverage"],
+            "blockers": qa["blockers"],
+            "licenceSummary": {
+                "metadata": "CC BY 4.0",
+                "upstream": "Per-source rights_statement; source imagery is not redistributed",
+            },
+            "doi": qa["doi"],
+            "reproducibleBuild": {
+                "command": "make dacia",
+                "generator": "scripts/dacia/build.py",
+                "timestamped": False,
+            },
         },
-        "doi": qa["doi"],
-        "reproducibleBuild": {
-            "command": "make dacia",
-            "generator": "scripts/dacia/build.py",
-            "timestamped": False,
-        },
-        "inputs": {
-            str(path.relative_to(REPO)): sha256_bytes(path.read_bytes()) for path in inputs
-        },
-        "outputs": {
-            str(path.relative_to(REPO)): {"sha256": sha256_bytes(payload), "bytes": len(payload)}
-            for path, payload in sorted(outputs.items())
-        },
-    })
+    )
 
 
 def build_outputs() -> dict[Path, bytes]:
@@ -1556,35 +1560,28 @@ def build_manifest(outputs: dict[Path, bytes]) -> bytes:
     tables = {name: read_table(name) for name in TABLES}
     attestations = tables["attestations"]
     unlocated = {r["place_id"] for r in tables["places"] if r["location_status"] == "unlocated"}
-
-    counts = {name: len(rows) for name, rows in tables.items()}
     by_state: dict[str, int] = {}
     for row in attestations:
         by_state[row["review_state"]] = by_state.get(row["review_state"], 0) + 1
 
-    return canonical_json({
-        "schemaVersion": SCHEMA_VERSION,
-        "release": RELEASE_VERSION,
-        "kind": RELEASE_KIND,
-        "licence": LICENCE,
-        "counts": counts,
-        "attestationsByReviewState": dict(sorted(by_state.items())),
-        "publicRecords": sum(
-            1 for r in attestations if r["review_state"] in PUBLIC_STATES
-        ),
-        "sourceFamilies": sorted({r["source_family"] for r in tables["sources"]}),
-        "unlocatedPlaces": sorted(unlocated),
-        "inputs": {
-            str((DATA / f"{name}.csv").relative_to(REPO)): sha256_bytes(
-                (DATA / f"{name}.csv").read_bytes()
-            )
-            for name in TABLES
+    return release_manifest.build(
+        root=REPO,
+        schema_version=SCHEMA_VERSION,
+        release=RELEASE_VERSION,
+        licence=LICENCE,
+        tables=tables,
+        rights={"sources": "rights_statement"},
+        limits=open_debts(),
+        inputs=[*(DATA / f"{name}.csv" for name in TABLES), DEBT],
+        outputs=outputs,
+        programme={
+            "kind": RELEASE_KIND,
+            "attestationsByReviewState": by_state,
+            "publicRecords": sum(1 for r in attestations if r["review_state"] in PUBLIC_STATES),
+            "sourceFamilies": sorted({r["source_family"] for r in tables["sources"]}),
+            "unlocatedPlaces": sorted(unlocated),
         },
-        "outputs": {
-            str(path.relative_to(REPO)): {"sha256": sha256_bytes(payload), "bytes": len(payload)}
-            for path, payload in sorted(outputs.items())
-        },
-    })
+    )
 
 
 def main() -> int:

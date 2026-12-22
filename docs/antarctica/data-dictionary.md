@@ -114,4 +114,5 @@ The build is deterministic: no timestamps, sorted keys, fixed float precision an
 a stable row order. `data/antarctica/release/ant-pilot-0.1/manifest.json` records
 the schema version, the counts, the licence and a hash for every input and
 output, and the validator checks those hashes back. That is what catches a table
-edited but never rebuilt.
+edited but never rebuilt. Every dataset release shares these fields: see the
+[release manifest contract](../terra-chartarum/release-manifest.md).

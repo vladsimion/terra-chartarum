@@ -11,15 +11,259 @@
     "sources": 30,
     "transcriptions": 105
   },
+  "credits": {
+    "compiledBy": "Terra Chartarum",
+    "works": [
+      {
+        "creator": "Constantin Cantacuzino, stolnic; printed by Chrysanthos",
+        "id": "src-cantacuzino-wallachia",
+        "repository": "BnF Paris",
+        "title": "Map of Wallachia"
+      },
+      {
+        "creator": "Dimitrie Cantemir",
+        "id": "src-cantemir-moldavia",
+        "repository": "Widely reproduced",
+        "title": "Descriptio Moldaviae - map"
+      },
+      {
+        "creator": "General chapter of the Order of Preachers",
+        "id": "src-constitutiones-op-1228",
+        "repository": "Archivum Generale Ordinis Praedicatorum via Diplomatarium OP Dacie",
+        "title": "Constitutiones Ordinis Fratrum Praedicatorum, Paris general chapter"
+      },
+      {
+        "creator": "Emmanuel de Martonne",
+        "id": "src-de-martonne-ethnographic-map-1920",
+        "repository": "Persée",
+        "title": "Essai de carte ethnographique des pays roumains"
+      },
+      {
+        "creator": "Consiliul de Stat al Republicii Socialiste Romania",
+        "id": "src-decret-cs-nr194-1974",
+        "repository": "Wikimedia Commons scan from Buletinul Oficial al Republicii Socialiste România",
+        "title": "Decretul Consiliului de Stat nr. 194/1974"
+      },
+      {
+        "creator": "Eutropius",
+        "id": "src-eutropius-breviarium",
+        "repository": "Widely held; the text is read through printed editions",
+        "title": "Breviarium ab urbe condita"
+      },
+      {
+        "creator": "Jarl Gallen",
+        "id": "src-gallen-1946-province-dacie",
+        "repository": "Research libraries",
+        "title": "La province de Dacie de l'ordre des freres precheurs"
+      },
+      {
+        "creator": "Anonymous notary of King Béla; Johannes de Thurócz",
+        "id": "src-gesta-thuroczy-chronicles",
+        "repository": "National Széchényi Library, Hungarian Electronic Library",
+        "title": "Gesta Hungarorum and Chronica Hungarorum"
+      },
+      {
+        "creator": "Circle of Richard of Haldingham (attrib.)",
+        "id": "src-hereford-mappa",
+        "repository": "Hereford Cathedral",
+        "title": "Hereford Mappa Mundi"
+      },
+      {
+        "creator": "Johannes Honterus",
+        "id": "src-honterus-chorographia",
+        "repository": "Repository unconfirmed - recorded as likely Budapest",
+        "title": "Chorographia Transylvaniae"
+      },
+      {
+        "creator": "National Archives of Hungary",
+        "id": "src-hungaricana-dl-df-charters",
+        "repository": "National Archives of Hungary via Hungaricana",
+        "title": "Diplomatic Archives (DL-DF), Charter Database"
+      },
+      {
+        "creator": "Habsburg General Staff plane-table parties",
+        "id": "src-iosephina-survey",
+        "repository": "Kriegsarchiv Vienna",
+        "title": "Josephinische Landesaufnahme"
+      },
+      {
+        "creator": "John Kaba; American Relief Administration",
+        "id": "src-kaba-bessarabia-map-1919",
+        "repository": "Library of Congress and University of Wisconsin-Milwaukee Libraries",
+        "title": "Bessarabia, the Ethnographical Map"
+      },
+      {
+        "creator": "Antonio di Ponzò; edited by Michel Balard",
+        "id": "src-kilia-antonio-di-ponzo-1360",
+        "repository": "Archivio di Stato di Genova, fondo Notai ignoti; edition reprinted by De Gruyter",
+        "title": "Actes de Kilia du notaire Antonio di Ponzò, 1360"
+      },
+      {
+        "creator": "Unknown late Roman compilers of the imperial chancery",
+        "id": "src-notitia-dignitatum",
+        "repository": "Copies in several European collections; the register is read through printed editions",
+        "title": "Notitia Dignitatum omnium tam civilium quam militarium"
+      },
+      {
+        "creator": "Abraham Ortelius",
+        "id": "src-ortelius-parergon",
+        "repository": "Widely held",
+        "title": "Dacia - Parergon"
+      },
+      {
+        "creator": "Abraham Ortelius",
+        "id": "src-ortelius-theatrum-1570",
+        "repository": "Library of Congress, Geography and Map Division",
+        "title": "Theatrum orbis terrarum"
+      },
+      {
+        "creator": "Abraham Ortelius",
+        "id": "src-ortelius-theatrum-1570-rumsey",
+        "repository": "David Rumsey Historical Map Collection",
+        "title": "Theatrum orbis terrarum"
+      },
+      {
+        "creator": "Ottoman fiscal administration",
+        "id": "src-ottoman-defters-hungary-1546-1619",
+        "repository": "National Archives of Hungary via Hungaricana",
+        "title": "Ottoman tax registers (defters) in the Hungarian National Archives"
+      },
+      {
+        "creator": "Pleiades contributors; Ancient World Mapping Center; Institute for the Study of the Ancient World",
+        "id": "src-pleiades-gazetteer",
+        "repository": "Pleiades, Ancient World Mapping Center, and Institute for the Study of the Ancient World",
+        "title": "Pleiades published places GIS snapshot"
+      },
+      {
+        "creator": "Klaudios Ptolemaios",
+        "id": "src-ptolemy-geographia",
+        "repository": "Bologna 1477 editio princeps",
+        "title": "Geographia III.8 - Dacia"
+      },
+      {
+        "creator": "H. Mattingly, E. A. Sydenham and successors",
+        "id": "src-ric-dacia-types",
+        "repository": "Specimens in the major cabinets; the catalogue is widely held",
+        "title": "Roman Imperial Coinage: the Dacia reverse types"
+      },
+      {
+        "creator": "Russian General Staff",
+        "id": "src-russian-staff-1835",
+        "repository": "Staff archives and major collections",
+        "title": "Russian General Staff map"
+      },
+      {
+        "creator": "Serviciul Geografic al Armatei, with the French military mission of 1916-17",
+        "id": "src-secret-century",
+        "repository": "Military archives; the series is georeferenced sheet by sheet by geo-spatial.org",
+        "title": "Planurile directoare de tragere and their classified successors"
+      },
+      {
+        "creator": "Commonly attributed to Carol Popp de Szathmári",
+        "id": "src-szathmari-charta",
+        "repository": "National collections; widely reproduced",
+        "title": "Charta României Meridionale"
+      },
+      {
+        "creator": "Unknown imperial compilers; medieval copyist",
+        "id": "src-tabula-peutingeriana",
+        "repository": "ÖNB Vienna Cod. 324",
+        "title": "Tabula Peutingeriana segm. VII–VIII"
+      },
+      {
+        "creator": "Pál Teleki",
+        "id": "src-teleki-ethnographic-map-1920",
+        "repository": "University of Illinois Urbana-Champaign Map Library",
+        "title": "Magyarország néprajzi térképe a népsűrűség alapján"
+      },
+      {
+        "creator": "Papal chancery",
+        "id": "src-vatican-papal-registers",
+        "repository": "Vatican Apostolic Library and Vatican Apostolic Archive",
+        "title": "Registra Vaticana and related papal register series"
+      },
+      {
+        "creator": "Pietro Vesconte",
+        "id": "src-vesconte-portolan",
+        "repository": "Florence",
+        "title": "Portolan chart"
+      },
+      {
+        "creator": "Great Britain War Office General Staff Geographical Section; Royal Geographical Society; Foreign Office Historical Section",
+        "id": "src-war-office-ethnographical-maps-1918",
+        "repository": "Library of Congress Geography and Map Division",
+        "title": "Ethnographical maps of Central & South Eastern Europe and Western Asia"
+      }
+    ]
+  },
   "inputs": {
     "data/dacia/attestations.csv": "92b28a1452441fbbdebdad342486fee23dcff8279b15c4c9f77f466fefa6b18e",
     "data/dacia/name-use-edges.csv": "f73fcff6cf4f1ac0bd54e951b7b37192f20850ff4b76519242b56deb3aa2327b",
     "data/dacia/name-uses.csv": "1a04a595fd23dbe168bd28e73c55a88a1118d277bb4d38c14cffa02ed0220fee",
     "data/dacia/places.csv": "c5a2ed3917e1d42db72d388df2a5abe3d5b7b3513612e861864a21f8d0a83e76",
+    "data/dacia/reference/verification-debt.csv": "89a73e4f3efa4aa8674de52b2c6cf7e1de12f89ed7b4d9f9f873226d45a8d1c9",
     "data/dacia/sources.csv": "fe5ac74dde020df1b3f5f74e3c640fc8d8e481d3248be5cd9959ed67dd452d43",
     "data/dacia/transcriptions.csv": "5f9725c77027044eba2ba5fa4e828aa811534874e49cd1004c266c87db1e8ec9"
   },
   "kind": "pilot_research_release",
+  "knownLimits": [
+    {
+      "id": "vd-borroczyn-production-witness",
+      "statement": "No high-resolution Borroczyn or later comparison witness currently combines adequate parcel detail with a production-wide reuse grant."
+    },
+    {
+      "id": "vd-carta-rubra-claim-review",
+      "statement": "The KAN-354 source and claim ledgers are candidate research records, not reviewed interpretations of territorial advocacy."
+    },
+    {
+      "id": "vd-drobeta-ptolemy",
+      "statement": "Drobeta cannot securely be matched to an entry in Ptolemy's catalogue of forty-four poleis."
+    },
+    {
+      "id": "vd-hiatus-witness-review",
+      "statement": "The KAN-349 timeline is normalized but no witness scope or absence state has been reviewed by a named researcher."
+    },
+    {
+      "id": "vd-honterus-impression",
+      "statement": "The single known print is recorded as 'likely Budapest'; the holding institution is not confirmed."
+    },
+    {
+      "id": "vd-honterus-orientation",
+      "statement": "The orientation of the 1532 Honterus Chorographia resists verification and is marked uncertain rather than asserted."
+    },
+    {
+      "id": "vd-in-manibus-essay-claims",
+      "statement": "In Manibus is an object-centred essay whose every claim is meant to resolve to an inspected object, and it must distinguish direct observation from inference. With no inspections and no object evidence, there is nothing for the prose to resolve to and the distinction it exists to draw has no material on either side."
+    },
+    {
+      "id": "vd-in-manibus-inspection",
+      "statement": "No sheet has been physically inspected. in-manibus-inspections.csv holds headers only, and an objects.csv row may be created only from an inspection whose status is reviewed, so the held-object corpus is empty at its first link rather than its last."
+    },
+    {
+      "id": "vd-in-manibus-object-rights",
+      "statement": "No reproduction of a held Dacia sheet has a settled rights basis, and the three candidates in the enrichment queue - specht, peutinger, honterus - carry neither an image source nor a rights statement."
+    },
+    {
+      "id": "vd-josephinian-sheet-ids",
+      "statement": "Every sheet in the Josephinian index carries archive_sheet_id 'pending': the footprints are a reconstructed graticule and no row has been matched to the Kriegsarchiv's own sheet number."
+    },
+    {
+      "id": "vd-principality-envelopes",
+      "statement": "The principality rings are schematic envelopes, not delimitations. Two known simplifications are recorded: the Budjak and Cetatea Alba are not separated from Moldavia before 1775, and the southern Bessarabian districts returned in 1856 are not drawn as their own phase."
+    },
+    {
+      "id": "vd-roman-baseline-geometry",
+      "statement": "No line in the Roman Dacia baseline is digitised from a survey or an open licensed dataset. Roads are straight joins between attested stations and the three frontier corridors are drawn by this project at provincial scale."
+    },
+    {
+      "id": "vd-treaty-frontier-geometry",
+      "statement": "No line in the treaty-frontier layer is digitised from a delimitation source. The KAN-351 ledger records why for each instrument: no_geometry for Adrianople and the 1944 armistice, commission_geometry_required for Paris 1856 and Bucharest 1913, map_not_georeferenced for Berlin, Trianon and Paris 1947, and annex_map_unacquired for the Second Vienna Award."
+    },
+    {
+      "id": "vd-vicina-site",
+      "statement": "The exact site of Vicina is unsettled in the literature."
+    }
+  ],
   "licence": "CC BY 4.0 for the compiled records; each source carries its own rights_statement.",
   "outputs": {
     "data/dacia/release/cnd-0.1/attestations.csv": {
@@ -129,6 +373,55 @@
   },
   "publicRecords": 0,
   "release": "cnd-0.1",
+  "reviews": {
+    "attestations": {
+      "byState": {
+        "normalized": 81,
+        "raw": 49
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    },
+    "name-use-edges": {
+      "byState": {
+        "normalized": 3,
+        "reviewed": 11
+      },
+      "firstReviewed": "2026-08-25",
+      "lastReviewed": "2026-08-25"
+    },
+    "name-uses": {
+      "byState": {
+        "normalized": 5,
+        "reviewed": 8
+      },
+      "firstReviewed": "2026-08-25",
+      "lastReviewed": "2026-12-19"
+    },
+    "places": {
+      "byState": {
+        "normalized": 120
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    },
+    "sources": {
+      "byState": {
+        "normalized": 29,
+        "raw": 1
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    }
+  },
+  "rights": {
+    "sources": {
+      "cc_by": 1,
+      "in_copyright": 8,
+      "public_domain": 19,
+      "rights_unknown": 2
+    }
+  },
   "schemaVersion": 1,
   "sourceFamilies": [
     "administrative_register",

@@ -23,13 +23,16 @@ Run with `make antarctica`, then `npm run antarctica:validate`.
 from __future__ import annotations
 
 import csv
-import hashlib
 import json
 import re
 import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(REPO / "scripts" / "lib"))
+import release_manifest  # noqa: E402
+from release_manifest import canonical_json, sha256_bytes  # noqa: E402
+
 DATA = REPO / "data" / "antarctica"
 RELEASE_DIR = DATA / "release" / "ant-pilot-0.1"
 GEO_DIR = REPO / "public" / "geo"
@@ -72,14 +75,6 @@ TABLES = [
 def read(name: str) -> list[dict[str, str]]:
     with (DATA / f"{name}.csv").open(encoding="utf-8", newline="") as handle:
         return [{k: (v or "").strip() for k, v in row.items()} for row in csv.DictReader(handle)]
-
-
-def canonical_json(payload: object) -> bytes:
-    return (json.dumps(payload, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode("utf-8")
-
-
-def sha256_bytes(payload: bytes) -> str:
-    return hashlib.sha256(payload).hexdigest()
 
 
 def round6(value: float) -> float:
@@ -352,44 +347,41 @@ def build_manifest(outputs: dict[Path, bytes], records: list[dict[str, object]])
         state = str(record["reviewState"])
         by_state[state] = by_state.get(state, 0) + 1
 
-    return canonical_json({
-        "schemaVersion": SCHEMA_VERSION,
-        "release": RELEASE_VERSION,
-        "kind": RELEASE_KIND,
-        "licence": LICENCE,
-        "counts": {name: len(rows) for name, rows in tables.items()},
-        "pilotRecords": len(records),
-        "pilotByReviewState": dict(sorted(by_state.items())),
-        "publicRecords": sum(1 for r in records if r["reviewState"] in PUBLIC_STATES),
-        "mappableRecords": sum(1 for r in records if r["geometry"] is not None),
-        "layerCounts": {
-            layer: len(collection["features"])
-            for layer, collection in sorted(layer_members(records).items())
+    return release_manifest.build(
+        root=REPO,
+        schema_version=SCHEMA_VERSION,
+        release=RELEASE_VERSION,
+        licence=LICENCE,
+        tables=tables,
+        rights={"sources": "rights_status", "map-objects": "rights_status"},
+        limits=release_manifest.known_limits(tables["source-gaps"], "gap_id", "closed"),
+        inputs=[DATA / f"{name}.csv" for name in TABLES],
+        outputs=outputs,
+        programme={
+            "kind": RELEASE_KIND,
+            "pilotRecords": len(records),
+            "pilotByReviewState": dict(sorted(by_state.items())),
+            "publicRecords": sum(1 for r in records if r["reviewState"] in PUBLIC_STATES),
+            "mappableRecords": sum(1 for r in records if r["geometry"] is not None),
+            "layerCounts": {
+                layer: len(collection["features"])
+                for layer, collection in sorted(layer_members(records).items())
+            },
+            "verifiedObjects": sum(1 for r in objects if r["verification_state"] == "verified"),
+            "objectsClearedForReproduction": sum(
+                1 for r in objects if r["reproduction_use"] in {"thumbnail", "full_reproduction", "deepzoom"}
+            ),
+            "openSourceGaps": sum(1 for r in tables["source-gaps"] if r["status"] == "open"),
+            "highRiskClaims": sum(1 for r in tables["claims"] if r["risk"] == "high"),
+            "priorityContests": sorted({r["contest"] for r in tables["priority-claims"]}),
+            "chartRevision": {
+                "on1874": sum(1 for r in tables["chart-contributions"] if r["present_on_1874"] == "yes"),
+                "on1910": sum(1 for r in tables["chart-contributions"] if r["present_on_1910"] == "yes"),
+            },
+            "reviewedClaims": sum(1 for r in tables["claims"] if r["review_status"] == "reviewed"),
+            "evidenceClasses": sorted({str(r["evidenceClass"]) for r in records}),
         },
-        "verifiedObjects": sum(1 for r in objects if r["verification_state"] == "verified"),
-        "objectsClearedForReproduction": sum(
-            1 for r in objects if r["reproduction_use"] in {"thumbnail", "full_reproduction", "deepzoom"}
-        ),
-        "openSourceGaps": sum(1 for r in tables["source-gaps"] if r["status"] == "open"),
-        "highRiskClaims": sum(1 for r in tables["claims"] if r["risk"] == "high"),
-        "priorityContests": sorted({r["contest"] for r in tables["priority-claims"]}),
-        "chartRevision": {
-            "on1874": sum(1 for r in tables["chart-contributions"] if r["present_on_1874"] == "yes"),
-            "on1910": sum(1 for r in tables["chart-contributions"] if r["present_on_1910"] == "yes"),
-        },
-        "reviewedClaims": sum(1 for r in tables["claims"] if r["review_status"] == "reviewed"),
-        "evidenceClasses": sorted({str(r["evidenceClass"]) for r in records}),
-        "inputs": {
-            str((DATA / f"{name}.csv").relative_to(REPO)): sha256_bytes(
-                (DATA / f"{name}.csv").read_bytes()
-            )
-            for name in TABLES
-        },
-        "outputs": {
-            str(path.relative_to(REPO)): {"sha256": sha256_bytes(payload), "bytes": len(payload)}
-            for path, payload in sorted(outputs.items())
-        },
-    })
+    )
 
 
 def main() -> int:

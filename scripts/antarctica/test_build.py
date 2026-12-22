@@ -173,3 +173,10 @@ def test_the_departure_position_is_inherited_from_a_chart():
     departure = records["ant-obs-james-caird-departs"]
     assert departure["evidenceClass"] == "inherited_cartography"
     assert departure["sourceId"] == "ant-src-bergman-caird-navigation"
+
+
+def test_the_committed_manifest_is_what_the_generator_writes():
+    """Hashes catch an edited table; this catches an edited generator (KAN-508)."""
+    outputs = build.build_outputs()
+    committed = (build.RELEASE_DIR / "manifest.json").read_bytes()
+    assert build.build_manifest(outputs, build.project()) == committed
