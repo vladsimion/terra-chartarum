@@ -26,6 +26,9 @@ import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(REPO / "scripts" / "lib"))
+import source_gaps  # noqa: E402
+
 DATA = REPO / "data" / "antarctica"
 RELEASE = DATA / "release" / "ant-pilot-0.1"
 
@@ -96,10 +99,6 @@ VERIFICATION = {"unverified", "partially_verified", "verified"}
 AUDIT_REVIEW = {"candidate", "source_checked", "reviewed"}
 REPRODUCTION_USE = {"undetermined", "research_only", "thumbnail", "full_reproduction", "deepzoom"}
 PUBLISHABLE_USE = {"thumbnail", "full_reproduction", "deepzoom"}
-GAP_KINDS = {
-    "object_identity", "rights", "locator", "edition_state", "translation",
-    "retrieval_failure", "scholarly_authority",
-}
 
 # The specification requires a dedicated source cluster for each of these.
 REQUIRED_CLUSTERS = {"coronelli", "cook_absence", "discovery_priority", "cumulative_synthesis",
@@ -260,22 +259,14 @@ def validate_map_objects(errors: list[str], sources: set[str]) -> set[str]:
 
 
 def validate_gaps(errors: list[str], claims: set[str]) -> int:
-    rows = read("source-gaps.csv")
-    check_ids(errors, rows, "source-gaps", "gap_id", "ant-gap-")
-    open_gaps = 0
-    for row in rows:
-        label = f"source-gaps[{row['gap_id']}]"
-        require(errors, row, label, ("statement", "why_it_matters", "next_action", "blocks"))
-        in_vocab(errors, label, "act", row["act"], ACTS)
-        in_vocab(errors, label, "kind", row["kind"], GAP_KINDS)
-        if row["status"] not in {"open", "in_progress", "closed"}:
-            errors.append(f"{label}: status '{row['status']}' is not recognised")
-        if row["status"] == "open":
-            open_gaps += 1
-        for blocked in pipe(row["blocks"]):
-            if not (blocked.startswith("KAN-") or blocked in claims):
-                errors.append(f"{label}: blocks '{blocked}' is neither a Jira key nor a claim")
-    return open_gaps
+    """The rule is shared across programmes; see scripts/lib/source_gaps.py (KAN-507)."""
+    return source_gaps.validate_register(
+        errors,
+        DATA / source_gaps.FILENAME,
+        prefix=source_gaps.REGISTERS["antarctica"],
+        sections=ACTS,
+        blockable=claims,
+    )
 
 
 def validate_terminology(errors: list[str], sources: set[str]) -> None:
