@@ -252,6 +252,8 @@ jobs:
         run: python -m pytest scripts/crusades -q
       - name: Antarctic programme rule tests
         run: python -m pytest scripts/antarctica -q
+      - name: Shared source-gap register rule tests
+        run: python -m pytest scripts/lib -q
 
   production-provenance:
     name: Verify canonical production origin
