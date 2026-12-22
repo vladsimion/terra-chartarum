@@ -140,10 +140,11 @@ Read this handbook, then use the focused sequence:
 1. [`CONTRIBUTING.md`](../CONTRIBUTING.md)
 2. [`starter/README.md`](../starter/README.md)
 3. [Editorial style guide](editorial/style-guide.md)
-4. [Essay definition of done](essay-definition-of-done.md)
-5. [Component library](component-library.md)
-6. [Design tokens](design-tokens.md)
-7. [Launch runbook](launch-runbook.md)
+4. [Editorial handbook and checklist](handbook/README.md)
+5. [Essay definition of done](essay-definition-of-done.md)
+6. [Component library](component-library.md)
+7. [Design tokens](design-tokens.md)
+8. [Launch runbook](launch-runbook.md)
 
 Run the site with `SHOW_UNRELEASED=1` while working on held essays. A normal
 development or production build correctly hides them.
@@ -1080,6 +1081,7 @@ Use this handbook as the overview and these files for detail:
 | [`starter/README.md`](../starter/README.md)                       | Native essay starter kit                     |
 | [`docs/roadmap.md`](roadmap.md)                                   | Editorial waves and candidate backlog        |
 | [`docs/editorial/style-guide.md`](editorial/style-guide.md)       | Editorial voice and style                    |
+| [`docs/handbook/README.md`](handbook/README.md)                   | Evidence principles, framework and checklist |
 | [`docs/essay-definition-of-done.md`](essay-definition-of-done.md) | Essay merge bar                              |
 | [`docs/component-library.md`](component-library.md)               | Shared island API and conventions            |
 | [`docs/design-tokens.md`](design-tokens.md)                       | Palette, typography, spacing, and motion     |
