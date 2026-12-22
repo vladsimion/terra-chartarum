@@ -165,4 +165,5 @@ DeepZoom is progressive enhancement:
 - Chromium smoke and specialist suites own keyboard and axe checks.
 - `lighthouserc.json` owns route budgets; `scripts/lighthouse.mjs` supplies a
   local Chrome fallback.
-- `.github/workflows/ci.yml` installs every supported engine and runs the gates.
+- `.github/workflows/ci.yml` installs the engines each suite uses, which together are
+  every supported one, and runs the gates.
