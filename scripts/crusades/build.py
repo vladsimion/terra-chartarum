@@ -26,13 +26,16 @@ Run with `make crusades`, then `npm run crusades:validate`.
 from __future__ import annotations
 
 import csv
-import hashlib
 import json
 import re
 import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(REPO / "scripts" / "lib"))
+import release_manifest  # noqa: E402
+from release_manifest import canonical_json, sha256_bytes  # noqa: E402
+
 DATA = REPO / "data" / "crusades"
 RELEASE_DIR = DATA / "release" / "cru-pilot-0.1"
 GEO_DIR = REPO / "public" / "geo"
@@ -59,6 +62,8 @@ TABLES = [
     "fourth-crusade-states",
     "jerusalem-roles",
 ]
+# Compiled into pilot.json beside the tables above.
+REFERENCE_TABLES = ["reference/gates", "reference/verification-debt"]
 PUBLIC_STATES = {"approved", "published"}
 
 # States that resolve to a place and may be drawn there. The other three are
@@ -74,14 +79,6 @@ DRAWABLE_ROLES = {"network_node"}
 def read(name: str) -> list[dict[str, str]]:
     with (DATA / f"{name}.csv").open(encoding="utf-8", newline="") as handle:
         return [{k: (v or "").strip() for k, v in row.items()} for row in csv.DictReader(handle)]
-
-
-def canonical_json(payload: object) -> bytes:
-    return (json.dumps(payload, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode("utf-8")
-
-
-def sha256_bytes(payload: bytes) -> str:
-    return hashlib.sha256(payload).hexdigest()
 
 
 def round6(value: float) -> float:
@@ -323,36 +320,37 @@ def build_manifest(outputs: dict[Path, bytes]) -> bytes:
                and not s["geometry"]]
     unplaced = [r["role_id"] for r in roles if r["role_kind"] not in DRAWABLE_ROLES]
 
-    return canonical_json({
-        "schemaVersion": SCHEMA_VERSION,
-        "release": RELEASE_VERSION,
-        "kind": RELEASE_KIND,
-        "licence": LICENCE,
-        "counts": {name: len(rows) for name, rows in tables.items()},
-        "stateKinds": sorted({s["state_kind"] for s in states}),
-        "roleKinds": sorted({r["role_kind"] for r in roles}),
-        # Recorded rather than left implicit: three states are deliberately on no
-        # layer, and a future reader should find that as a decision.
-        "statesWithoutGeometry": sorted(undrawn),
-        # The same decision one register along: five of the six Holy Land
-        # registers are claims about meaning and are on no layer at all.
-        "rolesWithoutGeometry": sorted(unplaced),
-        "clearedWitnesses": sum(1 for s in sources if s["production_role"] != "research_only"),
-        "untranscribedFolios": sum(1 for s in sources if s["locator"] == "pending"),
-        "publicRecords": sum(
-            1 for s in states if s["review_state"] in PUBLIC_STATES
+    return release_manifest.build(
+        root=REPO,
+        schema_version=SCHEMA_VERSION,
+        release=RELEASE_VERSION,
+        licence=LICENCE,
+        tables=tables,
+        rights={"source-audit": "rights_status"},
+        limits=release_manifest.known_limits(
+            read("reference/verification-debt"), "debt_id", "resolved"
         ),
-        "inputs": {
-            str((DATA / f"{name}.csv").relative_to(REPO)): sha256_bytes(
-                (DATA / f"{name}.csv").read_bytes()
-            )
-            for name in TABLES
+        # The two reference tables are compiled into pilot.json, so an edit to
+        # either has to count as a stale build.
+        inputs=[DATA / f"{name}.csv" for name in (*TABLES, *REFERENCE_TABLES)],
+        outputs=outputs,
+        programme={
+            "kind": RELEASE_KIND,
+            "stateKinds": sorted({s["state_kind"] for s in states}),
+            "roleKinds": sorted({r["role_kind"] for r in roles}),
+            # Recorded rather than left implicit: three states are deliberately on no
+            # layer, and a future reader should find that as a decision.
+            "statesWithoutGeometry": sorted(undrawn),
+            # The same decision one register along: five of the six Holy Land
+            # registers are claims about meaning and are on no layer at all.
+            "rolesWithoutGeometry": sorted(unplaced),
+            "clearedWitnesses": sum(1 for s in sources if s["production_role"] != "research_only"),
+            "untranscribedFolios": sum(1 for s in sources if s["locator"] == "pending"),
+            "publicRecords": sum(
+                1 for s in states if s["review_state"] in PUBLIC_STATES
+            ),
         },
-        "outputs": {
-            str(path.relative_to(REPO)): {"sha256": sha256_bytes(payload), "bytes": len(payload)}
-            for path, payload in sorted(outputs.items())
-        },
-    })
+    )
 
 
 def main() -> int:

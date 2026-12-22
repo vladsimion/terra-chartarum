@@ -24,6 +24,389 @@
     "terminology": 17,
     "tracks": 5
   },
+  "credits": {
+    "compiledBy": "Terra Chartarum",
+    "works": [
+      {
+        "creator": "Caroline Alexander",
+        "id": "ant-src-alexander-endurance",
+        "repository": null,
+        "title": "The Endurance: Shackleton's Legendary Antarctic Expedition"
+      },
+      {
+        "creator": "J. C. Beaglehole (ed.)",
+        "id": "ant-src-beaglehole-journals-ii",
+        "repository": null,
+        "title": "The Journals of Captain James Cook on his Voyages of Discovery, Volume II: The Voyage of the Resolution and Adventure, 1772-1775"
+      },
+      {
+        "creator": "Lars Bergman, George Huxtable, Bradley R Morris and Robin G Stuart",
+        "id": "ant-src-bergman-caird-navigation",
+        "repository": "Canterbury Museum",
+        "title": "Navigation of the James Caird on the Shackleton Expedition"
+      },
+      {
+        "creator": "Lars Bergman, David L. Mearns and Robin G. Stuart",
+        "id": "ant-src-bergman-chronometer",
+        "repository": null,
+        "title": "Influence of chronometer error uncertainties on the Longitude of Shackleton's vessel, Endurance"
+      },
+      {
+        "creator": "Lars Bergman and Robin G. Stuart",
+        "id": "ant-src-bergman-stuart-location",
+        "repository": null,
+        "title": "On the Location of Shackleton's Vessel Endurance"
+      },
+      {
+        "creator": "Lars Bergman and Robin G Stuart",
+        "id": "ant-src-bergman-stuart-weddell-navigation",
+        "repository": "Canterbury Museum",
+        "title": "Navigation of the Shackleton Expedition on the Weddell Sea pack ice"
+      },
+      {
+        "creator": "Jerry Brotton",
+        "id": "ant-src-brotton-trading-territories",
+        "repository": null,
+        "title": "Trading Territories: Mapping the Early Modern World"
+      },
+      {
+        "creator": "Rip Bulkeley",
+        "id": "ant-src-bulkeley-bellingshausen",
+        "repository": null,
+        "title": "Bellingshausen and the Russian Antarctic Expedition, 1819-21"
+      },
+      {
+        "creator": "James Cook",
+        "id": "ant-src-cook-voyage-1777",
+        "repository": null,
+        "title": "A Voyage towards the South Pole and Round the World"
+      },
+      {
+        "creator": "Vincenzo Maria Coronelli",
+        "id": "ant-src-coronelli-atlante-veneto",
+        "repository": null,
+        "title": "Atlante Veneto"
+      },
+      {
+        "creator": "Vincenzo Maria Coronelli",
+        "id": "ant-src-coronelli-epitome-1693",
+        "repository": "Internet Archive (digitised copy)",
+        "title": "Epitome cosmografica, o compendiosa introduttione all'astronomia, geografia, & idrografia"
+      },
+      {
+        "creator": "Charles H. Cotter",
+        "id": "ant-src-cotter-nautical-astronomy",
+        "repository": null,
+        "title": "A History of Nautical Astronomy"
+      },
+      {
+        "creator": "Frank Debenham (ed.)",
+        "id": "ant-src-debenham-bellingshausen",
+        "repository": null,
+        "title": "The Voyage of Captain Bellingshausen to the Antarctic Seas, 1819-1821"
+      },
+      {
+        "creator": "Jules Sebastien Cesar Dumont d'Urville",
+        "id": "ant-src-durville-voyage",
+        "repository": "Heidelberg University Library (atlas volumes); Gallica (text volumes, unverified)",
+        "title": "Voyage au Pole Sud et dans l'Oceanie sur les corvettes l'Astrolabe et la Zelee"
+      },
+      {
+        "creator": "William Eisler",
+        "id": "ant-src-eisler-furthest-shore",
+        "repository": null,
+        "title": "The Furthest Shore: Images of Terra Australis from the Middle Ages to Captain Cook"
+      },
+      {
+        "creator": "Falklands Maritime Heritage Trust",
+        "id": "ant-src-endurance22-report",
+        "repository": null,
+        "title": "Endurance22 expedition: discovery of the wreck of Endurance"
+      },
+      {
+        "creator": "Ian N. Gregory and Paul S. Ell",
+        "id": "ant-src-gregory-ell-historical-gis",
+        "repository": null,
+        "title": "Historical GIS: Technologies, Methodologies and Scholarship"
+      },
+      {
+        "creator": "Alan Gurney",
+        "id": "ant-src-gurney-below-convergence",
+        "repository": null,
+        "title": "Below the Convergence: Voyages toward Antarctica, 1699-1839"
+      },
+      {
+        "creator": "Robert K. Headland",
+        "id": "ant-src-headland-chronology",
+        "repository": null,
+        "title": "A Chronology of Antarctic Exploration: A Synopsis of Events and Activities from the Earliest Times until the International Polar Years, 2007-09"
+      },
+      {
+        "creator": "Alfred Hiatt",
+        "id": "ant-src-hiatt-terra-incognita",
+        "repository": null,
+        "title": "Terra Incognita: Mapping the Antipodes before 1600"
+      },
+      {
+        "creator": "David Woodward (ed.)",
+        "id": "ant-src-hoc-vol3",
+        "repository": null,
+        "title": "The History of Cartography, Volume 3: Cartography in the European Renaissance"
+      },
+      {
+        "creator": "Antarctic Treaty Consultative Meeting",
+        "id": "ant-src-hsm-93",
+        "repository": "Antarctic Treaty Secretariat",
+        "title": "Historic Site and Monument No. 93: Wreck of Endurance"
+      },
+      {
+        "creator": "Donald S. Johnson",
+        "id": "ant-src-johnson-phantom-islands",
+        "repository": null,
+        "title": "Phantom Islands of the Atlantic"
+      },
+      {
+        "creator": "Anne Kelly Knowles (ed.)",
+        "id": "ant-src-knowles-placing-history",
+        "repository": null,
+        "title": "Placing History: How Maps, Spatial Data, and GIS Are Changing Historical Scholarship"
+      },
+      {
+        "creator": "Library of Congress, Geography and Map Division",
+        "id": "ant-src-loc-wilkes-atlas",
+        "repository": "Library of Congress",
+        "title": "Library of Congress record for the Atlas of the Narrative of the United States Exploring Expedition"
+      },
+      {
+        "creator": "Douglas Mawson",
+        "id": "ant-src-mawson-home-blizzard",
+        "repository": null,
+        "title": "The Home of the Blizzard"
+      },
+      {
+        "creator": "Marica Milanesi",
+        "id": "ant-src-milanesi-coronelli",
+        "repository": null,
+        "title": "Vincenzo Coronelli Cosmographer (1650-1718)"
+      },
+      {
+        "creator": "Hugh Robert Mill",
+        "id": "ant-src-mill-siege-south-pole",
+        "repository": null,
+        "title": "The Siege of the South Pole: The Story of Antarctic Exploration"
+      },
+      {
+        "creator": "Not recorded",
+        "id": "ant-src-polar-record-why-sink",
+        "repository": null,
+        "title": "Why did Endurance sink?"
+      },
+      {
+        "creator": "Raymond H. Ramsay",
+        "id": "ant-src-ramsay-no-longer-on-the-map",
+        "repository": null,
+        "title": "No Longer on the Map: Discovering Places That Never Were"
+      },
+      {
+        "creator": "Royal Museums Greenwich",
+        "id": "ant-src-rmg-cook-chart-1777",
+        "repository": "National Maritime Museum, Greenwich, London",
+        "title": "Royal Museums Greenwich collections record for the 1777 southern hemisphere chart, PAI4123"
+      },
+      {
+        "creator": "Royal Museums Greenwich",
+        "id": "ant-src-rmg-cook-chart-g201",
+        "repository": "National Maritime Museum, Greenwich, London",
+        "title": "Royal Museums Greenwich collections record for the 1777 southern hemisphere chart, G201:3/3"
+      },
+      {
+        "creator": "Royal Museums Greenwich",
+        "id": "ant-src-rmg-ice-chart-1874",
+        "repository": "National Maritime Museum, Greenwich, London",
+        "title": "Royal Museums Greenwich collections record for the 1874 southern hemisphere ice chart, NTY288:1/2(1)"
+      },
+      {
+        "creator": "Royal Museums Greenwich",
+        "id": "ant-src-rmg-ice-chart-1910",
+        "repository": "National Maritime Museum, Greenwich, London",
+        "title": "Royal Museums Greenwich collections record for the southern hemisphere ice chart, G288:1/2(2)"
+      },
+      {
+        "creator": "James Clark Ross",
+        "id": "ant-src-ross-voyage-1847",
+        "repository": null,
+        "title": "A Voyage of Discovery and Research in the Southern and Antarctic Regions, during the years 1839-43"
+      },
+      {
+        "creator": "Robert Falcon Scott",
+        "id": "ant-src-scott-voyage-discovery",
+        "repository": null,
+        "title": "The Voyage of the Discovery"
+      },
+      {
+        "creator": "Ernest Shackleton",
+        "id": "ant-src-shackleton-heart-antarctic",
+        "repository": null,
+        "title": "The Heart of the Antarctic"
+      },
+      {
+        "creator": "Ernest Shackleton",
+        "id": "ant-src-shackleton-south-1919",
+        "repository": null,
+        "title": "South: The Story of Shackleton's Last Expedition, 1914-1917"
+      },
+      {
+        "creator": "Avan Judd Stallard",
+        "id": "ant-src-stallard-antipodes",
+        "repository": null,
+        "title": "Antipodes: In Search of the Southern Continent"
+      },
+      {
+        "creator": "James Weddell",
+        "id": "ant-src-weddell-voyage-1825",
+        "repository": null,
+        "title": "A Voyage towards the South Pole, performed in the years 1822-24"
+      },
+      {
+        "creator": "Charles Wilkes",
+        "id": "ant-src-wilkes-narrative-1844",
+        "repository": null,
+        "title": "Narrative of the United States Exploring Expedition, during the years 1838-1842"
+      },
+      {
+        "creator": "Frank Arthur Worsley",
+        "id": "ant-src-worsley-boat-journey",
+        "repository": null,
+        "title": "Shackleton's Boat Journey"
+      },
+      {
+        "creator": "Frank Arthur Worsley",
+        "id": "ant-src-worsley-endurance-1931",
+        "repository": null,
+        "title": "Endurance: An Epic of Polar Adventure"
+      },
+      {
+        "creator": "Fabian Gottlieb von Bellingshausen",
+        "id": "ant-obj-bellingshausen-atlas",
+        "repository": null,
+        "title": "Bellingshausen expedition chart material (exact plates to be identified)"
+      },
+      {
+        "creator": "Willem or Joan Blaeu",
+        "id": "ant-obj-blaeu-world",
+        "repository": null,
+        "title": "Blaeu world map (comparator, exact object to be selected)"
+      },
+      {
+        "creator": "William Whitchurch (engraver), after James Cook",
+        "id": "ant-obj-cook-southern-hemisphere-1777",
+        "repository": "National Maritime Museum, Greenwich, London",
+        "title": "A Chart of the Southern Hemisphere, according to the latest Discoveries with the Tracks of the Resolution, Captn Cook and the Adventure, Captn Furneaux, from 1772 to 1775"
+      },
+      {
+        "creator": "Johann George Forster; William Whitchurch (engraver), after James Cook",
+        "id": "ant-obj-cook-southern-hemisphere-1777-alt",
+        "repository": "National Maritime Museum, Greenwich, London",
+        "title": "A chart of the Southern Hemisphere according to the latest discoveries: with the tracks of the Resolution, Capn Cook: and the Adventure Capn Furneaux from 1772 to 1775"
+      },
+      {
+        "creator": "Vincenzo Maria Coronelli",
+        "id": "ant-obj-coronelli-atlante-polar",
+        "repository": "David Rumsey Historical Map Collection",
+        "title": "Polo Antarctico"
+      },
+      {
+        "creator": "Vincenzo Maria Coronelli",
+        "id": "ant-obj-coronelli-globe-1688",
+        "repository": "State Library of New South Wales (the printed gores); David Rumsey Historical Map Collection (the images)",
+        "title": "Globo della Terra di tre piedi, e mezzo di diametro - printed gores and polar calottes"
+      },
+      {
+        "creator": "Vincenzo Maria Coronelli",
+        "id": "ant-obj-coronelli-polo-artiche",
+        "repository": "David Rumsey Historical Map Collection",
+        "title": "Polo Artiche"
+      },
+      {
+        "creator": "Vincenzo Maria Coronelli",
+        "id": "ant-obj-coronelli-terre-artiche",
+        "repository": "David Rumsey Historical Map Collection",
+        "title": "Terre Artiche"
+      },
+      {
+        "creator": "Jules Sebastien Cesar Dumont d'Urville",
+        "id": "ant-obj-durville-atlas",
+        "repository": "Heidelberg University Library",
+        "title": "Atlas plates from Voyage au Pole Sud et dans l'Oceanie (exact plates to be identified)"
+      },
+      {
+        "creator": "Oronce Fine",
+        "id": "ant-obj-fine-1531",
+        "repository": "David Rumsey Historical Map Collection",
+        "title": "Nova, et integra universi orbis descriptio"
+      },
+      {
+        "creator": "Imperial Trans-Antarctic Expedition",
+        "id": "ant-obj-ite-plan-chart",
+        "repository": "Scott Polar Research Institute",
+        "title": "Imperial Trans-Antarctic Expedition plan chart (exact object to be identified)"
+      },
+      {
+        "creator": "Gerardus Mercator",
+        "id": "ant-obj-mercator-1569",
+        "repository": null,
+        "title": "Nova et aucta orbis terrae descriptio ad usum navigantium emendate accommodata"
+      },
+      {
+        "creator": "Hugh Robert Mill",
+        "id": "ant-obj-mill-chart-1905",
+        "repository": null,
+        "title": "Chart material in The Siege of the South Pole (exact plates to be identified)"
+      },
+      {
+        "creator": "Abraham Ortelius",
+        "id": "ant-obj-ortelius-typus-1570",
+        "repository": "David Rumsey Historical Map Collection",
+        "title": "Typus Orbis Terrarum"
+      },
+      {
+        "creator": "James Clark Ross",
+        "id": "ant-obj-ross-south-polar-chart",
+        "repository": null,
+        "title": "Ross south polar chart material (exact sheets to be identified)"
+      },
+      {
+        "creator": "HM Admiralty; Robert Christopher Carrington; Malby and Son",
+        "id": "ant-obj-ukho-ice-chart-1874",
+        "repository": "National Maritime Museum, Greenwich, London",
+        "title": "ICE CHART OF THE SOUTHERN HEMISPHERE Compiled from the Voyages of Cook 1772-5, Bellinghausen 1819-21, Weddell 1822-4, Foster 1828-9, Biscoe 1830-2, Balleny 1839, D'Urville 1839, Wilkes 1839 and Ross 1841-2-3 From the papers on Ice-bergs in the Southern Ocean by Towson 1855-59"
+      },
+      {
+        "creator": "United Kingdom Hydrographic Office; Carrington; Thomas Malby",
+        "id": "ant-obj-ukho-ice-chart-1910",
+        "repository": "National Maritime Museum, Greenwich, London",
+        "title": "Ice chart of the southern hemisphere compiled from the voyages of Cook 1772-5, Bellingshausen 1819-21, Weddell 1822-4, Foster 1828-9, Biscoe 1830-2, Balleny 1839, D'Urville 1839, Wilkes 1839, Ross 1841-2-3, Scott 1901-4, and Shackleton 1908-9"
+      },
+      {
+        "creator": "James Weddell",
+        "id": "ant-obj-weddell-chart-1825",
+        "repository": null,
+        "title": "Chart of the South Polar Sea (as issued with Weddell's Voyage)"
+      },
+      {
+        "creator": "Charles Wilkes; United States Exploring Expedition",
+        "id": "ant-obj-wilkes-antarctic-chart",
+        "repository": "Library of Congress, Geography and Map Division",
+        "title": "Map of the Antarctic continent, in the Atlas of the Narrative of the United States Exploring Expedition"
+      },
+      {
+        "creator": "Frank Arthur Worsley",
+        "id": "ant-obj-worsley-drift-chart",
+        "repository": "Scott Polar Research Institute",
+        "title": "Worsley drift and boat-journey chart material (exact object to be identified)"
+      }
+    ]
+  },
   "evidenceClasses": [
     "conjectured",
     "dead_reckoning",
@@ -57,6 +440,24 @@
     "data/antarctica/tracks.csv": "0872a93703e8fcc944869af0fe2947f6f9cf65857e231861e7b3a1ae75f9958f"
   },
   "kind": "pilot_research_release",
+  "knownLimits": [
+    {
+      "id": "ant-gap-drift-position-table",
+      "statement": "No reviewed table of dated Endurance positions has been compiled from a primary or scholarly source."
+    },
+    {
+      "id": "ant-gap-durville-charts",
+      "statement": "No Dumont d'Urville atlas plate has been identified."
+    },
+    {
+      "id": "ant-gap-endurance22-position",
+      "statement": "The Endurance22 site returned 403 and the Antarctic Treaty HSM 93 entry could not be retrieved. The 1915 position now has a reviewed source; the 2022 position still does not."
+    },
+    {
+      "id": "ant-gap-fine-mercator-ortelius-states",
+      "statement": "No holding copy or plate state has been identified for the Mercator 1569 world map."
+    }
+  ],
   "layerCounts": {
     "antarctica-conjectured-south": 1,
     "antarctica-expedition-tracks": 5,
@@ -177,6 +578,143 @@
   "publicRecords": 0,
   "release": "ant-pilot-0.1",
   "reviewedClaims": 0,
+  "reviews": {
+    "chart-contributions": {
+      "byState": {
+        "normalized": 12
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    },
+    "claims": {
+      "byState": {
+        "source_checked": 7,
+        "unreviewed": 16
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    },
+    "coastline-chronology": {
+      "byState": {
+        "raw": 6
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    },
+    "expedition-phases": {
+      "byState": {
+        "normalized": 1,
+        "raw": 8
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    },
+    "expeditions": {
+      "byState": {
+        "raw": 16
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    },
+    "feature-evidence": {
+      "byState": {
+        "normalized": 2,
+        "raw": 5
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    },
+    "feature-map-objects": {
+      "byState": {
+        "normalized": 2,
+        "raw": 2
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    },
+    "features": {
+      "byState": {
+        "normalized": 2,
+        "raw": 2
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    },
+    "ghost-geographies": {
+      "byState": {
+        "raw": 15
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    },
+    "map-objects": {
+      "byState": {
+        "candidate": 16,
+        "source_checked": 4
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    },
+    "names": {
+      "byState": {
+        "normalized": 1,
+        "raw": 1
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    },
+    "observations": {
+      "byState": {
+        "normalized": 30,
+        "raw": 15
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    },
+    "priority-claims": {
+      "byState": {
+        "unreviewed": 6
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    },
+    "sources": {
+      "byState": {
+        "candidate": 35,
+        "source_checked": 8
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    },
+    "terminology": {
+      "byState": {
+        "unreviewed": 17
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    },
+    "tracks": {
+      "byState": {
+        "normalized": 1,
+        "raw": 4
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    }
+  },
+  "rights": {
+    "map-objects": {
+      "no_known_restrictions": 1,
+      "public_domain_work": 13,
+      "rights_review_required": 6
+    },
+    "sources": {
+      "in_copyright": 21,
+      "no_known_restrictions": 2,
+      "public_domain_text": 13,
+      "rights_review_required": 7
+    }
+  },
   "schemaVersion": 1,
   "verifiedObjects": 10
 }

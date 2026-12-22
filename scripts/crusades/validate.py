@@ -13,13 +13,14 @@ Run with `npm run crusades:validate`; it also runs inside `npm run build`.
 from __future__ import annotations
 
 import csv
-import hashlib
-import json
 import re
 import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(REPO / "scripts" / "lib"))
+import release_manifest  # noqa: E402
+
 DATA = REPO / "data" / "crusades"
 RELEASE = DATA / "release" / "cru-pilot-0.1"
 
@@ -704,31 +705,12 @@ def validate_roles(errors: list[str], places: set[str], sources: set[str]) -> No
 
 
 def validate_release(errors: list[str]) -> None:
-    """Check the compiled pilot against the hashes it recorded (KAN-388).
-
-    The rule that catches a table edited but never rebuilt. Without it every
-    other check here would pass against inputs the published assets no longer
-    describe.
-    """
-    manifest_path = RELEASE / "manifest.json"
-    if not manifest_path.exists():
-        errors.append("release: manifest.json is missing; run `make crusades`")
+    """Check the compiled release against its manifest (KAN-508), then its own honesty condition."""
+    manifest = release_manifest.check(
+        errors, RELEASE / "manifest.json", root=REPO, rebuild="make crusades"
+    )
+    if manifest is None:
         return
-    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-
-    for relative, recorded in sorted(manifest.get("inputs", {}).items()):
-        path = REPO / relative
-        if not path.exists():
-            errors.append(f"release: input {relative} is in the manifest but not on disk")
-        elif hashlib.sha256(path.read_bytes()).hexdigest() != recorded:
-            errors.append(f"release: {relative} has changed since the last build")
-
-    for relative, recorded in sorted(manifest.get("outputs", {}).items()):
-        path = REPO / relative
-        if not path.exists():
-            errors.append(f"release: output {relative} is missing; run `make crusades`")
-        elif hashlib.sha256(path.read_bytes()).hexdigest() != recorded["sha256"]:
-            errors.append(f"release: {relative} does not match its recorded hash")
 
     if manifest.get("clearedWitnesses", 0) != 0:
         errors.append(

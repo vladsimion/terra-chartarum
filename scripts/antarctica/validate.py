@@ -19,14 +19,13 @@ Run with `npm run antarctica:validate`; it also runs inside `npm run build`.
 from __future__ import annotations
 
 import csv
-import hashlib
-import json
 import re
 import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / "scripts" / "lib"))
+import release_manifest  # noqa: E402
 import source_gaps  # noqa: E402
 
 DATA = REPO / "data" / "antarctica"
@@ -758,35 +757,12 @@ def promotion_rules(errors: list[str], label: str, row: dict[str, str]) -> None:
 
 
 def validate_release(errors: list[str]) -> None:
-    """Check the compiled release against the hashes it recorded.
-
-    This is the rule that catches a table edited but never rebuilt. Without it
-    every other check here would pass against inputs the published assets do not
-    describe, which is the quietest way for a dataset to become a lie.
-    """
-    manifest_path = RELEASE / "manifest.json"
-    if not manifest_path.exists():
-        errors.append("release: manifest.json is missing; run `make antarctica`")
+    """Check the compiled release against its manifest (KAN-508), then its own honesty condition."""
+    manifest = release_manifest.check(
+        errors, RELEASE / "manifest.json", root=REPO, rebuild="make antarctica"
+    )
+    if manifest is None:
         return
-    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-
-    for relative, recorded in sorted(manifest.get("inputs", {}).items()):
-        path = REPO / relative
-        if not path.exists():
-            errors.append(f"release: input {relative} is in the manifest but not on disk")
-            continue
-        actual = hashlib.sha256(path.read_bytes()).hexdigest()
-        if actual != recorded:
-            errors.append(f"release: {relative} has changed since the last build")
-
-    for relative, recorded in sorted(manifest.get("outputs", {}).items()):
-        path = REPO / relative
-        if not path.exists():
-            errors.append(f"release: output {relative} is missing; run `make antarctica`")
-            continue
-        payload = path.read_bytes()
-        if hashlib.sha256(payload).hexdigest() != recorded["sha256"]:
-            errors.append(f"release: {relative} does not match its recorded hash")
 
     # The pilot's own honesty condition, asserted against the compiled output
     # rather than against the tables, because the output is what ships.

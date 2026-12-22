@@ -21,9 +21,13 @@ import csv
 import hashlib
 import json
 import re
+import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(REPO / "scripts" / "lib"))
+import release_manifest  # noqa: E402
+
 DATA = REPO / "data" / "dacia"
 
 # "Not yet established", as opposed to "empty". Tolerated only while a record
@@ -1149,36 +1153,16 @@ def validate_release(ranks, errors: list[str]) -> None:
     Recording the hash of every input is what lets a bare python3 detect a table
     edit that was never rebuilt, without re-reading the Parquet or the GeoJSON.
     """
-    path = DATA / RELEASE_MANIFEST
-    if not path.exists():
-        errors.append(f"missing release manifest: {path.relative_to(REPO)}; run make dacia")
+    manifest = release_manifest.check(
+        errors, DATA / RELEASE_MANIFEST, root=REPO, rebuild="make dacia"
+    )
+    if manifest is None:
         return
-    manifest = json.loads(path.read_text(encoding="utf-8"))
 
     if manifest.get("schemaVersion") != 1:
         errors.append("release: unsupported schemaVersion")
     if manifest.get("kind") != "pilot_research_release":
         errors.append("release: CND 0.1 must be versioned as a pilot/research release")
-    if not manifest.get("licence"):
-        errors.append("release: the manifest must summarise the licence")
-
-    for name, recorded in sorted(manifest.get("inputs", {}).items()):
-        source = REPO / name
-        if not source.exists():
-            errors.append(f"release: manifest records a missing input {name}")
-        elif hashlib.sha256(source.read_bytes()).hexdigest() != recorded:
-            errors.append(f"release: {name} changed since the last build; run make dacia")
-
-    for name, entry in sorted(manifest.get("outputs", {}).items()):
-        output = REPO / name
-        if not output.exists():
-            errors.append(f"release: manifest records a missing output {name}")
-            continue
-        payload = output.read_bytes()
-        if hashlib.sha256(payload).hexdigest() != entry.get("sha256"):
-            errors.append(f"release: {name} does not match its manifest hash; run make dacia")
-        if len(payload) != entry.get("bytes"):
-            errors.append(f"release: {name} does not match its manifest byte length")
 
     # The public tier is a claim about review, so it is checked against the
     # tables rather than trusted from the manifest.
@@ -1194,10 +1178,11 @@ def validate_release(ranks, errors: list[str]) -> None:
 def validate_v1_candidate(errors: list[str]) -> None:
     """KAN-364..366: a complete candidate may build; a blocked one may not claim release."""
     path = DATA / V1_MANIFEST
-    if not path.exists():
-        errors.append(f"missing CND v1 candidate manifest: {path.relative_to(REPO)}; run make dacia")
+    manifest = release_manifest.check(
+        errors, path, root=REPO, rebuild="make dacia", label="CND v1 candidate"
+    )
+    if manifest is None:
         return
-    manifest = json.loads(path.read_text(encoding="utf-8"))
     release_dir = path.parent
     required = {
         *(f"{name}.{suffix}" for name in ("places", "sources", "attestations", "transcriptions", "name-uses", "name-use-edges") for suffix in ("csv", "parquet")),
@@ -1217,23 +1202,6 @@ def validate_v1_candidate(errors: list[str]) -> None:
     audit_input = f"data/dacia/{V1_QA_AUDIT}"
     if audit_input not in manifest.get("inputs", {}):
         errors.append("CND v1 candidate: manifest must hash the KAN-365 QA audit")
-
-    for name, recorded in sorted(manifest.get("inputs", {}).items()):
-        source = REPO / name
-        if not source.exists():
-            errors.append(f"CND v1 candidate: manifest records a missing input {name}")
-        elif hashlib.sha256(source.read_bytes()).hexdigest() != recorded:
-            errors.append(f"CND v1 candidate: {name} changed since the last build; run make dacia")
-    for name, entry in sorted(manifest.get("outputs", {}).items()):
-        output = REPO / name
-        if not output.exists():
-            errors.append(f"CND v1 candidate: manifest records a missing output {name}")
-            continue
-        payload = output.read_bytes()
-        if hashlib.sha256(payload).hexdigest() != entry.get("sha256"):
-            errors.append(f"CND v1 candidate: {name} does not match its manifest hash")
-        if len(payload) != entry.get("bytes"):
-            errors.append(f"CND v1 candidate: {name} does not match its manifest byte length")
 
     qa_path = release_dir / "qa.json"
     if not qa_path.exists():
