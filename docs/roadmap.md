@@ -39,6 +39,23 @@ release.
 > the successor at https://terra-chartarum.org/ as drafts (successor ADR 0026). The
 > calendar is kept as a record of what was planned.
 
+### Current calendar (approved 22 December 2026, KAN-573)
+
+The freeze described above ended when this edition went live again (#208). The six
+essays it held now follow this calendar, which replaces their rows in the table
+further down. Each scheduled essay is published by the daily build on its day.
+
+| Date       | Essay                         | Room    | State                                               |
+| ---------- | ----------------------------- | ------- | --------------------------------------------------- |
+| 2027-01-05 | When Maps Create Countries    | Border  | scheduled                                           |
+| 2027-01-19 | Invisible Maps of Migration   | Road    | scheduled                                           |
+| 2027-02-02 | The Geography of Power        | City    | scheduled                                           |
+| 2027-02-16 | Palimpsest Landscapes         | Archive | scheduled                                           |
+| 2027-03-02 | Classification Is Cartography | Theatre | scheduled                                           |
+| 2027-03-16 | The Cartography of Empire     | Border  | target only; two claims to check in printed studies |
+
+### Calendar before the freeze
+
 Held essays are **scheduled, not shelved**. Nine carry real `releaseAt` dates and
 publish one a month on the 1st; essays produced by a research programme release on
 the 15th when their gates close, at most one a month.
