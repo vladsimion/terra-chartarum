@@ -335,8 +335,7 @@ test('reordering a room is one commit, by keyboard', async ({ page }) => {
   await expect(page.locator('[data-committed]')).toContainText('Reorder room map');
   expect(writes.filter(({ path }) => path.endsWith('/git/commits'))).toHaveLength(1);
   for (const { path, content } of tree(writes)) {
-    const source = readFileSync(resolve(ROOT, path), 'utf8');
-    expect(content.replace(/^order: .*$/m, '')).toBe(source.replace(/^order: .*$/m, ''));
+    expect(content.replace(/^order: .*$/m, '')).toBe(source(path).replace(/^order: .*$/m, ''));
   }
 });
 
