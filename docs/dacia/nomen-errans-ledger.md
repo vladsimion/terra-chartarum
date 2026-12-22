@@ -52,13 +52,16 @@ the same thing as this ledger, so it was merged and not kept as a second dataset
 | `dn-0007` Ortelius's Parergon      | Already `nmu-dacia-antiquarian`; fuller reading below                                |
 | `dn-0009` Lazius, 1570             | Already `nmu-dacia-transilvania-lazius-1570` and `nmu-dacia-transalpina-lazius-1570` |
 
-The new rows and their three edges are `normalized`, so the essay counts and names
-them as withheld and draws none of them.
+**The two late provinces are reviewed; Ptolemy's Dacia is not.** Vlad Simion checked
+both names on the page image of Seeck, p. 10, on 2026-12-22: under _Prouinciae Daciae
+quinque_ (Or. III.14), III.15 prints "Dacia mediterranea" and III.16 "Dacia ripensis".
+The essay therefore shows both. The archive had pointed to the Barrington Atlas
+without a page.
 
-**The two late provinces cite the _Notitia_, not the Barrington Atlas.** The archive
-pointed to Barrington without a page. Or. III.14-19 lists both names among the five
-provinces of Dacia. They were read in an online transcription, so a reviewer still
-has to check pp. 9-10 of Seeck.
+**What that check does not cover.** The register gives names only. Where the two
+provinces lay is conventional knowledge, not something Or. III states. Their period,
+395 to 420, is the corpus's date for the register. The three new edges are still
+`normalized`, so no line is drawn to either province.
 
 **The Peutinger map is left out because it never writes _Dacia_.** By the archive's
 reading, its segments VII and VIII name the Dacians as a people, "Dagae" and
@@ -214,7 +217,7 @@ line only when its own row is `reviewed` or higher and both endpoint nodes are
 visible. A continuity row still has the stricter validator rule that it must
 cite an attestation.
 
-The current result is six nodes and eight lines. All ten Dacia edge rows have
+The current result is eight nodes and eight lines. All ten Dacia edge rows have
 now had a human review, and eight of them connect two visible nodes. The other
 two do not: `nue-dacia-antiquarian-reception` and `nue-dacia-scandinavia-church`
 each land on a use that is still `normalized`, and an edge becomes a line only

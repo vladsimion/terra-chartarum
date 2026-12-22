@@ -215,7 +215,7 @@
   "inputs": {
     "data/dacia/attestations.csv": "92b28a1452441fbbdebdad342486fee23dcff8279b15c4c9f77f466fefa6b18e",
     "data/dacia/name-use-edges.csv": "f73fcff6cf4f1ac0bd54e951b7b37192f20850ff4b76519242b56deb3aa2327b",
-    "data/dacia/name-uses.csv": "1a04a595fd23dbe168bd28e73c55a88a1118d277bb4d38c14cffa02ed0220fee",
+    "data/dacia/name-uses.csv": "24f756221f17490b66f8dee0fa0a63291c1f9a0a77ef7222bb555bf1f6c5bb6e",
     "data/dacia/places.csv": "c5a2ed3917e1d42db72d388df2a5abe3d5b7b3513612e861864a21f8d0a83e76",
     "data/dacia/reference/cnd-id-migrations.csv": "d8c4866a8df5db0d02b433bfaa692dad2b246f057658e92e4e074cc468027e5d",
     "data/dacia/reference/cnd-v1-qa.json": "91dc5dd2188256d12e045888b9704346cfbd2e5dce6cb38a8c7a749a3942f616",
@@ -281,8 +281,8 @@
       "sha256": "59445409637f229ade5fd3f6902fcbd12b885d5f035168540192ea4f3ff833a9"
     },
     "data/dacia/release/cnd-1.0-rc1/cnd.jsonld": {
-      "bytes": 302387,
-      "sha256": "905e2a3ee6e0d539c3c6f3539ab7a3dafcd19d728f9b401d61f54d8eb1109704"
+      "bytes": 302433,
+      "sha256": "75642a4d71809c55a259bbe5b1da02d80d4093612a943e59f01b5da10ae98450"
     },
     "data/dacia/release/cnd-1.0-rc1/name-use-edges.csv": {
       "bytes": 6691,
@@ -293,12 +293,12 @@
       "sha256": "a83370fb0a6603d1899c9c3ffb9985a3375a6ee9848c75ea79f0de63d2e7adae"
     },
     "data/dacia/release/cnd-1.0-rc1/name-uses.csv": {
-      "bytes": 9143,
-      "sha256": "1748055c96da3a11577a0aa40cbd4adb031950ef0106f2ffb13e2b1f2446f403"
+      "bytes": 9189,
+      "sha256": "a66c48d05a39effbe995e1e420a714f796485ee6285be6a12a1404d6c7abd4f5"
     },
     "data/dacia/release/cnd-1.0-rc1/name-uses.parquet": {
-      "bytes": 7177,
-      "sha256": "4ba091b69d3493a40d0f4bcb363d8ad1864ddb4eb79e7af541370c0dd8d7470f"
+      "bytes": 7197,
+      "sha256": "d525213b7816cbce57b030a3548c39ddfc0af4fe11bc0d317183b58076374605"
     },
     "data/dacia/release/cnd-1.0-rc1/places.csv": {
       "bytes": 31525,
@@ -355,11 +355,11 @@
     },
     "name-uses": {
       "byState": {
-        "normalized": 8,
-        "reviewed": 8
+        "normalized": 6,
+        "reviewed": 10
       },
       "firstReviewed": "2026-08-25",
-      "lastReviewed": "2026-12-19"
+      "lastReviewed": "2026-12-22"
     },
     "places": {
       "byState": {

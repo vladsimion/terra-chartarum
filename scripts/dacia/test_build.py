@@ -348,8 +348,20 @@ def test_the_flow_never_draws_an_unreviewed_relationship():
         "nue-dacia-aureliana-ripensis",
         "nue-dacia-aureliana-mediterranea",
     }
+    # Every withheld edge needs a reason, and each reason has to be the only one
+    # for some edge. The two edges to the late provinces (KAN-560) join visible
+    # nodes, so only their own review state keeps them off the figure.
+    only_endpoint, only_review = set(), set()
     for relation in slice_["withheldRelations"]:
-        assert not {relation["from"], relation["to"]} <= public, relation["id"]
+        hidden_endpoint = not {relation["from"], relation["to"]} <= public
+        unreviewed = relation["reviewState"] not in build.NOMEN_ERRANS_PUBLIC_STATES
+        assert hidden_endpoint or unreviewed, relation["id"]
+        if hidden_endpoint and not unreviewed:
+            only_endpoint.add(relation["id"])
+        if unreviewed and not hidden_endpoint:
+            only_review.add(relation["id"])
+    assert only_endpoint == {"nue-dacia-antiquarian-reception", "nue-dacia-scandinavia-church"}
+    assert only_review == {"nue-dacia-aureliana-ripensis", "nue-dacia-aureliana-mediterranea"}
 
 
 def test_a_reviewed_relationship_reaches_the_flow_from_the_ledger():
