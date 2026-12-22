@@ -27,10 +27,20 @@ const built = JSON.parse(readFileSync(resolve(ROOT, 'admin/dist/index.json'), 'u
   manifests: { id: string; path: string; stage: string; problems: Record<string, string[]> }[];
   programmes: { id: string; path: string; state: string }[];
 };
-const live = (kind: string) =>
-  built.records.filter(
-    (record) => record.kind === kind && !record.withdrawn && record.releaseAt < '2026-12-01',
-  );
+
+/**
+ * Every record is live here, whatever its state in the repository: holding or
+ * withdrawing one from the console must not turn this suite red.
+ */
+for (const record of built.records) {
+  record.releaseAt = '2026-01-01';
+  record.withdrawn = null;
+}
+const source = (path: string) =>
+  readFileSync(resolve(ROOT, path), 'utf8')
+    .replace(/^withdrawn:\n(?: .*\n)+/m, '')
+    .replace(/^releaseAt: .*$/m, "releaseAt: '2026-01-01'");
+const all = (kind: string) => built.records.filter((record) => record.kind === kind);
 
 interface Write {
   method: string;
@@ -63,7 +73,10 @@ async function github(
       ),
     );
   }
+  await page.route('**/index.json', (route) => route.fulfill({ json: built }));
   await page.route(`${API}**`, async (route) => {
+    // Answers take time, as GitHub's do, so a test that forgets to wait fails every time.
+    await new Promise((done) => setTimeout(done, 100));
     const request = route.request();
     const path = decodeURIComponent(request.url().slice(API.length));
     const method = request.method();
@@ -106,7 +119,7 @@ async function github(
       if (path.startsWith(`${REPO}/git/commits/`)) return json({ tree: { sha: 'base' } });
       const file = path.match(/\/contents\/(.+)\?ref=/)?.[1];
       if (file) {
-        return route.fulfill({ body: readFileSync(resolve(ROOT, file)), headers: cors });
+        return route.fulfill({ body: source(file), headers: cors });
       }
       if (path.includes('/check-runs')) {
         const run = { name: 'CI', status: 'completed', conclusion: 'success', html_url: '#' };
@@ -175,8 +188,9 @@ test('holding an essay is one reviewed commit that changes one line', async ({ p
   await expect(page.locator('[data-checks]')).toHaveText('Passed: all 1 checks');
   const [file, ...others] = tree(writes);
   expect(others).toEqual([]);
-  const source = readFileSync(resolve(ROOT, 'src/content/essays/cartography.md'), 'utf8');
-  expect(file.content).toBe(source.replace(/^releaseAt: .*$/m, "releaseAt: '2099-01-01'"));
+  expect(file.content).toBe(
+    source('src/content/essays/cartography.md').replace("'2026-01-01'", "'2099-01-01'"),
+  );
   expect(writes.at(-1)).toMatchObject({ method: 'PATCH', body: { sha: 'c0ffee', force: false } });
 });
 
@@ -204,10 +218,8 @@ test('withdrawing an essay offers its own maps, unticked', async ({ page }) => {
 });
 
 test('a map used by a live essay cannot be held', async ({ page }) => {
-  const essays = new Set(live('essay').map(({ id }) => id));
-  const map =
-    live('map').find(({ essaySlug }) => essays.has(essaySlug!)) ??
-    built.records.find((record) => record.kind === 'map' && essays.has(record.essaySlug!))!;
+  const essays = new Set(all('essay').map(({ id }) => id));
+  const map = all('map').find(({ essaySlug }) => essays.has(essaySlug!))!;
   const writes = await github(page);
   await page.goto(`/maps/${map.id}/`);
   await page.getByRole('button', { name: 'Hold' }).click();
@@ -217,7 +229,7 @@ test('a map used by a live essay cannot be held', async ({ page }) => {
 });
 
 test('a new headline clears the old one in the same commit', async ({ page }) => {
-  const old = live('essay').find(({ roomAnchor }) => roomAnchor)!;
+  const old = all('essay').find(({ roomAnchor }) => roomAnchor)!;
   const next = built.records.find(
     (record) => record.kind === 'essay' && record.room === old.room && !record.roomAnchor,
   )!;
@@ -323,8 +335,7 @@ test('reordering a room is one commit, by keyboard', async ({ page }) => {
   await expect(page.locator('[data-committed]')).toContainText('Reorder room map');
   expect(writes.filter(({ path }) => path.endsWith('/git/commits'))).toHaveLength(1);
   for (const { path, content } of tree(writes)) {
-    const source = readFileSync(resolve(ROOT, path), 'utf8');
-    expect(content.replace(/^order: .*$/m, '')).toBe(source.replace(/^order: .*$/m, ''));
+    expect(content.replace(/^order: .*$/m, '')).toBe(source(path).replace(/^order: .*$/m, ''));
   }
 });
 

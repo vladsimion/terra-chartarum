@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { ALL_MAPS, CORPUS, HistoricalMapSchema } from './corpus';
 import { readMapRecords } from './map-records';
+import { isReleased } from './release';
 
 // Map records as data (D8, D13 / KAN-576).
 
@@ -13,10 +14,11 @@ describe('map records', () => {
     }
   });
 
-  it('keeps every map public: the collection lists the same 59 maps', () => {
+  it('lists every map that is released and not withdrawn, and no other', () => {
+    // Which maps those are is the editor's choice, changed from the console (KAN-578).
     expect(ALL_MAPS).toHaveLength(59);
-    expect(CORPUS.map((m) => m.id)).toEqual(ALL_MAPS.map((m) => m.id));
-    expect(ALL_MAPS.every((m) => m.releaseAt <= '2026-12-21' && !m.withdrawn)).toBe(true);
+    const open = ALL_MAPS.filter((m) => isReleased(m.releaseAt) && !m.withdrawn);
+    expect(CORPUS.map((m) => m.id)).toEqual(open.map((m) => m.id));
   });
 
   it('orders the collection by year, then id', () => {

@@ -15,7 +15,6 @@ describe('loadIndex', async () => {
 
   it('has every map record', () => {
     expect(index.maps).toHaveLength(files('data/maps', /\.yaml$/).length);
-    expect(index.maps.every((map) => map.state === 'live')).toBe(true);
   });
 
   it('has every written essay except the template, and every manifest', () => {
