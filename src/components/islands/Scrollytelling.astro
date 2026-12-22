@@ -232,6 +232,13 @@ const { align = 'right', label = 'Scrollytelling', returnLabel = 'Figure' } = As
       opacity var(--dur) var(--ease-out),
       border-color var(--dur) var(--ease-out);
   }
+  /*
+   * The gold link colour is darker than ink, so at 0.6 it falls to 4.21:1. A link
+   * in a dimmed step takes the ink colour; its underline still marks it (KAN-566).
+   */
+  .scrolly-steps :global([data-scrolly-step]:not([data-active]) a) {
+    color: var(--ink);
+  }
   .scrolly-steps :global([data-scrolly-step][data-active]) {
     opacity: 1;
     border-color: var(--gold);
