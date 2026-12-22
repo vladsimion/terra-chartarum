@@ -1,0 +1,83 @@
+---
+// The head of the essay apparatus (KAN-571): what the essay argues and which
+// version this is. Renders nothing for an essay that declares neither.
+import { currentVersion, type ChangelogEntry } from '../lib/apparatus';
+
+interface Props {
+  thesis?: string;
+  changelog: ChangelogEntry[];
+  /** Whether EssayApparatus has notes or open items to link to. */
+  hasNotes: boolean;
+  hasOpen: boolean;
+}
+const { thesis, changelog, hasNotes, hasOpen } = Astro.props;
+const version = currentVersion(changelog);
+---
+
+{
+  (thesis || version) && (
+    <aside class="essay-thesis" aria-label="About this essay">
+      {thesis && (
+        <>
+          <p class="label">Thesis</p>
+          <p class="thesis">{thesis}</p>
+        </>
+      )}
+      <ul class="meta">
+        {version && (
+          <li>
+            <a href="#essay-versions">Version {version.version.slice(1)}</a>,{' '}
+            <time datetime={version.on}>{version.on}</time>
+          </li>
+        )}
+        {hasNotes && (
+          <li>
+            <a href="#essay-notes">Notes</a>
+          </li>
+        )}
+        {hasOpen && (
+          <li>
+            <a href="#essay-open">Still open</a>
+          </li>
+        )}
+      </ul>
+    </aside>
+  )
+}
+
+<style>
+  .essay-thesis {
+    max-width: var(--prose-max);
+    margin-block: 0 2.5rem;
+    padding-inline-start: 1.2rem;
+    border-inline-start: 2px solid var(--line);
+  }
+  .label {
+    margin: 0 0 0.4rem;
+    color: var(--ink-muted);
+    font-family: var(--font-mono);
+    font-size: var(--step--1);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .thesis {
+    margin: 0 0 0.8rem;
+    font-size: var(--step-1);
+    line-height: 1.45;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 1.4rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    color: var(--ink-muted);
+    font-family: var(--font-mono);
+    font-size: var(--step--1);
+  }
+  .meta a {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+</style>

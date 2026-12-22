@@ -6,9 +6,12 @@ import RoomPath from '../../components/RoomPath.astro';
 import RelatedByRoom from '../../components/RelatedByRoom.astro';
 import EssayHero from '../../components/EssayHero.astro';
 import MetaLens from '../../components/MetaLens.astro';
+import EssayThesis from '../../components/EssayThesis.astro';
+import EssayApparatus from '../../components/EssayApparatus.astro';
 import CiteExport from '../../components/islands/CiteExport.astro';
 import { getRoomPath, getRelatedByRoom } from '../../lib/room-content';
 import type { CiteInput } from '../../lib/cite';
+import { currentVersion } from '../../lib/apparatus';
 import { articleSchema, breadcrumbSchema } from '../../lib/structured-data';
 
 // The essay page, moved out of src/pages/essays/[slug].astro so that route can
@@ -34,6 +37,12 @@ const { Content } = await essay.render();
 // and surface a mixed grid of other room content at the essay's end.
 const roomPath = await getRoomPath(data.room, essay.slug);
 const relatedByRoom = await getRelatedByRoom(data.room, { excludeEssaySlug: essay.slug });
+const thesisProps = {
+  thesis: data.thesis,
+  changelog: data.changelog,
+  hasNotes: data.notes.length > 0,
+  hasOpen: data.stillOpen.length > 0,
+};
 const citeInput: CiteInput = {
   id: essay.slug,
   kind: 'essay',
@@ -42,6 +51,7 @@ const citeInput: CiteInput = {
   year: Number(data.publishedAt.slice(0, 4)),
   publisher: 'Terra Chartarum',
   containerTitle: 'Terra Chartarum',
+  version: currentVersion(data.changelog)?.version.slice(1),
   url: new URL(`/essays/${essay.slug}/`, Astro.site).toString(),
 };
 
@@ -187,6 +197,9 @@ const essayChromeScript = `(function () {
             <EssayHero src={data.hero} />
           </div>
         )}
+        <div class="shell legacy-thesis">
+          <EssayThesis {...thesisProps} />
+        </div>
         <iframe
           id="essay-frame"
           class="essay-frame"
@@ -199,6 +212,7 @@ const essayChromeScript = `(function () {
     ) : (
       <article class="shell native-essay">
         {data.hero && <EssayHero src={data.hero} />}
+        <EssayThesis {...thesisProps} />
         <Content />
         <MetaLens
           slug={essay.slug}
@@ -209,6 +223,8 @@ const essayChromeScript = `(function () {
       </article>
     )
   }
+
+  <EssayApparatus notes={data.notes} stillOpen={data.stillOpen} changelog={data.changelog} />
 
   <section class="shell essay-citation" aria-labelledby="essay-citation-title">
     <h2 id="essay-citation-title">Cite this essay</h2>
@@ -365,6 +381,10 @@ const essayChromeScript = `(function () {
   }
   .legacy-hero {
     padding-block: 2.5rem 0;
+  }
+  /* Empty unless the essay declares a thesis or a changelog; then it needs air. */
+  .legacy-thesis:has(*) {
+    padding-block-start: 2rem;
   }
   .essay-room-links {
     padding-block: 1rem 4rem;

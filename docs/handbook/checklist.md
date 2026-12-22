@@ -14,7 +14,8 @@ design, use the [definition of done](../essay-definition-of-done.md).
       without it ([0028](decisions/0028-key-claims.md)).
 - [ ] **Nothing is invented:** no source, quotation, page number, date or place that
       nobody can point to.
-- [ ] Verification that is still open is stated on the page.
+- [ ] Verification that is still open is stated on the page, in the essay's `stillOpen`
+      list ([fields](../../starter/README.md#thesis-notes-versions-and-open-questions)).
 
 ## How much to do
 
@@ -71,6 +72,6 @@ Choose the closest tier ([0025](decisions/0025-proportionate-editorial-tiers.md)
 
 ## After publication
 
-- [ ] A correction that changes the argument is described to readers, not made
-      silently.
+- [ ] A correction that changes the argument is described to readers in the essay's
+      `changelog`, not made silently.
 - [ ] A reviewer's factual claim is checked against a source before the essay changes.

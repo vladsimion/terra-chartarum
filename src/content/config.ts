@@ -1,5 +1,6 @@
 import { defineCollection, z } from 'astro:content';
 import { ROOM_SLUGS } from '../data/rooms';
+import { apparatusFields } from '../lib/apparatus';
 import { HandbookDocFields } from '../lib/handbook';
 import { WithdrawnSchema } from '../lib/withdrawal';
 
@@ -92,6 +93,9 @@ const essays = defineCollection({
       .optional(),
     // Harmonized meta-lens scores, normalized 0-1 (additive, optional).
     metaScores: z.record(z.enum(CANONICAL_DIMENSIONS), z.number().min(0).max(1)).optional(),
+    // Thesis, notes with locators, changelog and still-open list (KAN-571, see
+    // ../lib/apparatus.ts). All optional; the essay layout renders what is there.
+    ...apparatusFields,
   }),
 });
 
