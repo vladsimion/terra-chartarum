@@ -330,12 +330,13 @@ def test_the_flow_never_draws_an_unreviewed_relationship():
             assert relation["evidenceAttestationId"], relation["id"]
 
     # Both outcomes have to be present or the gate is not actually being tested.
-    # Eight edges join two visible nodes and are drawn. Five are withheld, for
+    # Eight edges join two visible nodes and are drawn. Eight are withheld, for
     # two different reasons, and both reasons need to stay represented here: two
     # are reviewed rows that land on a use still below review, so the endpoint
     # rule withholds them - a reviewed edge is not by itself permission to draw
-    # a line - and three are the KAN-349 Ortelius 1570 edges, withheld because
-    # the edge itself is still `normalized`.
+    # a line - and six are withheld because the edge itself is still
+    # `normalized`: the three KAN-349 Ortelius 1570 edges and the three merged
+    # from the archived Dacia layer (KAN-560).
     assert len(slice_["relations"]) == 8
     assert {relation["id"] for relation in slice_["withheldRelations"]} == {
         "nue-dacia-antiquarian-reception",
@@ -343,6 +344,9 @@ def test_the_flow_never_draws_an_unreviewed_relationship():
         "nue-dacia-province-lazius-1570",
         "nue-dacia-province-transalpina-1570",
         "nue-dacia-province-sambucus-1570",
+        "nue-dacia-province-ptolemy",
+        "nue-dacia-aureliana-ripensis",
+        "nue-dacia-aureliana-mediterranea",
     }
     for relation in slice_["withheldRelations"]:
         assert not {relation["from"], relation["to"]} <= public, relation["id"]

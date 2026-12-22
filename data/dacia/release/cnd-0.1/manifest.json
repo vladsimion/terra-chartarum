@@ -384,7 +384,7 @@
     },
     "name-use-edges": {
       "byState": {
-        "normalized": 3,
+        "normalized": 6,
         "reviewed": 11
       },
       "firstReviewed": "2026-08-25",
@@ -392,7 +392,7 @@
     },
     "name-uses": {
       "byState": {
-        "normalized": 5,
+        "normalized": 8,
         "reviewed": 8
       },
       "firstReviewed": "2026-08-25",
