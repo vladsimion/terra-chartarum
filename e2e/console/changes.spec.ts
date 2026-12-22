@@ -517,8 +517,9 @@ test('a page whose script did not load says so', async ({ page, request }) => {
   await github(page);
   const missing = await request.get('/_astro/of-an-earlier-build.js');
   expect(missing.status()).toBe(404);
-  // What a browser keeps when a build renames a script.
-  await page.route('**/_astro/role.*.js', (route) =>
+  // What a browser keeps when a build renames a script: here, every script that the
+  // page's own one imports, because which of them exist is up to the bundler.
+  await page.route(/\/_astro\/(?!hoisted\.)[^/]+\.js$/, (route) =>
     route.fulfill({ status: 200, contentType: 'text/html', body: '<!doctype html>' }),
   );
   await page.goto('/essays/dacia/');
