@@ -4,6 +4,9 @@ A private, static view of this repository for the editor (KAN-575). Its design
 record is `openspec/changes/add-editorial-console/design.md`; the decisions
 below are cited by number (D3, D27, …).
 
+How to use it, step by step and without technical terms, is in
+[`console-manual.md`](console-manual.md). Update it when a control or a label changes.
+
 It shows what exists, what is live, what is in progress and what needs attention
 (KAN-577), and changes records one commit at a time: release dates, rooms and
 links (KAN-578), stages, deadlines, programme states and reading order (KAN-579,

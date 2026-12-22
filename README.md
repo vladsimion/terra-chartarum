@@ -98,6 +98,8 @@ npm run geo:validate # verify published GIS assets and release metadata
 The private editorial console (`admin/`) has its own build:
 `npm run console:dev` and `npm run console:build`. See
 [`docs/editorial-console.md`](docs/editorial-console.md).
+Its users have a step-by-step, non-technical guide:
+[`docs/console-manual.md`](docs/console-manual.md).
 
 ## Add a new essay
 
