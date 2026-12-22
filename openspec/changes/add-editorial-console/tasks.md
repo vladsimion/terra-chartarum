@@ -80,7 +80,7 @@ failing test, then the change.
 
 - [x] 5.1 Add optional `due: {on, label}` to manifests; the calendar page by
       month; overdue items on the needs-attention list.
-- [ ] 5.2 Create the private preview Cloudflare Pages project (`SHOW_UNRELEASED=1`,
+- [x] 5.2 Create the private preview Cloudflare Pages project (`SHOW_UNRELEASED=1`,
       `X-Robots-Tag: noindex`) under the console's Access application; verify
       signed out that it refuses access, and that a branch preview still returns
       404 for a held essay.
@@ -101,6 +101,8 @@ failing test, then the change.
       controls from contributors.
 - [ ] 6.2 Add a ruleset on `main` allowing only the editor to push; verify a
       contributor's push is refused.
+      (The ruleset is active since 22 December 2026. The refusal is not yet
+      verified: it needs a second GitHub account.)
 - [x] 6.3 Document adding a contributor (Cloudflare Access email, proposals
       repository invitation).
 - [x] 6.4 Proposal targets for rooms, navigation and site pages.
