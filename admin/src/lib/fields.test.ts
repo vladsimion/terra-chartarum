@@ -55,7 +55,9 @@ describe('editRecord on every essay (task 3.2)', () => {
     }
   });
 
-  it.each(ESSAYS)('$file: withdrawing and restoring returns the same file', ({ source }) => {
+  it.each(ESSAYS)('$file: withdrawing and restoring returns the same file', ({ source: file }) => {
+    // Whatever its state now: an essay may be withdrawn in the repository.
+    const source = editRecord('essay', file, { withdrawn: null });
     const { releaseAt } = yamlOf('essay', source);
     const out = editRecord('essay', source, { withdrawn: { on: '2027-01-10', reason: 'x' } });
     expect(editRecord('essay', out, { withdrawn: null, releaseAt })).toBe(source);
