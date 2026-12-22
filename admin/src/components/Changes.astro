@@ -16,9 +16,11 @@ interface Props {
   programme?: string;
   /** A room's slug: reorders its essays. */
   room?: string;
+  /** Adds a record instead of changing one. */
+  create?: 'essay' | 'programme';
   title?: string;
 }
-const { path, manifest, programme, room, title = 'Change' } = Astro.props;
+const { path, manifest, programme, room, create, title = 'Change' } = Astro.props;
 ---
 
 <section
@@ -28,6 +30,7 @@ const { path, manifest, programme, room, title = 'Change' } = Astro.props;
   data-manifest={manifest}
   data-programme={programme}
   data-room={room}
+  data-create={create}
   data-repository={REPOSITORY}
 >
   <h2 id="change">{title}</h2>

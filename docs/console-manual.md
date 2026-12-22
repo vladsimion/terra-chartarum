@@ -10,25 +10,27 @@ publish and organise them. Contributors use it to suggest changes.
 
 ## Find what you need
 
-| I want to…                               | Who can  | Go to                                                      |
-| ---------------------------------------- | -------- | ---------------------------------------------------------- |
-| Sign in for the first time               | Everyone | [Set up](#1-set-up-once)                                   |
-| Suggest a correction                     | Everyone | [Propose a change](#3-propose-a-change)                    |
-| Suggest a new essay                      | Everyone | [Propose a new essay](#4-propose-a-new-essay)              |
-| Answer a proposal                        | Editor   | [Decide on a proposal](#5-decide-on-a-proposal)            |
-| Change the words of an essay             | Editor   | [Change an essay's text](#6-change-an-essays-text)         |
-| Publish, postpone or take down           | Editor   | [Publish and take down](#7-publish-postpone-and-take-down) |
-| Record progress or set a deadline        | Editor   | [Stages and deadlines](#8-stages-and-deadlines)            |
-| Move something to another room           | Editor   | [Rooms and links](#9-rooms-and-links)                      |
-| Change the order of essays in a room     | Editor   | [Reading order](#10-reading-order-in-a-room)               |
-| Start, park or finish a programme        | Editor   | [Change a programme](#11-change-a-programme)               |
-| Add a new programme                      | Editor   | [Add a programme](#12-add-a-new-programme)                 |
-| See what is coming up or what needs work | Everyone | [Look things up](#13-look-things-up)                       |
-| Understand a message or fix a problem    | Everyone | [When something goes wrong](#14-when-something-goes-wrong) |
+| I want to…                               | Who can  | Go to                                                        |
+| ---------------------------------------- | -------- | ------------------------------------------------------------ |
+| Sign in for the first time               | Everyone | [Set up](#1-set-up-once)                                     |
+| Suggest a correction                     | Everyone | [Propose a change](#3-propose-a-change)                      |
+| Suggest a new essay                      | Everyone | [Propose a new essay](#4-propose-a-new-essay)                |
+| Answer a proposal                        | Editor   | [Decide on a proposal](#5-decide-on-a-proposal)              |
+| Add an essay idea yourself               | Editor   | [Add an essay idea](#add-an-essay-idea-without-a-proposal)   |
+| Start writing a planned essay            | Editor   | [Start an essay](#start-a-planned-essay)                     |
+| Change the words of an essay             | Editor   | [Change an essay's text](#6-write-and-change-an-essays-text) |
+| Publish, postpone or take down           | Editor   | [Publish and take down](#7-publish-postpone-and-take-down)   |
+| Record progress or set a deadline        | Editor   | [Stages and deadlines](#8-stages-and-deadlines)              |
+| Move something to another room           | Editor   | [Rooms and links](#9-rooms-and-links)                        |
+| Change the order of essays in a room     | Editor   | [Reading order](#10-reading-order-in-a-room)                 |
+| Start, park or finish a programme        | Editor   | [Change a programme](#11-change-a-programme)                 |
+| Add a new programme                      | Editor   | [Add a programme](#12-add-a-new-programme)                   |
+| See what is coming up or what needs work | Everyone | [Look things up](#13-look-things-up)                         |
+| Understand a message or fix a problem    | Everyone | [When something goes wrong](#14-when-something-goes-wrong)   |
 
-**Three things the console does not do.** It cannot edit the text of an essay, create
-a programme, or add a map. Sections 6 and 12 give the way to do the first two. For a
-new map, ask whoever maintains the site's files.
+**Two things the console does not do.** It cannot edit the text of an essay, which you do
+on GitHub ([section 6](#6-write-and-change-an-essays-text)). It cannot add a map: ask
+whoever maintains the site's files.
 
 ## Words you will meet
 
@@ -214,7 +216,7 @@ is also on the page of the record it is about. Press one to open it.
 3. Press **Accept**.
 
 > **Accepting does not make the change.** It records that you agree. Someone still has to
-> edit the text ([section 6](#6-change-an-essays-text)).
+> edit the text ([section 6](#6-write-and-change-an-essays-text)).
 
 ### Accept a new essay
 
@@ -230,9 +232,21 @@ No ticket is needed.
 The essay joins the list as **Planned**, at stage `concept`, and the proposal closes.
 Visitors see nothing new on the site.
 
+### Add an essay idea without a proposal
+
+If the idea is your own, you do not need to propose it first.
+
+1. Open **Essays** and scroll to **Add an essay without a proposal**.
+2. Press **Add an essay** and fill in the same fields as above. The address fills itself in
+   from the title.
+3. Press **Review the concept**, then **Commit to main**.
+
+It joins the list as **Planned**. Its page in the console appears when the console has
+rebuilt, some minutes later.
+
 ## How every change works: review, then commit
 
-_Editor only._ Sections 7 to 11 all end the same way. **The first button never changes
+_Editor only._ Everything the editor saves in the console ends the same way. **The first button never changes
 anything.** It opens a **Review** under the controls:
 
 ![A review: a title, the line removed in red, the line added in green, and two buttons](images/console-manual/review.png)
@@ -261,10 +275,42 @@ Nothing was saved. Solve the reasons listed, or press **Cancel**.
 **There is no undo button.** To reverse a change, make the opposite one. For example, set
 the old date again. **History** shows what it was before.
 
-## 6. Change an essay's text
+## 6. Write and change an essay's text
 
-_Editor only._ The console does not edit the words of an essay. You edit them on GitHub,
-in your browser. Contributors should [propose the change](#3-propose-a-change) instead.
+_Editor only._
+
+### Start a planned essay
+
+A planned essay is only an idea: it has no page. This creates the page, ready to write in.
+
+**Example: start "The River Road".**
+
+1. Open the essay and its **Publication** tab. Find **Start writing**.
+2. Fill in the form:
+
+   | Field                                      | What to write                                                |
+   | ------------------------------------------ | ------------------------------------------------------------ |
+   | **Subtitle**                               | Filled in already if the idea had one                        |
+   | **Summary, one or two sentences**          | The text on the essay's card and in shared links             |
+   | **Primary room**                           | Its home. Filled in already if the idea had one              |
+   | **First year** and **Last year it covers** | Whole numbers, such as 1500 and 1900. For 200 BC, write -200 |
+
+3. Press **Start the essay**, read the review, and press **Commit to main**.
+
+![The form that starts an essay](images/console-manual/start-essay.png)
+
+The review is long, because it shows two whole new files. That is normal.
+
+The essay is now **Held**, so visitors do not see it. It has a placeholder cover and the
+text "Write the essay here." Replace that text as described below. Some things have only
+placeholder values and need help from whoever maintains the site's files before the essay
+is published: the cover, the scores called "metaScores", and the lists of periods, regions
+and themes.
+
+### Change the text
+
+The console does not edit the words of an essay. You edit them on GitHub, in your browser.
+Contributors should [propose the change](#3-propose-a-change) instead.
 
 **Example: correct a sentence in "Cities Remember".**
 
@@ -300,8 +346,8 @@ Ask for help with these unless you know HTML.
 _Editor only._ For an essay, open its **Publication** tab. For a map, scroll to **Change**.
 The controls are under **Release**.
 
-A planned essay has no release or room controls until it is written. It has only a stage and
-a deadline.
+A planned essay has no release or room controls until you
+[start it](#start-a-planned-essay).
 
 ### Give it a date
 
@@ -437,40 +483,38 @@ one, choose `active`. The restart condition is then removed.
 
 ## 12. Add a new programme
 
-_Editor only._ The console has no button for this. You add one small file on GitHub, and the
-console shows the programme after its next build.
+_Editor only._
 
 **Example: a programme called "Lights on the Coast".**
 
-1. Choose a **code**: a short name in lowercase, with hyphens for spaces. Here it is
-   `lights-on-the-coast`.
-2. Open the
-   [programmes folder on GitHub](https://github.com/vladsimion/terra-chartarum/tree/main/data/programmes).
-3. Press **Add file**, then **Create new file**.
-4. Name it with the code followed by `.yaml`: `lights-on-the-coast.yaml`.
-5. Paste this and change the words to yours:
+1. Open **Programmes** and scroll to **New programmes**, at the bottom.
+2. Press **Add a programme** and fill in the form:
 
-   ```yaml
-   code: lights-on-the-coast
-   title: 'Lights on the Coast'
-   state: concept
-   note: 'A study of lighthouses on sea charts.'
-   ```
+   | Field                         | What to write                                                                                          |
+   | ----------------------------- | ------------------------------------------------------------------------------------------------------ |
+   | **Title**                     | Lights on the Coast                                                                                    |
+   | **Code**                      | A short name in lowercase with hyphens. It fills itself in from the title. It cannot be changed later. |
+   | **State**                     | `concept` for an idea. The others need more: see [section 11](#11-change-a-programme).                 |
+   | **Dossier** and **Jira epic** | Leave empty for a concept                                                                              |
+   | **Note**                      | Optional, for example "A study of lighthouses on sea charts."                                          |
 
-6. Press **Commit changes…**. Choose **Create a new branch for this commit and start a pull
-   request**, and create the pull request.
-7. When the checks are green, press the merge button.
+3. Press **Review the new programme**, then **Commit to main**.
 
-The code must be exactly the same as the file name. Keep the quotation marks. If your text
-has an apostrophe, write it twice: `'The Sailor''s Coast'`. The file is public.
+![The new programme form](images/console-manual/add-programme.png)
+
+Everything you write here is public. The programme appears in the list when the console has
+rebuilt, some minutes later.
 
 **When the programme is agreed**, create its Confluence page and Jira epic. Then open the
-programme in the console, paste both, choose `registered`, and commit
-([section 11](#11-change-a-programme)).
+programme in the console, paste both, choose `registered`, and commit.
 
-**To put essays in it:** a _new_ essay can name the programme when it is
-[proposed](#4-propose-a-new-essay) or accepted. For an existing essay, the console has no
-control, so ask whoever maintains the site's files.
+### Put an essay in a programme
+
+1. Open the essay and its **Publication** tab.
+2. Under **Programme**, choose one in **Belongs to**. Choose "none" to take it out.
+3. Press **Review its programme**, then **Commit to main**.
+
+An essay belongs to one programme at most, and needs none.
 
 ## 13. Look things up
 
@@ -503,6 +547,7 @@ rights statement**.
 | "That is not a GitHub token"                                     | Part of it was not copied. Copy it again, or make a new one.                                                  |
 | "The editor needs a fine-grained token"                          | You made the contributor's kind. Follow the editor's steps.                                                   |
 | "Read-only: only the editor changes records."                    | Normal for a contributor. Propose the change instead.                                                         |
+| "…is on main already; nothing was changed."                      | Something with that address or code exists. Reload the page, and choose another name if needed.               |
 | "Nothing changes."                                               | What you chose is what it already is.                                                                         |
 | "main moved on while you were reviewing; nothing was committed." | Someone else saved a change at the same moment. Yours was not saved. Review it again.                         |
 | "Records have changed since this console was built."             | The controls are up to date, but the rest of the page is a few minutes old. You can carry on.                 |

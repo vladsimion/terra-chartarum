@@ -20,18 +20,21 @@ export interface FieldEdits {
   releaseAt?: string;
   targetRelease?: null;
   withdrawn?: Withdrawal | null;
-  room?: string;
+  /** Null only on a manifest: a written essay always has a room. */
+  room?: string | null;
   roomAnchor?: boolean;
   essaySlug?: string;
   /**
    * Lists are edited as sets: entries that stay keep their place and their
    * lines, new ones go at the end. Inline (object) entries always stay.
    */
-  secondaryRooms?: string[];
+  secondaryRooms?: string[] | null;
   relatedEssaySlugs?: string[];
   bibliography?: string[];
   /** Essays: the place among all essays; a room page sorts by it (D39). */
   order?: number;
+  /** Essays, or the manifest of a planned one (D24). */
+  programme?: string | null;
   /** Manifests (JSON). */
   stage?: string;
   due?: Due | null;
@@ -57,6 +60,7 @@ const AFTER: Partial<Record<Key, string[]>> = {
   essaySlug: ['year'],
   relatedEssaySlugs: ['essaySlug'],
   order: ['accent', 'yearTo'],
+  programme: ['releaseAt'],
   state: ['title'],
   restart_condition: ['state'],
   dossier: ['restart_condition', 'state'],
@@ -84,14 +88,14 @@ export function cleanText(text: string): string {
 }
 
 /** Quoted as Prettier quotes: single, unless that needs more escaping. */
-function quoted(text: string): string {
+export function quoted(text: string): string {
   if (text.includes("'") && !/["\\]/.test(text)) return `"${text}"`;
   return `'${text.replaceAll("'", "''")}'`;
 }
 
 const RESERVED = new Set(['true', 'false', 'null', 'yes', 'no', 'on', 'off', 'y', 'n']);
 /** A slug, key, ticket or address, plain when it can only be read as a string. */
-const slug = (text: string) =>
+export const yamlText = (text: string) =>
   (/^[a-z][a-z0-9-]*$/.test(text) && !RESERVED.has(text)) ||
   /^[A-Z][A-Z0-9]*-\d+$/.test(text) ||
   /^https:\/\/[\w./~%?=&:-]*[\w/]$/.test(text)
@@ -101,15 +105,15 @@ const slug = (text: string) =>
 function fieldLines(key: Key, value: Exclude<FieldEdits[Key], null | undefined>, kind: RecordKind) {
   if (Array.isArray(value)) {
     return kind === 'essay'
-      ? [`${key}: [${value.map(slug).join(', ')}]`]
-      : [`${key}:`, ...value.map((entry) => `  - ${slug(entry)}`)];
+      ? [`${key}: [${value.map(yamlText).join(', ')}]`]
+      : [`${key}:`, ...value.map((entry) => `  - ${yamlText(entry)}`)];
   }
   if (typeof value === 'object') {
     if (!('reason' in value)) throw new Error(`${key} is not a field of this record.`);
     return [`${key}:`, `  on: ${quoted(value.on)}`, `  reason: ${quoted(value.reason)}`];
   }
   if (typeof value !== 'string') return [`${key}: ${value}`];
-  return [`${key}: ${DATE.test(value) ? quoted(value) : slug(value)}`];
+  return [`${key}: ${DATE.test(value) ? quoted(value) : yamlText(value)}`];
 }
 
 const isTopLevelKey = (line: string) => /^[A-Za-z_][\w-]*:(?:\s|$)/.test(line);
@@ -141,7 +145,7 @@ function editList(lines: string[], key: Key, wanted: string[], kind: RecordKind)
     const next = [...kept, ...wanted.filter((entry) => !kept.includes(entry))];
     if (next.length === 0) return [];
     const comment = lines.length === 1 ? trailingComment(lines[0]) : '';
-    return [`${key}: [${next.map(slug).join(', ')}]${comment}`];
+    return [`${key}: [${next.map(yamlText).join(', ')}]${comment}`];
   }
   // Block style: each entry with the lines that belong to it, comments included.
   const indent = lines
@@ -170,7 +174,7 @@ function editList(lines: string[], key: Key, wanted: string[], kind: RecordKind)
   const present = new Set(kept.map(valueOf));
   const added = wanted
     .filter((entry) => !present.has(entry))
-    .map((entry) => `${indent}- ${slug(entry)}`);
+    .map((entry) => `${indent}- ${yamlText(entry)}`);
   const body = [...kept.flat(), ...added, ...pending];
   return kept.length + added.length ? [lines[0], ...body] : [];
 }
@@ -223,7 +227,7 @@ function locateJson(lines: string[], key: string): [number, number] | null {
   return [from, to];
 }
 
-/** A manifest with its stage or deadline changed. Both sit among other fields, never last. */
+/** A manifest with some fields changed. They sit among other fields, never last. */
 function editManifest(source: string, edits: FieldEdits): string {
   let lines = source.split('\n');
   for (const [key, value] of Object.entries(edits)) {

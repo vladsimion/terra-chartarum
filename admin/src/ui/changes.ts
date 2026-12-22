@@ -6,6 +6,7 @@
 import {
   mapsOnlyUsedBy,
   planDue,
+  planEssayProgramme,
   planOrder,
   planProgramme,
   planRelations,
@@ -17,17 +18,19 @@ import {
 } from '../lib/changes';
 import { STATE_LABELS } from '../lib/links';
 import { UNSCHEDULED, releaseState } from '../lib/model';
-import type { EditableRecord, ManifestRecord, ProgrammeRecord } from '../lib/records';
+import type { EditableRecord, EssayRecord, ManifestRecord, ProgrammeRecord } from '../lib/records';
 import type { BuiltIndex, Snapshot } from '../lib/snapshot';
 import { button, field, h, input, select, tick, ticked, today } from './dom';
+import { conceptForm, programmeFields, programmeForm, programmeSelect, startPanel } from './create';
 import { mountWorkbench, type Bench } from './workbench';
 
 const GONE = 'This record is no longer on main.';
 
 /** The element names what it changes: a record and its manifest, a programme or a room. */
 export function mountChanges(root: HTMLElement) {
-  const { path, manifest, programme, room } = root.dataset;
+  const { path, manifest, programme, room, create } = root.dataset;
   const body = root.querySelector<HTMLElement>('[data-body]')!;
+  if (create) return mountCreate(body, root.dataset.repository!, create);
   return mountWorkbench(body, root.dataset.repository!, {
     draw(bench) {
       const { snapshot, built, propose } = bench;
@@ -37,8 +40,13 @@ export function mountChanges(root: HTMLElement) {
         if (!record) throw new Error(GONE);
         return [programmePanel(bench, record)];
       }
-      const record = snapshot.records.find((one) => one.path === path) ?? null;
       const stages = snapshot.manifests.find((one) => one.path === manifest) ?? null;
+      // Planned when the console was built, an essay may have a page by now.
+      const record =
+        snapshot.records.find((one) =>
+          path ? one.path === path : one.kind === 'essay' && one.id === stages?.id,
+        ) ?? null;
+      const essay = record?.kind === 'essay' ? record : record ? null : stages;
       if ((path && !record) || (manifest && !stages)) throw new Error(GONE);
       return [
         ...(record
@@ -47,10 +55,55 @@ export function mountChanges(root: HTMLElement) {
               relationsPanel(snapshot, record, built, propose),
             ]
           : []),
+        ...(stages && !record ? [startPanel(bench, stages)] : []),
+        ...(essay ? [memberPanel(bench, essay)] : []),
         ...(stages ? [stagePanel(bench, stages, record), duePanel(bench, stages)] : []),
       ];
     },
   });
+}
+
+/** Adds a record; the form is emptied once it is committed. */
+function mountCreate(body: HTMLElement, repo: string, create: string) {
+  const blank = { title: '', question: '', room: '', programme: '', reason: '' };
+  const form = () => (create === 'programme' ? programmeForm() : conceptForm(blank, null).folded);
+  let draw = form();
+  return mountWorkbench(body, repo, {
+    what: create === 'programme' ? 'Adding a programme' : 'Adding an essay',
+    draw: (bench) => [
+      ...draw(bench),
+      h(
+        'p',
+        { class: 'muted' },
+        'A new record gets its page here when the console rebuilds, some minutes after the commit.',
+      ),
+    ],
+    reset: () => (draw = form()),
+  });
+}
+
+/** The programme an essay belongs to (D24). */
+function memberPanel({ snapshot, propose }: Bench, essay: EssayRecord | ManifestRecord) {
+  const programme = programmeSelect(snapshot.programmes, essay.programme ?? '');
+  return h(
+    'div',
+    { class: 'panel' },
+    h('h3', {}, 'Programme'),
+    field('Belongs to', programme),
+    h(
+      'div',
+      { class: 'actions' },
+      button('Review its programme', () =>
+        propose(() =>
+          planEssayProgramme(
+            essay,
+            programme.value || null,
+            snapshot.programmes.map(({ id }) => id),
+          ),
+        ),
+      ),
+    ),
+  );
 }
 
 function stagePanel(
@@ -112,39 +165,21 @@ function duePanel({ propose }: Bench, manifest: ManifestRecord) {
 }
 
 function programmePanel({ built, propose }: Bench, programme: ProgrammeRecord) {
-  const state = select(
-    'state',
-    built.programmeStates.map((value) => ({ value, label: value })),
-    programme.state,
-  );
-  const restart = input('text', 'restart', programme.restartCondition ?? '');
-  const restartField = field('Restart condition (needed to park)', restart);
-  const dossier = input('url', 'dossier', programme.dossier ?? '');
-  const epic = input('text', 'epic', programme.jiraEpic ?? '');
-  const showRestart = () => (restartField.hidden = state.value !== 'parked');
-  state.addEventListener('change', showRestart);
-  showRestart();
+  const { fields, read } = programmeFields(built.programmeStates, {
+    state: programme.state,
+    restart: programme.restartCondition ?? '',
+    dossier: programme.dossier ?? '',
+    epic: programme.jiraEpic ?? '',
+  });
   return h(
     'div',
     { class: 'panel' },
     h('p', { 'data-state': programme.state }, `On main: ${programme.state}.`),
-    field('State', state),
-    restartField,
-    field('Dossier in Confluence (needed from registered on)', dossier),
-    field('Jira epic (needed from registered on)', epic),
+    ...fields,
     h(
       'div',
       { class: 'actions' },
-      button('Review programme', () =>
-        propose(() =>
-          planProgramme(programme, {
-            state: state.value,
-            restartCondition: restart.value,
-            dossier: dossier.value,
-            jiraEpic: epic.value,
-          }),
-        ),
-      ),
+      button('Review programme', () => propose(() => planProgramme(programme, read()))),
     ),
   );
 }

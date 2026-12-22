@@ -1,5 +1,6 @@
 ---
 /** The research programmes (task 2.5, D21-D25). */
+import Changes from '../../components/Changes.astro';
 import Console from '../../layouts/Console.astro';
 import Filters from '../../components/Filters.astro';
 import { consoleData } from '../../lib/load';
@@ -38,4 +39,6 @@ const options = index.programmeStates.map((state) => ({
       ))
     }
   </ul>
+
+  <Changes create="programme" title="New programmes" />
 </Console>

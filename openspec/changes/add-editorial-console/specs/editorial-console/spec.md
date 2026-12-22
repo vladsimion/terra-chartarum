@@ -77,6 +77,24 @@ requiring a restart condition when parking a programme.
 - **WHEN** the editor parks a programme
 - **THEN** the console asks for a restart condition before committing
 
+### Requirement: The editor adds essays and programmes from the console
+
+The console SHALL let the editor add an essay concept or a programme, and start
+the page of a planned essay, each as one commit that creates files and never
+overwrites one. A started essay SHALL be held.
+
+#### Scenario: Adding a programme
+
+- **WHEN** the editor adds a programme with a code already in use, or without
+  what its state requires
+- **THEN** the console refuses it and names the reason
+
+#### Scenario: Starting a planned essay
+
+- **WHEN** the editor starts a planned essay
+- **THEN** one commit creates its page with `releaseAt: '2099-01-01'` and moves
+  its rooms and programme out of the manifest
+
 ### Requirement: The dashboard shows what is in place and what needs attention
 
 The console SHALL show: counts of essays and maps live, scheduled, held and

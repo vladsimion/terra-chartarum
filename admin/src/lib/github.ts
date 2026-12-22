@@ -103,6 +103,17 @@ export class GitHub {
     );
   }
 
+  /** Whether a file is there. The repository is public, so 404 means that it is not. */
+  async exists(repo: string, path: string, ref: string): Promise<boolean> {
+    try {
+      await this.file(repo, path, ref);
+      return true;
+    } catch (error) {
+      if (error instanceof GitHubError && error.status === 404) return false;
+      throw error;
+    }
+  }
+
   /** One commit on top of `parent`. Moves `main` last, and only forwards. */
   async commit(
     repo: string,

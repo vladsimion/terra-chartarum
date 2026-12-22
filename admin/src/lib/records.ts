@@ -24,6 +24,7 @@ export interface EssayRecord extends Common {
   kind: 'essay';
   targetRelease: string | null;
   order: number;
+  programme: string | null;
   /** Maps linked as `/collection/<id>/` in the text. */
   links: string[];
   /** Essays linked as `/essays/<slug>/` in the text; `<EssayLink>` is safe and not listed. */
@@ -49,6 +50,11 @@ export interface ManifestRecord {
   path: string;
   stage: string;
   due: Due | null;
+  subtitle: string | null;
+  /** Rooms and programme of a planned essay; a written one keeps them in its front matter. */
+  room: string | null;
+  secondaryRooms: string[];
+  programme: string | null;
   /**
    * What the build would refuse at each stage, computed when the console was
    * built. Null once the essay or its manifest has changed since.
@@ -76,6 +82,7 @@ export const MAP_PATH = /^data\/maps\/([^/]+)\.yaml$/;
 const MANIFEST_PATH = /^data\/editorial\/([^/]+)\/manifest\.json$/;
 const PROGRAMME_PATH = /^data\/programmes\/([^/]+)\.yaml$/;
 export const manifestPath = (slug: string) => `data/editorial/${slug}/manifest.json`;
+export const programmePath = (code: string) => `data/programmes/${code}.yaml`;
 /** The authoring template never releases. */
 const TEMPLATE = 'starter-example';
 
@@ -102,6 +109,10 @@ export function readManifest(path: string, source: string): ManifestRecord {
     path,
     stage: String(manifest.stage),
     due: (manifest.due as Due | undefined) ?? null,
+    subtitle: text(manifest.subtitle),
+    room: text(manifest.room),
+    secondaryRooms: (manifest.secondaryRooms as string[] | undefined) ?? [],
+    programme: text(manifest.programme),
     problems: null,
   };
 }
@@ -141,6 +152,7 @@ export function readRecord(path: string, source: string): EditableRecord {
       kind,
       targetRelease: (fields.targetRelease as string | undefined) ?? null,
       order: typeof fields.order === 'number' ? fields.order : 0,
+      programme: text(fields.programme),
       links: collectionLinks(tail),
       essayLinks: [
         ...new Set([...tail.matchAll(/["(]\/essays\/([a-z0-9-]+)\//g)].map((match) => match[1])),
