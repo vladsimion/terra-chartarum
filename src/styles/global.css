@@ -48,16 +48,19 @@
      distinguishable without relying on colour. The chrome links (header/footer
      nav, breadcrumbs, cards, timeline tracks) stand alone and carry their own
      non-colour affordance, so the underline is scoped to prose paragraphs and
-     content link-lists - the contexts axe flags as text blocks. */
+     content link-lists (an essay's own Notes and reading trail included) - the
+     contexts axe flags as text blocks. */
   p a,
-  .linklist li a {
+  .linklist li a,
+  .native-essay > :is(ol, ul) > li a {
     text-decoration: underline;
     text-decoration-thickness: 1px;
     text-underline-offset: 0.2em;
     text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
   }
   p a:hover,
-  .linklist li a:hover {
+  .linklist li a:hover,
+  .native-essay > :is(ol, ul) > li a:hover {
     text-decoration-color: currentColor;
   }
 
