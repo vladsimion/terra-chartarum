@@ -1,0 +1,119 @@
+# Danube lands: princely seats, Vlach mentions and river names
+
+Three research datasets that were built in `terra-chartarum-next` and moved here
+when that repository was archived. They serve two programmes: Wallachia and
+Moldavia (KAN-541) and Transylvania (KAN-540).
+
+**Status: held research. No person has read any of the pages cited.** The rows were
+proposed by AI, mostly from machine-read (OCR) text. Some dates and the first summaries
+come from general knowledge, as the notes say. Every locator is `pending`. Nothing here is drawn on the
+Atlas, cited by an essay or shown to readers.
+
+| Dataset        | Ticket  | Rows                                     | What a row says                                               |
+| -------------- | ------- | ---------------------------------------- | ------------------------------------------------------------- |
+| Princely seats | KAN-554 | 89 intervals, 169 charters               | One prince is attested holding court at one seat over a span  |
+| Vlach mentions | KAN-558 | 14 mentions, 15 passages                 | One source places the Vlachs, or Romance speech, at one place |
+| River names    | KAN-559 | 11 forms, 8 derivations with 8 citations | One source writes a river's name in one form, at one date     |
+
+```text
+data/danube-lands/
+  residence-intervals.csv   princely seats
+  vlach-mentions.csv        6th to 13th century
+  hydronym-forms.csv        written forms of river names
+  hydronym-derivations.csv  how scholars say each name reached Romanian
+  evidence.csv              the charter, passage or study behind each row
+  sources.csv  places.csv  princes.csv
+```
+
+`npm run danube:validate` checks the tables, and runs inside `npm run build`.
+`npm run danube:test` tests the rules.
+
+## Reading the tables
+
+- **Evidence points at rows.** `evidence.csv` has one line per charter, passage or
+  study, and `target_id` names the row it supports. River-name forms carry their own
+  source and locator instead.
+- **Places already in the Corpus Nominum Daciae are referenced, not copied.** The
+  five main seats are in `data/dacia/places.csv`. `places.csv` here holds the rest.
+- **Dates** are EDTF: a year, month or day, with `~` for approximate. Negative years
+  are astronomical, so `-0439` is 440 BC.
+- **Confidence** uses the scale the rows were graded on (`secure`, `probable`,
+  `possible`, `conjectural`, `unsupported`, `unknown`). Do not convert it to
+  `high`, `medium` and `low`: the criteria differ.
+- **`origin_id`** is the record's number in the archived repository. The `ri-`, `vm-`,
+  `hf-`, `hd-` and `evidence-` ids are unchanged. Never reuse or renumber an id.
+- **`note`** keeps the archived record's reading notes word for word. They mention
+  `TCX-` tickets, `ADR` decisions and "the plan" from that repository.
+
+To record that you have read a page, set `locator_state` to `verified` and fill in
+`reviewer` and `review_date`. The validator refuses one without the other.
+
+## The rules
+
+### Princely seats
+
+- An interval is written by a person, not computed from charter dates. A charter
+  shows where the chancery was that day, and princes issued charters while travelling.
+- One interval per prince per seat. Intervals may overlap, and a span does not say
+  that the prince reigned or stayed there without a break.
+- The ends are the dates of the first and last charter filed as evidence, unless
+  `reconstruction` is `yes`.
+- Charters come from one chancery, so alone they allow at most `probable`. `secure`
+  also needs a source from outside it and more than one day.
+- A town counts as a princely seat only because it has an interval.
+
+### Vlach mentions
+
+- `ethnonym` means the passage names the people. `speech` means it records words of a
+  Romance language. They support different claims, so keep them apart.
+- The row carries the date the passage reports. The evidence carries the date its
+  source was written.
+- Confidence rates only "this source places them here, then". It says nothing about
+  continuity or ethnicity.
+- A contested passage, or one known only from sources written over a century later,
+  allows at most `possible`. `secure` needs two independent sources and a page someone
+  has read. `derived_evidence` lists passages copied from another source.
+- A region, or a place no cited source locates, has no coordinates. Never pin it.
+- Charters naming Vlachs do not belong here.
+- North of the Danube there are almost no such passages between about 271 and 1000.
+  The dataset does not decide whether sources were lost or were silent.
+
+### River names
+
+- `form_language` is the language of the text, never the origin of the name.
+- Confidence on a form rates only the identification of the river. A contested one
+  allows at most `possible`, and `secure` needs a page someone has read.
+- A derivation is a scholar's claim: `direct`, `via_slavic`, `via_hungarian` or
+  `other`. The project adopts none and proposes none. Confidence on its evidence
+  rates only whether the scholar says it.
+- When the Corpus Nominum Daciae takes in rivers, give each form its
+  `cnd_attestation_id`.
+
+## Still to do
+
+**Before any of this is published**, someone has to read the cited pages and decide on
+release. Then the layer needs an asset, a registration and a Handbook record: see
+[Adding a layer](../adding-a-layer.md).
+
+- **Princely seats.** Confirm the coordinates of Siret, Pitești, Gherghița, Târgșor and
+  Slatina. Decide the bounds flagged in the archived plan. Charters from 1581 to 1625
+  and after 1636 (DRH B vols. IX to XX and XXVI onward) were not available.
+- **Vlach mentions.** Choose an edition of Anonymus. Fill in `form` from the page. Give
+  the towns coordinates from a cited source: no mention has a located place yet.
+- **River names.** Find a form for the Someș, which has none. Add the other scholars'
+  derivations: all eight so far come from Drăganu (1933). Decide whether the Maris,
+  the Marisos and Jordanes's Aluta are contested identifications.
+
+## Not moved here
+
+- **"Dacia" as a moving name (KAN-560).** The archived layer has eight stages and no
+  geometry, and overlaps the Nomen Errans data in `data/dacia/name-uses.csv`. Decide
+  how the two fit together before moving it.
+- **The research plans**, with the reading of each volume, stay in the archive:
+  [princely seats](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/stage-3/princely-seats.md),
+  [Vlach mentions](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/transylvania/romanian-emergence/wp4-vlach-mentions.md) and
+  [river names](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/transylvania/romanian-emergence/wp3-hydronym-forms.md).
+  So do the decisions behind the rules, ADRs
+  [0029](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/adr/0029-residence-intervals.md),
+  [0030](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/adr/0030-ethnonym-mentions.md) and
+  [0031](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/adr/0031-hydronym-forms.md).
