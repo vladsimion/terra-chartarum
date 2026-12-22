@@ -92,6 +92,31 @@ The [archived plan](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd
 keeps the full reading notes. Any outline drawn later belongs to a name use, through
 its row in `nomen-errans-atlas-states.csv`.
 
+### Ptolemy, Trajan and Aurelian, corrected (2026-12-22)
+
+**Trajan's province now cites Eutropius 9.15, not Ptolemy.** Eutropius calls it
+"Provinciam Daciam, quam Traianus ultra Danubium fecerat". Ptolemy's chapter does not
+describe the province:
+
+- _Geographia_ III.8.1-2 bounds Dacia by the Tibiscus, the Danube, the Hierasus and the
+  bend of the Tyras.
+- Brandis ends the province at the Olt and holds that Ptolemy drew on older sources for
+  Dacia before the conquest ([RE IV,2, cols. 1953 and
+  1968](https://de.wikisource.org/wiki/RE:Dacia)).
+- Haverfield reports that Hodgkin had argued the same in 1887, and adds a caution: the
+  chapter gives four towns Roman names ([EHR 2, p. 734](https://zenodo.org/records/1674803)).
+
+So the edge between the two now runs from Ptolemy's Dacia to the province: the province
+took an older name for the land. It is still `normalized`, as is Ptolemy's row.
+
+**Aurelian's Dacia was not simply divided in two.** By Brandis's account (cols. 1975-1976),
+the province Aurelian made is Ripensis itself, and Mediterranea was added beside it at a
+date that is not established. The archived layer's c. 285 has no support there.
+
+**Limits.** Ptolemy was read in the ToposText translation, which warns of errors, and
+Eutropius in an online Latin text. Hodgkin's own article (EHR 2, 1887, pp. 100-103) was not
+read. Brandis wrote about 1900, and newer work has not been checked.
+
 ## The commercial career, and why it is not here
 
 The word did not stop in 1974. From 1966 a Romanian carmaker took it, and from
