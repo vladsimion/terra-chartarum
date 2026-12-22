@@ -31,7 +31,9 @@ createServer(async (request, response) => {
     response.setHeader('Content-Type', TYPES[extname(file)] ?? 'application/octet-stream');
     response.end(body);
   } catch {
+    // As Cloudflare Pages does, once there is a 404.html.
     response.statusCode = 404;
-    response.end('Not found');
+    response.setHeader('Content-Type', TYPES['.html']);
+    response.end(await readFile(resolve(DIST, '404.html')));
   }
 }).listen(Number(process.argv[2]));

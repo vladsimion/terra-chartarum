@@ -32,6 +32,9 @@ const EXPLAIN: Record<number, string> = {
   404: 'GitHub found nothing there, or the token may not see it.',
 };
 
+/** Without a limit, a stalled request leaves the page at "Loading…" for good. */
+const TIMEOUT = 20_000;
+
 export class GitHub {
   constructor(
     private readonly token: string | null,
@@ -43,6 +46,7 @@ export class GitHub {
       method,
       // GitHub lets browsers reuse an answer for 60 s; a stale `main` is unsafe.
       cache: 'no-store',
+      signal: AbortSignal.timeout(TIMEOUT),
       headers: {
         Accept: accept ?? 'application/vnd.github+json',
         'X-GitHub-Api-Version': '2022-11-28',
@@ -50,6 +54,13 @@ export class GitHub {
         ...(body === undefined ? {} : { 'Content-Type': 'application/json' }),
       },
       body: body === undefined ? undefined : JSON.stringify(body),
+    }).catch((error: unknown) => {
+      if (!(error instanceof DOMException && error.name === 'TimeoutError')) throw error;
+      throw new Error(
+        method === 'GET'
+          ? 'GitHub did not answer within 20 seconds. Reload the page to try again.'
+          : 'GitHub did not answer within 20 seconds. The change may still have been made: look on GitHub before you repeat it.',
+      );
     });
     if (!response.ok) {
       const detail = await response
