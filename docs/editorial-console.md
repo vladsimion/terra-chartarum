@@ -125,7 +125,16 @@ any: GitHub does not know the commit it was built from.
 
 ## Deploying it (task 2.2)
 
-This step happens in Cloudflare. The repository cannot do it.
+Done on 22 December 2026. The console is at <https://admin.terra-chartarum.org>
+(also `terra-chartarum-console.pages.dev`), Cloudflare Pages project
+`terra-chartarum-console`. The Access application "Terra Chartarum editorial
+console" covers both addresses and every deployment address
+(`*.terra-chartarum-console.pages.dev`) with one policy, "Editor only". The
+Zero Trust team is `dawn-brook-c0c3.cloudflareaccess.com`. A signed-out request
+to each address was redirected to the Access sign-in.
+
+The steps, to repeat or rebuild it. They happen in Cloudflare; the repository
+cannot do them.
 
 1. **Pages project.** In Cloudflare, create a new Pages project from this
    repository, named for example `terra-chartarum-console`, with:

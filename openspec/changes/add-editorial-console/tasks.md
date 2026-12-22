@@ -44,7 +44,7 @@ failing test, then the change.
 - [x] 2.1 Scaffold `admin/` as a separate static Astro build that generates its
       index from the repository with the site's own loaders; assert that no
       console file reaches the public `dist`.
-- [ ] 2.2 Create the Cloudflare Pages project for `admin/` and a Cloudflare
+- [x] 2.2 Create the Cloudflare Pages project for `admin/` and a Cloudflare
       Access application in front of it (free plan, the editor only).
 - [x] 2.3 Index pages for essays, maps, rooms and the bibliography, as cards at
       360 px.
