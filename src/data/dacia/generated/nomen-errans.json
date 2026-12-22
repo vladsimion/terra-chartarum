@@ -72,10 +72,10 @@
       "id": "nmu-dacia-province",
       "institution": "Roman imperial administration",
       "lexicalForm": "Dacia",
-      "locator": "Geographia III.8",
+      "locator": "Breviarium 9.15",
       "locatorType": "section",
       "locatorTypeLabel": "Section",
-      "note": "The province Trajan made in 106. Ptolemy's book and chapter are the locator; the chapter has not been read against a witness for this corpus.",
+      "note": "Eutropius names the province as Trajan's work beyond the Danube: \"Provinciam Daciam, quam Traianus ultra Danubium fecerat\". He writes about 369, a century after it was given up. The period is conventional: he gives no years here. Until 2026-12-22 this row cited Ptolemy, Geographia III.8, which describes a wider country and not the province; see nmu-dacia-ptolemy.",
       "periodFrom": 106,
       "periodLabel": "106–271",
       "periodTo": 271,
@@ -83,20 +83,20 @@
       "referentKindLabel": "Region",
       "referentLabel": "Trajanic province north of the Danube",
       "referentPlaceId": null,
-      "reviewDate": "2026-08-25",
+      "reviewDate": "2026-12-22",
       "reviewState": "reviewed",
       "reviewer": "Vlad Simion",
       "source": {
-        "citation": "Ptolemy, Geographia III.8",
-        "creator": "Klaudios Ptolemaios",
-        "dateLabel": "c. A.D. 150",
-        "family": "coordinate_catalogue",
-        "id": "src-ptolemy-geographia",
-        "repository": "Bologna 1477 editio princeps",
+        "citation": "Eutropius, Breviarium ab urbe condita, ed. C. Santini (Leipzig, 1979)",
+        "creator": "Eutropius",
+        "dateLabel": "c. 369",
+        "family": "narrative_history",
+        "id": "src-eutropius-breviarium",
+        "repository": "Widely held; the text is read through printed editions",
         "reviewState": "normalized",
         "rightsStatement": "public_domain",
-        "shortTitle": "Ptolemaeus",
-        "title": "Geographia III.8 - Dacia"
+        "shortTitle": "Eutropius",
+        "title": "Breviarium ab urbe condita"
       }
     },
     {
@@ -606,12 +606,12 @@
       "to": "nmu-dacia-transilvania-lazius-1570"
     },
     {
-      "from": "nmu-dacia-province",
+      "from": "nmu-dacia-ptolemy",
       "id": "nue-dacia-province-ptolemy",
       "kind": "derivation",
       "kindLabel": "Derivation",
       "reviewState": "normalized",
-      "to": "nmu-dacia-ptolemy"
+      "to": "nmu-dacia-province"
     },
     {
       "from": "nmu-dacia-province",
