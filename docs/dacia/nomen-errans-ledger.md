@@ -71,19 +71,22 @@ vocabulary has no term for a people. The reading stays in the
 
 ### Ortelius's sheet, read more fully
 
-This is an AI reading of the BnF scan
-([ark:/12148/btv1b53194602t](https://gallica.bnf.fr/ark:/12148/btv1b53194602t)), not
-yet checked by a person. `nmu-dacia-antiquarian` was reviewed without it and is
-unchanged.
+Vlad Simion checked the lettering on an image of the 1595 map on 2026-12-22, and
+`nmu-dacia-antiquarian` now records it. Which copy the image shows is not known. The
+archive read the BnF scan
+([ark:/12148/btv1b53194602t](https://gallica.bnf.fr/ark:/12148/btv1b53194602t)).
 
-- The 1595 map letters three Dacias, all north of the Danube: "DACIA MEDITERRANEA,
-  QVAE GEPIDIA" over Transylvania, "DACIA RIPENSIS" from the Tisza bend to the lower
-  Olt, and "DACIA ALPESTRIS" from the Olt to the lower Danube.
-- The first two were late Roman provinces south of the river. If the reading holds,
-  the sheet does not simply restore Trajan's province: it moves the later names north.
-- The text page credits Lazius among those who add an Alpestris: "Sunt (inter quos
-  Lazius) qui ALPESTREM addunt: quo freti antiquorum scripto, mihi ignotum". That would
-  support an edge from `nmu-dacia-transalpina-lazius-1570` once both are reviewed.
+- The title is plural, "DACIARVM, MOESIARVMQVE, VETVS DESCRIPTIO", and the map letters
+  three Dacias, all north of the Danube: "DACIA MEDITERRANEA, QVAE GEPIDIA" across
+  Transylvania, "DACIA RIPENSIS" from the Tisza to the lower Olt, and "DACIA ALPESTRIS"
+  north-east from the Olt, outside the Carpathians. The archive had Alpestris running
+  to the lower Danube, which the map does not show.
+- The _Notitia_ lists the first two among the provinces of the diocese south of the
+  river. The sheet does not simply restore Trajan's province: it moves later names north.
+- **Not yet checked:** by the archive's reading, the text page credits Lazius among
+  those who add an Alpestris: "Sunt (inter quos Lazius) qui ALPESTREM addunt: quo freti
+  antiquorum scripto, mihi ignotum". That would support an edge from
+  `nmu-dacia-transalpina-lazius-1570` once both are reviewed.
 
 The [archived plan](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/transylvania/romanian-emergence/wp2-dacia-moving-name.md)
 keeps the full reading notes. Any outline drawn later belongs to a name use, through
