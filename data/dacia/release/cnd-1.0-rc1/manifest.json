@@ -5,10 +5,10 @@
   ],
   "counts": {
     "attestations": 130,
-    "name-use-edges": 17,
-    "name-uses": 16,
+    "name-use-edges": 18,
+    "name-uses": 17,
     "places": 120,
-    "sources": 30,
+    "sources": 31,
     "transcriptions": 105
   },
   "coverage": {
@@ -18,7 +18,7 @@
       "target": 120
     },
     "sources": {
-      "current": 30,
+      "current": 31,
       "shortfall": 0,
       "target": 25
     }
@@ -26,6 +26,12 @@
   "credits": {
     "compiledBy": "Terra Chartarum",
     "works": [
+      {
+        "creator": "Unknown",
+        "id": "src-anglo-saxon-map",
+        "repository": "British Library",
+        "title": "Anglo-Saxon (Cotton) world map"
+      },
       {
         "creator": "Constantin Cantacuzino, stolnic; printed by Chrysanthos",
         "id": "src-cantacuzino-wallachia",
@@ -213,15 +219,15 @@
     "status": "deferred"
   },
   "inputs": {
-    "data/dacia/attestations.csv": "92b28a1452441fbbdebdad342486fee23dcff8279b15c4c9f77f466fefa6b18e",
-    "data/dacia/name-use-edges.csv": "0e5119f7c8035f793965c7f8569014455cadc42fa626f6c145f2355a0a35041b",
-    "data/dacia/name-uses.csv": "ee5401557ea4def01b8b16a3cf200a44c127a5fa67f4e900850db53585ef7f15",
+    "data/dacia/attestations.csv": "6f2c293c1056620caa25428172754894a27b6b443cfa1b185778efc5db4b9d34",
+    "data/dacia/name-use-edges.csv": "e6b8e02b214eb8b31b304eb4776bb6ea024cce0ade0e4931b47bcfb436233a26",
+    "data/dacia/name-uses.csv": "9490d742cb0a1694b200bc21e160a789822621212d89a74f091c8cc51f87681f",
     "data/dacia/places.csv": "c5a2ed3917e1d42db72d388df2a5abe3d5b7b3513612e861864a21f8d0a83e76",
     "data/dacia/reference/cnd-id-migrations.csv": "d8c4866a8df5db0d02b433bfaa692dad2b246f057658e92e4e074cc468027e5d",
     "data/dacia/reference/cnd-v1-qa.json": "91dc5dd2188256d12e045888b9704346cfbd2e5dce6cb38a8c7a749a3942f616",
     "data/dacia/reference/cnd-v1-release.json": "095a857ea0140559741828d513847f2511107083fad3f0f844cb119a6e488761",
     "data/dacia/reference/verification-debt.csv": "89a73e4f3efa4aa8674de52b2c6cf7e1de12f89ed7b4d9f9f873226d45a8d1c9",
-    "data/dacia/sources.csv": "fe5ac74dde020df1b3f5f74e3c640fc8d8e481d3248be5cd9959ed67dd452d43",
+    "data/dacia/sources.csv": "4bb48f8dfd62a94f63a1110b4dc79ad3a63e5a13825529e9bdec0d1f6257d377",
     "data/dacia/transcriptions.csv": "5f9725c77027044eba2ba5fa4e828aa811534874e49cd1004c266c87db1e8ec9"
   },
   "knownLimits": [
@@ -273,32 +279,32 @@
       "sha256": "70f055f609229ff47290ae048ad753900fcb6060246aab908ca211541cae6202"
     },
     "data/dacia/release/cnd-1.0-rc1/attestations.csv": {
-      "bytes": 36009,
-      "sha256": "92b28a1452441fbbdebdad342486fee23dcff8279b15c4c9f77f466fefa6b18e"
+      "bytes": 36013,
+      "sha256": "6f2c293c1056620caa25428172754894a27b6b443cfa1b185778efc5db4b9d34"
     },
     "data/dacia/release/cnd-1.0-rc1/attestations.parquet": {
-      "bytes": 9763,
-      "sha256": "59445409637f229ade5fd3f6902fcbd12b885d5f035168540192ea4f3ff833a9"
+      "bytes": 9735,
+      "sha256": "fb64586e396b238fe3d26bad346389387f6d59e34908e69743a883121b1e5423"
     },
     "data/dacia/release/cnd-1.0-rc1/cnd.jsonld": {
-      "bytes": 303586,
-      "sha256": "e16b7d15b6a0f0bfd9dba84fe3c86f26fa8ac6501d73fb941db298d91233b033"
+      "bytes": 306968,
+      "sha256": "e5f1bbccd5e5e8676068f699b03602d1803650770b2e2cb4cdcd34c37b33a410"
     },
     "data/dacia/release/cnd-1.0-rc1/name-use-edges.csv": {
-      "bytes": 7060,
-      "sha256": "c39a24d096854daf276cb59b4c3dd3bce5c08d5487d839e4163ad4e1a664e243"
+      "bytes": 7243,
+      "sha256": "eb20a741276e54da52a60061782f8f1160fc268d7d30cf3bb34dc50bc5ac89bf"
     },
     "data/dacia/release/cnd-1.0-rc1/name-use-edges.parquet": {
-      "bytes": 5039,
-      "sha256": "72500107ba01effef26ee697f7363c5fded0d8cb4a6d7aa39fcc833943f8e3eb"
+      "bytes": 5089,
+      "sha256": "c981469f9c29a25b6df9917b2947027ae9a00c1d98f76c3da6b8c033c805b95f"
     },
     "data/dacia/release/cnd-1.0-rc1/name-uses.csv": {
-      "bytes": 9985,
-      "sha256": "90194c28563c7805b5a91f16765958ca987485b9baa4bbd302d851bb2dedf0b4"
+      "bytes": 11114,
+      "sha256": "971507359c871c7dc57894a34a7ac8de2496b6b749ab40446727a1382bc6c6ef"
     },
     "data/dacia/release/cnd-1.0-rc1/name-uses.parquet": {
-      "bytes": 7603,
-      "sha256": "8f220e97be42931feae17f4be62b91587969e8049154e4cb6ababa05565899ab"
+      "bytes": 8130,
+      "sha256": "be6923cbd17026b2ed0641728fe2b01781d5b3d449c0846f778ef3e316d32dc4"
     },
     "data/dacia/release/cnd-1.0-rc1/places.csv": {
       "bytes": 31525,
@@ -310,15 +316,15 @@
     },
     "data/dacia/release/cnd-1.0-rc1/qa.json": {
       "bytes": 4727,
-      "sha256": "bba4f51cb1c88ec01ff5a9549e7ac4c1fae7ecadcb29bd5ed0c8cdee17414b47"
+      "sha256": "be2207da98f86a258b676e04c49e9c9218777002b399c417cfe7c241e8fd2da2"
     },
     "data/dacia/release/cnd-1.0-rc1/sources.csv": {
-      "bytes": 22237,
-      "sha256": "12ee332749851827fe4ca008c26d2fc6c2e3f893f3cb9c04e37d0c7ced94a87f"
+      "bytes": 22885,
+      "sha256": "d1827b3074a5bef538a5536b06ea3146610652fb4e9e9d6c3fd545d64344bb56"
     },
     "data/dacia/release/cnd-1.0-rc1/sources.parquet": {
-      "bytes": 16042,
-      "sha256": "0382ddae1ebac9136572ed34c6f9aeec2d7757ec3654d5e1555fc381c6fef649"
+      "bytes": 16390,
+      "sha256": "f6165b035b74cee299f11f7753fe78499a92769ea2f7d03e8e58871a1520a392"
     },
     "data/dacia/release/cnd-1.0-rc1/transcriptions.csv": {
       "bytes": 22362,
@@ -347,16 +353,16 @@
     },
     "name-use-edges": {
       "byState": {
-        "normalized": 6,
-        "reviewed": 11
+        "normalized": 8,
+        "reviewed": 10
       },
       "firstReviewed": "2026-08-25",
       "lastReviewed": "2026-08-25"
     },
     "name-uses": {
       "byState": {
-        "normalized": 6,
-        "reviewed": 10
+        "normalized": 8,
+        "reviewed": 9
       },
       "firstReviewed": "2026-08-25",
       "lastReviewed": "2026-12-22"
@@ -370,7 +376,7 @@
     },
     "sources": {
       "byState": {
-        "normalized": 29,
+        "normalized": 30,
         "raw": 1
       },
       "firstReviewed": null,
@@ -381,7 +387,7 @@
     "sources": {
       "cc_by": 1,
       "in_copyright": 8,
-      "public_domain": 19,
+      "public_domain": 20,
       "rights_unknown": 2
     }
   },

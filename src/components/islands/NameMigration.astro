@@ -448,8 +448,10 @@ const shortLabel = (label: string): string =>
       {
         relations.length > 0 ? (
           <>
-            Every line above resolves to a human-reviewed relationship row. Dashed lines mean
-            “homonym only”, an explicit non-relationship.
+            Every line above resolves to a human-reviewed relationship row.
+            {relations.some((relation) => relation.kind === 'homonym_only') && (
+              <> Dashed lines mean “homonym only”, an explicit non-relationship.</>
+            )}
           </>
         ) : (
           <>

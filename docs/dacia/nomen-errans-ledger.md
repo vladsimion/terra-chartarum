@@ -16,7 +16,7 @@ kinds of source:
 | `nmu-dacia-coin-legend`    | DACIA on imperial coinage         | 106–271 | `applicatio` |
 | `nmu-dacia-aureliana`      | The provinces south of the Danube | 271–    | `applicatio` |
 | `nmu-dacia-diocese`        | The civil diocese containing them | 337–602 | `applicatio` |
-| `nmu-dacia-scandinavia`    | Denmark, in medieval Latin        | c. 1300 | `translatio` |
+| `nmu-dacia-scandinavia`    | Denmark, in medieval Latin        | c. 1025 | `translatio` |
 | `nmu-dacia-ecclesiastical` | Dominican province at chapter     | 1228    | `translatio` |
 | `nmu-dacia-antiquarian`    | Ortelius's restored province      | 1595    | `restitutio` |
 | `nmu-dacia-reception`      | Dacia in a state continuity claim | 1974    | `inventio`   |
@@ -116,6 +116,27 @@ date that is not established. The archived layer's c. 285 has no support there.
 **Limits.** Ptolemy was read in the ToposText translation, which warns of errors, and
 Eutropius in an online Latin text. Hodgkin's own article (EHR 2, 1887, pp. 100-103) was not
 read. Brandis wrote about 1900, and newer work has not been checked.
+
+### The Hereford map, corrected (2026-12-22)
+
+`nmu-dacia-scandinavia` was reviewed on the Hereford map. **The map does not support it.**
+Bevan and Phillott, [_Mediæval Geography_](https://archive.org/details/cu31924029955428)
+(London, 1873), report:
+
+- "Northward of Moesia and of the Danube lies Dacia", with "hec et Rusia" added (p. 137).
+  They surmise that the addition was meant to avoid confusion with Denmark.
+- The Danes in the legend "Terminus Danorum et Saxonum". The mapmaker "calls the Danes by
+  their proper name", where medieval writers generally called them Daci (p. 157).
+- On the Scandinavian peninsula, "Norway alone is named", as Noreya (p. 158).
+
+So the row lost its review and is withheld with its four edges. Its candidate source is now
+the Anglo-Saxon map's "Dacia ubi et Gothia", which the same book (p. xxxv) reads as Denmark.
+The Hereford map has its own row, `nmu-dacia-hereford`, for Dacia on the Danube. Neither row
+is reviewed. Westrem's transcription (2001) has not been compared. No reviewed use is a
+`translatio` until one of them, or the 1228 row, is cleared.
+
+Sections below that count reviewed uses, edges and lines describe the ledger before this
+correction. Run `python3 scripts/dacia/review.py coverage` for the current state.
 
 ## The commercial career, and why it is not here
 

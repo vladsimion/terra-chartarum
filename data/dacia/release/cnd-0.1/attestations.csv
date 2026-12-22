@@ -1,7 +1,7 @@
 attestation_id,place_id,source_id,attestation_class,name_original,script,language,name_transliterated,name_normalized,locator_type,locator,source_lon,source_lat,confidence,review_state,normalization_method,reviewer,review_date,last_verified,note
 att-0001,plc-sarmizegetusa-regia,src-ptolemy-geographia,variant,pending,grek,grc,Zarmizegethousa,Sarmizegetusa Regia,none,pending,,,medium,raw,llm_assisted,,,,"The royal seat, basileion of Decebalus. Greek original outstanding: Trench A prints only a Latin transliteration."
 att-0002,plc-ulpia-traiana-sarmizegetusa,src-tabula-peutingeriana,variant,Sarmategte,latn,la,,Sarmizegetusa,none,pending,,,medium,raw,llm_assisted,,,,"A road station on the Tibiscum line - the colonia, not Regia."
-att-0003,plc-ulpia-traiana-sarmizegetusa,src-hereford-mappa,source_silent,,,,,,none,pending,,,medium,raw,llm_assisted,,,,In coverage and still unnamed: the region has dissolved into Gothia and Scythia.
+att-0003,plc-ulpia-traiana-sarmizegetusa,src-hereford-mappa,source_silent,,,,,,none,pending,,,medium,raw,llm_assisted,,,,In coverage and still unnamed: the map names the region Dacia and not the town.
 att-0004,plc-ulpia-traiana-sarmizegetusa,src-vesconte-portolan,extra_muros,,,,,,none,pending,,,high,raw,llm_assisted,,,,A portolan's scope is the coastline; an inland ruin lies outside it.
 att-0005,plc-ulpia-traiana-sarmizegetusa,src-honterus-chorographia,survival_unknown,,,,,,none,pending,,,low,raw,llm_assisted,,,,The village existed; whether the single impression marks it cannot be checked. See vd-honterus-impression.
 att-0006,plc-sarmizegetusa-regia,src-ortelius-parergon,reconstructed,Zarmizegethusa regia,latn,la,,Sarmizegetusa Regia,none,pending,,,medium,raw,llm_assisted,,,,An antiquarian restores the royal seat to a modern sheet from the ancient authors.
@@ -23,7 +23,7 @@ att-0021,plc-apulum,src-russian-staff-1835,extra_muros,,,,,,none,pending,,,high,
 att-0022,plc-apulum,src-szathmari-charta,extra_muros,,,,,,none,pending,,,high,raw,llm_assisted,,,,Transylvania lies outside the Charta.
 att-0023,plc-napoca,src-ptolemy-geographia,variant,pending,grek,grc,Napouka,Napoca,none,pending,,,medium,raw,llm_assisted,,,,A Dacian name in Greek transliteration. Greek original outstanding.
 att-0024,plc-napoca,src-tabula-peutingeriana,exact,Napoca,latn,la,,Napoca,none,pending,,,medium,raw,llm_assisted,,,,A station on the road to Porolissum.
-att-0025,plc-napoca,src-hereford-mappa,source_silent,,,,,,none,pending,,,medium,raw,llm_assisted,,,,The map has stopped looking at this country.
+att-0025,plc-napoca,src-hereford-mappa,source_silent,,,,,,none,pending,,,medium,raw,llm_assisted,,,,The map names the region Dacia and not this town.
 att-0026,plc-napoca,src-vesconte-portolan,extra_muros,,,,,,none,pending,,,high,raw,llm_assisted,,,,No rhumb line reaches the Somes.
 att-0027,plc-napoca,src-honterus-chorographia,alternative,Clausenburg,latn,de,,Klausenburg,none,pending,,,medium,raw,llm_assisted,,,,"The Saxon town, drawn by a man who knew it."
 att-0028,plc-napoca,src-ortelius-parergon,reconstructed,Napoca,latn,la,,Napoca,none,pending,,,medium,raw,llm_assisted,,,,Restored from Ptolemy and the itineraries.
