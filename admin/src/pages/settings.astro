@@ -8,9 +8,10 @@ import { PROPOSALS_REPOSITORY } from '../lib/proposals';
 <Console title="Settings" section="settings">
   <h2>GitHub token</h2>
   <p>
-    Changes and proposals go to GitHub with your own fine-grained token. It is kept in this browser
-    only and sent only to <code>api.github.com</code>.
+    Changes and proposals go to GitHub with your own token. It is kept in this browser only and sent
+    only to <code>api.github.com</code>.
   </p>
+  <h3>The editor</h3>
   <ol>
     <li>
       Open <a href="https://github.com/settings/personal-access-tokens/new"
@@ -23,6 +24,21 @@ import { PROPOSALS_REPOSITORY } from '../lib/proposals';
     </li>
     <li>Give it <em>Contents: read and write</em> and <em>Issues: read and write</em>.</li>
     <li>Paste it here with its expiration date, which GitHub does not let this page read.</li>
+  </ol>
+  <h3>A contributor</h3>
+  <p>
+    GitHub does not let a fine-grained token reach a repository you only collaborate on, so you need
+    a classic one. It reaches every repository your account can, so keep its life short.
+  </p>
+  <ol>
+    <li>Accept the invitation to <code>{PROPOSALS_REPOSITORY}</code>.</li>
+    <li>
+      Open <a
+        href="https://github.com/settings/tokens/new?scopes=repo&description=Terra%20Chartarum%20console"
+        >GitHub's classic token page</a
+      >, tick <em>repo</em> and set the expiration to 90 days or less.
+    </li>
+    <li>Paste it here with its expiration date.</li>
   </ol>
   <div data-settings data-repository={REPOSITORY} data-proposals-repository={PROPOSALS_REPOSITORY}>
   </div>

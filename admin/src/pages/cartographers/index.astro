@@ -1,0 +1,35 @@
+---
+/** The cartographer registry, read-only (D46, task 5.7). */
+import Console from '../../layouts/Console.astro';
+import { fileUrl } from '../../lib/links';
+import { consoleData } from '../../lib/load';
+import { lifespan } from '../../lib/model';
+
+const { index } = await consoleData();
+const people = [...index.cartographers].sort((a, b) => a.sortName.localeCompare(b.sortName));
+const maps = (id: string) => index.maps.filter((map) => map.cartographerId === id).length;
+---
+
+<Console title={`Cartographers (${people.length})`} section="cartographers">
+  <p class="muted">
+    Read-only. The registry lives in <a href={fileUrl('src/lib/cartographers.ts')}
+      >cartographers.ts</a
+    >.
+  </p>
+  <ul class="cards">
+    {
+      people.map((person) => (
+        <li>
+          <a class="card" href={`/cartographers/${person.id}/`}>
+            <span class="card-title">{person.name}</span>
+            <span class="meta">
+              {lifespan(person) && <span>{lifespan(person)}</span>}
+              <span>maps: {maps(person.id)}</span>
+              {person.room && <span>room {person.room}</span>}
+            </span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</Console>

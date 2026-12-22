@@ -3,10 +3,11 @@
 import Changes from '../../components/Changes.astro';
 import Console from '../../layouts/Console.astro';
 import History from '../../components/History.astro';
+import Neighbours from '../../components/Neighbours.astro';
 import Proposals from '../../components/Proposals.astro';
 import StateBadge from '../../components/StateBadge.astro';
 import { consoleData } from '../../lib/load';
-import { PUBLIC_SITE, fileUrl } from '../../lib/links';
+import { PRIVATE_PREVIEW, PUBLIC_SITE, fileUrl } from '../../lib/links';
 import type { ConsoleMap } from '../../lib/model';
 
 export async function getStaticPaths() {
@@ -18,10 +19,8 @@ export async function getStaticPaths() {
 
 const { map } = Astro.props as { map: ConsoleMap };
 const { index, passages } = await consoleData();
-const essay = (slug: string) => index.essays.find((e) => e.slug === slug);
 const room = (slug: string) => index.rooms.find((r) => r.slug === slug)?.title ?? slug;
 const bib = new Map(index.bibliography.map((entry) => [entry.id, entry]));
-const essays = [map.essaySlug, ...map.relatedEssaySlugs];
 ---
 
 <Console title={map.title} section="maps">
@@ -46,7 +45,13 @@ const essays = [map.essaySlug, ...map.relatedEssaySlugs];
       map.cartographer && (
         <>
           <dt>Cartographer</dt>
-          <dd>{map.cartographer}</dd>
+          <dd>
+            {map.cartographerId ? (
+              <a href={`/cartographers/${map.cartographerId}/`}>{map.cartographer}</a>
+            ) : (
+              map.cartographer
+            )}
+          </dd>
         </>
       )
     }
@@ -76,6 +81,16 @@ const essays = [map.essaySlug, ...map.relatedEssaySlugs];
     <dt>File</dt>
     <dd><a href={fileUrl(map.file)}>{map.file.split('/').pop()}</a></dd>
     {
+      ['held', 'scheduled'].includes(map.state) && (
+        <>
+          <dt>Private preview</dt>
+          <dd>
+            <a href={`${PRIVATE_PREVIEW}/collection/${map.id}/`}>/collection/{map.id}/</a>
+          </dd>
+        </>
+      )
+    }
+    {
       map.state === 'live' && (
         <>
           <dt>On the site</dt>
@@ -89,32 +104,7 @@ const essays = [map.essaySlug, ...map.relatedEssaySlugs];
 
   <Changes path={map.file} />
 
-  <h2>Essays</h2>
-  <ul class="cards">
-    {
-      essays.map((slug, i) => {
-        const found = essay(slug);
-        return (
-          <li>
-            {found ? (
-              <a class="card" href={`/essays/${slug}/`}>
-                <span class="card-title">{found.title}</span>
-                <span class="meta">
-                  <StateBadge state={found.state} />
-                  <span>{i === 0 ? 'its essay (essaySlug)' : 'related'}</span>
-                </span>
-              </a>
-            ) : (
-              <span class="card">
-                <span class="card-title">{slug}</span>
-                <span class="meta">no essay or manifest with this slug</span>
-              </span>
-            )}
-          </li>
-        );
-      })
-    }
-  </ul>
+  <Neighbours id={`map:${map.id}`} />
 
   {
     map.uncertainties.length > 0 && (
@@ -147,7 +137,7 @@ const essays = [map.essaySlug, ...map.relatedEssaySlugs];
                 {ref.key} <span class="muted">(inline)</span>
               </>
             ) : (
-              <a href={`/bibliography/#${ref.key}`}>{bib.get(ref.key)?.citation ?? ref.key}</a>
+              <a href={`/bibliography/${ref.key}/`}>{bib.get(ref.key)?.citation ?? ref.key}</a>
             )}
           </li>
         ))}

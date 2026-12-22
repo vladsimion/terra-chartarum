@@ -1,0 +1,47 @@
+---
+/** Texts that are changed through proposals only (D40, task 6.4). */
+import Console from '../layouts/Console.astro';
+import Proposals from '../components/Proposals.astro';
+import { PRIMARY_NAV } from '../../../src/data/navigation';
+import { PUBLIC_SITE, fileUrl } from '../lib/links';
+import { loadSitePages } from '../lib/load';
+
+const pages = loadSitePages();
+---
+
+<Console title="Site texts" section="site">
+  <p class="muted">
+    The console edits none of these; propose a change instead. Each room's texts are on
+    <a href="/rooms/">its own page</a>.
+  </p>
+
+  <h2>Navigation</h2>
+  <p>
+    {PRIMARY_NAV.map(({ label }) => label).join(' · ')}
+    (<a href={fileUrl('src/data/navigation.ts')}>navigation.ts</a>)
+  </p>
+  <Proposals
+    kind="navigation"
+    id="primary"
+    title="Proposals for the navigation"
+    passages={PRIMARY_NAV.map(({ label }) => label)}
+  />
+
+  {
+    pages.map((page) => (
+      <>
+        <h2>{page.title}</h2>
+        <p>
+          <a href={`${PUBLIC_SITE}/${page.id}/`}>/{page.id}/</a> (
+          <a href={fileUrl(page.file)}>{page.file.split('/').pop()}</a>)
+        </p>
+        <Proposals
+          kind="page"
+          id={page.id}
+          title={`Proposals for ${page.title}`}
+          passages={page.passages}
+        />
+      </>
+    ))
+  }
+</Console>

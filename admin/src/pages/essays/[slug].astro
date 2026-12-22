@@ -1,12 +1,13 @@
 ---
-/** One essay: its release state, stage, relations and history (tasks 2.3, 2.6). */
+/** One essay's workspace, in six tabs (D43, task 5.3). */
 import Changes from '../../components/Changes.astro';
 import Console from '../../layouts/Console.astro';
 import History from '../../components/History.astro';
+import Neighbours from '../../components/Neighbours.astro';
 import Proposals from '../../components/Proposals.astro';
 import StateBadge from '../../components/StateBadge.astro';
 import { consoleData } from '../../lib/load';
-import { PUBLIC_SITE, fileUrl } from '../../lib/links';
+import { PRIVATE_PREVIEW, PUBLIC_SITE, fileUrl } from '../../lib/links';
 import type { ConsoleEssay } from '../../lib/model';
 
 export async function getStaticPaths() {
@@ -20,129 +21,263 @@ const { essay } = Astro.props as { essay: ConsoleEssay };
 const { index, passages } = await consoleData();
 const room = (slug: string | null) => index.rooms.find((r) => r.slug === slug);
 const programme = index.programmes.find((p) => p.code === essay.programme);
-const ownMaps = index.maps.filter((map) => map.essaySlug === essay.slug);
-const relatedMaps = index.maps.filter((map) => map.relatedEssaySlugs.includes(essay.slug));
+// Works the essay's own package lists, then those its maps cite by registry key.
+const registry = new Map(index.bibliography.map((entry) => [entry.id, entry]));
+const maps = index.maps.filter(
+  (map) =>
+    map.essaySlug === essay.slug ||
+    map.relatedEssaySlugs.includes(essay.slug) ||
+    essay.mapLinks.includes(map.id),
+);
+const works = new Map(
+  essay.bibliography.map(({ id, citation }) => [id, { citation, own: true, maps: [] as string[] }]),
+);
+for (const map of maps) {
+  for (const { key, inline } of map.bibliography) {
+    const id = inline ? `${map.id}:${key}` : key;
+    const citation = inline ? key : (registry.get(key)?.citation ?? key);
+    const work = works.get(id) ?? { citation, own: false, maps: [] };
+    work.maps.push(map.title);
+    works.set(id, work);
+  }
+}
+const headings = (essay.file && passages.get(essay.file)) || [];
+const TABS = [
+  ['content', 'Content'],
+  ['references', 'References'],
+  ['relationships', 'Relationships'],
+  ['publication', 'Publication'],
+  ['history', 'History'],
+  ['proposals', 'Proposals'],
+] as const;
+const panel = (tab: (typeof TABS)[number][0]) => ({
+  id: `panel-${tab}`,
+  'aria-labelledby': `tab-${tab}`,
+});
 ---
 
 <Console title={essay.title} section="essays">
-  <dl class="fields">
-    <dt>State</dt>
-    <dd><StateBadge state={essay.state} /></dd>
-    {
-      essay.releaseAt && (
-        <>
-          <dt>Release date</dt>
-          <dd>
-            {essay.releaseAt === '2099-01-01' ? '2099-01-01 (held, no date)' : essay.releaseAt}
-          </dd>
-        </>
-      )
-    }
-    {
-      essay.targetRelease && (
-        <>
-          <dt>Intended</dt>
-          <dd>{essay.targetRelease}</dd>
-        </>
-      )
-    }
-    {
-      essay.withdrawn && (
-        <>
-          <dt>Withdrawn</dt>
-          <dd>
-            {essay.withdrawn.on}: {essay.withdrawn.reason}
-          </dd>
-        </>
-      )
-    }
-    <dt>Stage</dt>
-    <dd>{essay.stage ?? 'none'}{essay.packageWaived && ' (predates packages)'}</dd>
-    <dt>Room</dt>
-    <dd>
+  <div data-tabs>
+    <div class="tabs" role="tablist" aria-label="Essay" hidden>
       {
-        essay.room ? (
-          <a href={`/rooms/${essay.room}/`}>{room(essay.room)?.title ?? essay.room}</a>
-        ) : (
-          'none'
+        TABS.map(([tab, label]) => (
+          <button
+            type="button"
+            role="tab"
+            id={`tab-${tab}`}
+            data-tab={tab}
+            aria-controls={`panel-${tab}`}
+          >
+            {label}
+          </button>
+        ))
+      }
+    </div>
+
+    <div {...panel('content')}>
+      <dl class="fields">
+        <dt>State</dt>
+        <dd><StateBadge state={essay.state} /></dd>
+        <dt>Stage</dt>
+        <dd>{essay.stage ?? 'none'}{essay.packageWaived && ' (predates packages)'}</dd>
+        <dt>Words</dt>
+        <dd>{essay.words === null ? 'not yet written' : essay.words.toLocaleString('en-GB')}</dd>
+        {
+          essay.file && (
+            <>
+              <dt>Private preview</dt>
+              <dd>
+                <a href={`${PRIVATE_PREVIEW}/essays/${essay.slug}/`}>/essays/{essay.slug}/</a>
+              </dd>
+            </>
+          )
+        }
+        {
+          essay.state === 'live' && (
+            <>
+              <dt>On the site</dt>
+              <dd>
+                <a href={`${PUBLIC_SITE}/essays/${essay.slug}/`}>/essays/{essay.slug}/</a>
+              </dd>
+            </>
+          )
+        }
+        <dt>Files</dt>
+        <dd>
+          {essay.file && <a href={fileUrl(essay.file)}>{essay.file.split('/').pop()}</a>}
+          {essay.file && essay.manifest && ' · '}
+          {essay.manifest && <a href={fileUrl(essay.manifest)}>manifest.json</a>}
+        </dd>
+      </dl>
+      {
+        essay.file && (
+          <>
+            <h2>Sections ({headings.length})</h2>
+            <ol>
+              {headings.map((heading) => (
+                <li>{heading}</li>
+              ))}
+            </ol>
+          </>
         )
       }
-      {essay.roomAnchor && ' · headline'}
-    </dd>
-    <dt>Also in</dt>
-    <dd>
-      {
-        essay.secondaryRooms.length === 0 ? (
-          'none'
-        ) : (
-          <ul class="inline-list">
-            {essay.secondaryRooms.map((slug) => (
-              <li>
-                <a href={`/rooms/${slug}/`}>{room(slug)?.title ?? slug}</a>
-              </li>
-            ))}
-          </ul>
-        )
-      }
-    </dd>
-    <dt>Programme</dt>
-    <dd>
-      {programme ? <a href={`/programmes/${programme.code}/`}>{programme.title}</a> : 'none'}
-    </dd>
-    {
-      essay.order !== null && (
-        <>
-          <dt>Order</dt>
-          <dd>{essay.order}</dd>
-        </>
-      )
-    }
-    <dt>Files</dt>
-    <dd>
-      {essay.file && <a href={fileUrl(essay.file)}>{essay.file.split('/').pop()}</a>}
-      {essay.file && essay.manifest && ' · '}
-      {essay.manifest && <a href={fileUrl(essay.manifest)}>manifest.json</a>}
-    </dd>
-    {
-      essay.state === 'live' && (
-        <>
-          <dt>On the site</dt>
-          <dd>
-            <a href={`${PUBLIC_SITE}/essays/${essay.slug}/`}>/essays/{essay.slug}/</a>
-          </dd>
-        </>
-      )
-    }
-  </dl>
+    </div>
 
-  {essay.file && <Changes path={essay.file} />}
-
-  <h2>Maps ({ownMaps.length + relatedMaps.length})</h2>
-  {
-    ownMaps.length + relatedMaps.length === 0 ? (
-      <p class="muted">No map names this essay.</p>
-    ) : (
+    <div {...panel('references')}>
+      <h2>Bibliography ({works.size})</h2>
+      <p class="muted">Works in the essay's own package, and those its maps cite.</p>
+      {works.size === 0 && <p>None recorded.</p>}
       <ul class="cards">
-        {[...ownMaps, ...relatedMaps].map((map) => (
-          <li>
-            <a class="card" href={`/maps/${map.id}/`}>
-              <span class="card-title">{map.title}</span>
+        {
+          [...works].map(([id, work]) => (
+            <li class="card">
+              {registry.has(id) ? (
+                <a href={`/bibliography/${id}/`}>{work.citation}</a>
+              ) : (
+                work.citation
+              )}
               <span class="meta">
-                <StateBadge state={map.state} />
-                <span>{map.essaySlug === essay.slug ? 'its essay' : 'related'}</span>
+                {work.own && <span>in the essay's package</span>}
+                {work.maps.length > 0 && <span>cited by {work.maps.join('; ')}</span>}
               </span>
-            </a>
-          </li>
-        ))}
+            </li>
+          ))
+        }
       </ul>
-    )
-  }
+    </div>
 
-  <Proposals
-    kind="essay"
-    id={essay.slug}
-    passages={(essay.file && passages.get(essay.file)) || []}
-  />
+    <div {...panel('relationships')}>
+      <dl class="fields">
+        <dt>Room</dt>
+        <dd>
+          {
+            essay.room ? (
+              <a href={`/rooms/${essay.room}/`}>{room(essay.room)?.title ?? essay.room}</a>
+            ) : (
+              'none'
+            )
+          }
+          {essay.roomAnchor && ' · headline'}
+        </dd>
+        <dt>Also in</dt>
+        <dd>
+          {
+            essay.secondaryRooms.length === 0 ? (
+              'none'
+            ) : (
+              <ul class="inline-list">
+                {essay.secondaryRooms.map((slug) => (
+                  <li>
+                    <a href={`/rooms/${slug}/`}>{room(slug)?.title ?? slug}</a>
+                  </li>
+                ))}
+              </ul>
+            )
+          }
+        </dd>
+        <dt>Programme</dt>
+        <dd>
+          {programme ? <a href={`/programmes/${programme.code}/`}>{programme.title}</a> : 'none'}
+        </dd>
+      </dl>
+      <Neighbours id={`essay:${essay.slug}`} />
+    </div>
 
-  <History paths={[essay.file, essay.manifest]} />
+    <div {...panel('publication')}>
+      <dl class="fields">
+        <dt>State</dt>
+        <dd><StateBadge state={essay.state} /></dd>
+        {
+          essay.releaseAt && (
+            <>
+              <dt>Release date</dt>
+              <dd>
+                {essay.releaseAt === '2099-01-01' ? '2099-01-01 (held, no date)' : essay.releaseAt}
+              </dd>
+            </>
+          )
+        }
+        {
+          essay.targetRelease && (
+            <>
+              <dt>Intended</dt>
+              <dd>{essay.targetRelease}</dd>
+            </>
+          )
+        }
+        {
+          essay.withdrawn && (
+            <>
+              <dt>Withdrawn</dt>
+              <dd>
+                {essay.withdrawn.on}: {essay.withdrawn.reason}
+              </dd>
+            </>
+          )
+        }
+        <dt>Stage</dt>
+        <dd>{essay.stage ?? 'none'}{essay.packageWaived && ' (predates packages)'}</dd>
+        {
+          essay.due && (
+            <>
+              <dt>Due</dt>
+              <dd>
+                {essay.due.on}: {essay.due.label}
+              </dd>
+            </>
+          )
+        }
+        <dt>Room</dt>
+        <dd>
+          {
+            essay.room ? (
+              <a href={`/rooms/${essay.room}/`}>{room(essay.room)?.title ?? essay.room}</a>
+            ) : (
+              'none'
+            )
+          }
+          {essay.roomAnchor && ' · headline'}
+        </dd>
+        <dt>Also in</dt>
+        <dd>
+          {
+            essay.secondaryRooms.length === 0 ? (
+              'none'
+            ) : (
+              <ul class="inline-list">
+                {essay.secondaryRooms.map((slug) => (
+                  <li>
+                    <a href={`/rooms/${slug}/`}>{room(slug)?.title ?? slug}</a>
+                  </li>
+                ))}
+              </ul>
+            )
+          }
+        </dd>
+        {
+          essay.order !== null && (
+            <>
+              <dt>Order</dt>
+              <dd>{essay.order}</dd>
+            </>
+          )
+        }
+      </dl>
+      <Changes path={essay.file} manifest={essay.manifest} />
+    </div>
+
+    <div {...panel('history')}>
+      <History paths={[essay.file, essay.manifest]} />
+    </div>
+
+    <div {...panel('proposals')}>
+      <Proposals kind="essay" id={essay.slug} passages={headings} />
+    </div>
+  </div>
 </Console>
+
+<script>
+  import { mountTabs } from '../../ui/tabs';
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-tabs]')) mountTabs(root);
+</script>

@@ -108,6 +108,17 @@ export function manifestCoverage({ essaySlugs, plannedSlugs, manifests }) {
   return errors;
 }
 
+/** One deadline, `{on, label}`: a real date and what is due on it (D41). */
+function isDue(due) {
+  const on = due?.on;
+  return (
+    /^\d{4}-\d{2}-\d{2}$/.test(on ?? '') &&
+    new Date(`${on}T00:00:00Z`).toJSON()?.slice(0, 10) === on &&
+    typeof due.label === 'string' &&
+    due.label.trim() !== ''
+  );
+}
+
 /**
  * Checks that replace the package checks on a waived manifest, and the room
  * rule for manifests of essays not yet written.
@@ -138,6 +149,9 @@ export function manifestRules(manifest, { essayExists, stageIndex, draftIndex, r
         `${label}: manifest carries '${field}'; an essay's rooms live only in its front matter (src/content/essays/${label}.mdx)`,
       );
     }
+  }
+  if ('due' in manifest && !isDue(manifest.due)) {
+    errors.push(`${label}: due needs an 'on' date (YYYY-MM-DD) and a 'label'`);
   }
   if (!essayExists && 'room' in manifest && !roomSlugs.has(manifest.room)) {
     errors.push(`${label}: invalid primary room '${manifest.room}'`);

@@ -18,7 +18,13 @@ interface Props {
     | 'maps'
     | 'rooms'
     | 'programmes'
+    | 'calendar'
+    | 'integrity'
+    | 'graph'
+    | 'cartographers'
+    | 'layers'
     | 'bibliography'
+    | 'site'
     | 'settings';
 }
 
@@ -28,12 +34,21 @@ const attention = needsAttention(index).reduce((sum, group) => sum + group.items
 const nav = [
   { id: 'dashboard', href: '/', label: 'Dashboard' },
   { id: 'attention', href: '/attention/', label: `Attention (${attention})` },
+  { id: 'calendar', href: '/calendar/', label: 'Calendar' },
   { id: 'essays', href: '/essays/', label: 'Essays' },
   { id: 'maps', href: '/maps/', label: 'Maps' },
   { id: 'rooms', href: '/rooms/', label: 'Rooms' },
   { id: 'programmes', href: '/programmes/', label: 'Programmes' },
-  { id: 'bibliography', href: '/bibliography/', label: 'Bibliography' },
   { id: 'settings', href: '/settings/', label: 'Settings' },
+];
+// Fourteen entries would fill a phone's first screen, so the reference pages fold.
+const more = [
+  { id: 'integrity', href: '/integrity/', label: 'Integrity' },
+  { id: 'graph', href: '/graph/', label: 'Graph' },
+  { id: 'cartographers', href: '/cartographers/', label: 'Cartographers' },
+  { id: 'layers', href: '/layers/', label: 'Layers' },
+  { id: 'bibliography', href: '/bibliography/', label: 'Bibliography' },
+  { id: 'site', href: '/site/', label: 'Site texts' },
 ];
 ---
 
@@ -62,6 +77,20 @@ const nav = [
             ))
           }
         </ul>
+        <details open={more.some((item) => item.id === section)}>
+          <summary>More</summary>
+          <ul>
+            {
+              more.map((item) => (
+                <li>
+                  <a href={item.href} aria-current={item.id === section ? 'page' : undefined}>
+                    {item.label}
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        </details>
       </nav>
     </header>
     <main>
@@ -215,6 +244,7 @@ const nav = [
   .badge.held {
     color: #d4b87a;
   }
+  .overdue,
   .badge.withdrawn {
     color: #e08a7a;
   }
@@ -223,7 +253,7 @@ const nav = [
   }
   .stats {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
     gap: 0.5rem;
     margin: 0;
     padding: 0;
@@ -270,6 +300,13 @@ const nav = [
     gap: 0.4rem;
     margin: 0 0 0.9rem;
   }
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0 0 1rem;
+  }
+  .tabs button,
   .filters button {
     min-height: 44px;
     padding: 0 0.8rem;
@@ -281,6 +318,7 @@ const nav = [
     font-size: 0.9rem;
     cursor: pointer;
   }
+  .tabs button[aria-selected='true'],
   .filters button[aria-pressed='true'] {
     background: var(--gold);
     color: var(--canvas);
@@ -367,6 +405,16 @@ const nav = [
     align-items: center;
     min-height: 44px;
     cursor: pointer;
+  }
+  /* A flex summary loses the browser's own marker. */
+  summary::before {
+    content: '▸' / '';
+    width: 1.1rem;
+    flex: none;
+    color: var(--gold);
+  }
+  details[open] > summary::before {
+    content: '▾' / '';
   }
   .actions {
     display: flex;

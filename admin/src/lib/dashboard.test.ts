@@ -1,68 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { needsAttention, summarise } from './dashboard';
-import type { ConsoleEssay, ConsoleIndex, ConsoleMap } from './model';
-
-const TODAY = '2026-12-21';
-
-function essay(slug: string, fields: Partial<ConsoleEssay>): ConsoleEssay {
-  return {
-    slug,
-    title: slug,
-    state: 'live',
-    stage: 'publish',
-    releaseAt: '2025-01-01',
-    targetRelease: null,
-    withdrawn: null,
-    room: 'map',
-    secondaryRooms: [],
-    roomAnchor: false,
-    programme: null,
-    order: null,
-    packageWaived: false,
-    file: `src/content/essays/${slug}.mdx`,
-    manifest: `data/editorial/${slug}/manifest.json`,
-    ...fields,
-  };
-}
-
-function map(id: string, fields: Partial<ConsoleMap>): ConsoleMap {
-  return {
-    id,
-    title: id,
-    year: 1570,
-    state: 'live',
-    releaseAt: '2025-01-01',
-    withdrawn: null,
-    room: 'map',
-    secondaryRooms: [],
-    roomAnchor: false,
-    essaySlug: 'speculum',
-    relatedEssaySlugs: [],
-    bibliography: [],
-    uncertainties: [],
-    rightsStatement: 'Public domain',
-    cartographer: null,
-    file: `data/maps/${id}.yaml`,
-    ...fields,
-  };
-}
-
-function index(fields: Partial<ConsoleIndex>): ConsoleIndex {
-  return {
-    today: TODAY,
-    essays: [],
-    maps: [],
-    programmes: [],
-    rooms: [
-      { slug: 'map', title: 'The Map', order: 2 },
-      { slug: 'city', title: 'The City', order: 3 },
-    ],
-    bibliography: [],
-    stages: ['concept', 'draft', 'design-qa', 'publish'],
-    programmeStates: ['concept', 'registered', 'active', 'parked', 'completed', 'retired'],
-    ...fields,
-  };
-}
+import { essay, index, map } from './fixtures';
+import type { ConsoleIndex } from './model';
 
 describe('summarise', () => {
   const sample = index({

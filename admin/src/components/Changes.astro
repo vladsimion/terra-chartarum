@@ -1,20 +1,36 @@
 ---
 /**
- * Changes one record: release date, hold, withdraw, restore, rooms, headline
- * and links (KAN-578, D7-D17). The controls are built in the browser from the
- * record as it is on `main` at that moment, not as it was at the last build.
+ * Changes one thing: a record's release, rooms, links, stage and deadline
+ * (KAN-578 to KAN-580), a programme's state, or a room's reading order. The
+ * controls are built in the browser from the record as it is on `main` at that
+ * moment, not as it was at the last build.
  */
 import { REPOSITORY } from '../lib/links';
 
 interface Props {
-  /** The record's file in the repository. */
-  path: string;
+  /** The record's file in the repository; none for an essay not yet written. */
+  path?: string | null;
+  /** The essay's manifest. */
+  manifest?: string | null;
+  /** A programme's file. */
+  programme?: string;
+  /** A room's slug: reorders its essays. */
+  room?: string;
+  title?: string;
 }
-const { path } = Astro.props;
+const { path, manifest, programme, room, title = 'Change' } = Astro.props;
 ---
 
-<section aria-labelledby="change" data-changes={path} data-repository={REPOSITORY}>
-  <h2 id="change">Change</h2>
+<section
+  aria-labelledby="change"
+  data-changes
+  data-path={path}
+  data-manifest={manifest}
+  data-programme={programme}
+  data-room={room}
+  data-repository={REPOSITORY}
+>
+  <h2 id="change">{title}</h2>
   <div data-body aria-live="polite"><p class="muted">Loading…</p></div>
 </section>
 

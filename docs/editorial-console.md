@@ -5,20 +5,26 @@ record is `openspec/changes/add-editorial-console/design.md`; the decisions
 below are cited by number (D3, D27, …).
 
 It shows what exists, what is live, what is in progress and what needs attention
-(KAN-577), and changes release dates, rooms and links, one commit at a time
-(KAN-578). Stages and programme states come in step 4 (KAN-579).
+(KAN-577), and changes records one commit at a time: release dates, rooms and
+links (KAN-578), stages, deadlines, programme states and reading order (KAN-579,
+KAN-580). Contributors see everything and propose (KAN-581).
 
 ## What it shows
 
-| Page          | Contents                                                                                                                                                                                                        |
-| ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Dashboard `/` | Essays and maps live, scheduled, held and withdrawn; releases in the next eight weeks; essays by stage; programmes by state; live essays and maps per room; the last build of `main` (D27).                     |
-| Attention     | A failed build; scheduled essays below `publish`; held essays with no date; maps with open uncertainties or no rights statement; rooms with no headline; parked programmes with their restart conditions (D28). |
-| Essays        | Every essay with a manifest, written or planned, filterable by state and stage. Each essay's page shows its release state, stage, rooms, programme, maps, files and history.                                    |
-| Maps          | The map records, filterable by state, room, rights and uncertainty. Each map's page shows its release state, rooms, essays, open questions, bibliography and history.                                           |
-| Rooms         | The seven rooms with their essays and maps, primary and secondary, in every state.                                                                                                                              |
-| Programmes    | The programme records with their essays, stages and release states (D21–D25).                                                                                                                                   |
-| Bibliography  | The registry, read-only, with the maps that cite each work.                                                                                                                                                     |
+| Page                  | Contents                                                                                                                                                                                                                               |
+| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Dashboard `/`         | Essays and maps live, scheduled, held and withdrawn; releases in the next eight weeks; essays by stage; programmes by state; live essays and maps per room; the last build of `main` (D27).                                            |
+| Attention             | A failed build; scheduled essays below `publish`; held essays with no date; maps with open uncertainties or no rights statement; rooms with no headline; parked programmes with their restart conditions; missed deadlines (D28, D41). |
+| Essays                | Every essay with a manifest, written or planned, filterable by state and stage. An essay's workspace has six tabs: content, references, relationships, publication, history and proposals (D43). A new essay is proposed here.         |
+| Maps                  | The map records, filterable by state, room, rights and uncertainty. Each map's page shows its release state, rooms, essays, open questions, bibliography, neighbours and history.                                                      |
+| Rooms                 | The seven rooms with their essays and maps, primary and secondary, in every state, and the reading order.                                                                                                                              |
+| Programmes            | The programme records with their essays, stages and release states (D21–D25).                                                                                                                                                          |
+| Bibliography          | The registry, read-only; each work's page shows the maps and essays that cite it.                                                                                                                                                      |
+| Calendar              | Releases and deadlines by month (D41).                                                                                                                                                                                                 |
+| Integrity             | The result of each validator in the last CI run of `main`, linked to its log, and the gaps the records show (D44).                                                                                                                     |
+| Graph                 | Saved queries, each downloadable as CSV or JSON, and the whole graph as JSON (D45).                                                                                                                                                    |
+| Cartographers, Layers | Read-only, with their neighbours (D46).                                                                                                                                                                                                |
+| Site                  | The navigation and the site pages, to propose changes to (D40).                                                                                                                                                                        |
 
 Every state is as of the console's build date, shown under the title. A record
 whose date arrives between builds shows the new state after the next build.
@@ -30,15 +36,21 @@ so.
 
 ## Changing a record
 
-Each essay and map page has a **Change** section. It needs a token (below).
+Map and programme pages have a **Change** section, an essay has it under
+_Publication_, and a room has **Reading order**. They need the editor's token
+(below).
 
-| Control                | What it commits                                                                                                                                            |
-| ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Set release date       | `releaseAt`. A date up to today is live, a later one is scheduled. An essay's `targetRelease` is removed, because the build refuses it beside a real date. |
-| Hold                   | `releaseAt: '2099-01-01'`. The address then returns 404.                                                                                                   |
-| Withdraw               | `withdrawn: {on, reason}`, for a live record. The address keeps a notice with the reason, which is public.                                                 |
-| Restore                | Removes `withdrawn` and sets a release date.                                                                                                               |
-| Review rooms and links | Primary and secondary rooms and the headline; for maps also the essay, the related essays and the bibliography keys. Inline citations are left alone.      |
+| Control                | What it commits                                                                                                                                                          |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Set release date       | `releaseAt`. A date up to today is live, a later one is scheduled. An essay's `targetRelease` is removed, because the build refuses it beside a real date.               |
+| Hold                   | `releaseAt: '2099-01-01'`. The address then returns 404.                                                                                                                 |
+| Withdraw               | `withdrawn: {on, reason}`, for a live record. The address keeps a notice with the reason, which is public.                                                               |
+| Restore                | Removes `withdrawn` and sets a release date.                                                                                                                             |
+| Review rooms and links | Primary and secondary rooms and the headline; for maps also the essay, the related essays and the bibliography keys. Inline citations are left alone.                    |
+| Move stage             | `stage` in the essay's manifest, and removes its deadline if ticked. A stage whose requirements are not met is refused with the reasons `editorial:validate` would give. |
+| Set or clear deadline  | `due: {on, label}` in the manifest. The label is public.                                                                                                                 |
+| Review programme       | `state`, `restart_condition`, `dossier` and `jira_epic`. Parking needs a restart condition; leaving `parked` removes it.                                                 |
+| Review order           | `order` of the essays that move, in one commit.                                                                                                                          |
 
 A button never writes. It shows the commit message, the lines that change in each
 file and any refusal; **Commit to main** then makes one commit, and its checks
@@ -64,6 +76,10 @@ appear under it (D18). Things to know:
 - **Only the named lines change.** `admin/src/lib/fields.ts` edits lines, then
   checks that the essay body is identical, that no other field changed and that no
   comment was lost. If any check fails, it refuses.
+- **Stages do not release.** Moving a live essay back a stage leaves it on the
+  site; the review says so.
+- **Deadlines (D41).** One is overdue when its day has passed and the essay's
+  stage has not moved since.
 - **A stopped check.** CI cancels the run of an earlier commit when another reaches
   `main`; the console calls that "Stopped", not a failure.
 
@@ -71,9 +87,13 @@ Dates are UTC, as on the build machines.
 
 ## The token
 
-Settings explains how to make one: a fine-grained token for this repository and
+Settings explains how to make one. The editor's is a fine-grained token for this repository and
 `terra-chartarum-proposals`, with _Contents_ and _Issues_ set to read and write,
-expiring after 90 days. It is kept in that browser's local storage and sent only to
+expiring after 90 days. A contributor's is a classic token with the scope `repo`:
+GitHub does not let a fine-grained token reach a repository its owner only
+collaborates on. The console refuses a classic token from the editor.
+
+A token is kept in that browser's local storage and sent only to
 `api.github.com`; the content security policy in `admin/public/_headers` allows no
 other destination and no inline script. GitHub does not let a web page read a
 token's expiry date, so it is entered by hand, and the console warns from two weeks
@@ -82,12 +102,40 @@ before.
 ## Proposals
 
 A proposal (D34-D37) is an issue in the private repository
-`vladsimion/terra-chartarum-proposals`, labelled `essay:<slug>` or `map:<id>` and
-`status:open`, `status:reviewed`, `status:accepted` or `status:declined`. Filing one
+`vladsimion/terra-chartarum-proposals`, labelled with its target and `status:open`, `status:reviewed`, `status:accepted` or `status:declined`. Filing one
 never touches this repository. Open proposals show on the record and on the
 dashboard. Accepting one asks for its KAN ticket, which has to be created in Jira
 first (a static page cannot reach Jira); the issue then links to the ticket and
 closes. The console creates missing labels itself.
+
+The targets are `essay:<slug>`, `map:<id>`, `room:<slug>`, `page:<name>` and the
+navigation (D40), and `new-essay:concept` (D50). A new essay gives its title,
+question, room, reason and optionally a programme. The editor accepts it by
+completing the concept: one commit adds `data/editorial/<slug>/manifest.json` at
+stage `concept`, and the issue closes with a link to it. No ticket is needed. The
+question and the reason become public with that commit.
+
+## Two roles
+
+The console asks GitHub what the token's account may do in this repository (D47).
+With push access it is the editor's and shows every control; without, it is a
+contributor's, read-only plus the proposal forms. Hiding controls is a
+convenience. What stops a contributor is that they have no write access here.
+
+To add a contributor:
+
+1. **Cloudflare Access.** In Zero Trust → Access → Applications, open "Terra
+   Chartarum editorial console" and add their email under Include in its policy
+   (rename the policy, which is now "Editor only"). Do the same for the private
+   preview if they should read held essays in full.
+2. **Proposals repository.** Invite their GitHub account to
+   `vladsimion/terra-chartarum-proposals` as a collaborator. Do **not** invite
+   them to this repository.
+3. They sign in to the console, make a classic token as Settings explains, and
+   save it there. Settings then says "you are a contributor".
+
+They see everything the editor sees, held essays and all proposals included
+(D49). To remove someone, undo steps 1 and 2.
 
 ## How it is built
 
@@ -113,6 +161,13 @@ closes. The console creates missing labels itself.
 - `/index.json` holds the editable fields of every record and the commit they were
   read at. The browser starts from it (`admin/src/lib/snapshot.ts`), plans changes
   in `changes.ts` and commits through `github.ts`.
+- What a stage requires is worked out at build time by
+  `scripts/lib/package-rules.mjs`, the rules `editorial:validate` runs. If the
+  essay or its manifest changed since, the review says that it was not checked.
+- The graph (`admin/src/lib/graph.ts`) is derived from the records' own fields; a
+  test fails if an edge points at nothing.
+- The integrity page reads the CI steps named `Validator: <name>`. A test fails if
+  the build runs a validator that has no such step.
 
 ```bash
 npm run console:dev       # http://localhost:4321, reading the working tree
@@ -159,3 +214,22 @@ cannot do them.
 
 5. **Check it.** Open both addresses in a private window. Each should show the
    Cloudflare Access sign-in, never the dashboard.
+
+## The private preview (task 5.2)
+
+**Not set up yet.** A third Pages project builds the whole site from `main` with
+held essays shown, behind Access (D42). The build refuses `SHOW_UNRELEASED=1` in
+any Pages project other than `terra-chartarum-preview`, so a mistake cannot publish
+held essays from the public one. Create the Access application first, so that the
+project is never open:
+
+1. **Access.** Add a self-hosted application covering
+   `terra-chartarum-preview.pages.dev`, `*.terra-chartarum-preview.pages.dev` and
+   `preview.terra-chartarum.org`, with the console's policy.
+2. **Pages project** named exactly `terra-chartarum-preview`, from this repository:
+   production branch `main`, preview deployments off, build command
+   `npm run preview:private:build`, output `dist`. That command sets
+   `SHOW_UNRELEASED=1` itself and writes `X-Robots-Tag: noindex` for every page.
+3. **Custom domain** `preview.terra-chartarum.org`; the essay pages link there.
+4. **Check it.** Signed out, all three addresses show the Access sign-in. A branch
+   preview of the public site still returns 404 for a held essay.

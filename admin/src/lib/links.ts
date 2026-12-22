@@ -3,6 +3,10 @@
 export const REPOSITORY = 'vladsimion/terra-chartarum';
 export const PUBLIC_SITE = 'https://terra-chartarum.org';
 
+/** The whole site with held essays shown, behind Cloudflare Access (D42). */
+export const PRIVATE_PREVIEW = 'https://preview.terra-chartarum.org';
+export const JIRA = 'https://vladsimion.atlassian.net/browse/';
+
 /** A file on `main`, on GitHub. */
 export const fileUrl = (path: string) => `https://github.com/${REPOSITORY}/blob/main/${path}`;
 

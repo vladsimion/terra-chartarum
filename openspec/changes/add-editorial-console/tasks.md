@@ -71,38 +71,38 @@ failing test, then the change.
 
 ## 4. Stages and programme states
 
-- [ ] 4.1 Change an essay's `stage` from the console; `editorial:validate`
+- [x] 4.1 Change an essay's `stage` from the console; `editorial:validate`
       remains the backstop.
-- [ ] 4.2 Change a programme's `state`, asking for a restart condition when
+- [x] 4.2 Change a programme's `state`, asking for a restart condition when
       parking.
 
 ## 5. Calendar, preview, workspace, integrity and graph
 
-- [ ] 5.1 Add optional `due: {on, label}` to manifests; the calendar page by
+- [x] 5.1 Add optional `due: {on, label}` to manifests; the calendar page by
       month; overdue items on the needs-attention list.
 - [ ] 5.2 Create the private preview Cloudflare Pages project (`SHOW_UNRELEASED=1`,
       `X-Robots-Tag: noindex`) under the console's Access application; verify
       signed out that it refuses access, and that a branch preview still returns
       404 for a held essay.
-- [ ] 5.3 The six-tab essay workspace.
-- [ ] 5.4 The integrity page: console-derived checks and per-validator results
+- [x] 5.3 The six-tab essay workspace.
+- [x] 5.4 The integrity page: console-derived checks and per-validator results
       of the last build with log links.
-- [ ] 5.5 Derive the graph at build time (nodes and edges from existing
+- [x] 5.5 Derive the graph at build time (nodes and edges from existing
       fields); neighbour views on every record; saved queries; CSV and JSON
       download. Verify with a test that every edge points at an existing node.
-- [ ] 5.6 Reorder essays within a room through their `order` field, in one
+- [x] 5.6 Reorder essays within a room through their `order` field, in one
       commit.
-- [ ] 5.7 Index cartographers and layers read-only and include them in the
+- [x] 5.7 Index cartographers and layers read-only and include them in the
       graph.
 
 ## 6. Roles and wider proposals
 
-- [ ] 6.1 Read the role from the token's repository permissions; hide editor
+- [x] 6.1 Read the role from the token's repository permissions; hide editor
       controls from contributors.
 - [ ] 6.2 Add a ruleset on `main` allowing only the editor to push; verify a
       contributor's push is refused.
-- [ ] 6.3 Document adding a contributor (Cloudflare Access email, proposals
+- [x] 6.3 Document adding a contributor (Cloudflare Access email, proposals
       repository invitation).
-- [ ] 6.4 Proposal targets for rooms, navigation and site pages.
-- [ ] 6.5 The "new essay" proposal kind; accepting one creates a manifest at
+- [x] 6.4 Proposal targets for rooms, navigation and site pages.
+- [x] 6.5 The "new essay" proposal kind; accepting one creates a manifest at
       stage `concept`.

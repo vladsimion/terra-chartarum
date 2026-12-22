@@ -1,0 +1,37 @@
+---
+/** Saved queries over the records (D44, D45), an empty one included. */
+import type { Query } from '../lib/graph';
+
+interface Props {
+  queries: Query[];
+}
+const { queries } = Astro.props;
+---
+
+{
+  queries.map((query) => (
+    <section aria-labelledby={query.id}>
+      <h2 id={query.id}>
+        {query.title} ({query.items.length})
+      </h2>
+      <p class="muted">{query.explain}</p>
+      {query.items.length === 0 ? (
+        <p>None.</p>
+      ) : (
+        <details open={query.items.length <= 6}>
+          <summary>Show all {query.items.length}</summary>
+          <ul class="cards">
+            {query.items.map((item) => (
+              <li>
+                <a class="card" href={item.href}>
+                  <span class="card-title">{item.label}</span>
+                  {item.detail && <span class="meta">{item.detail}</span>}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
+    </section>
+  ))
+}

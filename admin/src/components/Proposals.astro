@@ -1,25 +1,39 @@
 ---
 /**
- * Change proposals (D34-D37). On a record: its open proposals and the form to
- * file one. Without a record, on the dashboard: every open proposal.
+ * Change proposals (D34-D37, D40, D50). On a target: its open proposals and
+ * the form to file one. Without a target, on the dashboard: every open proposal.
  */
+import { REPOSITORY } from '../lib/links';
+import { NEW_ESSAY_LABEL, type Target } from '../lib/proposals';
+
 interface Props {
-  kind?: 'essay' | 'map';
+  kind?: Target;
+  /** The record; a new essay has none yet. */
   id?: string;
-  /** Headings of the essay, or fields of the map. */
+  /** Headings of the text, or fields of the record. */
   passages?: string[];
+  title?: string;
+  /** For a new essay: what it can choose from. */
+  rooms?: { value: string; label: string }[];
+  programmes?: { value: string; label: string }[];
 }
-const { kind, id, passages = [] } = Astro.props;
+const { kind, passages = [], rooms, programmes } = Astro.props;
+const id = kind === 'new-essay' ? NEW_ESSAY_LABEL.split(':')[1] : Astro.props.id;
+const { title = kind ? 'Proposals' : 'Open proposals' } = Astro.props;
+const heading = kind === 'new-essay' ? 'propose' : `proposals-${kind ?? 'all'}-${id ?? ''}`;
 ---
 
 <section
-  aria-labelledby="proposals"
+  aria-labelledby={heading}
   data-proposals
   data-kind={kind}
   data-id={id}
+  data-repository={REPOSITORY}
   data-passages={JSON.stringify(passages)}
+  data-rooms={rooms && JSON.stringify(rooms)}
+  data-programmes={programmes && JSON.stringify(programmes)}
 >
-  <h2 id="proposals">{kind ? 'Proposals' : 'Open proposals'}</h2>
+  <h2 id={heading}>{title}</h2>
   <div data-body aria-live="polite"><p class="muted">Loading…</p></div>
 </section>
 

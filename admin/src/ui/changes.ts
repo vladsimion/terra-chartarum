@@ -1,213 +1,215 @@
 /**
- * The change panel of an essay or a map. Each button plans a change and shows
- * it for review; only "Commit to main" writes anything.
+ * The change panels: an essay's stage and deadline, a record's release and
+ * relations, a programme's state, a room's reading order. Each button plans a
+ * change; ./workbench.ts reviews and commits it.
  */
 import {
   mapsOnlyUsedBy,
+  planDue,
+  planOrder,
+  planProgramme,
   planRelations,
   planRelease,
+  planStage,
+  roomOrder,
   type Plan,
   type ReleaseChange,
 } from '../lib/changes';
-import { summariseChecks } from '../lib/checks';
-import { changedLines, editRecord } from '../lib/fields';
-import { GitHub, MovedError } from '../lib/github';
-import { STATE_LABELS, commitUrl } from '../lib/links';
+import { STATE_LABELS } from '../lib/links';
 import { UNSCHEDULED, releaseState } from '../lib/model';
-import type { EditableRecord } from '../lib/records';
-import { loadSnapshot, type BuiltIndex, type Snapshot } from '../lib/snapshot';
-import { expiry, readToken } from '../lib/token';
-import {
-  button,
-  field,
-  h,
-  input,
-  link,
-  messageOf,
-  needToken,
-  problems,
-  select,
-  tick,
-  ticked,
-  today,
-} from './dom';
+import type { EditableRecord, ManifestRecord, ProgrammeRecord } from '../lib/records';
+import type { BuiltIndex, Snapshot } from '../lib/snapshot';
+import { button, field, h, input, select, tick, ticked, today } from './dom';
+import { mountWorkbench, type Bench } from './workbench';
 
-const CHECK_EVERY = 20_000;
-/** CI and Cloudflare take minutes; stop asking after half an hour. */
-const CHECK_FOR = 30 * 60_000;
+const GONE = 'This record is no longer on main.';
 
-export async function mountChanges(root: HTMLElement) {
-  const path = root.dataset.changes!;
-  const repo = root.dataset.repository!;
+/** The element names what it changes: a record and its manifest, a programme or a room. */
+export function mountChanges(root: HTMLElement) {
+  const { path, manifest, programme, room } = root.dataset;
   const body = root.querySelector<HTMLElement>('[data-body]')!;
-  const stored = readToken();
-  if (!stored) {
-    body.replaceChildren(needToken('Changing this record'));
-    return;
-  }
-  const github = new GitHub(stored.token);
-  let built: BuiltIndex | null = null;
+  return mountWorkbench(body, root.dataset.repository!, {
+    draw(bench) {
+      const { snapshot, built, propose } = bench;
+      if (room) return [orderPanel(bench, room)];
+      if (programme) {
+        const record = snapshot.programmes.find((one) => one.path === programme);
+        if (!record) throw new Error(GONE);
+        return [programmePanel(bench, record)];
+      }
+      const record = snapshot.records.find((one) => one.path === path) ?? null;
+      const stages = snapshot.manifests.find((one) => one.path === manifest) ?? null;
+      if ((path && !record) || (manifest && !stages)) throw new Error(GONE);
+      return [
+        ...(record
+          ? [
+              releasePanel(snapshot, record, built, propose),
+              relationsPanel(snapshot, record, built, propose),
+            ]
+          : []),
+        ...(stages ? [stagePanel(bench, stages, record), duePanel(bench, stages)] : []),
+      ];
+    },
+  });
+}
 
-  /** Reads the record from `main` and draws its controls under `notice`. */
-  async function show(notice?: HTMLElement) {
-    try {
-      built ??= await fetch('/index.json').then((response) => {
-        if (!response.ok) throw new Error(`The console's index did not load (${response.status}).`);
-        return response.json() as Promise<BuiltIndex>;
-      });
-      const snapshot = await loadSnapshot(github, repo, built!);
-      const record = snapshot.records.find((candidate) => candidate.path === path);
-      if (!record) throw new Error('This record is no longer on main.');
-      draw(snapshot, record, notice);
-    } catch (error) {
-      body.replaceChildren(
-        ...(notice ? [notice] : []),
-        problems([messageOf(error)]),
-        button('Try again', () => void show(notice)),
-      );
-    }
-  }
-
-  function draw(snapshot: Snapshot, record: EditableRecord, notice?: HTMLElement) {
-    const review = h('div', { class: 'panel' });
-    const propose = (plan: () => Plan) => void showReview(review, snapshot, plan());
-    const tokenAge = expiry(stored!.expires, today());
-    body.replaceChildren(
-      ...(notice ? [notice] : []),
-      ...(tokenAge.warn ? [h('p', { class: 'notice' }, tokenAge.text)] : []),
-      ...(snapshot.refreshed
-        ? [
-            h(
-              'p',
-              { class: 'notice' },
-              'Records have changed since this console was built. The controls below use what is on main now; the rest of the page catches up when the console rebuilds.',
-            ),
-          ]
-        : []),
-      releasePanel(snapshot, record, built!, propose),
-      relationsPanel(snapshot, record, built!, propose),
-      review,
-    );
-  }
-
-  async function showReview(review: HTMLElement, snapshot: Snapshot, plan: Plan) {
-    const heading = h('h3', { tabindex: '-1' }, 'Review');
-    const cancel = button('Cancel', () => review.replaceChildren());
-    const open = (...children: HTMLElement[]) => {
-      review.replaceChildren(heading, ...children);
-      heading.focus();
-    };
-    if (plan.blockers.length) {
-      open(
-        h('p', {}, 'This change is refused:'),
-        problems(plan.blockers),
-        h('div', { class: 'actions' }, cancel),
-      );
-      return;
-    }
-    open(h('p', { class: 'muted' }, 'Reading the files…'));
-    try {
-      const files = await Promise.all(
-        plan.edits.map(async ({ record, edits }) => {
-          const before = await github.file(repo, record.path, snapshot.head);
-          const content = editRecord(record.kind, before, edits);
-          return { path: record.path, content, diff: changedLines(before, content) };
-        }),
-      );
-      const commit = button(
-        'Commit to main',
-        () => {
-          commit.disabled = cancel.disabled = true;
-          void save(snapshot, plan.message, files, review, () => {
-            commit.disabled = cancel.disabled = false;
-          });
-        },
-        true,
-      );
-      open(
-        h('p', {}, h('strong', {}, plan.message)),
-        ...plan.notes.map((note) => h('p', { class: 'notice' }, note)),
-        ...files.map((file) =>
-          h(
-            'div',
-            { class: 'card' },
-            h('span', { class: 'meta' }, file.path),
-            h(
-              'pre',
-              { class: 'diff' },
-              ...file.diff.map(({ sign, text }) =>
-                h('span', { class: sign === '+' ? 'add' : 'remove' }, `${sign} ${text}\n`),
-              ),
-            ),
+function stagePanel(
+  { built, propose }: Bench,
+  manifest: ManifestRecord,
+  essay: EditableRecord | null,
+) {
+  const stage = select(
+    'stage',
+    built.stages.map((value) => ({ value, label: value })),
+    manifest.stage,
+  );
+  const panel = h(
+    'div',
+    { class: 'panel' },
+    h('h3', {}, 'Stage'),
+    h('p', { 'data-stage': manifest.stage }, `On main: ${manifest.stage}.`),
+    field('Stage', stage),
+    manifest.due && tick('clearDue', 'yes', `Also clear its deadline: ${manifest.due.label}`, true),
+  );
+  panel.append(
+    h(
+      'div',
+      { class: 'actions' },
+      button('Move stage', () =>
+        propose(() =>
+          planStage(
+            manifest,
+            essay,
+            { stage: stage.value, clearDue: ticked(panel, 'clearDue').length > 0 },
+            built.stages,
+            today(),
           ),
         ),
-        h('div', { class: 'actions' }, commit, cancel),
-      );
-    } catch (error) {
-      open(problems([messageOf(error)]), h('div', { class: 'actions' }, cancel));
-    }
-  }
+      ),
+    ),
+  );
+  return panel;
+}
 
-  async function save(
-    snapshot: Snapshot,
-    message: string,
-    files: { path: string; content: string }[],
-    review: HTMLElement,
-    unlock: () => void,
-  ) {
-    try {
-      const sha = await github.commit(
-        repo,
-        snapshot.head,
-        files.map(({ path: file, content }) => ({ path: file, content })),
-        message,
-      );
-      await show(committed(sha, message));
-      body.querySelector<HTMLElement>('[data-committed]')?.focus();
-    } catch (error) {
-      if (error instanceof MovedError) {
-        await show(problems([`${error.message} Review the change again.`]));
-      } else {
-        unlock();
-        review.append(problems([messageOf(error)]));
-      }
-    }
-  }
-
-  /** The commit just made, with its checks as they come in (task 3.6). */
-  function committed(sha: string, message: string) {
-    const status = h('span', { class: 'meta', 'data-checks': true }, 'Waiting for its checks…');
-    const failures = h('ul', { class: 'meta' });
-    const started = Date.now();
-    const ask = async () => {
-      try {
-        const summary = summariseChecks(await github.checks(repo, sha));
-        const failed = summary.result === 'failed';
-        status.textContent =
-          summary.text +
-          (failed ? '. If the site’s own build failed, the previous version stays live.' : '');
-        failures.replaceChildren(
-          ...summary.failed.map((run) => h('li', {}, link(run.html_url, run.name))),
-        );
-        if (summary.result === 'passed' || summary.result === 'superseded') return;
-        if (failed && !summary.pending) return;
-      } catch (error) {
-        status.textContent = `Could not read its checks: ${messageOf(error)}`;
-      }
-      if (Date.now() - started < CHECK_FOR) setTimeout(() => void ask(), CHECK_EVERY);
-      else status.textContent += ' Stopped asking; open the commit to see the rest.';
-    };
-    void ask();
-    return h(
+function duePanel({ propose }: Bench, manifest: ManifestRecord) {
+  const on = input('date', 'dueOn', manifest.due?.on);
+  const label = input('text', 'dueLabel', manifest.due?.label);
+  return h(
+    'div',
+    { class: 'panel' },
+    h('h3', {}, 'Deadline'),
+    field('Due on', on),
+    field('What is due (public, in the repository)', label),
+    h(
       'div',
-      { class: 'card', tabindex: '-1', 'data-committed': true },
-      h('span', { class: 'card-title' }, 'Committed: ', link(commitUrl(sha), message)),
-      status,
-      failures,
+      { class: 'actions' },
+      button('Set deadline', () =>
+        propose(() => planDue(manifest, { on: on.value, label: label.value })),
+      ),
+      manifest.due && button('Clear deadline', () => propose(() => planDue(manifest, null))),
+    ),
+  );
+}
+
+function programmePanel({ built, propose }: Bench, programme: ProgrammeRecord) {
+  const state = select(
+    'state',
+    built.programmeStates.map((value) => ({ value, label: value })),
+    programme.state,
+  );
+  const restart = input('text', 'restart', programme.restartCondition ?? '');
+  const restartField = field('Restart condition (needed to park)', restart);
+  const dossier = input('url', 'dossier', programme.dossier ?? '');
+  const epic = input('text', 'epic', programme.jiraEpic ?? '');
+  const showRestart = () => (restartField.hidden = state.value !== 'parked');
+  state.addEventListener('change', showRestart);
+  showRestart();
+  return h(
+    'div',
+    { class: 'panel' },
+    h('p', { 'data-state': programme.state }, `On main: ${programme.state}.`),
+    field('State', state),
+    restartField,
+    field('Dossier in Confluence (needed from registered on)', dossier),
+    field('Jira epic (needed from registered on)', epic),
+    h(
+      'div',
+      { class: 'actions' },
+      button('Review programme', () =>
+        propose(() =>
+          planProgramme(programme, {
+            state: state.value,
+            restartCondition: restart.value,
+            dossier: dossier.value,
+            jiraEpic: epic.value,
+          }),
+        ),
+      ),
+    ),
+  );
+}
+
+function orderPanel({ snapshot, propose }: Bench, room: string) {
+  const essays = roomOrder(snapshot.records, room);
+  if (essays.length < 2) {
+    return h('p', { class: 'muted' }, 'A room needs two essays before they can be reordered.');
+  }
+  const list = h('ol', { class: 'cards' });
+  const said = h('p', { class: 'muted', role: 'status' });
+  const move = (from: number, by: number) => {
+    const to = from + by;
+    [essays[from], essays[to]] = [essays[to], essays[from]];
+    said.textContent = `${essays[to].title}: ${to + 1} of ${essays.length}.`;
+    draw();
+    // Keep the focus on the essay that moved, on a button it still can use.
+    const buttons = [...list.children[to].querySelectorAll('button')];
+    const same = buttons[by < 0 ? 0 : 1];
+    (same.disabled ? buttons.find(({ disabled }) => !disabled) : same)?.focus();
+  };
+  const arrow = (label: string, index: number, by: number) => {
+    const element = button(by < 0 ? 'Up' : 'Down', () => move(index, by));
+    element.setAttribute('aria-label', label);
+    element.disabled = index + by < 0 || index + by >= essays.length;
+    return element;
+  };
+  function draw() {
+    list.replaceChildren(
+      ...essays.map((essay, i) =>
+        h(
+          'li',
+          { class: 'card', 'data-slug': essay.id },
+          h('span', { class: 'card-title' }, `${i + 1}. ${essay.title}`),
+          h('span', { class: 'meta' }, STATE_LABELS[releaseState(essay, today())]),
+          h(
+            'div',
+            { class: 'actions' },
+            arrow(`Move ${essay.title} up`, i, -1),
+            arrow(`Move ${essay.title} down`, i, 1),
+          ),
+        ),
+      ),
     );
   }
-
-  await show();
+  draw();
+  return h(
+    'div',
+    { class: 'panel' },
+    list,
+    said,
+    h(
+      'div',
+      { class: 'actions' },
+      button('Review order', () =>
+        propose(() =>
+          planOrder(
+            snapshot.records,
+            room,
+            essays.map(({ id }) => id),
+          ),
+        ),
+      ),
+    ),
+  );
 }
 
 function releasePanel(

@@ -2,7 +2,8 @@
 import { isDate } from '../lib/changes';
 import { GitHub, GitHubError } from '../lib/github';
 import { addDays } from '../lib/model';
-import { expiry, forgetToken, isFineGrained, readToken, saveToken } from '../lib/token';
+import { readRole } from '../lib/role';
+import { expiry, forgetToken, isClassic, isFineGrained, readToken, saveToken } from '../lib/token';
 import { button, field, h, input, messageOf, problems, today } from './dom';
 
 export function mountSettings(root: HTMLElement) {
@@ -15,7 +16,11 @@ export function mountSettings(root: HTMLElement) {
   async function check(github: GitHub, repo: string, write: boolean) {
     try {
       const { permissions } = await github.repository(repo);
-      if (write && !permissions?.push) return `${repo}: read-only. You cannot commit changes.`;
+      if (write) {
+        return permissions?.push
+          ? `${repo}: you are the editor, with every control.`
+          : `${repo}: you are a contributor. You see everything and can file proposals.`;
+      }
       return `${repo}: found.`;
     } catch (error) {
       if (error instanceof GitHubError && error.status === 404) {
@@ -70,15 +75,32 @@ export function mountSettings(root: HTMLElement) {
         { class: 'actions' },
         button(
           'Save token',
-          () => {
+          async () => {
             const value = token.value.trim();
             const wrong = [
               !isFineGrained(value) &&
-                'That is not a fine-grained token: it should start with github_pat_.',
+                !isClassic(value) &&
+                'That is not a GitHub token: it should start with github_pat_, or ghp_ for a contributor.',
               !isDate(expires.value) && 'Give the expiration date.',
             ].filter((problem) => problem !== false);
             answer.replaceChildren(...(wrong.length ? [problems(wrong)] : []));
             if (wrong.length) return;
+            if (isClassic(value)) {
+              // A classic token reaches everything its owner can; the editor has a narrower kind.
+              try {
+                if ((await readRole(new GitHub(value), repository)) === 'editor') {
+                  answer.replaceChildren(
+                    problems([
+                      'The editor needs a fine-grained token, which starts with github_pat_. This one was not saved.',
+                    ]),
+                  );
+                  return;
+                }
+              } catch (error) {
+                answer.replaceChildren(problems([messageOf(error)]));
+                return;
+              }
+            }
             saveToken({ token: value, expires: expires.value });
             token.value = '';
             void show();

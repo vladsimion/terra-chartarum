@@ -25,8 +25,14 @@ export const saveToken = (value: StoredToken, store: Store = localStorage) =>
 
 export const forgetToken = (store: Store = localStorage) => store.removeItem(KEY);
 
-/** Only fine-grained tokens: a classic one would reach every repository. */
+/** The editor's kind of token: a classic one would reach every repository of theirs. */
 export const isFineGrained = (token: string) => /^github_pat_\w+$/.test(token);
+
+/**
+ * A contributor has no other kind: GitHub does not let a fine-grained token
+ * reach a repository its owner only collaborates on (D47).
+ */
+export const isClassic = (token: string) => /^ghp_\w+$/.test(token);
 
 export interface Expiry {
   text: string;

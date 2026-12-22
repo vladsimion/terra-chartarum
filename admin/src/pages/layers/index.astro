@@ -1,0 +1,38 @@
+---
+/** The Atlas layers, read-only (D46, task 5.7). */
+import Console from '../../layouts/Console.astro';
+import Filters from '../../components/Filters.astro';
+import { fileUrl } from '../../lib/links';
+import { consoleData } from '../../lib/load';
+
+const { index } = await consoleData();
+const layers = [...index.layers].sort((a, b) => a.title.localeCompare(b.title));
+const options = [...new Set(layers.map(({ lifecycle }) => lifecycle))].map((value) => ({
+  value,
+  label: value,
+  count: layers.filter(({ lifecycle }) => lifecycle === value).length,
+}));
+---
+
+<Console title={`Layers (${layers.length})`} section="layers">
+  <p class="muted">
+    Read-only. The registry lives in <a href={fileUrl('src/lib/geo.ts')}>geo.ts</a>.
+  </p>
+  <Filters list="layer-list" options={options} />
+  <ul class="cards" id="layer-list">
+    {
+      layers.map((layer) => (
+        <li data-filters={layer.lifecycle}>
+          <a class="card" href={`/layers/${layer.id}/`}>
+            <span class="card-title">{layer.title}</span>
+            <span class="meta">
+              <span class="badge">{layer.lifecycle}</span>
+              {layer.room && <span>room {layer.room}</span>}
+              <span>essays: {layer.essaySlugs.length}</span>
+            </span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</Console>

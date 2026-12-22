@@ -38,14 +38,60 @@ jobs:
         run: npm run check
       - name: Unit tests (Vitest)
         run: npm test
-      - name: Shared contracts and cross-registry integrity
-        run: npm run registries:validate
       - name: Geo release manifest and asset QA
         run: npm run geo:validate
-      - name: Editorial package completeness
+      # `npm run build` runs these too, as one command. Each is also a step of its
+      # own, so the console's integrity page can show and link every validator
+      # (KAN-580). The names are read there: keep the prefix. A failed one does not
+      # stop the next; the job still fails.
+      - name: 'Validator: registries'
+        if: ${{ !cancelled() }}
+        run: npm run registries:validate
+      - name: 'Validator: editorial'
+        if: ${{ !cancelled() }}
         run: npm run editorial:validate
+      - name: 'Validator: essays'
+        if: ${{ !cancelled() }}
+        run: npm run essays:validate
+      - name: 'Validator: typography'
+        if: ${{ !cancelled() }}
+        run: npm run typography:validate
+      - name: 'Validator: epic'
+        if: ${{ !cancelled() }}
+        run: npm run epic:validate
+      - name: 'Validator: release'
+        if: ${{ !cancelled() }}
+        run: npm run release:validate
+      - name: 'Validator: hanseatic'
+        if: ${{ !cancelled() }}
+        run: npm run hanseatic:validate
+      - name: 'Validator: hanseatic:release'
+        if: ${{ !cancelled() }}
+        run: npm run hanseatic:release:validate
+      - name: 'Validator: dacia'
+        if: ${{ !cancelled() }}
+        run: npm run dacia:validate
+      - name: 'Validator: crusades'
+        if: ${{ !cancelled() }}
+        run: npm run crusades:validate
+      - name: 'Validator: antarctica'
+        if: ${{ !cancelled() }}
+        run: npm run antarctica:validate
       - name: Build (static output)
         run: npm run build
+      # These read dist/, so they follow the build.
+      - name: 'Validator: console:isolation'
+        if: ${{ !cancelled() }}
+        run: npm run console:isolation:validate
+      - name: 'Validator: indexing'
+        if: ${{ !cancelled() }}
+        run: npm run indexing:validate
+      - name: 'Validator: geo:interop'
+        if: ${{ !cancelled() }}
+        run: npm run geo:interop:validate
+      - name: 'Validator: handbook'
+        if: ${{ !cancelled() }}
+        run: npm run handbook:validate
       - name: Build the editorial console (admin/)
         run: npm run console:build
 

@@ -4,22 +4,33 @@
  * is safe. Pure over the records, so the whole of D14-D17 is tested without
  * GitHub.
  */
+import { validateProgramme } from '../../../scripts/lib/programme-rules.mjs';
 import {
   duplicateHeadlines,
   mapsTakenOutUnderLiveEssays,
 } from '../../../scripts/lib/release-rules.mjs';
 import { cleanText, type FieldEdits } from './fields';
 import { UNSCHEDULED, releaseState } from './model';
-import type { EditableRecord, EssayRecord, MapRecord } from './records';
+import {
+  manifestPath,
+  type AnyRecord,
+  type EditableRecord,
+  type EssayRecord,
+  type ManifestRecord,
+  type MapRecord,
+  type ProgrammeRecord,
+} from './records';
 
 export interface PlannedEdit {
-  record: EditableRecord;
+  record: AnyRecord;
   edits: FieldEdits;
 }
 
 export interface Plan {
   message: string;
   edits: PlannedEdit[];
+  /** Files that do not exist yet. */
+  creates?: { path: string; content: string }[];
   /** Why the change is refused. Empty when it may be committed. */
   blockers: string[];
   /** What else the editor should know before committing. */
@@ -355,4 +366,216 @@ export function planRelations(
     blockers,
     notes,
   });
+}
+
+export interface StageChange {
+  stage: string;
+  /** The deadline was for this move, so it goes in the same commit (D41). */
+  clearDue: boolean;
+}
+
+/** Moves an essay's stage (task 4.1). `essay` is null until it is written. */
+export function planStage(
+  manifest: ManifestRecord,
+  essay: EditableRecord | null,
+  change: StageChange,
+  stages: string[],
+  today: string,
+): Plan {
+  const { stage } = change;
+  const blockers: string[] = [];
+  const notes: string[] = [];
+  const edits: FieldEdits = { stage };
+  if (!stages.includes(stage)) blockers.push(`There is no stage '${stage}'.`);
+  else if (stage === manifest.stage) blockers.push(`Nothing changes: it is at ${stage} already.`);
+  else if (manifest.problems) blockers.push(...(manifest.problems[stage] ?? []));
+  else {
+    notes.push(
+      'The essay or its manifest changed since this console was built, so what the stage requires was not checked here. The build checks it.',
+    );
+  }
+  const state = essay && releaseState(essay, today);
+  if (state && ['live', 'scheduled'].includes(state) && stage !== stages.at(-1)) {
+    notes.push(`This essay is ${state}. Its stage does not take it off the site or stop its date.`);
+  }
+  if (change.clearDue && manifest.due) {
+    edits.due = null;
+    notes.push(`The deadline "${manifest.due.label}" (${manifest.due.on}) is removed.`);
+  }
+  return {
+    message: `Move essay ${manifest.id} to stage ${stage} (was ${manifest.stage})`,
+    edits: [{ record: manifest, edits }],
+    blockers,
+    notes,
+  };
+}
+
+/** Sets or, with null, clears an essay's one deadline (D41). */
+export function planDue(manifest: ManifestRecord, due: { on: string; label: string } | null): Plan {
+  const blockers: string[] = [];
+  const next = due && { on: due.on, label: cleanText(due.label) };
+  if (next && !isDate(next.on)) blockers.push('Give a date.');
+  if (next && !next.label) blockers.push('Say what is due.');
+  if (JSON.stringify(next) === JSON.stringify(manifest.due)) blockers.push('Nothing changes.');
+  return {
+    message: next
+      ? `Set essay ${manifest.id} deadline ${next.on}: ${next.label}`
+      : `Clear essay ${manifest.id} deadline`,
+    edits: [{ record: manifest, edits: { due: next } }],
+    blockers,
+    notes: [],
+  };
+}
+
+export interface ProgrammeChange {
+  state: string;
+  restartCondition: string;
+  dossier: string;
+  jiraEpic: string;
+}
+
+/** Changes a programme's state (task 4.2), with the build's own rules. */
+export function planProgramme(programme: ProgrammeRecord, change: ProgrammeChange): Plan {
+  const { state } = change;
+  const parked = state === 'parked';
+  const restart = parked ? cleanText(change.restartCondition) || null : null;
+  const dossier = change.dossier.trim() || null;
+  const epic = change.jiraEpic.trim().toUpperCase() || null;
+  const edits: FieldEdits = {};
+  const notes: string[] = [];
+  if (state !== programme.state) edits.state = state;
+  if (restart !== programme.restartCondition) {
+    edits.restart_condition = restart;
+    if (!parked) notes.push('The restart condition is removed: only a parked programme has one.');
+  }
+  if (dossier && dossier !== programme.dossier) edits.dossier = dossier;
+  if (epic && epic !== programme.jiraEpic) edits.jira_epic = epic;
+  const blockers = validateProgramme(
+    {
+      code: programme.id,
+      title: programme.title,
+      state,
+      restart_condition: restart,
+      dossier: dossier ?? programme.dossier,
+      jira_epic: epic ?? programme.jiraEpic,
+    },
+    `${programme.id}.yaml`,
+  );
+  if (Object.keys(edits).length === 0) blockers.push('Nothing changes.');
+  const said = [
+    edits.state && `state ${state} (was ${programme.state})`,
+    parked && edits.restart_condition && `restart when: ${restart}`,
+    edits.dossier && 'dossier',
+    edits.jira_epic && `epic ${epic}`,
+  ].filter(Boolean);
+  return {
+    message: `Set programme ${programme.id}: ${said.join('; ')}`,
+    edits: [{ record: programme, edits }],
+    blockers,
+    notes,
+  };
+}
+
+/** A room's own essays in reading order, as the site sorts them. */
+export function roomOrder(records: EditableRecord[], room: string): EssayRecord[] {
+  return records
+    .filter(isEssay)
+    .filter((essay) => essay.room === room)
+    .sort((a, b) => a.order - b.order || a.title.localeCompare(b.title));
+}
+
+/**
+ * Reorders a room's essays (D39, task 5.6). `order` also sorts the list of all
+ * essays, so the room's essays trade the numbers they already have and every
+ * other room stays as it is.
+ */
+export function planOrder(records: EditableRecord[], room: string, slugs: string[]): Plan {
+  const current = roomOrder(records, room);
+  const bySlug = new Map(current.map((essay) => [essay.id, essay]));
+  const next = slugs.map((slug) => bySlug.get(slug));
+  const blockers: string[] = [];
+  const edits: PlannedEdit[] = [];
+  if (
+    next.length !== current.length ||
+    new Set(slugs).size !== current.length ||
+    !next.every(Boolean)
+  ) {
+    blockers.push('The essays of this room have changed; reload the page.');
+  } else if (slugs.join() === current.map(({ id }) => id).join()) {
+    blockers.push('Nothing changes.');
+  } else {
+    let last = -Infinity;
+    next.forEach((essay, i) => {
+      // Two essays with one number are ordered by title, so numbers must differ.
+      const order = Math.max(current[i].order, last + 1);
+      last = order;
+      if (essay!.order !== order) edits.push({ record: essay!, edits: { order } });
+    });
+  }
+  return { message: `Reorder room ${room}: ${slugs.join(', ')}`, edits, blockers, notes: [] };
+}
+
+export interface NewEssay {
+  slug: string;
+  title: string;
+  room: string;
+  programme: string | null;
+  thesis: string;
+  whyThisSite: string;
+}
+
+/** A title as an address: `Maps That Age` -> `maps-that-age`. */
+export const slugify = (title: string) =>
+  title
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f'\u2019]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
+
+/** The build's minimum for both texts of a concept (scripts/lib/package-rules.mjs). */
+export const CONCEPT_TEXT = 80;
+
+/** An accepted new-essay proposal as a manifest at stage `concept` (D50). */
+export function planNewEssay(
+  taken: { id: string }[],
+  rooms: string[],
+  programmes: string[],
+  essay: NewEssay,
+  proposal: number,
+  today: string,
+): Plan {
+  const title = cleanText(essay.title);
+  const thesis = cleanText(essay.thesis);
+  const whyThisSite = cleanText(essay.whyThisSite);
+  const { slug, room, programme } = essay;
+  const blockers = [
+    !title && 'Give a title.',
+    !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) &&
+      'The address must be lowercase letters, numbers and hyphens.',
+    taken.some(({ id }) => id === slug) && `There is already an essay '${slug}'.`,
+    !rooms.includes(room) && 'Choose a room.',
+    programme && !programmes.includes(programme) && `There is no programme '${programme}'.`,
+    thesis.length < CONCEPT_TEXT &&
+      `The question or thesis needs at least ${CONCEPT_TEXT} characters; it has ${thesis.length}.`,
+    whyThisSite.length < CONCEPT_TEXT &&
+      `Why this site needs at least ${CONCEPT_TEXT} characters; it has ${whyThisSite.length}.`,
+  ].filter((problem): problem is string => Boolean(problem));
+  const manifest = {
+    slug,
+    title,
+    stage: 'concept',
+    room,
+    ...(programme ? { programme } : {}),
+    thesis,
+    whyThisSite,
+    concept: { source: `Editorial console proposal ${proposal}`, logged: today },
+  };
+  return {
+    message: `Add essay concept ${slug} (proposal ${proposal})`,
+    edits: [],
+    creates: [{ path: manifestPath(slug), content: `${JSON.stringify(manifest, null, 2)}\n` }],
+    blockers,
+    notes: ['The question and the reason become public: this repository is public.'],
+  };
 }
