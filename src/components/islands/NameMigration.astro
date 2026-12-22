@@ -165,15 +165,33 @@ const flowEdges = relations.flatMap((relation) => {
   const to = flowNodeById.get(relation.to);
   if (!from || !to) return [];
   const direction = to.x >= from.x ? 1 : -1;
-  const startX = from.x + direction * 72;
   const endX = to.x - direction * 72;
-  const middleX = (startX + endX) / 2;
-  return [
-    {
-      relation,
-      d: `M${startX} ${from.y} C${middleX} ${from.y}, ${middleX} ${to.y}, ${endX} ${to.y}`,
-    },
-  ];
+  // A line must never pass behind a third node: it comes out the other side and
+  // reads as a link to a use the ledger does not connect. So a line that changes
+  // lane leaves from the foot of its box, and one that skips a neighbour in its
+  // own lane arches over it.
+  if (to.y !== from.y) {
+    return [
+      {
+        relation,
+        d: `M${from.x} ${from.y + 26} C${from.x} ${to.y}, ${(from.x + endX) / 2} ${to.y}, ${endX} ${to.y}`,
+      },
+    ];
+  }
+  const skipsNode = flowNodes.some(
+    (node) =>
+      node.y === from.y && node.x > Math.min(from.x, to.x) && node.x < Math.max(from.x, to.x),
+  );
+  if (skipsNode) {
+    const top = from.y - 26;
+    return [
+      {
+        relation,
+        d: `M${from.x} ${top} C${from.x} ${top - 36}, ${to.x} ${top - 36}, ${to.x} ${top}`,
+      },
+    ];
+  }
+  return [{ relation, d: `M${from.x + direction * 72} ${from.y} L${endX} ${to.y}` }];
 });
 
 const shortLabel = (label: string): string =>
@@ -390,6 +408,8 @@ const shortLabel = (label: string): string =>
           flowEdges.map(({ relation, d }) => (
             <path
               class:list={['nm-flow-edge', `is-${relation.kind}`]}
+              data-from={relation.from}
+              data-to={relation.to}
               d={d}
               marker-end={relation.kind === 'homonym_only' ? undefined : 'url(#nm-arrow)'}
             >

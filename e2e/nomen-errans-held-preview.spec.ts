@@ -213,7 +213,7 @@ test.describe('the migration map and relationship gate', () => {
   test('reviewed relationships are drawn and withheld ones are only counted', async ({ page }) => {
     await page.goto(ESSAY);
 
-    await expect(page.locator(`${MIGRATION} [data-flow-node]`)).toHaveCount(6);
+    await expect(page.locator(`${MIGRATION} [data-flow-node]`)).toHaveCount(8);
     await expect(page.locator(`${MIGRATION} .nm-flow-edge`)).toHaveCount(8);
     await expect(page.locator(`${MIGRATION} .nm-flow-gate`)).toContainText(
       'Every line above resolves to a human-reviewed relationship row.',
@@ -225,6 +225,33 @@ test.describe('the migration map and relationship gate', () => {
     await expect(page.locator(`${MIGRATION} #nm-flow-desc`)).toContainText(
       '8 recorded lines remain withheld',
     );
+  });
+
+  test('no line runs behind a use it does not connect', async ({ page }) => {
+    await page.goto(ESSAY);
+    // A line that disappears behind a box and comes out the far side reads as a
+    // relationship with that box, which is the claim this figure must not make.
+    const crossings = await page.locator(`${MIGRATION} .nm-flow`).evaluate((svg) => {
+      const nodes = [...svg.querySelectorAll<SVGGElement>('[data-flow-node]')].map((node) => ({
+        id: node.dataset.flowNode,
+        box: node.querySelector('rect')!.getBBox(),
+      }));
+      const found = new Set<string>();
+      for (const edge of svg.querySelectorAll<SVGPathElement>('.nm-flow-edge')) {
+        const { from, to } = edge.dataset;
+        for (let at = 0; at <= edge.getTotalLength(); at += 2) {
+          const { x, y } = edge.getPointAtLength(at);
+          for (const { id, box } of nodes) {
+            if (id === from || id === to) continue;
+            if (x > box.x && x < box.x + box.width && y > box.y && y < box.y + box.height) {
+              found.add(`${from} -> ${to} crosses ${id}`);
+            }
+          }
+        }
+      }
+      return [...found];
+    });
+    expect(crossings).toEqual([]);
   });
 
   test('fate and confidence remain explicit without colour', async ({ page }) => {

@@ -195,6 +195,100 @@
     },
     {
       "atlas": {
+        "coverage": "no_layer_yet",
+        "feature": null,
+        "layers": [],
+        "note": "The province lies south of the Danube and no compiled layer covers it. The Trajanic baseline is the wrong ground.",
+        "reviewState": "normalized",
+        "year": null
+      },
+      "confidence": "medium",
+      "confidenceDefinition": "Supported, but through a chain the editor has not closed to the witness.",
+      "confidenceLabel": "Medium",
+      "datePrecision": "year_range",
+      "datePrecisionLabel": "Year range",
+      "fateClass": "applicatio",
+      "fateClassDefinition": "The name is applied to a new administrative or institutional entity.",
+      "fateClassLabel": "Applicatio",
+      "id": "nmu-dacia-mediterranea",
+      "institution": "Praetorian prefecture of Illyricum",
+      "lexicalForm": "Dacia",
+      "locator": "Or. III.15, ed. Seeck (Berlin, 1876), p. 10",
+      "locatorType": "section",
+      "locatorTypeLabel": "Section",
+      "note": "The register lists Dacia mediterranea under Prouinciae Daciae quinque (Or. III.14), checked on the page image. It gives the name only: where the province lay is not stated there. The period is the register's own date, when the name is attested, not the life of the province: the archived feature dn-0006 (KAN-560) gave c. 285 to c. 600 from general knowledge, with no source. Lazius in 1570 and Ortelius in 1595 set this name north of the Danube, over Transylvania.",
+      "periodFrom": 395,
+      "periodLabel": "395–420",
+      "periodTo": 420,
+      "referentKind": "polity",
+      "referentKindLabel": "Polity",
+      "referentLabel": "Dacia Mediterranea, the late Roman province inland, south of Dacia Ripensis",
+      "referentPlaceId": null,
+      "reviewDate": "2026-12-22",
+      "reviewState": "reviewed",
+      "reviewer": "Vlad Simion",
+      "source": {
+        "citation": "Notitia Dignitatum, ed. O. Seeck (Berlin, 1876)",
+        "creator": "Unknown late Roman compilers of the imperial chancery",
+        "dateLabel": "c. 395-420",
+        "family": "administrative_register",
+        "id": "src-notitia-dignitatum",
+        "repository": "Copies in several European collections; the register is read through printed editions",
+        "reviewState": "normalized",
+        "rightsStatement": "public_domain",
+        "shortTitle": "Notitia Dignitatum",
+        "title": "Notitia Dignitatum omnium tam civilium quam militarium"
+      }
+    },
+    {
+      "atlas": {
+        "coverage": "no_layer_yet",
+        "feature": null,
+        "layers": [],
+        "note": "The province lies south of the Danube and no compiled layer covers it. The Trajanic baseline is the wrong ground.",
+        "reviewState": "normalized",
+        "year": null
+      },
+      "confidence": "medium",
+      "confidenceDefinition": "Supported, but through a chain the editor has not closed to the witness.",
+      "confidenceLabel": "Medium",
+      "datePrecision": "year_range",
+      "datePrecisionLabel": "Year range",
+      "fateClass": "applicatio",
+      "fateClassDefinition": "The name is applied to a new administrative or institutional entity.",
+      "fateClassLabel": "Applicatio",
+      "id": "nmu-dacia-ripensis",
+      "institution": "Praetorian prefecture of Illyricum",
+      "lexicalForm": "Dacia",
+      "locator": "Or. III.16, ed. Seeck (Berlin, 1876), p. 10",
+      "locatorType": "section",
+      "locatorTypeLabel": "Section",
+      "note": "The register lists Dacia ripensis under Prouinciae Daciae quinque (Or. III.14), checked on the page image. It gives the name only: where the province lay is not stated there. The period is the register's own date, when the name is attested, not the life of the province: the archived feature dn-0005 (KAN-560) gave c. 285 to c. 600 from general knowledge, with no source. Eutropius 9.13 also uses the name, for Aurelian's birthplace.",
+      "periodFrom": 395,
+      "periodLabel": "395–420",
+      "periodTo": 420,
+      "referentKind": "polity",
+      "referentKindLabel": "Polity",
+      "referentLabel": "Dacia Ripensis, the late Roman province on the south bank of the Danube",
+      "referentPlaceId": null,
+      "reviewDate": "2026-12-22",
+      "reviewState": "reviewed",
+      "reviewer": "Vlad Simion",
+      "source": {
+        "citation": "Notitia Dignitatum, ed. O. Seeck (Berlin, 1876)",
+        "creator": "Unknown late Roman compilers of the imperial chancery",
+        "dateLabel": "c. 395-420",
+        "family": "administrative_register",
+        "id": "src-notitia-dignitatum",
+        "repository": "Copies in several European collections; the register is read through printed editions",
+        "reviewState": "normalized",
+        "rightsStatement": "public_domain",
+        "shortTitle": "Notitia Dignitatum",
+        "title": "Notitia Dignitatum omnium tam civilium quam militarium"
+      }
+    },
+    {
+      "atlas": {
         "coverage": "out_of_coverage",
         "feature": null,
         "layers": [],
@@ -445,13 +539,6 @@
     {
       "fateClass": "applicatio",
       "fateClassLabel": "Applicatio",
-      "id": "nmu-dacia-mediterranea",
-      "referentLabel": "Dacia Mediterranea, the late Roman province inland, south of Dacia Ripensis",
-      "reviewState": "normalized"
-    },
-    {
-      "fateClass": "applicatio",
-      "fateClassLabel": "Applicatio",
       "id": "nmu-dacia-ptolemy",
       "referentLabel": "Ptolemy's Dacia, a region bounded by rivers rather than by the Roman province",
       "reviewState": "normalized"
@@ -461,13 +548,6 @@
       "fateClassLabel": "Inventio",
       "id": "nmu-dacia-reception",
       "referentLabel": "Dacia Porolissensis made to support a Romanian historical-continuity claim",
-      "reviewState": "normalized"
-    },
-    {
-      "fateClass": "applicatio",
-      "fateClassLabel": "Applicatio",
-      "id": "nmu-dacia-ripensis",
-      "referentLabel": "Dacia Ripensis, the late Roman province on the south bank of the Danube",
       "reviewState": "normalized"
     },
     {
