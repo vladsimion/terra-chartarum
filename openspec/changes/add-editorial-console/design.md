@@ -229,6 +229,15 @@ evidence), which is deferred until a programme needs it.
   (title, question, room, optional programme). Accepted, it becomes a manifest
   at stage `concept` (D26).
 
+- **D51 Adding without a proposal** (22 December 2026). The editor may add an
+  essay concept or a programme directly. Each is one new file in one reviewed
+  commit, held to the same rules as D50 and D23. An existing file is never
+  overwritten.
+- **D52 Starting an essay** (22 December 2026). A planned essay's page is
+  created from the console: a held `.mdx` with a placeholder text, and a
+  placeholder cover. Its rooms and programme move from the manifest to the
+  front matter in the same commit (D12). The console still edits no text (D16).
+
 ### Delivery
 
 - **D33, D38, D48 (Q33, Q38, Q48) Order.** (1) Groundwork in the site. (2) A

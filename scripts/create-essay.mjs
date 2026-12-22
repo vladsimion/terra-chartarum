@@ -10,6 +10,7 @@ import { readFile, writeFile, access } from 'node:fs/promises';
 import { constants } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
+import { placeholderCover } from './lib/cover.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -58,18 +59,8 @@ const filled = template
   .replaceAll('__YEAR_TO__', '2024')
   .replaceAll('__DATE__', today);
 
-const cover = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="${title}">
-  <rect width="800" height="500" fill="#0a0806"/>
-  <g stroke="#d4b87a" stroke-width="1" fill="none" opacity="0.2">
-    <polygon points="400,90 620,250 400,410 180,250"/>
-  </g>
-  <text x="58" y="80" fill="#c0ad88" font-family="monospace" font-size="16" letter-spacing="6">NATIVE ESSAY</text>
-  <text x="56" y="300" fill="#e8dec5" font-family="Georgia, serif" font-size="46" font-weight="600">${title}</text>
-</svg>
-`;
-
 await writeFile(essayPath, filled, 'utf8');
-if (!(await exists(coverPath))) await writeFile(coverPath, cover, 'utf8');
+if (!(await exists(coverPath))) await writeFile(coverPath, placeholderCover(title), 'utf8');
 
 console.log(`Created:
   ${essayPath}

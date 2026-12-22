@@ -1,5 +1,6 @@
 ---
 /** Every essay, written or planned, as cards (task 2.3). */
+import Changes from '../../components/Changes.astro';
 import Console from '../../layouts/Console.astro';
 import Filters from '../../components/Filters.astro';
 import Proposals from '../../components/Proposals.astro';
@@ -51,6 +52,8 @@ const options = [
       ))
     }
   </ul>
+
+  <Changes create="essay" title="Add an essay without a proposal" />
 
   <Proposals
     kind="new-essay"

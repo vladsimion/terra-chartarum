@@ -35,16 +35,20 @@ interface Options {
   draw: (bench: Bench) => HTMLElement[];
   /** Runs once the commit is made, in place of drawing the controls again. */
   after?: (card: HTMLElement) => Promise<void>;
+  /** Runs once the commit is made and before the controls are drawn again: empties a form. */
+  reset?: () => void;
+  /** What needs a token, as the start of a sentence. */
+  what?: string;
 }
 
 export async function mountWorkbench(
   body: HTMLElement,
   repo: string,
-  { draw, after }: Options,
+  { draw, after, reset, what = 'Changing this record' }: Options,
 ): Promise<void> {
   const stored = readToken();
   if (!stored) {
-    body.replaceChildren(needToken('Changing this record'));
+    body.replaceChildren(needToken(what));
     return;
   }
   const github = new GitHub(stored.token);
@@ -119,7 +123,11 @@ export async function mountWorkbench(
           return { path: record.path, content, diff: changedLines(before, content) };
         }),
       );
-      for (const { path, content } of plan.creates ?? []) {
+      for (const { path, content, keep } of plan.creates ?? []) {
+        if (await github.exists(repo, path, snapshot.head)) {
+          if (keep) continue;
+          throw new Error(`${path} is on main already; nothing was changed.`);
+        }
         const diff = content
           .trimEnd()
           .split('\n')
@@ -175,6 +183,7 @@ export async function mountWorkbench(
         message,
       );
       const card = committed(sha, message);
+      reset?.();
       if (after) body.replaceChildren(card);
       else await show(card);
       body.querySelector<HTMLElement>('[data-committed]')?.focus();

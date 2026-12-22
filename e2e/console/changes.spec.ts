@@ -1,4 +1,4 @@
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
@@ -119,6 +119,7 @@ async function github(
       if (path.startsWith(`${REPO}/git/commits/`)) return json({ tree: { sha: 'base' } });
       const file = path.match(/\/contents\/(.+)\?ref=/)?.[1];
       if (file) {
+        if (!existsSync(resolve(ROOT, file))) return json({ message: 'Not Found' }, 404);
         return route.fulfill({ body: source(file), headers: cors });
       }
       if (path.includes('/check-runs')) {
@@ -362,7 +363,7 @@ test('a contributor sees every record, changes none and can propose', async ({ p
     0,
   );
   await expect(page.getByText('Propose a change', { exact: true })).toBeVisible();
-  for (const path of ['/rooms/map/', '/programmes/transylvania/']) {
+  for (const path of ['/rooms/map/', '/programmes/transylvania/', '/programmes/', '/essays/']) {
     await page.goto(path);
     await expect(page.locator('[data-read-only]')).toBeVisible();
   }
@@ -379,30 +380,115 @@ test('a contributor may use a classic token', async ({ page }) => {
 test('a new essay is proposed, then accepted as a concept in one commit', async ({ page }) => {
   const writes = await github(page);
   await page.goto('/essays/#propose');
+  // The form that adds an essay without a proposal has fields of the same names.
+  const area = page.locator('[data-proposals]');
   await page.getByText('Propose a new essay').click();
-  await page.getByLabel('Title').fill('The river that moved');
-  await page
+  await area.getByLabel('Title').fill('The river that moved');
+  await area
     .getByLabel('The question it asks')
     .fill('What does a boundary river do to a map when the river itself changes its course?');
-  await page.getByLabel('Room').selectOption('map');
-  await page.getByLabel('Why it belongs on this site').fill('Because of maps.');
-  await page.getByRole('button', { name: 'File proposal' }).click();
+  await area.getByLabel('Room').selectOption('map');
+  await area.getByLabel('Why it belongs on this site').fill('Because of maps.');
+  await area.getByRole('button', { name: 'File proposal' }).click();
   await page.getByText(/The river that moved \(open\)/).click();
-  await page.getByRole('button', { name: 'Accept as a concept' }).click();
-  await expect(page.getByLabel('Address')).toHaveValue('the-river-that-moved');
-  await page.getByRole('button', { name: 'Review the concept' }).click();
-  await expect(page.getByRole('alert')).toContainText('needs at least 80 characters');
-  await page
+  await area.getByRole('button', { name: 'Accept as a concept' }).click();
+  await expect(area.getByLabel('Address')).toHaveValue('the-river-that-moved');
+  await area.getByRole('button', { name: 'Review the concept' }).click();
+  await expect(area.getByRole('alert')).toContainText('needs at least 80 characters');
+  await area
     .getByLabel('Why this site (public)')
     .fill('The Danube and Tisza sheets already here show the same bend in three different places.');
-  await page.getByRole('button', { name: 'Review the concept' }).click();
-  await page.getByRole('button', { name: 'Commit to main' }).click();
+  await area.getByRole('button', { name: 'Review the concept' }).click();
+  await area.getByRole('button', { name: 'Commit to main' }).click();
   await expect(page.getByText('The proposal is accepted and closed.')).toBeVisible();
   const [file, ...others] = tree(writes);
   expect(others).toEqual([]);
   expect(file.path).toBe('data/editorial/the-river-that-moved/manifest.json');
   expect(JSON.parse(file.content)).toMatchObject({ stage: 'concept', room: 'map' });
   expect(writes.at(-1)!.path.startsWith(`${PROPOSALS}/issues/1`)).toBe(true);
+});
+
+test('the editor adds an essay idea without a proposal', async ({ page }) => {
+  const writes = await github(page);
+  await page.goto('/essays/');
+  await page.getByText('Add an essay', { exact: true }).click();
+  const area = page.locator('[data-create="essay"]');
+  await area.getByLabel('Title').fill('The Lighthouse on the Chart');
+  await expect(area.getByLabel('Address')).toHaveValue('the-lighthouse-on-the-chart');
+  await area.getByLabel('Room').selectOption('road');
+  await area.getByLabel('Programme').selectOption('crusades');
+  await area.getByLabel('Question or thesis').fill('A question about lighthouses. '.repeat(4));
+  await area.getByLabel('Why this site').fill('A reason that it belongs here. '.repeat(4));
+  await area.getByRole('button', { name: 'Review the concept' }).click();
+  await area.getByRole('button', { name: 'Commit to main' }).click();
+  await expect(page.locator('[data-committed]')).toContainText('the-lighthouse-on-the-chart');
+  await expect(area.getByLabel('Title')).toHaveValue('');
+  const [file, ...others] = tree(writes);
+  expect(others).toEqual([]);
+  expect(file.path).toBe('data/editorial/the-lighthouse-on-the-chart/manifest.json');
+  expect(JSON.parse(file.content)).toMatchObject({ stage: 'concept', programme: 'crusades' });
+  expect(writes.some(({ path }) => path.startsWith(PROPOSALS))).toBe(false);
+});
+
+test('a programme is added in one commit; if main moved, what was typed stays', async ({
+  page,
+}) => {
+  const writes = await github(page, { moved: true });
+  await page.goto('/programmes/');
+  await page.getByText('Add a programme', { exact: true }).click();
+  await page.getByLabel('Title').fill('Lights on the Coast');
+  await expect(page.getByLabel(/^Code/)).toHaveValue('lights-on-the-coast');
+  await page.locator('select[name="state"]').selectOption('active');
+  await page.getByRole('button', { name: 'Review the new programme' }).click();
+  await expect(page.getByRole('alert')).toContainText('needs a dossier');
+  await page.locator('select[name="state"]').selectOption('concept');
+  await page.getByRole('button', { name: 'Review the new programme' }).click();
+  await page.getByRole('button', { name: 'Commit to main' }).click();
+  await expect(page.getByRole('alert')).toContainText('nothing was committed');
+  await expect(page.getByLabel('Title')).toHaveValue('Lights on the Coast');
+  writes.length = 0;
+  await page.getByRole('button', { name: 'Review the new programme' }).click();
+  await page.getByRole('button', { name: 'Commit to main' }).click();
+  await expect(page.locator('[data-committed]')).toContainText('Add programme lights-on-the-coast');
+  expect(tree(writes).map(({ path }) => path)).toEqual([
+    'data/programmes/lights-on-the-coast.yaml',
+  ]);
+});
+
+test('a planned essay is started held, in one commit', async ({ page }) => {
+  const written = new Set(all('essay').map(({ id }) => id));
+  const { id, path } = built.manifests.find((manifest) => !written.has(manifest.id))!;
+  const writes = await github(page);
+  await page.goto(`/essays/${id}/#publication`);
+  await page.getByRole('button', { name: 'Start the essay' }).click();
+  await expect(page.getByRole('alert')).toContainText('Give a summary');
+  await page.getByLabel('Subtitle').fill('A subtitle');
+  await page.getByLabel(/^Summary/).fill('One sentence.');
+  await page.getByLabel('Primary room').selectOption('road');
+  await page.getByLabel(/^First year/).fill('1500');
+  await page.getByLabel(/^Last year/).fill('1900');
+  await page.getByRole('button', { name: 'Start the essay' }).click();
+  await page.getByRole('button', { name: 'Commit to main' }).click();
+  await expect(page.locator('[data-committed]')).toContainText(`Start essay ${id}, held`);
+  const files = new Map(tree(writes).map((file) => [file.path, file.content]));
+  expect([...files.keys()]).toEqual([
+    path,
+    `src/content/essays/${id}.mdx`,
+    `public/covers/${id}.svg`,
+  ]);
+  expect(files.get(`src/content/essays/${id}.mdx`)).toMatch(/^releaseAt: '2099-01-01'$/m);
+  expect(JSON.parse(files.get(path)!)).not.toHaveProperty('room');
+});
+
+test('a written essay is put in a programme', async ({ page }) => {
+  const writes = await github(page);
+  await page.goto('/essays/cities-remember/#publication');
+  await page.getByLabel('Belongs to').selectOption('tc-cosmography');
+  await page.getByRole('button', { name: 'Review its programme' }).click();
+  await expect(page.locator('.diff')).toHaveText(/^\+ programme: tc-cosmography\s*$/);
+  await page.getByRole('button', { name: 'Commit to main' }).click();
+  await expect(page.locator('[data-committed]')).toContainText('in programme tc-cosmography');
+  expect(tree(writes)).toHaveLength(1);
 });
 
 test('the six tabs work by keyboard and by address', async ({ page }) => {
@@ -431,8 +517,9 @@ test('a page whose script did not load says so', async ({ page, request }) => {
   await github(page);
   const missing = await request.get('/_astro/of-an-earlier-build.js');
   expect(missing.status()).toBe(404);
-  // What a browser keeps when a build renames a script.
-  await page.route('**/_astro/role.*.js', (route) =>
+  // What a browser keeps when a build renames a script: here, every script that the
+  // page's own one imports, because which of them exist is up to the bundler.
+  await page.route(/\/_astro\/(?!hoisted\.)[^/]+\.js$/, (route) =>
     route.fulfill({ status: 200, contentType: 'text/html', body: '<!doctype html>' }),
   );
   await page.goto('/essays/dacia/');
@@ -518,6 +605,8 @@ test('every screen fits 360 px, passes axe and breaks no content policy', async 
   await page.setViewportSize({ width: 360, height: 740 });
   await github(page);
   const map = readdirSync(resolve(ROOT, 'data/maps'))[0].replace('.yaml', '');
+  const written = new Set(all('essay').map(({ id }) => id));
+  const planned = built.manifests.find(({ id }) => !written.has(id))!.id;
   const cartographer = readdirSync(resolve(ROOT, 'admin/dist/cartographers'), {
     withFileTypes: true,
   }).find((entry) => entry.isDirectory())!.name;
@@ -529,7 +618,9 @@ test('every screen fits 360 px, passes axe and breaks no content policy', async 
     ...tabs.map((tab) => `/essays/dacia/#${tab}`),
     `/maps/${map}/`,
     '/rooms/map/',
+    '/programmes/',
     '/programmes/transylvania/',
+    `/essays/${planned}/#publication`,
     '/calendar/',
     '/integrity/',
     '/graph/',

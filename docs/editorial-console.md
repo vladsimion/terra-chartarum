@@ -4,6 +4,9 @@ A private, static view of this repository for the editor (KAN-575). Its design
 record is `openspec/changes/add-editorial-console/design.md`; the decisions
 below are cited by number (D3, D27, …).
 
+How to use it, step by step and without technical terms, is in
+[`console-manual.md`](console-manual.md). Update it when a control or a label changes.
+
 It shows what exists, what is live, what is in progress and what needs attention
 (KAN-577), and changes records one commit at a time: release dates, rooms and
 links (KAN-578), stages, deadlines, programme states and reading order (KAN-579,
@@ -50,6 +53,10 @@ _Publication_, and a room has **Reading order**. They need the editor's token
 | Move stage             | `stage` in the essay's manifest, and removes its deadline if ticked. A stage whose requirements are not met is refused with the reasons `editorial:validate` would give. |
 | Set or clear deadline  | `due: {on, label}` in the manifest. The label is public.                                                                                                                 |
 | Review programme       | `state`, `restart_condition`, `dossier` and `jira_epic`. Parking needs a restart condition; leaving `parked` removes it.                                                 |
+| Add an essay           | A new manifest at stage `concept`, on the Essays page (D51).                                                                                                             |
+| Add a programme        | A new `data/programmes/<code>.yaml`, on the Programmes page (D51).                                                                                                       |
+| Start the essay        | A held `.mdx` and a placeholder cover for a planned essay; its rooms and programme leave the manifest (D52).                                                             |
+| Review its programme   | `programme` of an essay: front matter once written, the manifest until then.                                                                                             |
 | Review order           | `order` of the essays that move, in one commit.                                                                                                                          |
 
 A button never writes. It shows the commit message, the lines that change in each
@@ -76,6 +83,11 @@ appear under it (D18). Things to know:
 - **Only the named lines change.** `admin/src/lib/fields.ts` edits lines, then
   checks that the essay body is identical, that no other field changed and that no
   comment was lost. If any check fails, it refuses.
+- **New files never overwrite.** The review first asks GitHub whether the file is there. If it
+  is, the change is refused; an existing cover is kept.
+- **A started essay carries placeholders.** `metaScores` are 0.5, because the site's tests ask
+  every essay for scores; `eras`, `regions` and `lenses` are empty. Its title, subtitle and
+  summary cannot hold `<`, `>`, `{` or `}`: `essays:validate` reads the front matter as MDX.
 - **Stages do not release.** Moving a live essay back a stage leaves it on the
   site; the review says so.
 - **Deadlines (D41).** One is overdue when its day has passed and the essay's

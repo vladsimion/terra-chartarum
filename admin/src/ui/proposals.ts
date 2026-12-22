@@ -1,5 +1,4 @@
 /** Lists open proposals, files new ones and records decisions on them. */
-import { planNewEssay, slugify } from '../lib/changes';
 import { GitHub, GitHubError } from '../lib/github';
 import { fileUrl } from '../lib/links';
 import { manifestPath } from '../lib/records';
@@ -23,6 +22,7 @@ import {
   type Target,
 } from '../lib/proposals';
 import { readToken } from '../lib/token';
+import { conceptForm } from './create';
 import {
   button,
   field,
@@ -34,7 +34,6 @@ import {
   problems,
   select,
   textarea,
-  today,
 } from './dom';
 import { mountWorkbench } from './workbench';
 
@@ -170,19 +169,17 @@ function acceptIdea(
   proposal: Proposal,
   refresh: (filed?: Proposal, decided?: number) => Promise<void>,
 ) {
-  const idea = readIdea(proposal.body);
-  const title = input('text', 'title', idea.title);
-  const slug = input('text', 'slug', slugify(idea.title));
-  const thesis = textarea('thesis');
-  thesis.value = idea.question;
-  const why = textarea('whyThisSite');
-  why.value = idea.reason;
+  const form = conceptForm(
+    readIdea(proposal.body),
+    proposal.number,
+    button('Back', () => void refresh()),
+  );
   const body = h('div', { 'aria-live': 'polite' }, h('p', { class: 'muted' }, 'Loading…'));
   status.replaceChildren(body);
 
   const close = async (card: HTMLElement) => {
     try {
-      const added = slug.value.trim();
+      const added = form.slug();
       await decide(github, proposal, {
         status: 'accepted',
         manifest: { slug: added, url: fileUrl(manifestPath(added)) },
@@ -203,57 +200,7 @@ function acceptIdea(
   };
 
   void mountWorkbench(body, repo, {
-    draw({ snapshot, built, propose }) {
-      const rooms = built.rooms.map((room) => ({ value: room.slug, label: room.title }));
-      const room = select('room', [{ value: '', label: 'Choose a room' }, ...rooms], '');
-      if (rooms.some(({ value }) => value === idea.room)) room.value = idea.room;
-      const codes = snapshot.programmes.map(({ id }) => id);
-      const programme = select(
-        'programme',
-        [
-          { value: '', label: 'none' },
-          ...snapshot.programmes.map(({ id, title: name }) => ({ value: id, label: name })),
-        ],
-        codes.includes(idea.programme) ? idea.programme : '',
-      );
-      return [
-        h(
-          'div',
-          { class: 'panel' },
-          h('h3', {}, 'New essay, at stage concept'),
-          field('Title', title),
-          field('Address', slug),
-          field('Room', room),
-          field('Programme', programme),
-          field('Question or thesis (public)', thesis),
-          field('Why this site (public)', why),
-          h(
-            'div',
-            { class: 'actions' },
-            button('Review the concept', () =>
-              propose(() =>
-                planNewEssay(
-                  [...snapshot.manifests, ...snapshot.records.filter((r) => r.kind === 'essay')],
-                  built.rooms.map((one) => one.slug),
-                  codes,
-                  {
-                    slug: slug.value.trim(),
-                    title: title.value,
-                    room: room.value,
-                    programme: programme.value || null,
-                    thesis: thesis.value,
-                    whyThisSite: why.value,
-                  },
-                  proposal.number,
-                  today(),
-                ),
-              ),
-            ),
-            button('Back', () => void refresh()),
-          ),
-        ),
-      ];
-    },
+    draw: (bench) => [form.draw(bench)],
     after: close,
   });
 }

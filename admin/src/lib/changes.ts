@@ -29,8 +29,8 @@ export interface PlannedEdit {
 export interface Plan {
   message: string;
   edits: PlannedEdit[];
-  /** Files that do not exist yet. */
-  creates?: { path: string; content: string }[];
+  /** Files that do not exist yet. One already there stops the change, or stays with `keep`. */
+  creates?: { path: string; content: string; keep?: boolean }[];
   /** Why the change is refused. Empty when it may be committed. */
   blockers: string[];
   /** What else the editor should know before committing. */
@@ -476,6 +476,25 @@ export function planProgramme(programme: ProgrammeRecord, change: ProgrammeChang
   };
 }
 
+/** Puts an essay in a programme, or with null in none (D24). A planned one is its manifest. */
+export function planEssayProgramme(
+  essay: EssayRecord | ManifestRecord,
+  code: string | null,
+  programmes: string[],
+): Plan {
+  const blockers: string[] = [];
+  if (code === essay.programme) blockers.push('Nothing changes.');
+  else if (code && !programmes.includes(code)) blockers.push(`There is no programme '${code}'.`);
+  return {
+    message: code
+      ? `Put essay ${essay.id} in programme ${code}`
+      : `Take essay ${essay.id} out of programme ${essay.programme}`,
+    edits: [{ record: essay, edits: { programme: code } }],
+    blockers,
+    notes: [],
+  };
+}
+
 /** A room's own essays in reading order, as the site sorts them. */
 export function roomOrder(records: EditableRecord[], room: string): EssayRecord[] {
   return records
@@ -536,13 +555,14 @@ export const slugify = (title: string) =>
 /** The build's minimum for both texts of a concept (scripts/lib/package-rules.mjs). */
 export const CONCEPT_TEXT = 80;
 
-/** An accepted new-essay proposal as a manifest at stage `concept` (D50). */
+/** A new essay, proposed or not, as a manifest at stage `concept` (D50). */
 export function planNewEssay(
   taken: { id: string }[],
   rooms: string[],
   programmes: string[],
   essay: NewEssay,
-  proposal: number,
+  /** Null when the editor adds it without a proposal (D51). */
+  proposal: number | null,
   today: string,
 ): Plan {
   const title = cleanText(essay.title);
@@ -569,10 +589,13 @@ export function planNewEssay(
     ...(programme ? { programme } : {}),
     thesis,
     whyThisSite,
-    concept: { source: `Editorial console proposal ${proposal}`, logged: today },
+    concept: {
+      source: `Editorial console${proposal === null ? '' : ` proposal ${proposal}`}`,
+      logged: today,
+    },
   };
   return {
-    message: `Add essay concept ${slug} (proposal ${proposal})`,
+    message: `Add essay concept ${slug}${proposal === null ? '' : ` (proposal ${proposal})`}`,
     edits: [],
     creates: [{ path: manifestPath(slug), content: `${JSON.stringify(manifest, null, 2)}\n` }],
     blockers,

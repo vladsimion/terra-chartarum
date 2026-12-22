@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   mapsOnlyUsedBy,
   planDue,
+  planEssayProgramme,
   planNewEssay,
   planOrder,
   planProgramme,
@@ -34,6 +35,7 @@ const essay = (id: string, over: Partial<EssayRecord> = {}): EssayRecord => ({
   roomAnchor: false,
   targetRelease: null,
   order: 0,
+  programme: null,
   links: [],
   essayLinks: [],
   ...over,
@@ -319,6 +321,10 @@ describe('planStage (task 4.1)', () => {
     path: 'data/editorial/a/manifest.json',
     stage: 'concept',
     due: { on: '2027-01-10', label: 'first draft' },
+    subtitle: null,
+    room: null,
+    secondaryRooms: [],
+    programme: null,
     problems: { concept: [], draft: [], publish: ['a: no cross-links'] },
   };
   const move = (stage: string, over: Partial<ManifestRecord> = {}, clearDue = false) =>
@@ -483,7 +489,35 @@ describe('planNewEssay (D50, task 6.5)', () => {
     }
   });
 
+  it('names its proposal, or says that there was none', () => {
+    const args = [[], ['road'], [], idea] as const;
+    expect(plan().message).toContain('(proposal 12)');
+    const direct = planNewEssay([...args[0]], [...args[1]], [...args[2]], args[3], null, TODAY);
+    expect(direct.message).toBe('Add essay concept the-sea-road');
+    expect(JSON.parse(direct.creates![0].content).concept.source).toBe('Editorial console');
+  });
+
   it('makes an address of a title', () => {
     expect(slugify("L\u2019\u00c9chelle: the Map's Edge ")).toBe('lechelle-the-maps-edge');
+  });
+});
+
+describe('planEssayProgramme (D24)', () => {
+  const member = essay('a', { programme: 'crusades' });
+  it('puts an essay in a programme and takes it out', () => {
+    expect(planEssayProgramme(essay('a'), 'crusades', ['crusades'])).toMatchObject({
+      message: 'Put essay a in programme crusades',
+      edits: [{ edits: { programme: 'crusades' } }],
+      blockers: [],
+    });
+    expect(planEssayProgramme(member, null, ['crusades'])).toMatchObject({
+      message: 'Take essay a out of programme crusades',
+      edits: [{ edits: { programme: null } }],
+      blockers: [],
+    });
+  });
+  it('refuses no change and an unknown programme', () => {
+    expect(planEssayProgramme(member, 'crusades', ['crusades']).blockers).toHaveLength(1);
+    expect(planEssayProgramme(member, 'nobody', ['crusades']).blockers).toHaveLength(1);
   });
 });

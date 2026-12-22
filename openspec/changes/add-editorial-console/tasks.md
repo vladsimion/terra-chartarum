@@ -108,3 +108,6 @@ failing test, then the change.
 - [x] 6.4 Proposal targets for rooms, navigation and site pages.
 - [x] 6.5 The "new essay" proposal kind; accepting one creates a manifest at
       stage `concept`.
+- [x] 6.6 Add an essay concept or a programme without a proposal (D51), and put an
+      essay in a programme.
+- [x] 6.7 Start a planned essay's page, held (D52).
