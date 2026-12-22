@@ -48,6 +48,22 @@ test.describe('native essay: Terra Sigillata', () => {
     await expect(page.locator('[data-cite-out]')).toContainText(`${version}.`);
   });
 
+  test('scores its section comparisons on the 0–5 scale, never as percentages (KAN-565)', async ({
+    page,
+  }) => {
+    await page.goto('/essays/dacia/');
+    const radars = page.locator('#sectio figure.radar');
+    await expect(radars).toHaveCount(3);
+    for (const radar of await radars.all()) {
+      expect(await radar.locator('svg').getAttribute('aria-label')).not.toContain('%');
+      await expect(radar.locator('.scores tbody tr')).toHaveCount(5);
+    }
+    // Ptolemy and the Josephine survey on Mensura, as the trench tables score them.
+    await expect(radars.first().locator('.scores tbody tr').first()).toHaveText(
+      /MENSVRA\s*3\s*4\.5/,
+    );
+  });
+
   test('an essay without the apparatus renders none of it', async ({ page }) => {
     await page.goto('/essays/venice-sicily/');
     await expect(page.locator('article.native-essay')).toBeVisible();

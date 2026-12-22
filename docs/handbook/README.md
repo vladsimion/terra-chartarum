@@ -68,18 +68,19 @@ published for readers.
 ## The Trench A register in this repository
 
 The register reviews _Terra Sigillata · Lapidarium Dacicum_. Here that essay is
-`src/content/essays/dacia.mdx`, a separate copy that has had none of the
-successor's revisions. The register's `changed` therefore does not mean changed
+`src/content/essays/dacia.mdx`, a separate copy that takes up the
+successor's revisions one at a time. The register's `changed` therefore does not mean changed
 here. These points were checked on 22 December 2026:
 
-| Item | Register | Here                                                                                                                                                |
-| ---- | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| A1   | rejected | Holds. The essay gives 1972 for Drobeta and 1974 for Cluj-Napoca. The decree is not yet cited.                                                      |
-| A2   | open     | Applies. The essay says the label DACIA sits in Scandinavia. The review ranks this highest, because a section depends on it.                        |
-| B1   | open     | Applies. VACAT is still defined as a "deliberate blank".                                                                                            |
-| B2   | changed  | **Still open in part.** The charts show no figures, but their screen-reader text gives percentages, where the rest of the essay scores from 0 to 5. |
-| B8   | open     | Applies. Ortelius still scores RASVRA 4.                                                                                                            |
-| C7   | changed  | Does not arise. These strata are not marked up as headings here.                                                                                    |
+| Item | Register | Here                                                                                                                                                                        |
+| ---- | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| A1   | rejected | Holds. The essay gives 1972 for Drobeta and 1974 for Cluj-Napoca. The decree is not yet cited.                                                                              |
+| A2   | open     | Applies. The essay says the label DACIA sits in Scandinavia. The review ranks this highest, because a section depends on it.                                                |
+| B1   | open     | Applies. VACAT is still defined as a "deliberate blank".                                                                                                                    |
+| B2   | changed  | Done in v1.4 (KAN-565). The section comparisons print their scores from 0 to 5, on screen and to screen readers.                                                            |
+| B3   | open     | Done in v1.4 (KAN-565) with the wording approved on 17 December 2026: a 2.5 anchor for every Seal and Reading. The VACAT anchor should be re-read if B1 redefines the term. |
+| B8   | open     | Applies. Ortelius still scores RASVRA 4.                                                                                                                                    |
+| C7   | changed  | Does not arise. These strata are not marked up as headings here.                                                                                                            |
 
 The remaining items have not been compared. The reviewers' factual claims are
 leads: change the essay only once someone has read the source.

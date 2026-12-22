@@ -8,6 +8,11 @@
  *
  * Values are normalized 0–1. Pass one or more series to overlay/compare - the
  * same widget powers a single essay's native lens and the cross-essay meta-lens.
+ *
+ * An essay that scores on its own scale passes `maxScore` (5 for a 0–5 scale).
+ * The scores are then printed in a table under the chart, in the essay's units,
+ * and the chart's own label points there instead of reciting percentages
+ * (KAN-565).
  */
 interface Series {
   label: string;
@@ -22,6 +27,10 @@ interface Props {
   rings?: number;
   interactive?: boolean;
   caption?: string;
+  /** Top of the essay's own scale; prints the scores as a table. */
+  maxScore?: number;
+  /** What an axis is called, for that table's first column. */
+  axisName?: string;
 }
 
 const {
@@ -31,6 +40,8 @@ const {
   rings = 4,
   interactive = false,
   caption,
+  maxScore,
+  axisName = 'Axis',
 } = Astro.props;
 
 const cycle = ['var(--gold)', 'var(--gained)', 'var(--sacrificed)', 'var(--ink-muted)'];
@@ -60,15 +71,19 @@ const polys = series.map((s, si) => {
 });
 
 const uid = 'radar-' + Math.random().toString(36).slice(2, 8);
+/** A normalised value in the essay's own units; no trailing `.0`. */
+const score = (v: number) => String(Number((v * (maxScore ?? 1)).toFixed(1)));
 const ariaLabel =
   `Radar chart across ${axes.join(', ')}. ` +
-  series
-    .map(
-      (s) =>
-        `${s.label}: ` +
-        s.values.map((v, i) => `${axes[i]} ${(v * 100).toFixed(0)}%`).join(', '),
-    )
-    .join('. ');
+  (maxScore === undefined
+    ? series
+        .map(
+          (s) =>
+            `${s.label}: ` +
+            s.values.map((v, i) => `${axes[i]} ${(v * 100).toFixed(0)}%`).join(', '),
+        )
+        .join('. ')
+    : `${series.map((s) => s.label).join(' and ')}, scored 0–${maxScore} in the table below.`);
 ---
 
 <figure class="radar" data-interactive={interactive ? '' : undefined} id={uid}>
@@ -135,6 +150,33 @@ const ariaLabel =
           ),
         )}
       </ul>
+    )
+  }
+  {
+    maxScore !== undefined && (
+      <table class="scores">
+        <caption>
+          Each {axisName.toLowerCase()} scored 0–{maxScore}
+        </caption>
+        <thead>
+          <tr>
+            <th scope="col">{axisName}</th>
+            {series.map((s) => (
+              <th scope="col">{s.label}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {axes.map((ax, i) => (
+            <tr>
+              <th scope="row">{ax}</th>
+              {series.map((s) => (
+                <td>{score(s.values[i])}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
     )
   }
   {caption && <figcaption>{caption}</figcaption>}
@@ -249,6 +291,25 @@ const ariaLabel =
     height: 0.7rem;
     border-radius: 2px;
     background: var(--c);
+  }
+  .scores {
+    border-collapse: collapse;
+    font-family: var(--font-mono);
+    font-size: var(--step--1);
+  }
+  .scores caption {
+    padding-block-end: 0.4rem;
+    color: var(--ink-muted);
+  }
+  .scores th,
+  .scores td {
+    padding: 0.25rem 0.7rem;
+    border-block-end: 1px solid var(--line);
+    font-weight: 400;
+    text-align: start;
+  }
+  .scores thead th {
+    color: var(--ink-muted);
   }
   figcaption {
     font-size: var(--step--1);

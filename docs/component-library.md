@@ -12,7 +12,7 @@ stage an argument; they are not a reason to make every essay look identical.
 | P0       | Adaptive chronology            | `AdaptiveTimeline`                     | starter sample, Atlas scale       | Accept events; never own research data                |
 | P0       | Scrollytelling                 | `Scrollytelling` + `scrollytelling.ts` | Venice–Sicily, starter sample     | Graphic stays slot-composed                           |
 | P0       | Layer comparison               | `CompareSlider`                        | starter sample                    | Any image/SVG through named slots                     |
-| P0       | Analytical scoring             | `RadarChart`                           | Venice–Sicily, starter sample     | Axes and series remain essay-owned                    |
+| P0       | Analytical scoring             | `RadarChart`                           | Venice–Sicily, starter sample     | Essay-owned axes and series; `maxScore` prints scores |
 | P1       | Deep image inspection          | `DeepZoomViewer`                       | native essay toolkit              | IIIF rights/provenance stay outside the viewer        |
 | P1       | Citation export                | `CiteExport`                           | bibliography and native essay use | Consumer supplies citation payload                    |
 | P1       | Port phase profile             | `PortProfilePopover`                   | Venice–Sicily                     | VMN-specific data adapter, generic popover semantics  |
