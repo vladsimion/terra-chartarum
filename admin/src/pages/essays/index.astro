@@ -1,0 +1,53 @@
+---
+/** Every essay, written or planned, as cards (task 2.3). */
+import Console from '../../layouts/Console.astro';
+import Filters from '../../components/Filters.astro';
+import StateBadge from '../../components/StateBadge.astro';
+import { consoleData } from '../../lib/load';
+import { ESSAY_STATES } from '../../lib/model';
+import { STATE_LABELS } from '../../lib/links';
+
+const { index } = await consoleData();
+const rank = (state: string) => ESSAY_STATES.indexOf(state as never);
+const essays = [...index.essays].sort(
+  (a, b) =>
+    rank(a.state) - rank(b.state) ||
+    (a.releaseAt ?? '').localeCompare(b.releaseAt ?? '') ||
+    a.title.localeCompare(b.title),
+);
+const options = [
+  ...ESSAY_STATES.map((state) => ({
+    value: state,
+    label: STATE_LABELS[state],
+    count: essays.filter((essay) => essay.state === state).length,
+  })),
+  ...index.stages.map((stage) => ({
+    value: `stage-${stage}`,
+    label: `Stage: ${stage}`,
+    count: essays.filter((essay) => essay.stage === stage).length,
+  })),
+];
+---
+
+<Console title={`Essays (${essays.length})`} section="essays">
+  <Filters list="essay-list" options={options} />
+  <ul class="cards" id="essay-list">
+    {
+      essays.map((essay) => (
+        <li data-filters={`${essay.state} stage-${essay.stage}`}>
+          <a class="card" href={`/essays/${essay.slug}/`}>
+            <span class="card-title">{essay.title}</span>
+            <span class="meta">
+              <StateBadge state={essay.state} />
+              <span>stage {essay.stage ?? 'none'}</span>
+              {essay.releaseAt && essay.state !== 'held' && <span>{essay.releaseAt}</span>}
+              {essay.room && <span>room {essay.room}</span>}
+              {essay.roomAnchor && <span>headline</span>}
+              {essay.programme && <span>{essay.programme}</span>}
+            </span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</Console>

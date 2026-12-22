@@ -1,0 +1,52 @@
+---
+/** The bibliography registry, read-only (task 2.3, D6), with the maps that cite each work. */
+import Console from '../layouts/Console.astro';
+import StateBadge from '../components/StateBadge.astro';
+import { consoleData } from '../lib/load';
+import { fileUrl } from '../lib/links';
+
+const { index } = await consoleData();
+const entries = [...index.bibliography].sort(
+  (a, b) =>
+    (a.author ?? a.citation).localeCompare(b.author ?? b.citation) || a.id.localeCompare(b.id),
+);
+const citing = (id: string) =>
+  index.maps.filter((map) => map.bibliography.some((ref) => !ref.inline && ref.key === id));
+---
+
+<Console title={`Bibliography (${entries.length})`} section="bibliography">
+  <p class="muted">
+    Read-only. The registry lives in <a href={fileUrl('src/lib/bibliography.ts')}>bibliography.ts</a
+    >.
+  </p>
+  <ul class="cards">
+    {
+      entries.map((entry) => {
+        const maps = citing(entry.id);
+        return (
+          <li class="card" id={entry.id}>
+            <span class="card-title">{entry.citation}</span>
+            <span class="meta">
+              <code>{entry.id}</code>
+              {entry.url && <a href={entry.url}>source</a>}
+              <span>
+                {maps.length === 0
+                  ? 'cited by no map'
+                  : `cited by ${maps.length} map${maps.length > 1 ? 's' : ''}`}
+              </span>
+            </span>
+            {maps.length > 0 && (
+              <span class="meta">
+                {maps.map((map) => (
+                  <a href={`/maps/${map.id}/`}>
+                    {map.title} <StateBadge state={map.state} />
+                  </a>
+                ))}
+              </span>
+            )}
+          </li>
+        );
+      })
+    }
+  </ul>
+</Console>

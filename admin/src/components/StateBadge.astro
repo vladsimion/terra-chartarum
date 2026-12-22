@@ -1,0 +1,10 @@
+---
+import { STATE_LABELS } from '../lib/links';
+
+interface Props {
+  state: string;
+}
+const { state } = Astro.props;
+---
+
+<span class={`badge ${state}`}>{STATE_LABELS[state] ?? state}</span>

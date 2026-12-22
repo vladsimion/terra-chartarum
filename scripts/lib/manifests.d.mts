@@ -1,3 +1,6 @@
+export const EDITORIAL_DIR: string;
+export const STAGES: string[];
+export function readManifests(): Array<{ dir: string; manifest: Record<string, unknown> }>;
 export const TEMPLATE_SLUGS: Set<string>;
 export const PACKAGE_WAIVER_ELIGIBLE: Set<string>;
 export function manifestCoverage(input: {

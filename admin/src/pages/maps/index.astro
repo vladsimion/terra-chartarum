@@ -1,0 +1,71 @@
+---
+/** Every map record as cards (task 2.3). */
+import Console from '../../layouts/Console.astro';
+import Filters from '../../components/Filters.astro';
+import StateBadge from '../../components/StateBadge.astro';
+import { consoleData } from '../../lib/load';
+import { RELEASE_STATES } from '../../lib/model';
+import { STATE_LABELS } from '../../lib/links';
+
+const { index } = await consoleData();
+const maps = [...index.maps].sort((a, b) => a.year - b.year || a.id.localeCompare(b.id));
+const tokens = (map: (typeof maps)[number]) =>
+  [
+    map.state,
+    map.room ? `room-${map.room}` : null,
+    map.rightsStatement ? null : 'no-rights',
+    map.uncertainties.length ? 'uncertain' : null,
+  ]
+    .filter(Boolean)
+    .join(' ');
+const options = [
+  ...RELEASE_STATES.map((state) => ({
+    value: state,
+    label: STATE_LABELS[state],
+    count: maps.filter((map) => map.state === state).length,
+  })),
+  {
+    value: 'no-rights',
+    label: 'No rights statement',
+    count: maps.filter((m) => !m.rightsStatement).length,
+  },
+  {
+    value: 'uncertain',
+    label: 'Open uncertainties',
+    count: maps.filter((m) => m.uncertainties.length).length,
+  },
+  ...index.rooms.map((room) => ({
+    value: `room-${room.slug}`,
+    label: room.title,
+    count: maps.filter((map) => map.room === room.slug).length,
+  })),
+];
+const year = (y: number) => (y < 0 ? `${-y} BC` : String(y));
+---
+
+<Console title={`Maps (${maps.length})`} section="maps">
+  <Filters list="map-list" options={options} />
+  <ul class="cards" id="map-list">
+    {
+      maps.map((map) => (
+        <li data-filters={tokens(map)}>
+          <a class="card" href={`/maps/${map.id}/`}>
+            <span class="card-title">{map.title}</span>
+            <span class="meta">
+              <StateBadge state={map.state} />
+              <span>{year(map.year)}</span>
+              {map.room && <span>room {map.room}</span>}
+              {map.roomAnchor && <span>headline</span>}
+              {!map.rightsStatement && <span>no rights statement</span>}
+              {map.uncertainties.length > 0 && (
+                <span>
+                  {map.uncertainties.length} open question{map.uncertainties.length > 1 && 's'}
+                </span>
+              )}
+            </span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</Console>

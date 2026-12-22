@@ -1,0 +1,7 @@
+# The console sits behind Cloudflare Access; these keep it out of any index
+# and out of frames even if that protection were removed (design D3).
+/*
+  X-Robots-Tag: noindex, nofollow
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+  X-Content-Type-Options: nosniff

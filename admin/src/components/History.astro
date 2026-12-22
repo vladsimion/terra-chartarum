@@ -1,0 +1,45 @@
+---
+/** A record's commits, newest first (D31, task 2.6). */
+import { historyFor } from '../lib/history';
+import { commitUrl } from '../lib/links';
+import { consoleData } from '../lib/load';
+
+interface Props {
+  /** The record's files; a missing one is skipped. */
+  paths: (string | null)[];
+}
+const { paths } = Astro.props;
+const { history } = await consoleData();
+const commits = historyFor(history.byPath, paths);
+---
+
+<section aria-labelledby="history">
+  <h2 id="history">History</h2>
+  {
+    history.shallow && (
+      <p class="notice">
+        This build had a shallow clone of the repository, so older commits may be missing.
+      </p>
+    )
+  }
+  {
+    commits.length === 0 ? (
+      <p class="muted">No commits found for this record.</p>
+    ) : (
+      <ol class="cards">
+        {commits.map((commit) => (
+          <li>
+            <a class="card" href={commitUrl(commit.hash)}>
+              <span class="card-title">{commit.subject}</span>
+              <span class="meta">
+                <span>{commit.date}</span>
+                <span>{commit.author}</span>
+                <code>{commit.hash.slice(0, 7)}</code>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    )
+  }
+</section>

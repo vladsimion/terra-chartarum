@@ -1,0 +1,68 @@
+---
+/** One room: its essays and maps, primary and secondary, in every state (task 2.3). */
+import Console from '../../layouts/Console.astro';
+import StateBadge from '../../components/StateBadge.astro';
+import { consoleData } from '../../lib/load';
+import { PUBLIC_SITE, fileUrl } from '../../lib/links';
+import type { ConsoleRoom } from '../../lib/model';
+
+export async function getStaticPaths() {
+  return (await consoleData()).index.rooms.map((room) => ({
+    params: { slug: room.slug },
+    props: { room },
+  }));
+}
+
+const { room } = Astro.props as { room: ConsoleRoom };
+const { index } = await consoleData();
+const byOrder = <T extends { order?: number | null; title: string }>(a: T, b: T) =>
+  (a.order ?? 999) - (b.order ?? 999) || a.title.localeCompare(b.title);
+const essays = index.essays.filter((e) => e.room === room.slug).sort(byOrder);
+const alsoEssays = index.essays.filter((e) => e.secondaryRooms.includes(room.slug)).sort(byOrder);
+const maps = index.maps.filter((m) => m.room === room.slug).sort((a, b) => a.year - b.year);
+const alsoMaps = index.maps
+  .filter((m) => m.secondaryRooms.includes(room.slug))
+  .sort((a, b) => a.year - b.year);
+const groups = [
+  { title: 'Essays', kind: 'essays', items: essays },
+  { title: 'Essays, secondary', kind: 'essays', items: alsoEssays },
+  { title: 'Maps', kind: 'maps', items: maps },
+  { title: 'Maps, secondary', kind: 'maps', items: alsoMaps },
+] as const;
+const key = (item: { slug?: string; id?: string }) => item.slug ?? item.id ?? '';
+---
+
+<Console title={room.title} section="rooms">
+  <p class="muted">
+    <a href={`${PUBLIC_SITE}/rooms/${room.slug}/`}>/rooms/{room.slug}/</a> · texts in
+    <a href={fileUrl('src/data/rooms.ts')}>rooms.ts</a>
+  </p>
+  {
+    groups.map((group) => (
+      <section>
+        <h2>
+          {group.title} ({group.items.length})
+        </h2>
+        {group.items.length === 0 ? (
+          <p class="muted">None.</p>
+        ) : (
+          <ul class="cards">
+            {group.items.map((item) => (
+              <li>
+                <a class="card" href={`/${group.kind}/${key(item)}/`}>
+                  <span class="card-title">{item.title}</span>
+                  <span class="meta">
+                    <StateBadge state={item.state} />
+                    {item.roomAnchor && item.room === room.slug && <span>headline</span>}
+                    {'order' in item && item.order !== null && <span>order {item.order}</span>}
+                    {'year' in item && <span>{item.year}</span>}
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
+    ))
+  }
+</Console>

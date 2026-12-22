@@ -68,6 +68,8 @@ export function readEssayReleases() {
         secondaryRooms: fields.secondaryRooms ?? [],
         roomAnchor: fields.roomAnchor === true,
         programme: fields.programme ?? null,
+        order: typeof fields.order === 'number' ? fields.order : null,
+        targetRelease: fields.targetRelease ?? null,
         file,
       };
     });

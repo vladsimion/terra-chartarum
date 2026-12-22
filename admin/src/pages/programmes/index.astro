@@ -1,0 +1,41 @@
+---
+/** The research programmes (task 2.5, D21-D25). */
+import Console from '../../layouts/Console.astro';
+import Filters from '../../components/Filters.astro';
+import { consoleData } from '../../lib/load';
+
+const { index } = await consoleData();
+const rank = (state: string) => index.programmeStates.indexOf(state);
+const programmes = [...index.programmes].sort(
+  (a, b) => rank(a.state) - rank(b.state) || a.title.localeCompare(b.title),
+);
+const essaysOf = (code: string) => index.essays.filter((essay) => essay.programme === code);
+const options = index.programmeStates.map((state) => ({
+  value: state,
+  label: state,
+  count: programmes.filter((p) => p.state === state).length,
+}));
+---
+
+<Console title={`Programmes (${programmes.length})`} section="programmes">
+  <Filters list="programme-list" options={options} />
+  <ul class="cards" id="programme-list">
+    {
+      programmes.map((programme) => (
+        <li data-filters={programme.state}>
+          <a class="card" href={`/programmes/${programme.code}/`}>
+            <span class="card-title">{programme.title}</span>
+            <span class="meta">
+              <span class="badge">{programme.state}</span>
+              {programme.jiraEpic && <span>{programme.jiraEpic}</span>}
+              <span>
+                {essaysOf(programme.code).length} essay
+                {essaysOf(programme.code).length === 1 ? '' : 's'}
+              </span>
+            </span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</Console>

@@ -3,8 +3,39 @@
  *
  * Every essay has a manifest with a `stage`: the essays in src/content/essays/,
  * the planned essays of the wave backlogs, and the concepts of the Additional
- * Essay Programme. Pure functions over plain data, so the tests can run them.
+ * Essay Programme. Pure functions over plain data, so the tests can run them,
+ * and one reader shared by `editorial:validate` and the editorial console.
  */
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { resolve } from 'node:path';
+
+export const EDITORIAL_DIR = resolve(import.meta.dirname, '../../data/editorial');
+
+/** The editorial stages, in order. `publish` is the last. */
+export const STAGES = [
+  'concept',
+  'corpus',
+  'research',
+  'outline',
+  'draft',
+  'build',
+  'design-qa',
+  'publish',
+];
+
+/** Every manifest, `data/editorial/<dir>/manifest.json`, sorted by folder. */
+export function readManifests() {
+  if (!existsSync(EDITORIAL_DIR)) return [];
+  return readdirSync(EDITORIAL_DIR, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory())
+    .map((entry) => entry.name)
+    .sort()
+    .filter((dir) => existsSync(resolve(EDITORIAL_DIR, dir, 'manifest.json')))
+    .map((dir) => ({
+      dir,
+      manifest: JSON.parse(readFileSync(resolve(EDITORIAL_DIR, dir, 'manifest.json'), 'utf8')),
+    }));
+}
 
 /** The authoring template is not an essay and never releases. */
 export const TEMPLATE_SLUGS = new Set(['starter-example']);

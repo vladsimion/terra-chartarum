@@ -4,7 +4,7 @@ import { URL } from 'node:url';
 import { readEssayReleases, showUnreleased, today } from './lib/essay-release.mjs';
 import { readMapRecords } from './lib/map-records.mjs';
 import { duplicateHeadlines, mapsTakenOutUnderLiveEssays } from './lib/release-rules.mjs';
-import { manifestCoverage, manifestRules } from './lib/manifests.mjs';
+import { STAGES, manifestCoverage, manifestRules } from './lib/manifests.mjs';
 import { readProgrammes, validateEssayProgrammes, validateProgramme } from './lib/programmes.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
@@ -13,16 +13,6 @@ const RELEASE_POLICY = resolve(DATA_ROOT, 'release-policy.json');
 const WAVE_TWO_BACKLOG = resolve(DATA_ROOT, 'wave-2/backlog.json');
 const WAVE_THREE_BACKLOG = resolve(DATA_ROOT, 'wave-3/backlog.json');
 const ROOM_SLUGS = new Set(['earth', 'map', 'city', 'border', 'road', 'archive', 'theatre']);
-const STAGES = [
-  'concept',
-  'corpus',
-  'research',
-  'outline',
-  'draft',
-  'build',
-  'design-qa',
-  'publish',
-];
 
 function words(markdown) {
   return (markdown.match(/\b[\p{L}\p{N}][\p{L}\p{N}’'-]*\b/gu) ?? []).length;
