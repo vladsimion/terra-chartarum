@@ -31,6 +31,16 @@ export function embedHeadings(html: string): string[] {
   return [...new Set(found)].filter(Boolean);
 }
 
+/** An MDX essay's prose: no imports, comments or tags, so its words can be counted. */
+export const essayProse = (body: string) =>
+  body
+    .replace(/^(?:import|export)\b.*$/gm, '')
+    .replace(/\{\/\*[\s\S]*?\*\/\}/g, '')
+    .replace(/<[^>]*>/g, ' ');
+
+export const embedProse = (html: string) =>
+  html.replace(/<(script|style|head)\b[\s\S]*?<\/\1>/gi, '').replace(/<[^>]*>/g, ' ');
+
 /** Switches and links are changed from the console itself, not proposed. */
 const NOT_TEXT = new Set([
   'id',

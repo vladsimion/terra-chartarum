@@ -13,6 +13,8 @@ export interface EssayRelease {
   targetRelease: string | null;
   file: string;
 }
+export const PRIVATE_PREVIEW_PROJECT: string;
+export function assertPreviewIsPrivate(env?: Record<string, string | undefined>): void;
 export function today(now?: Date): string;
 export function showUnreleased(): boolean;
 export function readEssayReleases(): EssayRelease[];

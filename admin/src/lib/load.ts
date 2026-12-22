@@ -9,7 +9,8 @@
  * - maps: src/lib/corpus.ts, which validates data/maps/*.yaml with the
  *   site's schema;
  * - programmes: scripts/lib/programmes.mjs;
- * - rooms: src/data/rooms.ts; bibliography: src/lib/bibliography.ts.
+ * - rooms: src/data/rooms.ts; bibliography: src/lib/bibliography.ts;
+ * - cartographers and Atlas layers, read-only: src/lib/cartographers.ts, src/lib/geo.ts.
  */
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
@@ -18,9 +19,12 @@ import { pathToFileURL } from 'node:url';
 import { parse } from 'yaml';
 import { ROOMS } from '../../../src/data/rooms';
 import { BIBLIOGRAPHY } from '../../../src/lib/bibliography';
+import { CARTOGRAPHERS } from '../../../src/lib/cartographers';
 import { ALL_MAPS } from '../../../src/lib/corpus';
 import { getTrenches } from '../../../src/lib/dacia-programme';
+import { GEO_LAYERS } from '../../../src/lib/geo';
 import { isPublishable, type HandbookDoc } from '../../../src/lib/handbook';
+import { buildGraph, type Graph } from './graph';
 import { LOG_FORMAT, parseGitLog, type Commit } from './history';
 import {
   buildEssays,
@@ -29,8 +33,15 @@ import {
   type ConsoleIndex,
   type ConsoleProgramme,
 } from './model';
-import { embedHeadings, essayHeadings, mapPassages } from './passages';
-import { readRecord, recordKind } from './records';
+import { embedHeadings, essayHeadings, essayProse, embedProse, mapPassages } from './passages';
+import {
+  manifestPath,
+  readManifest,
+  readProgramme,
+  readRecord,
+  recordKind,
+  type ManifestRecord,
+} from './records';
 import type { BuiltIndex } from './snapshot';
 
 /**
@@ -58,23 +69,76 @@ const ROOT = findRoot();
 async function siteLoaders() {
   const load = <T>(path: string): Promise<T> =>
     import(/* @vite-ignore */ pathToFileURL(resolve(ROOT, path)).href);
-  const [essays, manifests, programmes] = await Promise.all([
+  const [essays, manifests, programmes, packages] = await Promise.all([
     load<typeof import('../../../scripts/lib/essay-release.mjs')>('scripts/lib/essay-release.mjs'),
     load<typeof import('../../../scripts/lib/manifests.mjs')>('scripts/lib/manifests.mjs'),
     load<typeof import('../../../scripts/lib/programmes.mjs')>('scripts/lib/programmes.mjs'),
+    load<typeof import('../../../scripts/lib/package-rules.mjs')>('scripts/lib/package-rules.mjs'),
   ]);
-  return { ...essays, ...manifests, ...programmes };
+  return { ...essays, ...manifests, ...programmes, ...packages };
 }
 
 const text = (value: unknown): string | null => (typeof value === 'string' ? value : null);
 
+/** Null for the authoring template, which is no record. */
+const readRecordOrNull = (path: string, source: string) =>
+  recordKind(path) ? readRecord(path, source) : null;
+
+/** The embedded document of a legacy essay, which holds its text; null for a native one. */
+function embedOf(source: string): string | null {
+  const embed = source.match(/^embedPath: '?(\S+?)'?\s*$/m)?.[1];
+  return embed ? readFileSync(resolve(ROOT, `public${embed}`), 'utf8') : null;
+}
+
+const bodyOf = (source: string) => source.slice(source.indexOf('\n---\n', 3) + 5);
+
+function essayText(source: string): string {
+  const embed = embedOf(source);
+  return embed === null ? essayProse(bodyOf(source)) : embedProse(embed);
+}
+
+/** When git last saw the manifest's `stage` line change; null if it cannot say. */
+function stageMovedOn(manifest: string): string | null {
+  const git = (...args: string[]) =>
+    execFileSync('git', args, { cwd: ROOT, encoding: 'utf8' }).trim();
+  try {
+    // In a shallow clone every line looks new in the oldest commit.
+    if (git('rev-parse', '--is-shallow-repository') === 'true') return null;
+    return git('log', '-1', '--format=%cs', '-G^  "stage":', '--', manifest) || null;
+  } catch {
+    return null;
+  }
+}
+
 export async function loadIndex(now: Date = new Date()): Promise<ConsoleIndex> {
-  const { today, readEssayReleases, readManifests, STAGES, readProgrammes, PROGRAMME_STATES } =
-    await siteLoaders();
+  const {
+    today,
+    readEssayReleases,
+    readManifests,
+    STAGES,
+    readProgrammes,
+    PROGRAMME_STATES,
+    words,
+  } = await siteLoaders();
   const date = today(now);
+  const files = readEssayReleases().map((essay) => {
+    const path = `src/content/essays/${essay.file}`;
+    const source = readFileSync(resolve(ROOT, path), 'utf8');
+    const record = readRecordOrNull(path, source);
+    return {
+      ...essay,
+      words: words(essayText(source)),
+      mapLinks: record?.kind === 'essay' ? record.links : [],
+    };
+  });
+  const essays = buildEssays(files, readManifests(), date).map((essay) => ({
+    ...essay,
+    stageMovedOn:
+      essay.due && essay.due.on < date && essay.manifest ? stageMovedOn(essay.manifest) : null,
+  }));
   return {
     today: date,
-    essays: buildEssays(readEssayReleases(), readManifests(), date),
+    essays,
     maps: ALL_MAPS.map((map) => ({
       id: map.id,
       title: map.title,
@@ -91,6 +155,8 @@ export async function loadIndex(now: Date = new Date()): Promise<ConsoleIndex> {
       uncertainties: map.uncertainties,
       rightsStatement: map.rightsStatement ?? null,
       cartographer: map.cartographer ?? null,
+      cartographerId: map.cartographerId ?? null,
+      relatedMapIds: map.relatedMapIds,
       file: `data/maps/${map.id}.yaml`,
     })),
     programmes: readProgrammes().map(({ record }): ConsoleProgramme => ({
@@ -109,6 +175,26 @@ export async function loadIndex(now: Date = new Date()): Promise<ConsoleIndex> {
       author: entry.author ?? null,
       year: entry.year ?? null,
       url: entry.url ?? null,
+    })),
+    cartographers: CARTOGRAPHERS.map((person) => ({
+      id: person.id,
+      name: person.name,
+      sortName: person.sortName,
+      born: person.born ?? null,
+      died: person.died ?? null,
+      room: person.room ?? null,
+      secondaryRooms: person.secondaryRooms,
+      essaySlugs: person.essaySlugs,
+    })),
+    layers: GEO_LAYERS.map((layer) => ({
+      id: layer.id,
+      title: layer.title,
+      lifecycle: layer.lifecycle,
+      yearFrom: layer.yearFrom ?? null,
+      yearTo: layer.yearTo ?? null,
+      room: layer.room ?? null,
+      secondaryRooms: layer.secondaryRooms,
+      essaySlugs: layer.essaySlugs ?? [],
     })),
     stages: STAGES,
     programmeStates: PROGRAMME_STATES,
@@ -183,7 +269,9 @@ function siteLinks(): Record<string, string[]> {
  * What the browser starts from when the editor changes a record (KAN-578): the
  * editable fields of every record and the commit they were read at.
  */
-export function loadBuiltIndex(): BuiltIndex {
+export async function loadBuiltIndex(): Promise<BuiltIndex> {
+  const { readManifests, readProgrammes, packageProblems, STAGES, PROGRAMME_STATES } =
+    await siteLoaders();
   let commit = '';
   try {
     commit = execFileSync('git', ['rev-parse', 'HEAD'], { cwd: ROOT, encoding: 'utf8' }).trim();
@@ -193,6 +281,21 @@ export function loadBuiltIndex(): BuiltIndex {
   return {
     commit,
     records: recordFiles().map(({ path, source }) => readRecord(path, source)),
+    manifests: readManifests().map(({ dir, manifest }): ManifestRecord => {
+      const path = manifestPath(dir);
+      return {
+        ...readManifest(path, readFileSync(resolve(ROOT, path), 'utf8')),
+        problems: Object.fromEntries(
+          STAGES.map((stage) => [stage, packageProblems({ ...manifest, stage })]),
+        ),
+      };
+    }),
+    programmes: readProgrammes().map(({ file }) => {
+      const path = `data/programmes/${file}`;
+      return readProgramme(path, readFileSync(resolve(ROOT, path), 'utf8'));
+    }),
+    stages: STAGES,
+    programmeStates: PROGRAMME_STATES,
     rooms: ROOMS.map((room) => ({ slug: room.slug, title: room.title })),
     bibliography: BIBLIOGRAPHY.map((entry) => ({ id: entry.id, citation: entry.citation })),
     linkedFrom: siteLinks(),
@@ -204,17 +307,27 @@ export function loadPassages(): Map<string, string[]> {
   return new Map(
     recordFiles().map(({ path, source }) => {
       if (recordKind(path) === 'map') return [path, mapPassages(parse(source))];
-      const embed = source.match(/^embedPath: '?(\S+?)'?\s*$/m)?.[1];
-      if (embed) {
-        return [path, embedHeadings(readFileSync(resolve(ROOT, `public${embed}`), 'utf8'))];
-      }
-      return [path, essayHeadings(source.slice(source.indexOf('\n---\n', 3)))];
+      const embed = embedOf(source);
+      return [path, embed === null ? essayHeadings(bodyOf(source)) : embedHeadings(embed)];
     }),
   );
 }
 
+/** Site pages whose text a proposal can target (D40), with their headings. */
+export function loadSitePages(): { id: string; title: string; file: string; passages: string[] }[] {
+  return [
+    { id: 'about', title: 'About' },
+    { id: 'colophon', title: 'Colophon' },
+  ].map(({ id, title }) => {
+    const file = `src/pages/${id}.astro`;
+    const template = readFileSync(resolve(ROOT, file), 'utf8').split(/^---$/m).slice(2).join('');
+    return { id, title, file, passages: embedHeadings(template) };
+  });
+}
+
 let cached: Promise<{
   index: ConsoleIndex;
+  graph: Graph;
   history: RepositoryHistory;
   passages: Map<string, string[]>;
 }> | null = null;
@@ -223,6 +336,7 @@ let cached: Promise<{
 export function consoleData() {
   cached ??= loadIndex().then((index) => ({
     index,
+    graph: buildGraph(index),
     history: loadHistory(),
     passages: loadPassages(),
   }));

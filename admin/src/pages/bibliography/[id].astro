@@ -1,0 +1,27 @@
+---
+/** One work and the records that cite it (D45). */
+import Console from '../../layouts/Console.astro';
+import Neighbours from '../../components/Neighbours.astro';
+import { consoleData } from '../../lib/load';
+import type { ConsoleBibEntry } from '../../lib/model';
+
+export async function getStaticPaths() {
+  return (await consoleData()).index.bibliography.map((entry) => ({
+    params: { id: entry.id },
+    props: { entry },
+  }));
+}
+const { entry } = Astro.props as { entry: ConsoleBibEntry };
+---
+
+<Console title={entry.id} section="bibliography">
+  <p>{entry.citation}</p>
+  {
+    entry.url && (
+      <p>
+        <a href={entry.url}>Source</a>
+      </p>
+    )
+  }
+  <Neighbours id={`bibliography:${entry.id}`} />
+</Console>

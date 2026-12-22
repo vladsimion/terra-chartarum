@@ -92,6 +92,78 @@ describe('editRecord on every map', () => {
   });
 });
 
+describe('editRecord on every manifest and programme (KAN-579)', () => {
+  const MANIFESTS = readdirSync(resolve(ROOT, 'data/editorial'), { withFileTypes: true })
+    .filter((entry) => entry.isDirectory() && !entry.name.startsWith('wave-'))
+    .map(({ name }) => ({
+      name,
+      source: readFileSync(resolve(ROOT, 'data/editorial', name, 'manifest.json'), 'utf8'),
+    }));
+
+  it.each(MANIFESTS)('$name: stage and deadline change, nothing else does', async ({ source }) => {
+    const { stage } = JSON.parse(source);
+    const due = { on: '2027-01-10', label: 'the "first" draft' };
+    const { due: _due, ...rest } = JSON.parse(source);
+    void _due;
+    const edited = editRecord('manifest', source, { stage: 'outline', due });
+    expect(JSON.parse(edited)).toEqual({ ...rest, stage: 'outline', due });
+    expect(await prettier.check(edited, { parser: 'json', printWidth: 100 })).toBe(true);
+    const without = editRecord('manifest', source, { due: null });
+    expect(editRecord('manifest', edited, { stage, due: null })).toBe(without);
+  });
+
+  it('refuses a manifest laid out in another way', () => {
+    expect(() => editRecord('manifest', '{"stage":"draft"}', { stage: 'build' })).toThrow(/hand/);
+    expect(() =>
+      editRecord('manifest', '{\n  "slug": "a",\n  "stage": "draft"\n}\n', { stage: 'build' }),
+    ).toThrow(/hand/);
+  });
+
+  it.each(read('data/programmes'))('$file: parks and restarts', async ({ source }) => {
+    const { restart_condition: _gone, ...before } = parse(source);
+    void _gone;
+    const parked = editRecord('programme', source, {
+      state: 'parked',
+      restart_condition: 'A reader is found: "soon".',
+      dossier: before.dossier,
+      jira_epic: before.jira_epic,
+    });
+    expect(parse(parked)).toEqual({
+      ...before,
+      state: 'parked',
+      restart_condition: 'A reader is found: "soon".',
+    });
+    expect(comments(parked)).toEqual(comments(source));
+    expect(await formatted('map', parked)).toBe(true);
+    // An address or a ticket set again is written as it was.
+    expect(changedLines(source, parked).some(({ text }) => /^(dossier|jira)/.test(text))).toBe(
+      false,
+    );
+    const active = editRecord('programme', parked, { state: 'active', restart_condition: null });
+    expect(parse(active)).toEqual({ ...before, state: 'active' });
+  });
+
+  it('adds a dossier and an epic to a concept', () => {
+    expect(
+      editRecord('programme', 'code: x\ntitle: X\nstate: concept\n', {
+        state: 'registered',
+        dossier: 'https://example.atlassian.net/wiki/pages/1',
+        jira_epic: 'KAN-1',
+      }),
+    ).toBe(
+      'code: x\ntitle: X\nstate: registered\ndossier: https://example.atlassian.net/wiki/pages/1\njira_epic: KAN-1\n',
+    );
+  });
+
+  it.each(ESSAYS)('$file: the order changes on its own line', ({ source }) => {
+    const edited = editRecord('essay', source, { order: 77 });
+    expect(changedLines(source, edited)).toEqual([
+      { sign: '-', text: `order: ${yamlOf('essay', source).order}` },
+      { sign: '+', text: 'order: 77' },
+    ]);
+  });
+});
+
 describe('editRecord on awkward records', () => {
   const map = [
     'id: a',

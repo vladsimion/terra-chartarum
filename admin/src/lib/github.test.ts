@@ -1,9 +1,19 @@
 import { describe, expect, it } from 'vitest';
 import { summariseChecks } from './checks';
 import { GitHub, GitHubError, MovedError } from './github';
-import { decide, draftProblems, fileProposal, openProposals, readIssue } from './proposals';
+import {
+  decide,
+  draftProblems,
+  fileProposal,
+  issueFrom,
+  issueFromIdea,
+  openProposals,
+  readIdea,
+  readIssue,
+} from './proposals';
+import { readRole } from './role';
 import { loadSnapshot, type BuiltIndex } from './snapshot';
-import { readRecord } from './records';
+import { readManifest, readRecord } from './records';
 import { expiry, forgetToken, isFineGrained, readToken, saveToken } from './token';
 
 interface Call {
@@ -111,6 +121,10 @@ describe('loadSnapshot', () => {
     rooms: [],
     bibliography: [],
     linkedFrom: {},
+    manifests: [],
+    programmes: [],
+    stages: [],
+    programmeStates: [],
   };
   const compare = (status: string, files: unknown[]) => ({
     'GET repos/o/r/git/ref/heads/main': { object: { sha: 'new' } },
@@ -145,6 +159,35 @@ describe('loadSnapshot', () => {
     ]);
   });
 
+  it('forgets what a stage requires once the essay or its manifest has changed', async () => {
+    const manifest = (id: string) => ({
+      ...readManifest(`data/editorial/${id}/manifest.json`, '{"slug":"x","stage":"draft"}'),
+      problems: { publish: [] },
+    });
+    const { github } = fake({
+      ...compare('ahead', [
+        { filename: 'src/content/essays/a.mdx', status: 'modified' },
+        { filename: 'data/editorial/b/manifest.json', status: 'modified' },
+        { filename: 'data/programmes/p.yaml', status: 'added' },
+      ]),
+      'GET repos/o/r/contents/src/content/essays/a.mdx?ref=new':
+        "---\ntitle: A\nreleaseAt: '2026-01-01'\n---\n",
+      'GET repos/o/r/contents/data/editorial/b/manifest.json?ref=new':
+        '{"slug":"b","stage":"build"}',
+      'GET repos/o/r/contents/data/programmes/p.yaml?ref=new': 'code: p\ntitle: P\nstate: active\n',
+    });
+    const { manifests, programmes } = await loadSnapshot(github, 'o/r', {
+      ...built,
+      manifests: [manifest('a'), manifest('b'), manifest('c')],
+    });
+    expect(manifests.map(({ id, stage, problems }) => [id, stage, problems])).toEqual([
+      ['a', 'draft', null],
+      ['b', 'build', null],
+      ['c', 'draft', { publish: [] }],
+    ]);
+    expect(programmes.map(({ id, state }) => [id, state])).toEqual([['p', 'active']]);
+  });
+
   it('refuses when it cannot know every change', async () => {
     const many = Array.from({ length: 300 }, (_, i) => ({ filename: `f${i}`, status: 'added' }));
     await expect(loadSnapshot(fake(compare('ahead', many)).github, 'o/r', built)).rejects.toThrow(
@@ -156,16 +199,17 @@ describe('loadSnapshot', () => {
   });
 });
 
+const P = 'repos/vladsimion/terra-chartarum-proposals';
+const issue = (labels: string[], number = 7) => ({
+  number,
+  title: 't',
+  body: 'b',
+  html_url: 'u',
+  created_at: '2026-12-22T10:00:00Z',
+  labels: labels.map((name) => ({ name })),
+});
+
 describe('proposals (D34, D35, D37)', () => {
-  const P = 'repos/vladsimion/terra-chartarum-proposals';
-  const issue = (labels: string[], number = 7) => ({
-    number,
-    title: 't',
-    body: 'b',
-    html_url: 'u',
-    created_at: '2026-12-22T10:00:00Z',
-    labels: labels.map((name) => ({ name })),
-  });
   const draft = {
     kind: 'essay',
     id: 'dacia',
@@ -181,7 +225,7 @@ describe('proposals (D34, D35, D37)', () => {
       [`POST ${P}/labels`]: new GitHubError(422, 'already_exists'),
       [`POST ${P}/issues`]: issue(['essay:dacia', 'status:open']),
     });
-    expect(await fileProposal(github, draft)).toMatchObject({
+    expect(await fileProposal(github, issueFrom(draft))).toMatchObject({
       status: 'open',
       record: { kind: 'essay', id: 'dacia' },
     });
@@ -231,6 +275,58 @@ describe('proposals (D34, D35, D37)', () => {
       state: 'closed',
       state_reason: 'completed',
     });
+  });
+});
+
+describe('proposals beyond essays and maps (D40, D50)', () => {
+  it('label the room, the navigation or the page', () => {
+    const draft = { section: 'Intro text', quote: 'q', change: 'c', reason: 'r', source: '' };
+    expect(issueFrom({ kind: 'room', id: 'earth', ...draft }).labels[0]).toBe('room:earth');
+    expect(readIssue(issue(['page:about'])).record).toEqual({ kind: 'page', id: 'about' });
+    expect(readIssue(issue(['nonsense:x'])).record).toBeNull();
+  });
+
+  const idea = {
+    title: 'The Sea Road',
+    question: 'Who drew the road that leaves no trace?',
+    room: 'road',
+    programme: 'crusades',
+    reason: 'The Atlas has the harbours.',
+  };
+
+  it('carry a new essay through the issue and back', () => {
+    const { body, labels } = issueFromIdea(idea);
+    expect(labels).toEqual(['new-essay:concept', 'status:open']);
+    expect(readIdea(body)).toEqual(idea);
+    expect(readIdea(body.replaceAll('\n', '\r\n'))).toEqual(idea);
+    expect(readIdea(issueFromIdea({ ...idea, programme: '' }).body).programme).toBe('');
+    expect(readIdea('rewritten by hand').title).toBe('');
+  });
+
+  it('close an accepted new essay with a link to its manifest, with no ticket', async () => {
+    const { github, calls } = fake({
+      [`POST ${P}/issues/7/comments`]: {},
+      [`POST ${P}/labels`]: {},
+      [`GET ${P}/issues/7`]: issue(['new-essay:concept', 'status:open']),
+      [`PATCH ${P}/issues/7`]: {},
+    });
+    await decide(github, readIssue(issue(['new-essay:concept'])), {
+      status: 'accepted',
+      manifest: { slug: 'the-sea-road', url: 'https://example.org/m' },
+    });
+    expect(calls[0].body!.body).toContain('[the-sea-road](https://example.org/m)');
+    expect(calls.at(-1)!.body).toMatchObject({ state: 'closed' });
+  });
+});
+
+describe('readRole (D47)', () => {
+  it.each([
+    [{ push: true }, 'editor'],
+    [{ push: false }, 'contributor'],
+    [undefined, 'contributor'],
+  ])('%o is the %s', async (permissions, role) => {
+    const { github } = fake({ 'GET repos/o/r': { private: false, permissions } });
+    expect(await readRole(github, 'o/r')).toBe(role);
   });
 });
 

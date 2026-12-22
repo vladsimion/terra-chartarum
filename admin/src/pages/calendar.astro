@@ -1,0 +1,76 @@
+---
+/** Releases by month, past and scheduled, and deadlines (D41, task 5.1). */
+import Console from '../layouts/Console.astro';
+import StateBadge from '../components/StateBadge.astro';
+import { calendar, type CalendarItem } from '../lib/calendar';
+import { consoleData } from '../lib/load';
+
+const { index } = await consoleData();
+const months = calendar(index);
+const now = index.today.slice(0, 7);
+const coming = months.filter(({ month }) => month >= now);
+const past = months.filter(({ month }) => month < now).reverse();
+const name = (month: string) =>
+  new Date(`${month}-01T00:00:00Z`).toLocaleDateString('en-GB', {
+    month: 'long',
+    year: 'numeric',
+    timeZone: 'UTC',
+  });
+/** Maps were released in one batch, so they fold when there are many. */
+const split = (items: CalendarItem[]) => ({
+  main: items.filter(({ kind }) => kind !== 'map'),
+  maps: items.filter(({ kind }) => kind === 'map'),
+});
+const groups = [
+  { title: 'This month and later', months: coming, none: 'Nothing is scheduled or due.' },
+  { title: 'Earlier', months: past, none: 'Nothing yet.' },
+];
+const KINDS = { essay: 'essay release', map: 'map release', due: 'deadline' };
+---
+
+<Console title="Calendar" section="calendar">
+  <p class="muted">Dates are UTC. Held records have no date and are not shown.</p>
+  {
+    groups.map((group) => (
+      <section>
+        <h2>{group.title}</h2>
+        {group.months.length === 0 && <p class="muted">{group.none}</p>}
+        {group.months.map(({ month, items }) => {
+          const { main, maps } = split(items);
+          return (
+            <section aria-labelledby={`m-${month}`}>
+              <h3 id={`m-${month}`}>{name(month)}</h3>
+              {[main, maps].map(
+                (list, i) =>
+                  list.length > 0 && (
+                    <details open={i === 0 || list.length <= 5}>
+                      <summary>
+                        {i === 0 ? 'Essays and deadlines' : 'Maps'} ({list.length})
+                      </summary>
+                      <ul class="cards">
+                        {list.map((item) => (
+                          <li>
+                            <a class="card" href={item.href} data-kind={item.kind}>
+                              <span class="card-title">
+                                {item.label ? `${item.label}: ${item.title}` : item.title}
+                              </span>
+                              <span class="meta">
+                                <time datetime={item.date}>{item.date}</time>
+                                <span>{KINDS[item.kind]}</span>
+                                <StateBadge state={item.state} />
+                                {item.overdue && <span class="overdue">overdue</span>}
+                              </span>
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    </details>
+                  ),
+              )}
+            </section>
+          );
+        })}
+      </section>
+    ))
+  }
+</Console>

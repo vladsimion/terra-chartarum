@@ -1,0 +1,67 @@
+---
+/** The knowledge graph (D45, task 5.5): its size, saved queries and downloads. */
+import Console from '../../layouts/Console.astro';
+import Queries from '../../components/Queries.astro';
+import { NODE_KINDS, savedQueries } from '../../lib/graph';
+import { consoleData } from '../../lib/load';
+
+const { index, graph } = await consoleData();
+const folders = {
+  essay: 'essays',
+  map: 'maps',
+  cartographer: 'cartographers',
+  bibliography: 'bibliography',
+  room: 'rooms',
+  programme: 'programmes',
+  layer: 'layers',
+};
+---
+
+<Console title="Graph" section="graph">
+  <p class="muted">
+    {graph.nodes.length} records and {graph.edges.length} links, read from the records at each build.
+    Open a record to follow its links; change a link on the record itself.
+  </p>
+  <ul class="stats">
+    {
+      NODE_KINDS.map((kind) => (
+        <li>
+          <a href={`/${folders[kind]}/`}>
+            <strong>{graph.nodes.filter((node) => node.kind === kind).length}</strong>
+            <span>{folders[kind]}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+
+  <h2>Download</h2>
+  <ul class="cards">
+    {
+      ['nodes.csv', 'edges.csv', 'nodes.json', 'edges.json'].map((file) => (
+        <li>
+          <a class="card" href={`/graph/${file}`} download={`terra-chartarum-${file}`}>
+            {file}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+
+  {
+    graph.dangling.length > 0 && (
+      <>
+        <h2>Links to nothing ({graph.dangling.length})</h2>
+        <ul class="cards">
+          {graph.dangling.map((edge) => (
+            <li class="card">
+              {edge.from} names {edge.to} ({edge.kind}), which has no record.
+            </li>
+          ))}
+        </ul>
+      </>
+    )
+  }
+
+  <Queries queries={savedQueries(index)} />
+</Console>

@@ -41,9 +41,10 @@ export function isReleased(releaseAt: string, now: Date = new Date()): boolean {
 
 /**
  * Local authoring escape hatch: `SHOW_UNRELEASED=1 npm run dev` renders the
- * whole collection so embargoed essays can still be edited and previewed. It is
- * never set in Cloudflare Pages, so production and preview deploys both apply
- * the gate.
+ * whole collection so embargoed essays can still be edited and previewed. The
+ * only Cloudflare Pages project that may set it is the private preview behind
+ * Access (`assertPreviewIsPrivate`), so production and branch previews both
+ * apply the gate.
  *
  * Read from `process.env`, not `import.meta.env`: Vite only surfaces `.env`
  * files there, so a shell-supplied variable would silently do nothing. The gate

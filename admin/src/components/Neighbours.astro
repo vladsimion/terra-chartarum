@@ -1,0 +1,58 @@
+---
+/** What a record is linked to, in the graph (D45); each neighbour can be followed. */
+import { NODE_KINDS, neighbours } from '../lib/graph';
+import { consoleData } from '../lib/load';
+import { STATE_LABELS } from '../lib/links';
+
+interface Props {
+  /** `<kind>:<id>`. */
+  id: string;
+}
+const { id } = Astro.props;
+const { graph } = await consoleData();
+const found = neighbours(graph, id);
+const TITLES: Record<string, string> = {
+  essay: 'Essays',
+  map: 'Maps',
+  cartographer: 'Cartographers',
+  bibliography: 'Bibliography',
+  room: 'Rooms',
+  programme: 'Programmes',
+  layer: 'Atlas layers',
+};
+const groups = NODE_KINDS.map((kind) => ({
+  kind,
+  items: found.filter(({ node }) => node.kind === kind),
+})).filter(({ items }) => items.length > 0);
+---
+
+<section aria-labelledby="links" data-neighbours>
+  <h2 id="links">Linked records ({found.length})</h2>
+  {found.length === 0 && <p class="muted">Nothing links to this record.</p>}
+  {
+    groups.map(({ kind, items }) => (
+      <details open={items.length <= 12}>
+        <summary>
+          {TITLES[kind]} ({items.length})
+        </summary>
+        <ul class="cards">
+          {items.map(({ node, via }) => (
+            <li>
+              <a class="card" href={node.href}>
+                <span class="card-title">{node.title}</span>
+                <span class="meta">
+                  {node.state && (
+                    <span class={`badge ${node.state}`}>
+                      {STATE_LABELS[node.state] ?? node.state}
+                    </span>
+                  )}
+                  <span>{via.join(', ')}</span>
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </details>
+    ))
+  }
+</section>

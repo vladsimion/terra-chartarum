@@ -1,10 +1,11 @@
 ---
 /** One programme: its state, dossier, epic and essays with their stages and release states (task 2.5). */
+import Changes from '../../components/Changes.astro';
 import Console from '../../layouts/Console.astro';
 import History from '../../components/History.astro';
 import StateBadge from '../../components/StateBadge.astro';
 import { consoleData } from '../../lib/load';
-import { fileUrl } from '../../lib/links';
+import { JIRA, fileUrl } from '../../lib/links';
 import type { ConsoleProgramme } from '../../lib/model';
 
 export async function getStaticPaths() {
@@ -24,7 +25,6 @@ const essays = index.essays
       a.title.localeCompare(b.title),
   );
 const file = `data/programmes/${programme.code}.yaml`;
-const JIRA = 'https://vladsimion.atlassian.net/browse/';
 ---
 
 <Console title={programme.title} section="programmes">
@@ -62,6 +62,8 @@ const JIRA = 'https://vladsimion.atlassian.net/browse/';
     <dt>File</dt>
     <dd><a href={fileUrl(file)}>{programme.code}.yaml</a></dd>
   </dl>
+
+  <Changes programme={file} />
 
   <h2>Essays ({essays.length})</h2>
   {

@@ -26,6 +26,12 @@ export interface Withdrawal {
   reason: string;
 }
 
+/** One deadline on a manifest (D41). */
+export interface Due {
+  on: string;
+  label: string;
+}
+
 export interface ConsoleEssay {
   slug: string;
   title: string;
@@ -41,6 +47,15 @@ export interface ConsoleEssay {
   programme: string | null;
   order: number | null;
   packageWaived: boolean;
+  due: Due | null;
+  /** The last commit that changed `stage`, asked of git only once `due` has passed. */
+  stageMovedOn: string | null;
+  /** Words in the text, or in the embedded document; null when not yet written. */
+  words: number | null;
+  /** Works in the essay's own package. `id` is a registry key when the registry has it. */
+  bibliography: { id: string; citation: string }[];
+  /** Maps linked as `/collection/<id>/` in the text. */
+  mapLinks: string[];
   /** Repository paths, for history and links. Null when the file does not exist. */
   file: string | null;
   manifest: string | null;
@@ -73,6 +88,8 @@ export interface ConsoleMap {
   uncertainties: Uncertainty[];
   rightsStatement: string | null;
   cartographer: string | null;
+  cartographerId: string | null;
+  relatedMapIds: string[];
   file: string;
 }
 
@@ -92,6 +109,30 @@ export interface ConsoleRoom {
   order: number;
 }
 
+/** Indexed read-only (D46): the records live in src/lib/cartographers.ts. */
+export interface ConsoleCartographer {
+  id: string;
+  name: string;
+  sortName: string;
+  born: number | null;
+  died: number | null;
+  room: string | null;
+  secondaryRooms: string[];
+  essaySlugs: string[];
+}
+
+/** An Atlas layer, read-only (D46): the records live in src/lib/geo.ts. */
+export interface ConsoleLayer {
+  id: string;
+  title: string;
+  lifecycle: string;
+  yearFrom: number | null;
+  yearTo: number | null;
+  room: string | null;
+  secondaryRooms: string[];
+  essaySlugs: string[];
+}
+
 export interface ConsoleBibEntry {
   id: string;
   citation: string;
@@ -108,6 +149,8 @@ export interface ConsoleIndex {
   programmes: ConsoleProgramme[];
   rooms: ConsoleRoom[];
   bibliography: ConsoleBibEntry[];
+  cartographers: ConsoleCartographer[];
+  layers: ConsoleLayer[];
   stages: string[];
   programmeStates: string[];
 }
@@ -142,12 +185,25 @@ export interface EssayFile {
   order: number | null;
   targetRelease: string | null;
   file: string;
+  words?: number;
+  mapLinks?: string[];
 }
 
 export interface ManifestFile {
   dir: string;
   manifest: Record<string, unknown>;
 }
+
+/** What an essay's page takes from its manifest. */
+const fromManifest = (manifest: Record<string, unknown> = {}) => ({
+  stage: text(manifest.stage),
+  packageWaived: manifest.packageWaived === true,
+  due: (manifest.due as Due | undefined) ?? null,
+  stageMovedOn: null,
+  bibliography: ((manifest.bibliography as { id: string; citation: string }[]) ?? []).map(
+    ({ id, citation }) => ({ id, citation }),
+  ),
+});
 
 const text = (value: unknown): string | null => (typeof value === 'string' ? value : null);
 
@@ -170,7 +226,7 @@ export function buildEssays(
         slug: essay.slug,
         title: essay.title,
         state: releaseState(essay, today),
-        stage: text(entry?.manifest.stage),
+        ...fromManifest(entry?.manifest),
         releaseAt: essay.releaseAt,
         targetRelease: essay.targetRelease,
         withdrawn: essay.withdrawn,
@@ -179,7 +235,8 @@ export function buildEssays(
         roomAnchor: essay.roomAnchor,
         programme: essay.programme,
         order: essay.order,
-        packageWaived: entry?.manifest.packageWaived === true,
+        words: essay.words ?? null,
+        mapLinks: essay.mapLinks ?? [],
         file: `src/content/essays/${essay.file}`,
         manifest: entry ? `data/editorial/${entry.dir}/manifest.json` : null,
       };
@@ -191,7 +248,7 @@ export function buildEssays(
       slug: dir,
       title: text(manifest.title) ?? dir,
       state: 'unwritten',
-      stage: text(manifest.stage),
+      ...fromManifest(manifest),
       releaseAt: null,
       targetRelease: null,
       withdrawn: null,
@@ -202,7 +259,8 @@ export function buildEssays(
       roomAnchor: false,
       programme: text(manifest.programme),
       order: null,
-      packageWaived: manifest.packageWaived === true,
+      words: null,
+      mapLinks: [],
       file: null,
       manifest: `data/editorial/${dir}/manifest.json`,
     }));
@@ -216,4 +274,13 @@ export function mapBibliographyKeys(refs: unknown[]): BibliographyRef[] {
       ? { key: ref, inline: false }
       : { key: String((ref as { citation?: unknown }).citation ?? ''), inline: true },
   );
+}
+
+export const yearLabel = (year: number) => (year < 0 ? `${-year} BC` : String(year));
+
+/** `1512 to 1594`, or what is known of it. */
+export function lifespan({ born, died }: Pick<ConsoleCartographer, 'born' | 'died'>): string {
+  if (born !== null && died !== null) return `${yearLabel(born)} to ${yearLabel(died)}`;
+  if (born !== null) return `born ${yearLabel(born)}`;
+  return died !== null ? `died ${yearLabel(died)}` : '';
 }

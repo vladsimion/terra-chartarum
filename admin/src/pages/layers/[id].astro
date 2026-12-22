@@ -1,0 +1,35 @@
+---
+/** One Atlas layer and what is linked to it (D46, task 5.7). */
+import Console from '../../layouts/Console.astro';
+import Neighbours from '../../components/Neighbours.astro';
+import { consoleData } from '../../lib/load';
+import { yearLabel, type ConsoleLayer } from '../../lib/model';
+
+export async function getStaticPaths() {
+  return (await consoleData()).index.layers.map((layer) => ({
+    params: { id: layer.id },
+    props: { layer },
+  }));
+}
+const { layer } = Astro.props as { layer: ConsoleLayer };
+---
+
+<Console title={layer.title} section="layers">
+  <dl class="fields">
+    <dt>Id</dt>
+    <dd><code>{layer.id}</code></dd>
+    <dt>Lifecycle</dt>
+    <dd>{layer.lifecycle}</dd>
+    {
+      layer.yearFrom !== null && layer.yearTo !== null && (
+        <>
+          <dt>Years</dt>
+          <dd>
+            {yearLabel(layer.yearFrom)} to {yearLabel(layer.yearTo)}
+          </dd>
+        </>
+      )
+    }
+  </dl>
+  <Neighbours id={`layer:${layer.id}`} />
+</Console>

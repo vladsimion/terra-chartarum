@@ -3,7 +3,7 @@ import { loadBuiltIndex, loadIndex, loadPassages } from './load';
 import { embedHeadings, essayHeadings, mapPassages } from './passages';
 
 describe('the index the browser starts from', async () => {
-  const built = loadBuiltIndex();
+  const built = await loadBuiltIndex();
   const index = await loadIndex();
   const byPath = new Map(built.records.map((record) => [record.path, record]));
 

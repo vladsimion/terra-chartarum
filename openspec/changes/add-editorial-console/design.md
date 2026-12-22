@@ -219,7 +219,8 @@ evidence), which is deferred until a programme needs it.
   for the person's token. A ruleset on `main` lets only the editor push; it is
   the real lock, the hidden buttons a convenience. Adding a contributor means
   adding their email to Cloudflare Access and inviting them to the proposals
-  repository.
+  repository. A contributor's token is a classic one: GitHub does not let a
+  fine-grained token reach a repository its owner only collaborates on.
 - **D49 (Q49) What contributors see.** Everything the editor sees, held work
   and every proposal included: GitHub cannot hide one issue from another in a
   repository. Anything that must stay private from contributors stays out of
