@@ -58,21 +58,23 @@ are refused as a source of record outright.
 
 ## The gaps
 
-Twenty-two recorded gaps, of which fourteen remain open. Each names what it
-blocks and what would close it. The four that matter most:
+Twenty-two recorded gaps, of which eighteen are closed. Each names what it blocks
+and what would close it, in the shape every programme shares: see the
+[source-gap register contract](../terra-chartarum/source-gap-register.md).
+`python3 scripts/antarctica/review.py gaps` lists the live ones by what they
+block. The four still live:
 
-1. **The Coronelli package is only partly read.** The plate, the _Epitome_
-   chapter and three of the seven _Atlante Veneto_ text pages are established.
-   Three leaves, the other twelve atlas volumes, the globe's southern calotte
-   and Milanesi's workshop study remain open, so the central interpretation
-   stays at medium confidence.
-2. **Worsley's navigational records have not been read.** Until they are,
-   every Endurance position is taken from a published narrative, and the
-   distinction between a fix and a reckoning cannot be made at all.
-3. **The 2022 wreck position is unheld.** The expedition site returned 403 and
-   the Antarctic Treaty historic-site entry could not be retrieved. Secondary
-   reporting seen during the audit used one set of coordinates for both the
-   reported 1915 position and the wreck, and then quoted a separation between
-   them, which cannot all be true.
-4. **No Wilkes sheet has been identified.** The programme's flagship
-   ghost-geography case currently rests on a general recollection.
+1. **No copy of the Mercator 1569 world map has been selected**
+   (`ant-gap-fine-mercator-ortelius-states`, open). The Fine and Ortelius halves
+   of the row are settled. What remains is to name one holding copy, or to record
+   the decision to argue Act I from a documented facsimile.
+2. **No table of dated positions exists for the drift year**
+   (`ant-gap-drift-position-table`, open). The complete run is in Worsley's
+   workbook, Canterbury Museum 2001.177.1, which this project has not seen.
+3. **The 1915 side of the wreck comparison is unread**
+   (`ant-gap-endurance22-position`, in progress). The 2022 position is held from
+   Measure 18; the chronometer-error paper that carries the 1915 position and its
+   uncertainty is not.
+4. **D'Urville's hydrographic atlas has not been located**
+   (`ant-gap-durville-charts`, in progress). The plates identified so far are
+   illustrated scenes, not the charts Act V needs.

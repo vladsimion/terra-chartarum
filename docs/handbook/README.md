@@ -79,10 +79,10 @@ here. These points were checked on 22 December 2026:
 | B1               | open     | Applies. VACAT is still defined as a "deliberate blank". The author approved a new definition on 17 December 2026 (ledger row C001); porting it is KAN-564.               |
 | B2               | changed  | Done in v1.4 (KAN-565). The section comparisons print their scores from 0 to 5, on screen and to screen readers.                                                          |
 | B3               | open     | Done in v1.4 (KAN-565) with the wording approved on 17 December 2026: a 2.5 anchor for every Seal and Reading. The VACAT anchor was written for the new definition in B1. |
-| B4, B5, B6       | open     | Done in v1.5 (KAN-566): a worked example of the two instruments, what the signs borrow from the Leiden conventions, and why these thirteen maps.                          |
-| B7               | open     | Done in v1.5 (KAN-566): the thesis says "most maps", and names the exceptions (ledger row C011).                                                                          |
+| B4, B5, B6       | open     | Done in v1.6 (KAN-566): a worked example of the two instruments, what the signs borrow from the Leiden conventions, and why these thirteen maps.                          |
+| B7               | open     | Done in v1.6 (KAN-566): the thesis says "most maps", and names the exceptions (ledger row C011).                                                                          |
 | B8               | open     | Applies. Ortelius still scores RASVRA 4. The author approved 0 on 17 December 2026 (ledger row C010); porting it is KAN-564.                                              |
-| C1 to C6, C8, C9 | open     | Done in v1.5 (KAN-566): the reading path, from the abstract to the closing synthesis.                                                                                     |
+| C1 to C6, C8, C9 | open     | Done in v1.6 (KAN-566): the reading path, from the abstract to the closing synthesis.                                                                                     |
 | C7               | changed  | Does not arise. These strata are not marked up as headings here.                                                                                                          |
 
 The register here is a copy from before the last revision work. The author's later

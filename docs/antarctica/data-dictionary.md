@@ -17,7 +17,9 @@ source to data to Atlas to essay path before full compilation begins.
 | `feature-evidence.csv`    | Many-to-many evidence links, including to the claim ledger |
 
 Sources, map objects, gaps, claims and terminology live in the ANT-1 and ANT-2
-tables and are referenced from here rather than repeated.
+tables and are referenced from here rather than repeated. The columns, kinds and
+statuses of `source-gaps.csv` are shared by every programme and documented in the
+[source-gap register contract](../terra-chartarum/source-gap-register.md).
 
 ## Frozen vocabularies
 
