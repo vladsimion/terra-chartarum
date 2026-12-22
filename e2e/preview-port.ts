@@ -31,7 +31,7 @@ import { execFileSync } from 'node:child_process';
  * The range is 43100-43899, above the 4321/4331 family so a stale server from
  * before this change can never be mistaken for a current one.
  */
-export type PreviewSuite = 'default' | 'held';
+export type PreviewSuite = 'default' | 'held' | 'console';
 
 export const RANGE_START = 43_100;
 export const RANGE_SIZE = 800;

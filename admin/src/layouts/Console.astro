@@ -11,7 +11,15 @@ import { consoleData } from '../lib/load';
 interface Props {
   title: string;
   /** The navigation entry to mark as current. */
-  section?: 'dashboard' | 'attention' | 'essays' | 'maps' | 'rooms' | 'programmes' | 'bibliography';
+  section?:
+    | 'dashboard'
+    | 'attention'
+    | 'essays'
+    | 'maps'
+    | 'rooms'
+    | 'programmes'
+    | 'bibliography'
+    | 'settings';
 }
 
 const { title, section } = Astro.props;
@@ -25,6 +33,7 @@ const nav = [
   { id: 'rooms', href: '/rooms/', label: 'Rooms' },
   { id: 'programmes', href: '/programmes/', label: 'Programmes' },
   { id: 'bibliography', href: '/bibliography/', label: 'Bibliography' },
+  { id: 'settings', href: '/settings/', label: 'Settings' },
 ];
 ---
 
@@ -292,6 +301,113 @@ const nav = [
   }
   [hidden] {
     display: none !important;
+  }
+  /* Forms (KAN-578). 16 px inputs, so iOS does not zoom in on focus. */
+  .panel {
+    display: grid;
+    gap: 0.75rem;
+    margin: 0 0 0.75rem;
+  }
+  .panel fieldset {
+    margin: 0;
+    padding: 0.5rem 0.75rem;
+    min-width: 0;
+    border: 1px solid var(--line);
+    border-radius: 0.5rem;
+  }
+  .panel h3,
+  .panel p {
+    margin: 0;
+  }
+  .panel h3 {
+    font-size: 1rem;
+  }
+  .field {
+    display: grid;
+    gap: 0.25rem;
+  }
+  .field > span,
+  .panel legend {
+    font-size: 0.9rem;
+    color: var(--ink-muted);
+  }
+  .panel input:not([type='checkbox']),
+  .panel select,
+  .panel textarea {
+    width: 100%;
+    min-height: 44px;
+    padding: 0.5rem 0.6rem;
+    border: 1px solid var(--line);
+    border-radius: 0.4rem;
+    background: var(--canvas);
+    color: var(--ink);
+    color-scheme: dark;
+    font: inherit;
+  }
+  summary:focus-visible,
+  .panel :is(input, select, textarea):focus-visible,
+  [tabindex='-1']:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+  }
+  .tick {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    min-height: 44px;
+  }
+  .tick input {
+    flex: none;
+    width: 1.4rem;
+    height: 1.4rem;
+    accent-color: var(--gold);
+  }
+  summary {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    cursor: pointer;
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .button {
+    min-height: 44px;
+    padding: 0 1rem;
+    border: 1px solid var(--gold);
+    border-radius: 0.4rem;
+    background: transparent;
+    color: var(--gold);
+    font: inherit;
+    cursor: pointer;
+  }
+  .button.primary {
+    background: var(--gold);
+    color: var(--canvas);
+    font-weight: 600;
+  }
+  .button:disabled {
+    opacity: 0.5;
+    cursor: default;
+  }
+  .diff {
+    margin: 0.4rem 0 0;
+    font-size: 0.85rem;
+    white-space: pre-wrap;
+  }
+  .diff .add {
+    color: #96cc84;
+  }
+  .diff .remove,
+  .problem {
+    color: #e08a7a;
+  }
+  .prewrap {
+    margin: 0.5rem 0;
+    white-space: pre-wrap;
+    font: inherit;
   }
   .notice {
     padding: 0.6rem 0.8rem;

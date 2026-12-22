@@ -1,0 +1,25 @@
+---
+/**
+ * Changes one record: release date, hold, withdraw, restore, rooms, headline
+ * and links (KAN-578, D7-D17). The controls are built in the browser from the
+ * record as it is on `main` at that moment, not as it was at the last build.
+ */
+import { REPOSITORY } from '../lib/links';
+
+interface Props {
+  /** The record's file in the repository. */
+  path: string;
+}
+const { path } = Astro.props;
+---
+
+<section aria-labelledby="change" data-changes={path} data-repository={REPOSITORY}>
+  <h2 id="change">Change</h2>
+  <div data-body aria-live="polite"><p class="muted">Loading…</p></div>
+</section>
+
+<script>
+  import { mountChanges } from '../ui/changes';
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-changes]')) mountChanges(root);
+</script>

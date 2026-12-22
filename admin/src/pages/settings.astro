@@ -1,0 +1,35 @@
+---
+/** The editor's GitHub token (D5, task 3.1). It never leaves this browser except to GitHub. */
+import Console from '../layouts/Console.astro';
+import { REPOSITORY } from '../lib/links';
+import { PROPOSALS_REPOSITORY } from '../lib/proposals';
+---
+
+<Console title="Settings" section="settings">
+  <h2>GitHub token</h2>
+  <p>
+    Changes and proposals go to GitHub with your own fine-grained token. It is kept in this browser
+    only and sent only to <code>api.github.com</code>.
+  </p>
+  <ol>
+    <li>
+      Open <a href="https://github.com/settings/personal-access-tokens/new"
+        >GitHub's fine-grained token page</a
+      > and set the expiration to 90 days.
+    </li>
+    <li>
+      Under <em>Only select repositories</em>, choose <code>{REPOSITORY}</code> and
+      <code>{PROPOSALS_REPOSITORY}</code>.
+    </li>
+    <li>Give it <em>Contents: read and write</em> and <em>Issues: read and write</em>.</li>
+    <li>Paste it here with its expiration date, which GitHub does not let this page read.</li>
+  </ol>
+  <div data-settings data-repository={REPOSITORY} data-proposals-repository={PROPOSALS_REPOSITORY}>
+  </div>
+</Console>
+
+<script>
+  import { mountSettings } from '../ui/settings';
+
+  mountSettings(document.querySelector<HTMLElement>('[data-settings]')!);
+</script>

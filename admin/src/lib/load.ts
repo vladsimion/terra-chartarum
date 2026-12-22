@@ -12,12 +12,15 @@
  * - rooms: src/data/rooms.ts; bibliography: src/lib/bibliography.ts.
  */
 import { execFileSync } from 'node:child_process';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { parse } from 'yaml';
 import { ROOMS } from '../../../src/data/rooms';
 import { BIBLIOGRAPHY } from '../../../src/lib/bibliography';
 import { ALL_MAPS } from '../../../src/lib/corpus';
+import { getTrenches } from '../../../src/lib/dacia-programme';
+import { isPublishable, type HandbookDoc } from '../../../src/lib/handbook';
 import { LOG_FORMAT, parseGitLog, type Commit } from './history';
 import {
   buildEssays,
@@ -26,6 +29,9 @@ import {
   type ConsoleIndex,
   type ConsoleProgramme,
 } from './model';
+import { embedHeadings, essayHeadings, mapPassages } from './passages';
+import { readRecord, recordKind } from './records';
+import type { BuiltIndex } from './snapshot';
 
 /**
  * The repository root, found from the working directory. Not from this file's
@@ -138,10 +144,87 @@ export function loadHistory(): RepositoryHistory {
   }
 }
 
-let cached: Promise<{ index: ConsoleIndex; history: RepositoryHistory }> | null = null;
+/** Every essay and map file, as text, by repository path. */
+function recordFiles(): { path: string; source: string }[] {
+  return ['src/content/essays', 'data/maps'].flatMap((dir) =>
+    readdirSync(resolve(ROOT, dir))
+      .sort()
+      .map((file) => `${dir}/${file}`)
+      .filter((path) => recordKind(path) !== null)
+      .map((path) => ({ path, source: readFileSync(resolve(ROOT, path), 'utf8') })),
+  );
+}
+
+/**
+ * Site pages that link to an essay whatever its state, so the build fails if
+ * the essay is held: public handbook documents and the Dacia programme page.
+ * Essays that link to each other are read from their own text.
+ */
+function siteLinks(): Record<string, string[]> {
+  const links: Record<string, string[]> = {};
+  const add = (slug: string, page: string) => (links[slug] ??= []).push(page);
+  const programme = 'the Corpus Chartarum Daciae page';
+  // The page's own prose links to Dacia; the rest are its published trenches.
+  add('dacia', programme);
+  for (const { essaySlug } of getTrenches()) {
+    if (essaySlug && essaySlug !== 'dacia') add(essaySlug, programme);
+  }
+  const dir = resolve(ROOT, 'src/content/handbook');
+  for (const file of readdirSync(dir).filter((name) => /\.mdx?$/.test(name))) {
+    const front = readFileSync(resolve(dir, file), 'utf8').split(/^---$/m)[1] ?? '';
+    const doc = parse(front) as Pick<HandbookDoc, 'id' | 'lifecycle' | 'relatedEssaySlugs'>;
+    if (!isPublishable(doc)) continue;
+    for (const slug of doc.relatedEssaySlugs ?? []) add(slug, `handbook page '${doc.id}'`);
+  }
+  return links;
+}
+
+/**
+ * What the browser starts from when the editor changes a record (KAN-578): the
+ * editable fields of every record and the commit they were read at.
+ */
+export function loadBuiltIndex(): BuiltIndex {
+  let commit = '';
+  try {
+    commit = execFileSync('git', ['rev-parse', 'HEAD'], { cwd: ROOT, encoding: 'utf8' }).trim();
+  } catch {
+    // Outside a git checkout: the browser then refuses changes, naming the cause.
+  }
+  return {
+    commit,
+    records: recordFiles().map(({ path, source }) => readRecord(path, source)),
+    rooms: ROOMS.map((room) => ({ slug: room.slug, title: room.title })),
+    bibliography: BIBLIOGRAPHY.map((entry) => ({ id: entry.id, citation: entry.citation })),
+    linkedFrom: siteLinks(),
+  };
+}
+
+/** The passages a proposal can name, by repository path (D34). */
+export function loadPassages(): Map<string, string[]> {
+  return new Map(
+    recordFiles().map(({ path, source }) => {
+      if (recordKind(path) === 'map') return [path, mapPassages(parse(source))];
+      const embed = source.match(/^embedPath: '?(\S+?)'?\s*$/m)?.[1];
+      if (embed) {
+        return [path, embedHeadings(readFileSync(resolve(ROOT, `public${embed}`), 'utf8'))];
+      }
+      return [path, essayHeadings(source.slice(source.indexOf('\n---\n', 3)))];
+    }),
+  );
+}
+
+let cached: Promise<{
+  index: ConsoleIndex;
+  history: RepositoryHistory;
+  passages: Map<string, string[]>;
+}> | null = null;
 
 /** The index and history, read once per build and shared by every page. */
 export function consoleData() {
-  cached ??= loadIndex().then((index) => ({ index, history: loadHistory() }));
+  cached ??= loadIndex().then((index) => ({
+    index,
+    history: loadHistory(),
+    passages: loadPassages(),
+  }));
   return cached;
 }
