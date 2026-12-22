@@ -33,6 +33,59 @@ priors and the four additional provinces including Dacia. The editor notes that
 the chapter may have promoted an already existing province rather than founded it;
 the row therefore attests use in 1228 without inventing a first-use date.
 
+## Merged from the archived Dacia layer (KAN-560)
+
+The ten uses above are the ledger as the essay was built on it. Three readings from
+the 1570 _Theatrum_ came later ([inspection](hiatus-late-maps-inspection.md)), and
+KAN-560 adds three more from `terra-chartarum-next`. That repository held a layer of
+eight stages of the name, with no geometry and no page read by a person. It recorded
+the same thing as this ledger, so it was merged and not kept as a second dataset.
+
+| Archived stage                     | Here                                                                                 |
+| ---------------------------------- | ------------------------------------------------------------------------------------ |
+| `dn-0001` Ptolemaic Dacia          | **New:** `nmu-dacia-ptolemy`                                                         |
+| `dn-0002` Dacians on the Peutinger | Not merged, see below                                                                |
+| `dn-0003` Trajanic province        | Already `nmu-dacia-province`                                                         |
+| `dn-0004` Dacia Aureliana          | Already `nmu-dacia-aureliana`                                                        |
+| `dn-0005` Dacia Ripensis           | **New:** `nmu-dacia-ripensis`                                                        |
+| `dn-0006` Dacia Mediterranea       | **New:** `nmu-dacia-mediterranea`                                                    |
+| `dn-0007` Ortelius's Parergon      | Already `nmu-dacia-antiquarian`; fuller reading below                                |
+| `dn-0009` Lazius, 1570             | Already `nmu-dacia-transilvania-lazius-1570` and `nmu-dacia-transalpina-lazius-1570` |
+
+The new rows and their three edges are `normalized`, so the essay counts and names
+them as withheld and draws none of them.
+
+**The two late provinces cite the _Notitia_, not the Barrington Atlas.** The archive
+pointed to Barrington without a page. Or. III.14-19 lists both names among the five
+provinces of Dacia. They were read in an online transcription, so a reviewer still
+has to check pp. 9-10 of Seeck.
+
+**The Peutinger map is left out because it never writes _Dacia_.** By the archive's
+reading, its segments VII and VIII name the Dacians as a people, "Dagae" and
+"Dacpetoporiani". This ledger follows the place-name, and its `referent_kind`
+vocabulary has no term for a people. The reading stays in the
+[archived record](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/content/evidence/evidence-000042.yaml).
+
+### Ortelius's sheet, read more fully
+
+This is an AI reading of the BnF scan
+([ark:/12148/btv1b53194602t](https://gallica.bnf.fr/ark:/12148/btv1b53194602t)), not
+yet checked by a person. `nmu-dacia-antiquarian` was reviewed without it and is
+unchanged.
+
+- The 1595 map letters three Dacias, all north of the Danube: "DACIA MEDITERRANEA,
+  QVAE GEPIDIA" over Transylvania, "DACIA RIPENSIS" from the Tisza bend to the lower
+  Olt, and "DACIA ALPESTRIS" from the Olt to the lower Danube.
+- The first two were late Roman provinces south of the river. If the reading holds,
+  the sheet does not simply restore Trajan's province: it moves the later names north.
+- The text page credits Lazius among those who add an Alpestris: "Sunt (inter quos
+  Lazius) qui ALPESTREM addunt: quo freti antiquorum scripto, mihi ignotum". That would
+  support an edge from `nmu-dacia-transalpina-lazius-1570` once both are reviewed.
+
+The [archived plan](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/transylvania/romanian-emergence/wp2-dacia-moving-name.md)
+keeps the full reading notes. Any outline drawn later belongs to a name use, through
+its row in `nomen-errans-atlas-states.csv`.
+
 ## The commercial career, and why it is not here
 
 The word did not stop in 1974. From 1966 a Romanian carmaker took it, and from
@@ -75,6 +128,9 @@ the ledger's most substantive claim: nothing here has yet been shown to be an
 unbroken line.
 
 ## Readiness
+
+This table covers the original ten uses. Run `python3 scripts/dacia/review.py coverage`
+for the current count.
 
 | State        | Uses | Why                                                |
 | ------------ | ---- | -------------------------------------------------- |

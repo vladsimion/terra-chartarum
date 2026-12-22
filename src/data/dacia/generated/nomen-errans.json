@@ -443,10 +443,31 @@
       "reviewState": "normalized"
     },
     {
+      "fateClass": "applicatio",
+      "fateClassLabel": "Applicatio",
+      "id": "nmu-dacia-mediterranea",
+      "referentLabel": "Dacia Mediterranea, the late Roman province inland, south of Dacia Ripensis",
+      "reviewState": "normalized"
+    },
+    {
+      "fateClass": "applicatio",
+      "fateClassLabel": "Applicatio",
+      "id": "nmu-dacia-ptolemy",
+      "referentLabel": "Ptolemy's Dacia, a region bounded by rivers rather than by the Roman province",
+      "reviewState": "normalized"
+    },
+    {
       "fateClass": "inventio",
       "fateClassLabel": "Inventio",
       "id": "nmu-dacia-reception",
       "referentLabel": "Dacia Porolissensis made to support a Romanian historical-continuity claim",
+      "reviewState": "normalized"
+    },
+    {
+      "fateClass": "applicatio",
+      "fateClassLabel": "Applicatio",
+      "id": "nmu-dacia-ripensis",
+      "referentLabel": "Dacia Ripensis, the late Roman province on the south bank of the Danube",
       "reviewState": "normalized"
     },
     {
@@ -481,12 +502,36 @@
       "to": "nmu-dacia-reception"
     },
     {
+      "from": "nmu-dacia-aureliana",
+      "id": "nue-dacia-aureliana-mediterranea",
+      "kind": "derivation",
+      "kindLabel": "Derivation",
+      "reviewState": "normalized",
+      "to": "nmu-dacia-mediterranea"
+    },
+    {
+      "from": "nmu-dacia-aureliana",
+      "id": "nue-dacia-aureliana-ripensis",
+      "kind": "derivation",
+      "kindLabel": "Derivation",
+      "reviewState": "normalized",
+      "to": "nmu-dacia-ripensis"
+    },
+    {
       "from": "nmu-dacia-province",
       "id": "nue-dacia-province-lazius-1570",
       "kind": "revival",
       "kindLabel": "Revival",
       "reviewState": "normalized",
       "to": "nmu-dacia-transilvania-lazius-1570"
+    },
+    {
+      "from": "nmu-dacia-province",
+      "id": "nue-dacia-province-ptolemy",
+      "kind": "derivation",
+      "kindLabel": "Derivation",
+      "reviewState": "normalized",
+      "to": "nmu-dacia-ptolemy"
     },
     {
       "from": "nmu-dacia-province",
