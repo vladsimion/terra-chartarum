@@ -1,0 +1,33 @@
+---
+/** The seven rooms and their health (task 2.3, D27). */
+import Console from '../../layouts/Console.astro';
+import { summarise } from '../../lib/dashboard';
+import { consoleData } from '../../lib/load';
+
+const { index } = await consoleData();
+const rooms = summarise(index).rooms;
+---
+
+<Console title="Rooms" section="rooms">
+  <p class="muted">Rooms are always public; their texts live in src/data/rooms.ts.</p>
+  <ul class="cards grid">
+    {
+      rooms.map((room) => (
+        <li>
+          <a class="card" href={`/rooms/${room.slug}/`}>
+            <span class="card-title">{room.title}</span>
+            <span class="meta">
+              <span>
+                {room.liveEssays} live essays (+{room.alsoEssays} secondary)
+              </span>
+              <span>
+                {room.liveMaps} live maps (+{room.alsoMaps} secondary)
+              </span>
+              <span>{room.headline ? `Headline: ${room.headline}` : 'No headline'}</span>
+            </span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</Console>

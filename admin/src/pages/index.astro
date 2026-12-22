@@ -1,0 +1,143 @@
+---
+/** The dashboard (D27). */
+import Console from '../layouts/Console.astro';
+import LastBuild from '../components/LastBuild.astro';
+import { UPCOMING_DAYS, needsAttention, summarise } from '../lib/dashboard';
+import { consoleData } from '../lib/load';
+import { STATE_LABELS } from '../lib/links';
+
+const { index } = await consoleData();
+const summary = summarise(index);
+const attention = needsAttention(index);
+---
+
+<Console title="Dashboard" section="dashboard">
+  <LastBuild />
+
+  <h2>Essays</h2>
+  <ul class="stats">
+    {
+      Object.entries(summary.essays).map(([state, count]) => (
+        <li>
+          <a href={`/essays/#${state}`}>
+            <strong>{count}</strong>
+            <span>{STATE_LABELS[state]}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+
+  <h2>Maps</h2>
+  <ul class="stats">
+    {
+      Object.entries(summary.maps).map(([state, count]) => (
+        <li>
+          <a href={`/maps/#${state}`}>
+            <strong>{count}</strong>
+            <span>{STATE_LABELS[state]}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+
+  <h2>Releases in the next {UPCOMING_DAYS / 7} weeks</h2>
+  {
+    summary.upcoming.length === 0 ? (
+      <p class="muted">Nothing is scheduled before {index.today} plus eight weeks.</p>
+    ) : (
+      <ul class="cards">
+        {summary.upcoming.map((release) => (
+          <li>
+            <a class="card" href={release.href}>
+              <span class="card-title">{release.title}</span>
+              <span class="meta">
+                <span>{release.releaseAt}</span>
+                <span>{release.kind}</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+
+  <h2>Needs attention</h2>
+  <p class="notice" data-build-failed hidden>The last build failed. See above.</p>
+  {
+    attention.length === 0 ? (
+      <p class="muted">Nothing.</p>
+    ) : (
+      <ul class="cards">
+        {attention.map((group) => (
+          <li>
+            <a class="card" href={`/attention/#${group.id}`}>
+              <span class="card-title">
+                {group.title}: {group.items.length}
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+
+  <h2>Essays by stage</h2>
+  <ul class="stats">
+    {
+      summary.byStage.map(({ stage, count }) => (
+        <li>
+          <a href={`/essays/#stage-${stage}`}>
+            <strong>{count}</strong>
+            <span>{stage}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+
+  <h2>Programmes by state</h2>
+  <ul class="stats">
+    {
+      summary.programmesByState.map(({ state, count }) => (
+        <li>
+          <a href={`/programmes/#${state}`}>
+            <strong>{count}</strong>
+            <span>{state}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+
+  <h2>Rooms</h2>
+  <ul class="cards grid">
+    {
+      summary.rooms.map((room) => (
+        <li>
+          <a class="card" href={`/rooms/${room.slug}/`}>
+            <span class="card-title">{room.title}</span>
+            <span class="meta">
+              <span>
+                {room.liveEssays} live essays (+{room.alsoEssays} secondary)
+              </span>
+              <span>
+                {room.liveMaps} live maps (+{room.alsoMaps} secondary)
+              </span>
+              <span>{room.headline ? `Headline: ${room.headline}` : 'No headline'}</span>
+            </span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</Console>
+
+<style>
+  .stats a {
+    color: inherit;
+    text-decoration: none;
+    display: block;
+  }
+</style>

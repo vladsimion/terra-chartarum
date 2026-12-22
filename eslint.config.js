@@ -12,6 +12,8 @@ export default tseslint.config(
     ignores: [
       'dist/',
       '.astro/',
+      'admin/dist/',
+      'admin/.astro/',
       'node_modules/',
       '.venv/',
       'public/',
@@ -44,7 +46,7 @@ export default tseslint.config(
   },
   {
     // Astro generates env.d.ts with a triple-slash reference by design.
-    files: ['src/env.d.ts'],
+    files: ['src/env.d.ts', 'admin/src/env.d.ts'],
     rules: { '@typescript-eslint/triple-slash-reference': 'off' },
   },
 );

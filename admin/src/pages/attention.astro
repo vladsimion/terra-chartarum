@@ -1,0 +1,38 @@
+---
+/** The needs-attention list (D28). */
+import Console from '../layouts/Console.astro';
+import LastBuild from '../components/LastBuild.astro';
+import { needsAttention } from '../lib/dashboard';
+import { consoleData } from '../lib/load';
+
+const { index } = await consoleData();
+const groups = needsAttention(index);
+---
+
+<Console title="Needs attention" section="attention">
+  <p class="notice" data-build-failed hidden>
+    The last build failed: the site shows the previous deployment until a commit fixes it.
+  </p>
+  <LastBuild />
+  {groups.length === 0 && <p class="muted">Nothing needs attention.</p>}
+  {
+    groups.map((group) => (
+      <section id={group.id} aria-labelledby={`${group.id}-title`}>
+        <h2 id={`${group.id}-title`}>
+          {group.title} ({group.items.length})
+        </h2>
+        <p class="muted">{group.explain}</p>
+        <ul class="cards">
+          {group.items.map((item) => (
+            <li>
+              <a class="card" href={item.href}>
+                <span class="card-title">{item.label}</span>
+                {item.detail && <span class="meta">{item.detail}</span>}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+</Console>

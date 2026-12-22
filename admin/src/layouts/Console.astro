@@ -1,0 +1,302 @@
+---
+/**
+ * The console's one layout: a phone-first shell (D32). The navigation wraps
+ * rather than scrolls, cards replace tables, and every control is at least
+ * 44 px tall.
+ */
+import '../../../src/styles/tokens.css';
+import { needsAttention } from '../lib/dashboard';
+import { consoleData } from '../lib/load';
+
+interface Props {
+  title: string;
+  /** The navigation entry to mark as current. */
+  section?: 'dashboard' | 'attention' | 'essays' | 'maps' | 'rooms' | 'programmes' | 'bibliography';
+}
+
+const { title, section } = Astro.props;
+const { index } = await consoleData();
+const attention = needsAttention(index).reduce((sum, group) => sum + group.items.length, 0);
+const nav = [
+  { id: 'dashboard', href: '/', label: 'Dashboard' },
+  { id: 'attention', href: '/attention/', label: `Attention (${attention})` },
+  { id: 'essays', href: '/essays/', label: 'Essays' },
+  { id: 'maps', href: '/maps/', label: 'Maps' },
+  { id: 'rooms', href: '/rooms/', label: 'Rooms' },
+  { id: 'programmes', href: '/programmes/', label: 'Programmes' },
+  { id: 'bibliography', href: '/bibliography/', label: 'Bibliography' },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="generator" content="terra-chartarum-console" />
+    <title>{title} · Console</title>
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="/">Terra Chartarum <span>Console</span></a>
+      <p class="asof">As of the build of {index.today}</p>
+      <nav aria-label="Console">
+        <ul>
+          {
+            nav.map((item) => (
+              <li>
+                <a href={item.href} aria-current={item.id === section ? 'page' : undefined}>
+                  {item.label}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1>{title}</h1>
+      <slot />
+    </main>
+  </body>
+</html>
+
+<style is:global>
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    background: var(--canvas);
+    color: var(--ink);
+    font:
+      16px/1.5 system-ui,
+      -apple-system,
+      'Segoe UI',
+      Roboto,
+      sans-serif;
+    overflow-wrap: anywhere;
+  }
+  a {
+    color: var(--gold);
+  }
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+  }
+  .top {
+    padding: 0.75rem 1rem 0.5rem;
+    border-bottom: 1px solid var(--line);
+    background: var(--panel);
+  }
+  .brand {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    text-decoration: none;
+    color: var(--ink);
+  }
+  .brand span {
+    color: var(--gold);
+  }
+  .asof {
+    margin: 0.1rem 0 0.5rem;
+    font-size: 0.8rem;
+    color: var(--ink-muted);
+  }
+  .top ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .top nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 0.8rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    text-decoration: none;
+    font-size: 0.9rem;
+  }
+  .top nav a[aria-current='page'] {
+    background: var(--gold);
+    color: var(--canvas);
+  }
+  main {
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: 1rem;
+  }
+  h1 {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    margin: 0.25rem 0 1rem;
+  }
+  h2 {
+    font-size: 1.1rem;
+    margin: 1.75rem 0 0.6rem;
+  }
+  .muted {
+    color: var(--ink-muted);
+  }
+  .cards {
+    display: grid;
+    gap: 0.6rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  @media (min-width: 40rem) {
+    .cards.grid {
+      grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+    }
+  }
+  .card {
+    display: block;
+    padding: 0.75rem 0.9rem;
+    border: 1px solid var(--line);
+    border-radius: 0.5rem;
+    background: var(--panel-2);
+  }
+  a.card {
+    color: inherit;
+    text-decoration: none;
+    min-height: 44px;
+  }
+  a.card:hover {
+    border-color: var(--gold);
+  }
+  .card-title {
+    font-weight: 600;
+    display: block;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 0.75rem;
+    margin-top: 0.3rem;
+    font-size: 0.85rem;
+    color: var(--ink-muted);
+  }
+  .badge {
+    display: inline-block;
+    padding: 0 0.5rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.6;
+    border: 1px solid currentColor;
+  }
+  .badge.live {
+    color: #96cc84;
+  }
+  .badge.scheduled {
+    color: #7fb6e0;
+  }
+  .badge.held {
+    color: #d4b87a;
+  }
+  .badge.withdrawn {
+    color: #e08a7a;
+  }
+  .badge.unwritten {
+    color: #b0a68f;
+  }
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr));
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .stats li {
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--line);
+    border-radius: 0.5rem;
+    background: var(--panel-2);
+  }
+  .stats strong {
+    display: block;
+    font-size: 1.5rem;
+    line-height: 1.2;
+  }
+  .stats span {
+    font-size: 0.85rem;
+    color: var(--ink-muted);
+  }
+  dl.fields {
+    display: grid;
+    grid-template-columns: minmax(7rem, max-content) 1fr;
+    gap: 0.35rem 1rem;
+    margin: 0;
+  }
+  dl.fields dt {
+    color: var(--ink-muted);
+  }
+  dl.fields dd {
+    margin: 0;
+  }
+  @media (max-width: 24rem) {
+    dl.fields {
+      grid-template-columns: 1fr;
+    }
+    dl.fields dd {
+      margin-bottom: 0.4rem;
+    }
+  }
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0 0 0.9rem;
+  }
+  .filters button {
+    min-height: 44px;
+    padding: 0 0.8rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.9rem;
+    cursor: pointer;
+  }
+  .filters button[aria-pressed='true'] {
+    background: var(--gold);
+    color: var(--canvas);
+  }
+  .inline-list {
+    display: inline;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  /* inline-flex drops the template's whitespace around each link. */
+  .inline-list li {
+    display: inline-flex;
+  }
+  .inline-list li + li::before {
+    content: ',';
+    margin-right: 0.3em;
+  }
+  [hidden] {
+    display: none !important;
+  }
+  .notice {
+    padding: 0.6rem 0.8rem;
+    border-left: 3px solid var(--gold);
+    background: var(--panel-2);
+    font-size: 0.9rem;
+  }
+</style>

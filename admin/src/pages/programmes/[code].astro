@@ -1,0 +1,89 @@
+---
+/** One programme: its state, dossier, epic and essays with their stages and release states (task 2.5). */
+import Console from '../../layouts/Console.astro';
+import History from '../../components/History.astro';
+import StateBadge from '../../components/StateBadge.astro';
+import { consoleData } from '../../lib/load';
+import { fileUrl } from '../../lib/links';
+import type { ConsoleProgramme } from '../../lib/model';
+
+export async function getStaticPaths() {
+  return (await consoleData()).index.programmes.map((programme) => ({
+    params: { code: programme.code },
+    props: { programme },
+  }));
+}
+
+const { programme } = Astro.props as { programme: ConsoleProgramme };
+const { index } = await consoleData();
+const essays = index.essays
+  .filter((essay) => essay.programme === programme.code)
+  .sort(
+    (a, b) =>
+      index.stages.indexOf(b.stage ?? '') - index.stages.indexOf(a.stage ?? '') ||
+      a.title.localeCompare(b.title),
+  );
+const file = `data/programmes/${programme.code}.yaml`;
+const JIRA = 'https://vladsimion.atlassian.net/browse/';
+---
+
+<Console title={programme.title} section="programmes">
+  <dl class="fields">
+    <dt>State</dt>
+    <dd><span class="badge">{programme.state}</span></dd>
+    {
+      programme.restartCondition && (
+        <>
+          <dt>Restart when</dt>
+          <dd>{programme.restartCondition}</dd>
+        </>
+      )
+    }
+    {
+      programme.note && (
+        <>
+          <dt>Note</dt>
+          <dd>{programme.note}</dd>
+        </>
+      )
+    }
+    <dt>Dossier</dt>
+    <dd>{programme.dossier ? <a href={programme.dossier}>Confluence</a> : 'none'}</dd>
+    <dt>Jira epic</dt>
+    <dd>
+      {
+        programme.jiraEpic ? (
+          <a href={`${JIRA}${programme.jiraEpic}`}>{programme.jiraEpic}</a>
+        ) : (
+          'none'
+        )
+      }
+    </dd>
+    <dt>File</dt>
+    <dd><a href={fileUrl(file)}>{programme.code}.yaml</a></dd>
+  </dl>
+
+  <h2>Essays ({essays.length})</h2>
+  {
+    essays.length === 0 ? (
+      <p class="muted">No essay names this programme.</p>
+    ) : (
+      <ul class="cards">
+        {essays.map((essay) => (
+          <li>
+            <a class="card" href={`/essays/${essay.slug}/`}>
+              <span class="card-title">{essay.title}</span>
+              <span class="meta">
+                <StateBadge state={essay.state} />
+                <span>stage {essay.stage ?? 'none'}</span>
+                {essay.releaseAt && essay.state === 'scheduled' && <span>{essay.releaseAt}</span>}
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+
+  <History paths={[file]} />
+</Console>

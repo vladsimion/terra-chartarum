@@ -41,16 +41,16 @@ failing test, then the change.
 
 ## 2. A read-only console
 
-- [ ] 2.1 Scaffold `admin/` as a separate static Astro build that generates its
+- [x] 2.1 Scaffold `admin/` as a separate static Astro build that generates its
       index from the repository with the site's own loaders; assert that no
       console file reaches the public `dist`.
 - [ ] 2.2 Create the Cloudflare Pages project for `admin/` and a Cloudflare
       Access application in front of it (free plan, the editor only).
-- [ ] 2.3 Index pages for essays, maps, rooms and the bibliography, as cards at
+- [x] 2.3 Index pages for essays, maps, rooms and the bibliography, as cards at
       360 px.
-- [ ] 2.4 The dashboard (D27) and the needs-attention list (D28).
-- [ ] 2.5 Programme pages with their essays, stages and release states.
-- [ ] 2.6 Record history from the git log at build time.
+- [x] 2.4 The dashboard (D27) and the needs-attention list (D28).
+- [x] 2.5 Programme pages with their essays, stages and release states.
+- [x] 2.6 Record history from the git log at build time.
 
 ## 3. Ticks, release dates and proposals
 

@@ -46,6 +46,8 @@ jobs:
         run: npm run editorial:validate
       - name: Build (static output)
         run: npm run build
+      - name: Build the editorial console (admin/)
+        run: npm run console:build
 
   # The Playwright suites are the slowest job, so they run as four parallel
   # jobs: the main config split into three shards, plus the held-preview

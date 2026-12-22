@@ -1,0 +1,46 @@
+---
+/**
+ * Filter chips over a list of cards. Each card lists the filters it matches in
+ * `data-filters` (space-separated); "All" shows every card.
+ */
+interface Props {
+  /** The id of the list the chips filter. */
+  list: string;
+  options: { value: string; label: string; count: number }[];
+}
+const { list, options } = Astro.props;
+---
+
+<div class="filters" role="group" aria-label="Filter" data-filter-list={list}>
+  <button type="button" data-value="all" aria-pressed="true">All</button>
+  {
+    options
+      .filter((option) => option.count > 0)
+      .map((option) => (
+        <button type="button" data-value={option.value} aria-pressed="false">
+          {option.label} ({option.count})
+        </button>
+      ))
+  }
+</div>
+
+<script>
+  for (const group of document.querySelectorAll<HTMLElement>('[data-filter-list]')) {
+    const list = document.getElementById(group.dataset.filterList ?? '');
+    if (!list) continue;
+    const buttons = [...group.querySelectorAll<HTMLButtonElement>('button')];
+    for (const button of buttons) {
+      button.addEventListener('click', () => {
+        const value = button.dataset.value ?? 'all';
+        for (const other of buttons) other.setAttribute('aria-pressed', String(other === button));
+        for (const card of list.querySelectorAll<HTMLElement>('[data-filters]')) {
+          const tokens = (card.dataset.filters ?? '').split(' ');
+          card.hidden = value !== 'all' && !tokens.includes(value);
+        }
+      });
+    }
+    // A link such as /essays/#held opens the list filtered.
+    const wanted = decodeURIComponent(location.hash.slice(1));
+    buttons.find((button) => button.dataset.value === wanted)?.click();
+  }
+</script>

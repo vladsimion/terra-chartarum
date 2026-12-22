@@ -1,0 +1,138 @@
+---
+/** One essay: its release state, stage, relations and history (tasks 2.3, 2.6). */
+import Console from '../../layouts/Console.astro';
+import History from '../../components/History.astro';
+import StateBadge from '../../components/StateBadge.astro';
+import { consoleData } from '../../lib/load';
+import { PUBLIC_SITE, fileUrl } from '../../lib/links';
+import type { ConsoleEssay } from '../../lib/model';
+
+export async function getStaticPaths() {
+  return (await consoleData()).index.essays.map((essay) => ({
+    params: { slug: essay.slug },
+    props: { essay },
+  }));
+}
+
+const { essay } = Astro.props as { essay: ConsoleEssay };
+const { index } = await consoleData();
+const room = (slug: string | null) => index.rooms.find((r) => r.slug === slug);
+const programme = index.programmes.find((p) => p.code === essay.programme);
+const ownMaps = index.maps.filter((map) => map.essaySlug === essay.slug);
+const relatedMaps = index.maps.filter((map) => map.relatedEssaySlugs.includes(essay.slug));
+---
+
+<Console title={essay.title} section="essays">
+  <dl class="fields">
+    <dt>State</dt>
+    <dd><StateBadge state={essay.state} /></dd>
+    {
+      essay.releaseAt && (
+        <>
+          <dt>Release date</dt>
+          <dd>
+            {essay.releaseAt === '2099-01-01' ? '2099-01-01 (held, no date)' : essay.releaseAt}
+          </dd>
+        </>
+      )
+    }
+    {
+      essay.targetRelease && (
+        <>
+          <dt>Intended</dt>
+          <dd>{essay.targetRelease}</dd>
+        </>
+      )
+    }
+    {
+      essay.withdrawn && (
+        <>
+          <dt>Withdrawn</dt>
+          <dd>
+            {essay.withdrawn.on}: {essay.withdrawn.reason}
+          </dd>
+        </>
+      )
+    }
+    <dt>Stage</dt>
+    <dd>{essay.stage ?? 'none'}{essay.packageWaived && ' (predates packages)'}</dd>
+    <dt>Room</dt>
+    <dd>
+      {
+        essay.room ? (
+          <a href={`/rooms/${essay.room}/`}>{room(essay.room)?.title ?? essay.room}</a>
+        ) : (
+          'none'
+        )
+      }
+      {essay.roomAnchor && ' · headline'}
+    </dd>
+    <dt>Also in</dt>
+    <dd>
+      {
+        essay.secondaryRooms.length === 0 ? (
+          'none'
+        ) : (
+          <ul class="inline-list">
+            {essay.secondaryRooms.map((slug) => (
+              <li>
+                <a href={`/rooms/${slug}/`}>{room(slug)?.title ?? slug}</a>
+              </li>
+            ))}
+          </ul>
+        )
+      }
+    </dd>
+    <dt>Programme</dt>
+    <dd>
+      {programme ? <a href={`/programmes/${programme.code}/`}>{programme.title}</a> : 'none'}
+    </dd>
+    {
+      essay.order !== null && (
+        <>
+          <dt>Order</dt>
+          <dd>{essay.order}</dd>
+        </>
+      )
+    }
+    <dt>Files</dt>
+    <dd>
+      {essay.file && <a href={fileUrl(essay.file)}>{essay.file.split('/').pop()}</a>}
+      {essay.file && essay.manifest && ' · '}
+      {essay.manifest && <a href={fileUrl(essay.manifest)}>manifest.json</a>}
+    </dd>
+    {
+      essay.state === 'live' && (
+        <>
+          <dt>On the site</dt>
+          <dd>
+            <a href={`${PUBLIC_SITE}/essays/${essay.slug}/`}>/essays/{essay.slug}/</a>
+          </dd>
+        </>
+      )
+    }
+  </dl>
+
+  <h2>Maps ({ownMaps.length + relatedMaps.length})</h2>
+  {
+    ownMaps.length + relatedMaps.length === 0 ? (
+      <p class="muted">No map names this essay.</p>
+    ) : (
+      <ul class="cards">
+        {[...ownMaps, ...relatedMaps].map((map) => (
+          <li>
+            <a class="card" href={`/maps/${map.id}/`}>
+              <span class="card-title">{map.title}</span>
+              <span class="meta">
+                <StateBadge state={map.state} />
+                <span>{map.essaySlug === essay.slug ? 'its essay' : 'related'}</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+
+  <History paths={[essay.file, essay.manifest]} />
+</Console>

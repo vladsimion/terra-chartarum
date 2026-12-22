@@ -95,6 +95,10 @@ npm run geo:validate # verify published GIS assets and release metadata
 > If your global npm cache is sandboxed, use:
 > `npm install --cache ./.npm-cache --no-audit --no-fund`
 
+The private editorial console (`admin/`) has its own build:
+`npm run console:dev` and `npm run console:build`. See
+[`docs/editorial-console.md`](docs/editorial-console.md).
+
 ## Add a new essay
 
 ```bash

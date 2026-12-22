@@ -1,11 +1,12 @@
 import { defineConfig } from 'vitest/config';
 import { fileURLToPath } from 'node:url';
 
-// Unit tests (KAN-176). Scoped to co-located *.test.ts under src/; the Playwright
+// Unit tests (KAN-176). Scoped to co-located *.test.ts under src/ and the
+// editorial console's admin/src/ (KAN-577); the Playwright
 // end-to-end specs live in e2e/ and are excluded so the two runners never collide.
 export default defineConfig({
   test: {
-    include: ['src/**/*.test.ts'],
+    include: ['src/**/*.test.ts', 'admin/src/**/*.test.ts'],
     environment: 'node',
   },
   resolve: {
