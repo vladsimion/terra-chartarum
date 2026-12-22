@@ -65,7 +65,7 @@ failing test, then the change.
 - [x] 3.4 The safety checks of D14 and D15 before committing.
 - [x] 3.5 Relation editing (D16), with the headline swap in one commit (D17).
 - [x] 3.6 Show each commit's check result after a change.
-- [ ] 3.7 Create the private repository `terra-chartarum-proposals` and its
+- [x] 3.7 Create the private repository `terra-chartarum-proposals` and its
       labels; the proposal form on essays and maps; open proposals on the
       record and the dashboard; statuses (D34–D37).
 
