@@ -330,11 +330,11 @@ test.describe('flow: atlas context and timeline sync', () => {
     await page.getByRole('checkbox', { name: 'Ancient & medieval place-names' }).check();
     await page.getByRole('button', { name: 'Copy this view' }).click();
 
-    const url = new URL(page.url());
-    expect(url.searchParams.get('essay')).toBe(slug);
-    expect(url.searchParams.get('q')).toBe('map');
-    expect(url.searchParams.get('year')).toBe('1450');
-    expect(url.searchParams.get('toponyms')).toBe('1');
+    // Playwright can hear of an in-page address change after the click returns,
+    // so wait for the address rather than read it once.
+    await expect
+      .poll(() => Object.fromEntries(new URL(page.url()).searchParams))
+      .toMatchObject({ essay: slug, q: 'map', year: '1450', toponyms: '1' });
     await expect(page.locator('.am-share-status')).not.toBeEmpty();
 
     await page.reload();
@@ -379,6 +379,10 @@ test.describe('flow: Invisible Maps of Trade publication', () => {
   );
 
   test('essay interactions and series index are connected', async ({ page }) => {
+    // The button is some 10,000px below the slider on a phone. While the page
+    // scrolls there smoothly, a press and its release can land on different
+    // elements, and WebKit then gives the button no click.
+    await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto('/essays/invisible-maps-trade/');
 
     await expect(
