@@ -252,7 +252,7 @@ jobs:
         run: python -m pytest scripts/crusades -q
       - name: Antarctic programme rule tests
         run: python -m pytest scripts/antarctica -q
-      - name: Shared source-gap register rule tests
+      - name: Shared register and release-manifest rule tests
         run: python -m pytest scripts/lib -q
 
   production-provenance:

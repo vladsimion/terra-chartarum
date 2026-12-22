@@ -7,14 +7,155 @@
     "places": 25,
     "source-audit": 16
   },
+  "credits": {
+    "compiledBy": "Terra Chartarum",
+    "works": [
+      {
+        "creator": "Niketas Choniates",
+        "id": "cru-fc-choniates",
+        "repository": "Manuscript tradition; read through the van Dieten edition",
+        "title": "Historia"
+      },
+      {
+        "creator": "Robert de Clari",
+        "id": "cru-fc-clari",
+        "repository": "Manuscript tradition; read through the Lauer edition",
+        "title": "La Conquete de Constantinople"
+      },
+      {
+        "creator": "The crusade leadership and Venice",
+        "id": "cru-fc-partitio",
+        "repository": "Venetian archives; read through Tafel and Thomas",
+        "title": "Partitio terrarum imperii Romaniae"
+      },
+      {
+        "creator": "The crusade envoys and the commune of Venice",
+        "id": "cru-fc-treaty-1201",
+        "repository": "Venetian archives; read through Tafel and Thomas",
+        "title": "The treaty with Venice for the fleet"
+      },
+      {
+        "creator": "Geoffroy de Villehardouin",
+        "id": "cru-fc-villehardouin",
+        "repository": "Manuscript tradition; read through the Faral edition",
+        "title": "La Conquete de Constantinople"
+      },
+      {
+        "creator": "Baha' al-Din ibn Shaddad",
+        "id": "cru-jer-baha-al-din",
+        "repository": "Manuscript tradition; read through the Conder and Wilson translation",
+        "title": "Al-Nawadir al-Sultaniyya wa'l-Mahasin al-Yusufiyya (biography of Saladin); running head reads \"What Befell Sultan Yusuf\""
+      },
+      {
+        "creator": "Burchard of Mount Sion",
+        "id": "cru-jer-burchard",
+        "repository": "Widely held; digitised by several libraries",
+        "title": "Descriptio Terrae Sanctae"
+      },
+      {
+        "creator": "Richard of Haldingham (traditional attribution)",
+        "id": "cru-jer-hereford",
+        "repository": "Hereford Cathedral",
+        "title": "Hereford Mappa Mundi"
+      },
+      {
+        "creator": "Ibn al-Qalanisi",
+        "id": "cru-jer-ibn-al-qalanisi",
+        "repository": "Manuscript tradition; read through the Gibb translation",
+        "title": "Dhayl Tarikh Dimishq (continuation of the Damascus chronicle)"
+      },
+      {
+        "creator": "Unknown",
+        "id": "cru-jer-psalter",
+        "repository": "British Library, London",
+        "title": "Psalter world map, in a psalter of the mid-thirteenth century"
+      },
+      {
+        "creator": "Marino Sanudo Torsello",
+        "id": "cru-jer-sanudo",
+        "repository": "Widely held; digitised by several libraries",
+        "title": "Liber secretorum fidelium crucis"
+      },
+      {
+        "creator": "Marino Sanudo Torsello and Pietro Vesconte",
+        "id": "cru-jer-vesconte",
+        "repository": "British Library, London",
+        "title": "Liber secretorum fidelium crucis, with maps attributed to Pietro Vesconte"
+      },
+      {
+        "creator": "Matthew Paris",
+        "id": "cru-mp-cccc-16",
+        "repository": "Corpus Christi College, Cambridge (Parker Library)",
+        "title": "Chronica Majora, volume II"
+      },
+      {
+        "creator": "Matthew Paris",
+        "id": "cru-mp-cccc-26",
+        "repository": "Corpus Christi College, Cambridge (Parker Library)",
+        "title": "Chronica Majora, volume I"
+      },
+      {
+        "creator": "Henry Richards Luard (ed.)",
+        "id": "cru-mp-luard-edition",
+        "repository": "Widely held; digitised by several libraries",
+        "title": "Matthaei Parisiensis Chronica Majora, Rolls Series"
+      },
+      {
+        "creator": "Matthew Paris",
+        "id": "cru-mp-royal-14-c-vii",
+        "repository": "British Library, London",
+        "title": "Historia Anglorum, with the itinerary from London to Apulia"
+      }
+    ]
+  },
   "inputs": {
     "data/crusades/fourth-crusade-states.csv": "fd6f079f29ea1497139089aa5f979fba1cd4d13e491fc275fec377f3f701a946",
     "data/crusades/itinerary-stages.csv": "93d704a8096b04d9da7813d208957acba68f88f65ff66529d0b2793e80810844",
     "data/crusades/jerusalem-roles.csv": "507ed18ae415d3ab1b76a6c286e9ddf5db8b7a3f7b64b02d2342c97ddf4fdb35",
     "data/crusades/places.csv": "ec220810b665ac1d0284b520c84b76209861459300c349b6f60a6ab012554f1e",
+    "data/crusades/reference/gates.csv": "19e92a95074dc92a3a59dea885ab8f27bc1c083bf2d102a5f86b9229256bf919",
+    "data/crusades/reference/verification-debt.csv": "db2f40e634f0713eb271a93d4de2cf7b478696443853c5b4050888fbb40f14ca",
     "data/crusades/source-audit.csv": "b08bbc040aca4181ba0186b8cbef8a7291c1460322e6ab062a0c824b4a68b065"
   },
   "kind": "pilot_research_release",
+  "knownLimits": [
+    {
+      "id": "vd-cru-arabic-forms",
+      "statement": "The Arabic forms on the Levant places are romanisations taken from published reference works, not readings of an Arabic source. A schema that has a column for the name a place carried for the people who lived there, filled in from someone else's transliteration, still tells a crusader's story in one respect."
+    },
+    {
+      "id": "vd-cru-choniates-copyright",
+      "statement": "Choniates is recorded as in copyright. The Fourth Crusade's second assault and the durable-control reconstruction both cite it, so two of the eight state records rest on a source that cannot be quoted at length."
+    },
+    {
+      "id": "vd-cru-editorial-review",
+      "statement": "No prose in the prototype has been read against its evidence by a named editor, and it may not be, because the evidence it would be read against is not yet reviewed."
+    },
+    {
+      "id": "vd-cru-folio-transcription",
+      "statement": "Not one folio in the Crusades corpus has been transcribed. Every locator in source-audit.csv, itinerary-stages.csv and fourth-crusade-states.csv reads pending, which is why all twenty-two data rows sit at raw."
+    },
+    {
+      "id": "vd-cru-jerusalem-locators",
+      "statement": "Not one page of the Holy Land register has been read. Burchard's divisions and Sanudo's argument are both recorded from their published positions rather than from a located passage, which is why ten records sit at raw and two of them carry low confidence."
+    },
+    {
+      "id": "vd-cru-jerusalem-rights",
+      "statement": "No Holy Land witness is cleared for reproduction. The Psalter map, the Hereford map and the Vesconte manuscript all need a rights review, so the register whose subject is pictures of Jerusalem can show no picture of Jerusalem."
+    },
+    {
+      "id": "vd-cru-places-review",
+      "statement": "The twenty core places are compiled and normalized, which is as far as machine-assisted work may take them. None has been reviewed against a source by a named researcher."
+    },
+    {
+      "id": "vd-cru-witness-choice",
+      "statement": "Matthew Paris left more than one itinerary copy and this project has not chosen which witness it stands on. Royal 14 C VII, CCCC 26 and CCCC 16 are all registered and they differ."
+    },
+    {
+      "id": "vd-cru-witness-rights",
+      "statement": "No manuscript witness is cleared for publication. Six of the nine audited sources need a rights review and the digitised-image terms for the three Matthew Paris manuscripts have not been read, so the Road proof cannot show the manuscript it argues about."
+    }
+  ],
   "licence": "CC BY 4.0 for the compiled records; every witness carries its own rights status, and no witness in this release is cleared for publication.",
   "outputs": {
     "data/crusades/release/cru-pilot-0.1/fourth-crusade-states.csv": {
@@ -60,6 +201,52 @@
   },
   "publicRecords": 0,
   "release": "cru-pilot-0.1",
+  "reviews": {
+    "fourth-crusade-states": {
+      "byState": {
+        "raw": 8
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    },
+    "itinerary-stages": {
+      "byState": {
+        "raw": 14
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    },
+    "jerusalem-roles": {
+      "byState": {
+        "normalized": 2,
+        "raw": 10
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    },
+    "places": {
+      "byState": {
+        "normalized": 25
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    },
+    "source-audit": {
+      "byState": {
+        "candidate": 14,
+        "source_checked": 2
+      },
+      "firstReviewed": null,
+      "lastReviewed": null
+    }
+  },
+  "rights": {
+    "source-audit": {
+      "in_copyright": 1,
+      "public_domain_text": 6,
+      "rights_review_required": 9
+    }
+  },
   "roleKinds": [
     "cartographic_construct",
     "cartographic_memory",
