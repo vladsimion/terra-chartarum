@@ -19,6 +19,7 @@ not a nicety.
 - [ ] British spelling throughout; academic-but-intimate register consistent with
       the family, using the house spaced hyphen rather than em dashes.
 - [ ] Sources are credited; any claims that need support are referenced.
+      The [editorial checklist](handbook/checklist.md) is guidance for this step.
 - [ ] Summary/subtitle work as the card and social (OG) hook.
 
 ## Editorial review gate
