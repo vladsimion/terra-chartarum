@@ -330,17 +330,22 @@ def test_the_flow_never_draws_an_unreviewed_relationship():
             assert relation["evidenceAttestationId"], relation["id"]
 
     # Both outcomes have to be present or the gate is not actually being tested.
-    # Eight edges join two visible nodes and are drawn. Eight are withheld, for
-    # two different reasons, and both reasons need to stay represented here: two
+    # Five edges join two visible nodes and are drawn. Twelve are withheld, for
+    # two different reasons, and both reasons need to stay represented here: four
     # are reviewed rows that land on a use still below review, so the endpoint
     # rule withholds them - a reviewed edge is not by itself permission to draw
-    # a line - and six are withheld because the edge itself is still
-    # `normalized`: the three KAN-349 Ortelius 1570 edges and the three merged
-    # from the archived Dacia layer (KAN-560).
-    assert len(slice_["relations"]) == 8
+    # a line - and eight are withheld because the edge itself is still
+    # `normalized`: the three KAN-349 Ortelius 1570 edges, the three merged
+    # from the archived Dacia layer (KAN-560), the Scandinavian edge that
+    # relied on the Hereford map, and the edge to the Hereford map's own Dacia.
+    assert len(slice_["relations"]) == 5
     assert {relation["id"] for relation in slice_["withheldRelations"]} == {
         "nue-dacia-antiquarian-reception",
         "nue-dacia-scandinavia-church",
+        "nue-dacia-province-hereford",
+        "nue-dacia-province-scandinavia",
+        "nue-dacia-coin-scandinavia",
+        "nue-dacia-diocese-scandinavia",
         "nue-dacia-province-lazius-1570",
         "nue-dacia-province-transalpina-1570",
         "nue-dacia-province-sambucus-1570",
@@ -360,7 +365,12 @@ def test_the_flow_never_draws_an_unreviewed_relationship():
             only_endpoint.add(relation["id"])
         if unreviewed and not hidden_endpoint:
             only_review.add(relation["id"])
-    assert only_endpoint == {"nue-dacia-antiquarian-reception", "nue-dacia-scandinavia-church"}
+    assert only_endpoint == {
+        "nue-dacia-antiquarian-reception",
+        "nue-dacia-province-scandinavia",
+        "nue-dacia-coin-scandinavia",
+        "nue-dacia-diocese-scandinavia",
+    }
     assert only_review == {"nue-dacia-aureliana-ripensis", "nue-dacia-aureliana-mediterranea"}
 
 

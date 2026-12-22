@@ -1212,7 +1212,12 @@ def test_a_reviewed_whole_work_use_must_say_why_nothing_is_finer(dataset):
     """The Hereford membrane earns `whole_work` by explaining itself, not by asserting it."""
 
     def mutate(rows):
-        find(rows, "name_use_id", "nmu-dacia-scandinavia")["locator"] = "the map"
+        find(rows, "name_use_id", "nmu-dacia-hereford").update({
+            "locator": "the map",
+            "review_state": "reviewed",
+            "reviewer": "A Reviewer",
+            "review_date": "2026-12-22",
+        })
 
     edit(dataset, "name_uses", mutate)
     refuses("whole_work must record why the witness has no finer locator")
@@ -1483,10 +1488,10 @@ def test_a_claim_cannot_relate_an_item_to_itself(dataset):
 
 def test_every_reviewed_use_must_say_where_it_lands(dataset):
     def mutate(rows):
-        return [row for row in rows if row["state_id"] != "nes-dacia-scandinavia"]
+        return [row for row in rows if row["state_id"] != "nes-dacia-diocese"]
 
     edit(dataset, "nomen_errans_atlas_states", mutate)
-    refuses("reviewed name use 'nmu-dacia-scandinavia' has no Atlas routing")
+    refuses("reviewed name use 'nmu-dacia-diocese' has no Atlas routing")
 
 
 def test_a_route_with_no_coverage_cannot_also_name_a_layer(dataset):

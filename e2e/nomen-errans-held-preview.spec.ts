@@ -213,17 +213,17 @@ test.describe('the migration map and relationship gate', () => {
   test('reviewed relationships are drawn and withheld ones are only counted', async ({ page }) => {
     await page.goto(ESSAY);
 
-    await expect(page.locator(`${MIGRATION} [data-flow-node]`)).toHaveCount(8);
-    await expect(page.locator(`${MIGRATION} .nm-flow-edge`)).toHaveCount(8);
+    await expect(page.locator(`${MIGRATION} [data-flow-node]`)).toHaveCount(7);
+    await expect(page.locator(`${MIGRATION} .nm-flow-edge`)).toHaveCount(5);
     await expect(page.locator(`${MIGRATION} .nm-flow-gate`)).toContainText(
       'Every line above resolves to a human-reviewed relationship row.',
     );
-    // The edges whose endpoint use is still below review (eight in the ledger
-    // since it grew past the original two) are counted in the figure's
+    // The edges whose endpoint use is still below review (twelve in the
+    // ledger since the Scandinavian use lost its source) are counted in the figure's
     // description and given no line, which is the gate working rather than the
     // ledger being short.
     await expect(page.locator(`${MIGRATION} #nm-flow-desc`)).toContainText(
-      '8 recorded lines remain withheld',
+      '12 recorded lines remain withheld',
     );
   });
 

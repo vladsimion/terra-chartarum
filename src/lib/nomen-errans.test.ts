@@ -57,8 +57,10 @@ describe('the Nomen Errans vertical slice', () => {
     const publicFates = new Set(careers.map((career) => career.fateClass));
     const withheld = getWithheldCareers();
 
-    expect(publicFates).toEqual(new Set(['applicatio', 'restitutio', 'translatio']));
+    expect(publicFates).toEqual(new Set(['applicatio', 'restitutio']));
     expect(publicFates).not.toContain('inventio');
+    // Withheld since the Hereford map was found not to call Denmark Dacia.
+    expect(withheld.map((career) => career.id)).toContain('nmu-dacia-scandinavia');
     expect(withheld.some((career) => career.fateClass === 'inventio')).toBe(true);
     expect(withheld.every((career) => career.reviewState === 'normalized')).toBe(true);
   });
@@ -171,8 +173,8 @@ describe('the referent-migration map and flow gate', () => {
       }
     }
 
-    expect(getNameRelations()).toHaveLength(8);
-    expect(getWithheldRelations()).toHaveLength(8);
+    expect(getNameRelations()).toHaveLength(5);
+    expect(getWithheldRelations()).toHaveLength(12);
   });
 
   it('does not hardcode a second copy of the chronology into the component', async () => {

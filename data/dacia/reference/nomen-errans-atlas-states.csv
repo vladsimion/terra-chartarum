@@ -12,3 +12,4 @@ nes-napoca-restored,nmu-napoca-restored,no_layer_yet,,,,"The modern settlement i
 nes-dacia-ptolemy,nmu-dacia-ptolemy,no_layer_yet,,,,No layer draws Ptolemy's Dacia. An outline has to be built from the numbers in III.8 by a stated transformation; opening the Roman province instead would treat the two as one.,normalized,llm_assisted,,
 nes-dacia-ripensis,nmu-dacia-ripensis,no_layer_yet,,,,The province lies south of the Danube and no compiled layer covers it. The Trajanic baseline is the wrong ground.,normalized,llm_assisted,,
 nes-dacia-mediterranea,nmu-dacia-mediterranea,no_layer_yet,,,,The province lies south of the Danube and no compiled layer covers it. The Trajanic baseline is the wrong ground.,normalized,llm_assisted,,
+nes-dacia-hereford,nmu-dacia-hereford,no_layer_yet,,,,The map letters Dacia north of the Danube but draws no extent the Atlas could compile. The Trajanic baseline would show a province the map does not claim to show.,normalized,llm_assisted,,
