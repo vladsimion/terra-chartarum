@@ -122,6 +122,10 @@ With push access it is the editor's and shows every control; without, it is a
 contributor's, read-only plus the proposal forms. Hiding controls is a
 convenience. What stops a contributor is that they have no write access here.
 
+The ruleset "Only the editor pushes to main" (added 22 December 2026) is a second
+lock: only a repository admin can update `main`, even if someone is given write
+access by mistake. It also stops workflows from pushing to `main`; none does today.
+
 To add a contributor:
 
 1. **Cloudflare Access.** In Zero Trust → Access → Applications, open "Terra

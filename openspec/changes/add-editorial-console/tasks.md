@@ -101,6 +101,8 @@ failing test, then the change.
       controls from contributors.
 - [ ] 6.2 Add a ruleset on `main` allowing only the editor to push; verify a
       contributor's push is refused.
+      (The ruleset is active since 22 December 2026. The refusal is not yet
+      verified: it needs a second GitHub account.)
 - [x] 6.3 Document adding a contributor (Cloudflare Access email, proposals
       repository invitation).
 - [x] 6.4 Proposal targets for rooms, navigation and site pages.
