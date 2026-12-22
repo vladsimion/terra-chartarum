@@ -219,8 +219,8 @@ links, and the four kinds are `continuity`, `derivation`, `revival` and
 not a relationship, and the compiler will not let one become one. A `revival`
 must name the instrument that reinstated the name.
 
-`homonym_only` is the edge that does the real work. Roman Dacia and the Dacia of
-the Hereford map share a word and nothing else, and the corpus says so in a row
+`homonym_only` is the edge that does the real work. Roman Dacia and the Dacia
+that medieval Latin used for Denmark share a word and nothing else, and the corpus says so in a row
 rather than leaving a reader to join them up by eye. A use that shares its form
 with another and is joined to none of them fails validation, so every homonym
 has to be adjudicated one way or the other.

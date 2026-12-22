@@ -289,53 +289,6 @@
     },
     {
       "atlas": {
-        "coverage": "out_of_coverage",
-        "feature": null,
-        "layers": [],
-        "note": "Denmark and the Scandinavian north lie outside the extent of every Dacia layer. This is the trench's argument rather than a gap in the Atlas: the word left the ground the map covers.",
-        "reviewState": "normalized",
-        "year": null
-      },
-      "confidence": "medium",
-      "confidenceDefinition": "Supported, but through a chain the editor has not closed to the witness.",
-      "confidenceLabel": "Medium",
-      "datePrecision": "circa",
-      "datePrecisionLabel": "Circa",
-      "fateClass": "translatio",
-      "fateClassDefinition": "The name is carried to a different referent.",
-      "fateClassLabel": "Translatio",
-      "id": "nmu-dacia-scandinavia",
-      "institution": "Latin geographical usage",
-      "lexicalForm": "Dacia",
-      "locator": "The map carries no folio or sheet division; the single membrane is the maximum precision available",
-      "locatorType": "whole_work",
-      "locatorTypeLabel": "Whole work",
-      "note": "Medieval Latin writers used Dacia for Denmark, and the Hereford map is one witness to the usage. This is the coincidence the trench exists to adjudicate.",
-      "periodFrom": 1300,
-      "periodLabel": "c. 1300",
-      "periodTo": 1300,
-      "referentKind": "region",
-      "referentKindLabel": "Region",
-      "referentLabel": "Denmark and the Scandinavian north",
-      "referentPlaceId": null,
-      "reviewDate": "2026-08-25",
-      "reviewState": "reviewed",
-      "reviewer": "Vlad Simion",
-      "source": {
-        "citation": "Hereford Mappa Mundi",
-        "creator": "Circle of Richard of Haldingham (attrib.)",
-        "dateLabel": "c. A.D. 1300",
-        "family": "mappa_mundi",
-        "id": "src-hereford-mappa",
-        "repository": "Hereford Cathedral",
-        "reviewState": "normalized",
-        "rightsStatement": "public_domain",
-        "shortTitle": "Herefordia",
-        "title": "Hereford Mappa Mundi"
-      }
-    },
-    {
-      "atlas": {
         "coverage": "in_coverage",
         "feature": "att-0006",
         "layers": [
@@ -407,40 +360,6 @@
       "to": "nmu-dacia-diocese"
     },
     {
-      "confidence": "high",
-      "confidenceDefinition": "Reported by a scholarly edition or catalogue that cites the witness.",
-      "confidenceLabel": "High",
-      "evidenceAttestationId": null,
-      "evidenceNote": "A Roman mint and a medieval Latin usage for Denmark share a string and nothing else.",
-      "from": "nmu-dacia-coin-legend",
-      "id": "nue-dacia-coin-scandinavia",
-      "kind": "homonym_only",
-      "kindDefinition": "The same string, and no relationship claimed. The anti-continuity edge.",
-      "kindLabel": "Homonym only",
-      "note": "Adjudicated explicitly, like every other pair across the Danube/Baltic divide, so that no reader has to decide for themselves whether the coin is evidence about Denmark.",
-      "reviewDate": "2026-08-25",
-      "reviewState": "reviewed",
-      "reviewer": "Vlad Simion",
-      "to": "nmu-dacia-scandinavia"
-    },
-    {
-      "confidence": "high",
-      "confidenceDefinition": "Reported by a scholarly edition or catalogue that cites the witness.",
-      "confidenceLabel": "High",
-      "evidenceAttestationId": null,
-      "evidenceNote": "The civil diocese and the Danish usage are unrelated referents sharing a string.",
-      "from": "nmu-dacia-diocese",
-      "id": "nue-dacia-diocese-scandinavia",
-      "kind": "homonym_only",
-      "kindDefinition": "The same string, and no relationship claimed. The anti-continuity edge.",
-      "kindLabel": "Homonym only",
-      "note": "Recorded for the same reason as the others: the Latin word is the only thing the two have in common.",
-      "reviewDate": "2026-08-25",
-      "reviewState": "reviewed",
-      "reviewer": "Vlad Simion",
-      "to": "nmu-dacia-scandinavia"
-    },
-    {
       "confidence": "medium",
       "confidenceDefinition": "Supported, but through a chain the editor has not closed to the witness.",
       "confidenceLabel": "Medium",
@@ -507,23 +426,6 @@
       "reviewState": "reviewed",
       "reviewer": "Vlad Simion",
       "to": "nmu-dacia-diocese"
-    },
-    {
-      "confidence": "high",
-      "confidenceDefinition": "Reported by a scholarly edition or catalogue that cites the witness.",
-      "confidenceLabel": "High",
-      "evidenceAttestationId": null,
-      "evidenceNote": "Two unrelated referents share a string; no relationship is claimed.",
-      "from": "nmu-dacia-province",
-      "id": "nue-dacia-province-scandinavia",
-      "kind": "homonym_only",
-      "kindDefinition": "The same string, and no relationship claimed. The anti-continuity edge.",
-      "kindLabel": "Homonym only",
-      "note": "The load-bearing edge of the trench: lexical identity here is a coincidence of transmission, and the corpus says so explicitly rather than leaving the reader to infer continuity from the word.",
-      "reviewDate": "2026-08-25",
-      "reviewState": "reviewed",
-      "reviewer": "Vlad Simion",
-      "to": "nmu-dacia-scandinavia"
     }
   ],
   "release": "cnd-0.1",
@@ -539,6 +441,13 @@
     {
       "fateClass": "applicatio",
       "fateClassLabel": "Applicatio",
+      "id": "nmu-dacia-hereford",
+      "referentLabel": "Dacia north of the Danube, glossed \"hec et Rusia\"",
+      "reviewState": "normalized"
+    },
+    {
+      "fateClass": "applicatio",
+      "fateClassLabel": "Applicatio",
       "id": "nmu-dacia-ptolemy",
       "referentLabel": "Ptolemy's Dacia, a region bounded by rivers rather than by the Roman province",
       "reviewState": "normalized"
@@ -548,6 +457,13 @@
       "fateClassLabel": "Inventio",
       "id": "nmu-dacia-reception",
       "referentLabel": "Dacia Porolissensis made to support a Romanian historical-continuity claim",
+      "reviewState": "normalized"
+    },
+    {
+      "fateClass": "translatio",
+      "fateClassLabel": "Translatio",
+      "id": "nmu-dacia-scandinavia",
+      "referentLabel": "Denmark and the Scandinavian north, in medieval Latin",
       "reviewState": "normalized"
     },
     {
@@ -598,6 +514,30 @@
       "to": "nmu-dacia-ripensis"
     },
     {
+      "from": "nmu-dacia-coin-legend",
+      "id": "nue-dacia-coin-scandinavia",
+      "kind": "homonym_only",
+      "kindLabel": "Homonym only",
+      "reviewState": "reviewed",
+      "to": "nmu-dacia-scandinavia"
+    },
+    {
+      "from": "nmu-dacia-diocese",
+      "id": "nue-dacia-diocese-scandinavia",
+      "kind": "homonym_only",
+      "kindLabel": "Homonym only",
+      "reviewState": "reviewed",
+      "to": "nmu-dacia-scandinavia"
+    },
+    {
+      "from": "nmu-dacia-province",
+      "id": "nue-dacia-province-hereford",
+      "kind": "derivation",
+      "kindLabel": "Derivation",
+      "reviewState": "normalized",
+      "to": "nmu-dacia-hereford"
+    },
+    {
       "from": "nmu-dacia-province",
       "id": "nue-dacia-province-lazius-1570",
       "kind": "revival",
@@ -623,6 +563,14 @@
     },
     {
       "from": "nmu-dacia-province",
+      "id": "nue-dacia-province-scandinavia",
+      "kind": "homonym_only",
+      "kindLabel": "Homonym only",
+      "reviewState": "reviewed",
+      "to": "nmu-dacia-scandinavia"
+    },
+    {
+      "from": "nmu-dacia-province",
       "id": "nue-dacia-province-transalpina-1570",
       "kind": "revival",
       "kindLabel": "Revival",
@@ -634,7 +582,7 @@
       "id": "nue-dacia-scandinavia-church",
       "kind": "derivation",
       "kindLabel": "Derivation",
-      "reviewState": "reviewed",
+      "reviewState": "normalized",
       "to": "nmu-dacia-ecclesiastical"
     }
   ]
