@@ -538,22 +538,23 @@ rights statement**.
 
 ## 14. When something goes wrong
 
-| You see                                                          | What it means and what to do                                                                                  |
-| ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| "…needs a GitHub token. Add it in Settings."                     | This browser has no token. See [Set up](#1-set-up-once).                                                      |
-| "GitHub refused the token: it is wrong, revoked or expired."     | Make a new token and save it in **Settings**.                                                                 |
-| "GitHub refused: the token lacks the permission for this…"       | The token was made without a needed tick box. Make a new one. If it worked earlier today, wait an hour first. |
-| "The token cannot see …terra-chartarum-proposals."               | Contributor: accept the GitHub invitation. Editor: include that repository in the token.                      |
-| "That is not a GitHub token"                                     | Part of it was not copied. Copy it again, or make a new one.                                                  |
-| "The editor needs a fine-grained token"                          | You made the contributor's kind. Follow the editor's steps.                                                   |
-| "Read-only: only the editor changes records."                    | Normal for a contributor. Propose the change instead.                                                         |
-| "…is on main already; nothing was changed."                      | Something with that address or code exists. Reload the page, and choose another name if needed.               |
-| "Nothing changes."                                               | What you chose is what it already is.                                                                         |
-| "main moved on while you were reviewing; nothing was committed." | Someone else saved a change at the same moment. Yours was not saved. Review it again.                         |
-| "Records have changed since this console was built."             | The controls are up to date, but the rest of the page is a few minutes old. You can carry on.                 |
-| "Wait for the console to rebuild, then reload this page."        | Wait some minutes and reload.                                                                                 |
-| "The last build failed"                                          | Visitors still see the previous version. Follow the link and ask for help.                                    |
-| My change is not on the site                                     | Look at the checks on the change. If they are running, wait. If the date is in the future, that is why.       |
+| You see                                                          | What it means and what to do                                                                                       |
+| ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| "…needs a GitHub token. Add it in Settings."                     | This browser has no token. See [Set up](#1-set-up-once).                                                           |
+| "GitHub refused the token: it is wrong, revoked or expired."     | Make a new token and save it in **Settings**.                                                                      |
+| "GitHub refused: the token lacks the permission for this…"       | The token was made without a needed tick box. Make a new one. If it worked earlier today, wait an hour first.      |
+| "The token cannot see …terra-chartarum-proposals."               | Contributor: accept the GitHub invitation. Editor: include that repository in the token.                           |
+| "That is not a GitHub token"                                     | Part of it was not copied. Copy it again, or make a new one.                                                       |
+| "The editor needs a fine-grained token"                          | You made the contributor's kind. Follow the editor's steps.                                                        |
+| "Read-only: only the editor changes records."                    | Normal for a contributor. Propose the change instead.                                                              |
+| "GitHub did not answer within 20 seconds."                       | GitHub is slow. Reload the page. If you were saving, check on GitHub first, because the change may have been made. |
+| "…is on main already; nothing was changed."                      | Something with that address or code exists. Reload the page, and choose another name if needed.                    |
+| "Nothing changes."                                               | What you chose is what it already is.                                                                              |
+| "main moved on while you were reviewing; nothing was committed." | Someone else saved a change at the same moment. Yours was not saved. Review it again.                              |
+| "Records have changed since this console was built."             | The controls are up to date, but the rest of the page is a few minutes old. You can carry on.                      |
+| "Wait for the console to rebuild, then reload this page."        | Wait some minutes and reload.                                                                                      |
+| "The last build failed"                                          | Visitors still see the previous version. Follow the link and ask for help.                                         |
+| My change is not on the site                                     | Look at the checks on the change. If they are running, wait. If the date is in the future, that is why.            |
 
 **When you ask for help**, send the address of the page, what you pressed and the exact
 message. A screenshot is ideal, but never one that shows your token.
