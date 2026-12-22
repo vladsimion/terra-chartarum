@@ -1,0 +1,121 @@
+---
+// The foot of the essay apparatus (KAN-571): notes with locators, what is still
+// open, and the version history. Each part renders only if the essay declares it.
+import { locatorDebt, type ChangelogEntry, type EssayNote } from '../lib/apparatus';
+
+interface Props {
+  notes: EssayNote[];
+  stillOpen: string[];
+  changelog: ChangelogEntry[];
+}
+const { notes, stillOpen, changelog } = Astro.props;
+const debt = locatorDebt(notes);
+---
+
+{
+  notes.length > 0 && (
+    <section class="shell essay-apparatus" aria-labelledby="essay-notes">
+      <h2 id="essay-notes">Notes</h2>
+      <p class="lede">Key claims, each with its source and where in the source to look. {debt}</p>
+      <ol>
+        {notes.map((note) => (
+          <li>
+            <strong>{note.claim}.</strong>{' '}
+            {note.confidence && <span class="confidence">{note.confidence}.</span>}{' '}
+            {note.url ? <a href={note.url}>{note.source}</a> : note.source}.
+            {note.locator && (
+              <span class="locator">
+                {note.locator}
+                {note.checked ? (
+                  <>
+                    {' '}
+                    - checked <time datetime={note.checked.on}>{note.checked.on}</time> in{' '}
+                    {note.checked.copy}
+                  </>
+                ) : (
+                  ' - not yet checked'
+                )}
+              </span>
+            )}
+          </li>
+        ))}
+      </ol>
+    </section>
+  )
+}
+
+{
+  stillOpen.length > 0 && (
+    <section class="shell essay-apparatus" aria-labelledby="essay-open">
+      <h2 id="essay-open">Still open</h2>
+      <ul>
+        {stillOpen.map((item) => (
+          <li>{item}</li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
+{
+  changelog.length > 0 && (
+    <section class="shell essay-apparatus" aria-labelledby="essay-versions">
+      <h2 id="essay-versions">Versions</h2>
+      <ul>
+        {changelog.map((entry) => (
+          <li>
+            <strong>{entry.version.slice(1)}</strong>, <time datetime={entry.on}>{entry.on}</time>.{' '}
+            {entry.note}
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
+<style>
+  .essay-apparatus {
+    max-width: var(--content-max);
+    padding-block: 1.5rem 0.5rem;
+  }
+  h2 {
+    margin: 0 0 0.8rem;
+    font-size: var(--step-2);
+    scroll-margin-top: calc(var(--essay-chrome-h) + 1rem);
+  }
+  .lede,
+  li {
+    max-width: var(--prose-max);
+  }
+  .lede {
+    margin: 0 0 1rem;
+    color: var(--ink-muted);
+  }
+  ol,
+  ul {
+    margin: 0;
+    padding-inline-start: 1.6rem;
+  }
+  ol {
+    list-style: decimal;
+  }
+  ul {
+    list-style: disc;
+  }
+  li {
+    margin-block-end: 0.7rem;
+  }
+  li a {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  .confidence {
+    text-transform: capitalize;
+  }
+  .locator {
+    display: block;
+    color: var(--ink-muted);
+    font-size: var(--step--1);
+    overflow-wrap: anywhere;
+  }
+</style>

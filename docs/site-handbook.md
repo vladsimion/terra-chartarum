@@ -539,8 +539,10 @@ Essay frontmatter and body live in `src/content/essays/`. The schema requires:
 - one primary room and up to two secondary rooms;
 - optional section-level room links;
 - publication and update dates;
-- required release date; and
-- optional normalised meta-lens scores.
+- required release date;
+- optional normalised meta-lens scores; and
+- optional thesis, notes, still-open list and changelog
+  ([starter guide](../starter/README.md#thesis-notes-versions-and-open-questions)).
 
 ### Collection source of truth
 

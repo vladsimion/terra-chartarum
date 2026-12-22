@@ -26,19 +26,49 @@ and the faceted filters - everything reads from the content collection via
 
 Validated by `src/content/config.ts` (Zod). Required unless noted.
 
-| Field                          | Type                 | Notes                                               |
-| ------------------------------ | -------------------- | --------------------------------------------------- |
-| `title`, `subtitle`, `summary` | string               | `summary` is the card/OG hook                       |
-| `cover`                        | string               | path under `/public`, e.g. `/covers/my-essay.svg`   |
-| `status`                       | `native` \| `legacy` | new essays are `native`                             |
-| `eras`, `regions`, `lenses`    | string[]             | power the facets; `lenses` = your native axis names |
-| `yearFrom`, `yearTo`           | number               | negative = BC; drives the timeline position         |
-| `mapCount`, `readingMinutes`   | number               | optional, shown on cards                            |
-| `accent`                       | string (hex)         | per-essay identity colour                           |
-| `order`                        | number               | gallery/atlas sort key                              |
-| `featured`                     | boolean              | surfaces on the landing page                        |
-| `publishedAt`, `updatedAt`     | string               | ISO date                                            |
-| `metaScores`                   | record 0–1           | optional harmonized meta-lens scores                |
+| Field                          | Type                 | Notes                                                  |
+| ------------------------------ | -------------------- | ------------------------------------------------------ |
+| `title`, `subtitle`, `summary` | string               | `summary` is the card/OG hook                          |
+| `cover`                        | string               | path under `/public`, e.g. `/covers/my-essay.svg`      |
+| `status`                       | `native` \| `legacy` | new essays are `native`                                |
+| `eras`, `regions`, `lenses`    | string[]             | power the facets; `lenses` = your native axis names    |
+| `yearFrom`, `yearTo`           | number               | negative = BC; drives the timeline position            |
+| `mapCount`, `readingMinutes`   | number               | optional, shown on cards                               |
+| `accent`                       | string (hex)         | per-essay identity colour                              |
+| `order`                        | number               | gallery/atlas sort key                                 |
+| `featured`                     | boolean              | surfaces on the landing page                           |
+| `publishedAt`, `updatedAt`     | string               | ISO date                                               |
+| `metaScores`                   | record 0–1           | optional harmonized meta-lens scores                   |
+| `thesis`                       | string               | optional; shown above the essay                        |
+| `notes`                        | list                 | optional; see below                                    |
+| `stillOpen`                    | string[]             | optional; what is unverified or undecided              |
+| `changelog`                    | list                 | optional; newest first, its first entry is the version |
+
+### Thesis, notes, versions and open questions
+
+All optional, and none of them holds a release. The essay page renders whichever are present.
+
+```yaml
+thesis: One sentence the essay sets out to earn.
+notes:
+  - claim: The claim, without a full stop
+    source: Author, Title, place, year
+    locator: f. 12r, or a page, sheet or shelfmark # optional
+    url: https://example.org/scan # optional
+    confidence: probable # optional: secure, probable, possible, conjectural or unsupported
+    checked: { on: '2027-01-10', copy: 'BnF scan, read online' } # only once a person has read it
+stillOpen:
+  - What a reader should know is not settled.
+changelog: # newest first; the first entry is the version shown and cited
+  - { version: v1.1, on: '2027-01-10', note: What changed for the reader. }
+  - { version: v1, on: '2027-01-05', note: First edition. }
+```
+
+- A locator without `checked` is shown as "not yet checked". Never add `checked` for a
+  reference taken from another scholar or found by AI.
+- A minor version is a correction, a note or a resolved locator. A major version changes the
+  argument. Layout changes need no entry. Move `updatedAt` to the same date.
+- Essays that already have a `Notes` section in their body keep it. Use one or the other.
 
 ## The component library (`src/components/islands/`)
 

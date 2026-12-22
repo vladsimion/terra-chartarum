@@ -26,6 +26,34 @@ test.describe('native essay: Terra Sigillata', () => {
     await expect(page.locator('article.native-essay >> text=Meta-lens').first()).toBeVisible();
   });
 
+  test('shows its thesis, version, notes and open questions (KAN-571)', async ({ page }) => {
+    await page.goto('/essays/dacia/');
+
+    const head = page.locator('.essay-thesis');
+    await expect(head).toContainText('Each new map of Dacia takes from its predecessors');
+    for (const id of ['essay-versions', 'essay-notes', 'essay-open']) {
+      await expect(head.locator(`a[href="#${id}"]`)).toBeVisible();
+      await expect(page.locator(`h2#${id}`)).toHaveCount(1);
+    }
+
+    // A locator nobody has read is debt the page states, never a silent claim.
+    const notes = page.locator('section[aria-labelledby="essay-notes"]');
+    const locators = await notes.locator('.locator').allTextContents();
+    expect(locators.length).toBeGreaterThan(0);
+    for (const text of locators) expect(text).toMatch(/- (not yet checked|checked \d{4}-)/);
+
+    // The citation names the version the page shows.
+    const version = await head.locator('a[href="#essay-versions"]').textContent();
+    await page.locator('[data-cite-fmt="chicago"]').click();
+    await expect(page.locator('[data-cite-out]')).toContainText(`${version}.`);
+  });
+
+  test('an essay without the apparatus renders none of it', async ({ page }) => {
+    await page.goto('/essays/venice-sicily/');
+    await expect(page.locator('article.native-essay')).toBeVisible();
+    await expect(page.locator('.essay-thesis, .essay-apparatus')).toHaveCount(0);
+  });
+
   test('SVG plates keep their labels (no <p> breakout out of foreign content)', async ({
     page,
   }) => {
