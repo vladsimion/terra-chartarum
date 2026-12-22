@@ -2607,6 +2607,12 @@ const payload = {
       }
     };
 
+    /** The current button of one class (`aal-inspect`, `aal-remove`) for one active layer. */
+    const activeButton = (id: string, className: string) =>
+      activeList?.querySelector<HTMLButtonElement>(
+        `[data-active-layer="${CSS.escape(id)}"] .${className}`,
+      ) ?? null;
+
     /**
      * The composition, rendered from the canonical active set. A layer outside
      * the selected year keeps its place and is marked: the year moved, the
@@ -2619,6 +2625,14 @@ const payload = {
       const removable = ids.filter((id) => !isBaseLayer(id));
       activePanel.hidden = removable.length === 0;
       let anyOutside = false;
+      // This also runs when the map loads or a layer finishes adding, which can be
+      // while a keyboard user is on one of these buttons. Rebuilding removes the
+      // button, so focus goes to its replacement below.
+      const focused =
+        document.activeElement instanceof HTMLElement && activeList.contains(document.activeElement)
+          ? document.activeElement
+          : null;
+      const focusedId = focused?.closest<HTMLElement>('.aal-item')?.dataset.activeLayer;
 
       activeList.replaceChildren(
         ...ids.map((id) => {
@@ -2677,6 +2691,9 @@ const payload = {
         }),
       );
       if (activeNote) activeNote.hidden = !anyOutside;
+      if (focused && focusedId) {
+        activeButton(focusedId, focused.className)?.focus({ preventScroll: true });
+      }
     };
 
     const activeClear = root.querySelector<HTMLButtonElement>('[data-active-clear]');
@@ -2851,7 +2868,12 @@ const payload = {
       const rowInvoker = previous
         ? root.querySelector<HTMLButtonElement>(`[data-inspect="${previous}"]`)
         : null;
-      const invoker = savedInvoker ?? rowInvoker;
+      // An About button in Active Layers may have been rebuilt since it was pressed.
+      const currentInvoker =
+        previous && savedInvoker && !savedInvoker.isConnected
+          ? activeButton(previous, 'aal-inspect')
+          : savedInvoker;
+      const invoker = currentInvoker ?? rowInvoker;
       (invoker && invoker.offsetParent !== null ? invoker : drawerToggle)?.focus();
       inspectorInvoker = null;
     });

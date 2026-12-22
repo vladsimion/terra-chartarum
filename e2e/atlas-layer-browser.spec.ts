@@ -415,6 +415,41 @@ test.describe('atlas layer browser', () => {
     await expect(page.locator(':focus')).toHaveCount(1);
   });
 
+  // Active Layers is redrawn whenever the map loads, a layer finishes adding or
+  // the year moves. A redraw that lands while a keyboard user is on one of its
+  // buttons must not take the button away: their next Enter would do nothing.
+  // The year's own input event redraws the panel on demand, without the race.
+  const redrawActiveLayers = (page: Page) => page.locator('.am-year').dispatchEvent('input');
+
+  for (const control of ['Remove', 'About']) {
+    test(`a redraw keeps keyboard focus on ${control}`, async ({ page }) => {
+      await openAtlas(page);
+      await openCollections(page);
+      await page.locator('[data-activate-collection="venetian-maritime-network"]').click();
+      const button = page.getByRole('button', { name: new RegExp(`^${control} .*ports`, 'i') });
+      await button.focus();
+      await redrawActiveLayers(page);
+      await expect(button).toBeFocused();
+      await page.keyboard.press('Enter');
+      if (control === 'Remove') await expect(inComposition(page, /ports/i)).toHaveCount(0);
+      else await expect(page.locator('[data-dossier-for]:not([hidden])')).toHaveCount(1);
+    });
+  }
+
+  test('closing the inspector returns focus to About, even after a redraw', async ({ page }) => {
+    await openAtlas(page);
+    await openCollections(page);
+    await page.locator('[data-activate-collection="venetian-maritime-network"]').click();
+    const about = page.getByRole('button', { name: /^About .*ports/i });
+    await about.focus();
+    await page.keyboard.press('Enter');
+    await expect(page.locator('[data-atlas-context-region]')).toBeFocused();
+    await redrawActiveLayers(page);
+    await page.locator('[data-inspector-close]').focus();
+    await page.keyboard.press('Enter');
+    await expect(about).toBeFocused();
+  });
+
   test('meaning does not depend on colour alone', async ({ page }) => {
     await openAtlas(page);
 
