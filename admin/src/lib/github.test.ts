@@ -47,6 +47,18 @@ function fake(routes: Record<string, unknown | Answer>, token: string | null = '
   return { github, calls };
 }
 
+describe('a request that stalls', () => {
+  const stalled = new GitHub('t', async (_, init) => {
+    expect(init?.signal).toBeInstanceOf(AbortSignal);
+    throw new DOMException('signal timed out', 'TimeoutError');
+  });
+
+  it('ends with advice, and warns that a write may have been made', async () => {
+    await expect(stalled.json('GET', 'x')).rejects.toThrow('Reload the page');
+    await expect(stalled.json('PATCH', 'x', {})).rejects.toThrow('may still have been made');
+  });
+});
+
 describe('commit (D4)', () => {
   const files = [
     { path: 'data/maps/a.yaml', content: 'a' },

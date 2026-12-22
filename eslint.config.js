@@ -45,6 +45,17 @@ export default tseslint.config(
     },
   },
   {
+    // Served to the browser as they are.
+    files: ['admin/public/**/*.js'],
+    languageOptions: {
+      globals: {
+        addEventListener: 'readonly',
+        document: 'readonly',
+        HTMLScriptElement: 'readonly',
+      },
+    },
+  },
+  {
     // Astro generates env.d.ts with a triple-slash reference by design.
     files: ['src/env.d.ts', 'admin/src/env.d.ts'],
     rules: { '@typescript-eslint/triple-slash-reference': 'off' },
