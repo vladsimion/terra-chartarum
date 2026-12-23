@@ -83,10 +83,17 @@ archive read the BnF scan
   to the lower Danube, which the map does not show.
 - The _Notitia_ lists the first two among the provinces of the diocese south of the
   river. The sheet does not simply restore Trajan's province: it moves later names north.
-- **Not yet checked:** by the archive's reading, the text page credits Lazius among
-  those who add an Alpestris: "Sunt (inter quos Lazius) qui ALPESTREM addunt: quo freti
-  antiquorum scripto, mihi ignotum". That would support an edge from
-  `nmu-dacia-transalpina-lazius-1570` once both are reviewed.
+- **The text page credits Lazius, and doubts him.** In the
+  [Cartographica Neerlandica translation](https://orteliusmaps.com/book/ort_text212.html)
+  (212.6): "There are some, (of which Lazius is one), who to these add a third [province]
+  called ALPESTRIS, on what ground and proof I do not know". The German editions leave out
+  the doubt. The archive's Latin agrees: "Sunt (inter quos Lazius) qui ALPESTREM addunt: quo
+  freti antiquorum scripto, mihi ignotum". The passage names no work by Lazius. It would
+  support an edge from `nmu-dacia-transalpina-lazius-1570` once both are reviewed.
+- **Ortelius also cites Sextus Rufus** (212.16) as saying that Aurelian himself made two
+  Dacias, from Moesia and Dardania. That conflicts with Brandis, below, who has Mediterranea
+  added later. Rufus has not been read here, so both edges from Dacia Aureliana stay
+  `normalized`.
 
 The [archived plan](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/transylvania/romanian-emergence/wp2-dacia-moving-name.md)
 keeps the full reading notes. Any outline drawn later belongs to a name use, through
