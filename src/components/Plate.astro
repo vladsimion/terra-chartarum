@@ -1,0 +1,76 @@
+---
+/**
+ * Plate
+ *
+ * One map crop with its display rungs from scripts/build-plate-derivatives.mjs
+ * (640 and 1120 wide, AVIF with a JPEG fallback). Give it a `caption` slot and it
+ * is a figure of its own; leave the slot out and it is a bare <picture>, for a
+ * CompareSlider layer or another component's stage.
+ *
+ * The caption slot is where the credit goes. Every reproduced map needs one.
+ */
+interface Props {
+  /** The essay's folder under public/images. */
+  essay: string;
+  /** The canonical file's name, without `.jpg`. */
+  name: string;
+  /** What the reader would see, including what the map leaves out. */
+  alt: string;
+  /** The canonical file's size, for the space held before it loads. */
+  width: number;
+  height: number;
+  sizes?: string;
+}
+
+const { essay, name, alt, width, height, sizes = '(min-width: 1200px) 1106px, 92vw' } = Astro.props;
+const base = `/images/${essay}/display/${name}`;
+const srcset = (ext: string) => `${base}-640.${ext} 640w, ${base}-1120.${ext} 1120w`;
+const framed = Astro.slots.has('caption');
+const Wrapper = framed ? 'figure' : Fragment;
+const wrapperProps = framed ? { class: 'plate' } : {};
+---
+
+<Wrapper {...wrapperProps}>
+  <picture>
+    <source type="image/avif" srcset={srcset('avif')} sizes={sizes} />
+    <img
+      src={`${base}-1120.jpg`}
+      srcset={srcset('jpg')}
+      sizes={sizes}
+      alt={alt}
+      width={width}
+      height={height}
+      loading="lazy"
+      decoding="async"
+    />
+  </picture>
+  {
+    framed && (
+      <figcaption>
+        <slot name="caption" />
+      </figcaption>
+    )
+  }
+</Wrapper>
+
+<style>
+  .plate {
+    margin: 2rem 0;
+    display: grid;
+    gap: 0.75rem;
+  }
+  .plate img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+  .plate figcaption {
+    font-size: var(--step--1);
+    color: var(--ink-muted);
+  }
+  .plate figcaption :global(p) {
+    margin: 0;
+  }
+</style>

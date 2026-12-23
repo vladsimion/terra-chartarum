@@ -56,15 +56,22 @@ The Library of Congress holds six scans of sheet 6169. All six were opened; the 
 The Library of Congress editions give Section II what it was missing: sheets that treat the enclave differently. They come from one publisher and largely
 one drawing, so the changes stand out. Read on the images by AI; a person should confirm them.
 
-| Edition                                                                                              | Name of the island               | Border                                                                                             |
-| ---------------------------------------------------------------------------------------------------- | -------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Undated, probably before 1889 (scan 005). The imprint is "K.k.", a form replaced by "K.u.k." in 1889 | _Neu Orsova (Ada-Kaleh, Ostrov)_ | **Two lines**, one along the north bank and one along the south. The island lies between them      |
-| Additions to 11 October 1898 (scan 004)                                                              | _Neu Orsova (Ada-Kaleh, Ostrov)_ | **Only the southern line.** The northern one is gone, and a shipping route is drawn in the channel |
-| 4th edition, corrected to 1917 (scans 000 and 003)                                                   | _Ada Kaleh_                      | The southern line only, now continuous                                                             |
+| Edition                                                                                                                                               | Name of the island               | Border                                                                                             |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------- | -------------------------------------------------------------------------------------------------- |
+| State of 1884 (scan 005). The year is printed in the lower right corner of the frame, and the scan has a U.S. Geological Survey Library stamp of 1887 | _Neu Orsova (Ada-Kaleh, Ostrov)_ | **Two lines**, one along the north bank and one along the south. The island lies between them      |
+| Additions to 11 October 1898 (scan 004)                                                                                                               | _Neu Orsova (Ada-Kaleh, Ostrov)_ | **Only the southern line.** The northern one is gone, and a shipping route is drawn in the channel |
+| 4th edition, corrected to 1917 (scans 000 and 003)                                                                                                    | _Ada Kaleh_                      | The southern line only, now continuous                                                             |
 
 On the first sheet the island reads as belonging to neither side. By 1898 it reads as inside Hungary, **fifteen years before Hungary annexed it** in 1913 (see
 [the Berlin note](berlin-1878-omission.md) for that date). Whether the line was removed as a claim or as a tidier drawing is not known, so the
 essay should describe the change and not state a motive.
+
+**Correction, 23 December 2026.** This note first called scan 005 undated. The year 1884 is printed in the frame. It also stands on the
+state of 1898, which adds its own later dates, so it dates the plate and not each printing.
+
+**Alignment.** The Library also publishes these sheets georeferenced, from their corner coordinates only
+([data package](https://data.labs.loc.gov/austro-hungarian-maps/README.html)). The essay's crops are cut from those files, on the grid UTM 34N. The present-day image is Sentinel-2,
+2 August 2026, tile 34TFQ, free to reuse with the credit "contains modified Copernicus Sentinel data 2026".
 
 ## The Habsburg-sheet decision
 
