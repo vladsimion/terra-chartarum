@@ -4,7 +4,7 @@ What the project's early maps are, who holds them, and what is still missing bef
 can be used as witnesses for Wallachia and Moldavia. The dated reading log is in
 [the archive](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/stage-3/pre-1570-witnesses.md).
 
-**No person has yet read a map for what it shows of the Romanian lands.** That needs a person
+**None of the ten records below has been read for what it shows of the Romanian lands.** Only the Ruscelli plate has, further down. The rest need a person
 looking at the image: the Danube mouths, Chilia and Cetatea Albă on the sea charts, Dacia
 on Ptolemy, the road stations on the Peutinger table, and the lower Danube on Fra Mauro.
 
@@ -76,7 +76,7 @@ the plate from Gallica on 23 December 2026,
 [view 405](https://gallica.bnf.fr/ark:/12148/btv1b550134351/f405.item), and the site shows its
 own copy of that file, because Gallica refuses some requests.
 
-**A first reading by AI, to be checked by a person.** The plate names Dacia, with
+**Reading confirmed by the author on 23 December 2026**, from a first reading by AI. The plate names Dacia, with
 Zarmizegethusa regia and Ulpianum among its towns; the Carpathians; and, on
 the coast, Tyras, the Danube's mouths with Peuce, and Istropolis.
 
