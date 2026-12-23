@@ -10,7 +10,8 @@ far each source was read.
 
 **The author chose the proposed set on 23 December 2026:** RAN as the frame, Lăzărescu and
 Horedt for 271 to about 450, Stanciu and Dobos for about 450 to 650, and Gáll and others for
-the 7th to 11th centuries. The other questions at the end are still open.
+the 7th to 11th centuries. The other questions at the end are still open. The six are rows in
+`data/danube-lands/sources.csv`. Five carry a proposed tier (G); RAN has none yet.
 
 ## What the search found
 
