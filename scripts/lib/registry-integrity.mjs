@@ -255,7 +255,7 @@ export function auditRegistryGraph(manifest, recordsByRegistry) {
     incoming.set(registry.name, new Map());
 
     for (const record of records) {
-      const rawId = propertyAt(record, registry.idField);
+      const rawId = record[registry.idField];
       const id = rawId === undefined || rawId === null ? '' : String(rawId).trim();
       const location = sourceLabel(record, registry.source.path);
       if (!id) {

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rule tests for the Danube lands tables (KAN-554, KAN-558, KAN-559, KAN-595, KAN-596).
+"""Rule tests for the Danube lands tables (KAN-554, KAN-558, KAN-559).
 
 Each test breaks one rule in a private copy of the committed tables and asserts
 that the validator names it. Run with `npm run danube:test`.
@@ -9,7 +9,6 @@ from __future__ import annotations
 
 import csv
 import importlib.util
-import json
 import shutil
 from pathlib import Path
 
@@ -101,17 +100,6 @@ BROKEN = {
     "contested form": ("hydronym-forms", "hf-0008", {"confidence": "probable"}, "a contested identification allows"),
     "secure form nobody read": ("hydronym-forms", "hf-0001", {"confidence": "secure"}, "secure needs a verified locator"),
     "derivation without a scholar": ("evidence", "evidence-000140", {"evidence_type": "archival"}, "citing the scholar"),
-    "book made twice": ("edition-places", "ep-0003", {"edition_id": "bibliography_entry-000053", "evidence": "evidence-000019"}, "one produced_at"),
-    "pin without a role": ("edition-places", "ep-0001", {"role": ""}, "role is required"),
-    "printer as a place role": ("edition-places", "ep-0001", {"role": "printer"}, "does not belong in this table"),
-    "copy without a holder": ("edition-places", "ep-0001", {"role": "held_at"}, "needs a holder"),
-    "copy of a lost book": ("edition-places", "ep-0004", {"role": "held_at", "holder": "A Library"}, "none can be held now"),
-    "holder of a workshop": ("edition-places", "ep-0001", {"holder": "A Library"}, "belong to held_at"),
-    "book made nowhere": ("edition-places", "ep-0001", {"place_id": "plc-haemus"}, "is not a located place"),
-    "evidence for another book": ("edition-places", "ep-0001", {"evidence": "evidence-000019"}, "must be filed against"),
-    "secure printer nobody read": ("edition-people", "eh-0001", {"confidence": "secure"}, "secure needs a verified locator"),
-    "unknown printer": ("edition-people", "eh-0001", {"printer_id": "prs-none"}, "unknown printer_id"),
-    "unknown edition": ("edition-people", "eh-0001", {"edition_id": "bibliography_entry-999999"}, "unknown edition_id"),
     "unexplained path": ("hydronym-derivations", "hd-0001", {"path": "other", "note": ""}, "path other needs a note"),
 }
 
@@ -136,31 +124,3 @@ def test_reconstruction_may_pass_its_charters(data):
 def test_verified_locator_with_a_reader_passes(data):
     edit(data, "evidence", "evidence-000229", locator_state="verified", reviewer="A Reader", review_date="2027-01-10")
     assert errors() == []
-
-
-BROKEN_CORRIDORS = {
-    "line sold as a trace": ({"geometry_provenance": "source_geometry"}, "must be generalized_editorial"),
-    "confidence from nothing": ({"confidence": "medium"}, "without evidence, confidence must be low"),
-    "reviewed from nothing": ({"review_status": "reviewed"}, "without evidence, review_status must be candidate"),
-    "reversed years": ({"valid_to": 1300}, "must be years in order"),
-    "point without a name": ({"via": "Brașov | Bran | Târgoviște"}, "5 points for 3 waypoints"),
-    "town moved": ({"via": "Sibiu | Bran | Rucăr | Câmpulung | Târgoviște"}, "Sibiu is not where plc-sibiu places it"),
-    "no citation": ({"citation": ""}, "citation required"),
-    "bad id": ({"id": "bran"}, "id does not match"),
-    "duplicate id": ({"id": "cor-oituz"}, "duplicate id"),
-}
-
-
-@pytest.mark.parametrize(("changes", "message"), BROKEN_CORRIDORS.values(), ids=BROKEN_CORRIDORS.keys())
-def test_broken_corridor_is_reported(data, changes, message):
-    path = data / "corridors.geojson"
-    layer = json.loads(path.read_text(encoding="utf-8"))
-    [corridor] = [f["properties"] for f in layer["features"] if f["properties"]["id"] == "cor-bran-rucar"]
-    corridor.update(changes)
-    path.write_text(json.dumps(layer), encoding="utf-8")
-    assert any(message in error for error in errors()), errors()
-
-
-def test_missing_corridors_are_reported(data):
-    (data / "corridors.geojson").unlink()
-    assert any("corridors.geojson is missing" in error for error in errors())

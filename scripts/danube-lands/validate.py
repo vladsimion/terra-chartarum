@@ -1,14 +1,12 @@
 #!/usr/bin/env python3
-"""Validate the Danube lands research tables (KAN-554, KAN-558, KAN-559, KAN-595, KAN-596).
+"""Validate the Danube lands research tables (KAN-554, KAN-558, KAN-559).
 
-Five held datasets ported from the archived terra-chartarum-next, with the
+Three held datasets ported from the archived terra-chartarum-next, with the
 rules its build enforced on them:
 
   residence-intervals   one prince at one princely seat, bounded by charters
   vlach-mentions        passages that place the Vlachs, or Romance speech
   hydronym-*            dated forms of river names, and scholars' derivations
-  corridors             schematic lines joining named places, not road courses
-  editions, edition-*   printed books: where made, where kept, who printed them
 
 `docs/danube-lands/README.md` explains the model. The rules exist so that a row
 can never say more than the evidence filed against it.
@@ -21,7 +19,6 @@ from __future__ import annotations
 
 import calendar
 import csv
-import json
 import re
 import sys
 from datetime import date
@@ -37,10 +34,6 @@ TABLES = {
     "sources": ("source_id", r"src-[a-z0-9]+(?:-[a-z0-9]+)*", ("origin_id", "short_title", "title", "year")),
     "places": ("place_id", r"plc-[a-z0-9]+(?:-[a-z0-9]+)*", ("reference_name", "names", "place_type", "location_status")),
     "princes": ("prince_id", r"prs-[a-z0-9]+(?:-[a-z0-9]+)*", ("reference_name", "names")),
-    "printers": ("printer_id", r"prs-[a-z0-9]+(?:-[a-z0-9]+)*", ("reference_name", "names")),
-    "editions": ("edition_id", r"bibliography_entry-\d{6}", ("title", "short_title", "language", "date", "survival")),
-    "edition-places": ("link_id", r"ep-\d{4}", ("edition_id", "place_id", "role", "basis", "confidence", "evidence")),
-    "edition-people": ("link_id", r"eh-\d{4}", ("edition_id", "printer_id", "role", "basis", "confidence", "evidence")),
     "evidence": ("evidence_id", r"evidence-\d{6}", ("target_id", "source_id", "evidence_type", "date", "locator", "locator_state", "confidence", "title")),
     "residence-intervals": ("interval_id", r"ri-\d{4}", ("place_id", "prince_id", "valid_from", "valid_to", "confidence", "reconstruction")),
     "vlach-mentions": ("mention_id", r"vm-\d{4}", ("kind", "place_id", "valid_from", "valid_to", "confidence", "contested")),
@@ -62,9 +55,6 @@ VOCABULARIES = {
     "location_status": {"located", "unlocated"},
     "reconstruction": {"yes", "no"},
     "contested": {"yes", "no"},
-    "role": {"produced_at", "held_at", "printer"},
-    "basis": {"stated", "attributed"},
-    "survival": {"surviving", "none_known", "unknown"},
 }
 
 # The part of EDTF these tables use: a year, month or day, optionally approximate.
@@ -277,108 +267,9 @@ def check_hydronyms(
             errors.append(f"{label}: path other needs a note")
 
 
-def check_editions(errors: list[str], tables: dict[str, dict[str, Row]], places: dict[str, Row]) -> None:
-    """A pin for a book has to say whether it was made there or is kept there."""
-    editions, evidence = tables["editions"], tables["evidence"]
-    produced: set[str] = set()
-    for name, roles in (("edition-places", {"produced_at", "held_at"}), ("edition-people", {"printer"})):
-        for link_id, row in tables[name].items():
-            label = f"{name}[{link_id}]"
-            if row["edition_id"] not in editions:
-                errors.append(f"{label}: unknown edition_id '{row['edition_id']}'")
-                continue
-            if row["role"] not in roles:
-                errors.append(f"{label}: role '{row['role']}' does not belong in this table")
-            cited = [evidence.get(part) for part in row["evidence"].split("|")]
-            if any(e is None or e["target_id"] != row["edition_id"] for e in cited):
-                errors.append(f"{label}: evidence must be filed against {row['edition_id']}")
-            elif row["confidence"] == "secure" and not any(e["locator_state"] == "verified" for e in cited):
-                errors.append(f"{label}: secure needs a verified locator")
-
-    for link_id, row in tables["edition-people"].items():
-        if row["printer_id"] not in tables["printers"]:
-            errors.append(f"edition-people[{link_id}]: unknown printer_id '{row['printer_id']}'")
-    for link_id, row in tables["edition-places"].items():
-        label = f"edition-places[{link_id}]"
-        if places.get(row["place_id"], {}).get("location_status") != "located":
-            errors.append(f"{label}: place_id '{row['place_id']}' is not a located place")
-        if row["role"] == "produced_at":
-            if row["edition_id"] in produced:
-                errors.append(f"{label}: an edition has one produced_at; older attributions go in the notes")
-            produced.add(row["edition_id"])
-            if row["holder"] or row["shelfmark"]:
-                errors.append(f"{label}: holder and shelfmark belong to held_at")
-        elif row["role"] == "held_at":
-            if not row["holder"] or not row["valid_from"]:
-                errors.append(f"{label}: held_at needs a holder and a valid_from")
-            if not row["valid_to"] and editions.get(row["edition_id"], {}).get("survival") == "none_known":
-                errors.append(f"{label}: no copy is known to survive, so none can be held now")
-        if row["valid_from"] and row["valid_to"] and span(row["valid_from"])[0] > span(row["valid_to"])[1]:
-            errors.append(f"{label}: valid_to is before valid_from")
-
-
-def load_corridors(errors: list[str]) -> dict[str, dict]:
-    path = DATA / "corridors.geojson"
-    try:
-        features = json.loads(path.read_text(encoding="utf-8"))["features"]
-    except (OSError, ValueError, KeyError, TypeError):
-        errors.append(f"corridors: {path.name} is missing or is not a GeoJSON FeatureCollection")
-        return {}
-    corridors: dict[str, dict] = {}
-    for line, feature in enumerate(features, start=1):
-        properties = feature.get("properties") or {}
-        corridor_id = str(properties.get("id", ""))
-        label = f"corridors[{corridor_id or f'feature {line}'}]"
-        if not re.fullmatch(r"cor-[a-z0-9]+(?:-[a-z0-9]+)*", corridor_id):
-            errors.append(f"{label}: id does not match cor-<name>")
-            continue
-        if corridor_id in corridors:
-            errors.append(f"{label}: duplicate id")
-            continue
-        blank = [name for name in ("name", "via", "note", "citation") if not properties.get(name)]
-        if blank:
-            errors.append(f"{label}: {', '.join(blank)} required")
-        geometry = feature.get("geometry") or {}
-        if geometry.get("type") != "LineString":
-            errors.append(f"{label}: geometry must be a LineString")
-        if blank or geometry.get("type") != "LineString":
-            continue
-        corridors[corridor_id] = feature
-    return corridors
-
-
-def check_corridors(
-    errors: list[str], corridors: dict[str, dict], places: dict[str, Row], evidence: dict[str, list[Row]]
-) -> None:
-    """A corridor says that a connection ran this way, never where a road went."""
-    located = {row["reference_name"]: row for row in places.values() if row["location_status"] == "located"}
-    for corridor_id, feature in corridors.items():
-        label = f"corridors[{corridor_id}]"
-        properties, line = feature["properties"], feature["geometry"]["coordinates"]
-        if properties.get("geometry_provenance") != "generalized_editorial":
-            errors.append(f"{label}: geometry_provenance must be generalized_editorial")
-        start, end = properties.get("valid_from"), properties.get("valid_to")
-        if not (isinstance(start, int) and isinstance(end, int) and start <= end):
-            errors.append(f"{label}: valid_from and valid_to must be years in order")
-        if corridor_id not in evidence:
-            for column, only in (("confidence", "low"), ("review_status", "candidate")):
-                if properties.get(column) != only:
-                    errors.append(f"{label}: without evidence, {column} must be {only}")
-        # One point per named waypoint, so the line cannot pass for a traced road.
-        waypoints = [name.strip() for name in properties["via"].split("|")]
-        if len(waypoints) != len(line) or len(line) < 2:
-            errors.append(f"{label}: {len(line)} points for {len(waypoints)} waypoints in via")
-            continue
-        for name, point in zip(waypoints, line):
-            place = located.get(name)
-            if place and list(point) != [float(place["ref_lon"]), float(place["ref_lat"])]:
-                errors.append(f"{label}: {name} is not where {place['place_id']} places it")
-
-
-def validate_inputs() -> tuple[list[str], dict[str, dict]]:
+def validate_inputs() -> tuple[list[str], dict[str, dict[str, Row]]]:
     errors: list[str] = []
-    tables: dict[str, dict] = load(errors)
-    tables["corridors"] = load_corridors(errors)
+    tables = load(errors)
     # A broken row is left out of its table, so the joins below would report it
     # again as missing. Report the rows first, then the relations.
     if errors:
@@ -388,7 +279,7 @@ def validate_inputs() -> tuple[list[str], dict[str, dict]]:
     places = {**cnd, **tables["places"]}
     targets = {
         row_id
-        for name in ("residence-intervals", "vlach-mentions", "hydronym-derivations", "corridors", "editions")
+        for name in ("residence-intervals", "vlach-mentions", "hydronym-derivations")
         for row_id in tables[name]
     }
     by_target: dict[str, list[Row]] = {}
@@ -409,8 +300,6 @@ def validate_inputs() -> tuple[list[str], dict[str, dict]]:
     check_hydronyms(
         errors, tables["hydronym-forms"], tables["hydronym-derivations"], tables["sources"], places, by_target
     )
-    check_editions(errors, tables, places)
-    check_corridors(errors, tables["corridors"], places, by_target)
     return errors, tables
 
 

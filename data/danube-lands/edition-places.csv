@@ -1,5 +1,0 @@
-link_id,edition_id,place_id,role,basis,confidence,valid_from,valid_to,holder,shelfmark,evidence,note
-ep-0001,bibliography_entry-000050,plc-dealu-monastery,produced_at,attributed,probable,1508-11-10,,,,evidence-000016|evidence-000017,"The epilogue gives patron, typographer and date, not the place."
-ep-0002,bibliography_entry-000053,plc-targoviste,produced_at,attributed,probable,1545,,,,evidence-000019,
-ep-0003,bibliography_entry-000054,plc-targoviste,produced_at,attributed,probable,1547,,,,evidence-000020,
-ep-0004,bibliography_entry-000056,plc-sibiu,produced_at,attributed,probable,1544,,,,evidence-000021,

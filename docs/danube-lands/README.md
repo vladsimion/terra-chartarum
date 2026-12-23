@@ -1,11 +1,11 @@
-# Danube lands: princely seats, Vlach mentions, river names, corridors and printed books
+# Danube lands: princely seats, Vlach mentions and river names
 
-Five research datasets that were built in `terra-chartarum-next` and moved here
+Three research datasets that were built in `terra-chartarum-next` and moved here
 when that repository was archived. They serve two programmes: Wallachia and
 Moldavia (KAN-541) and Transylvania (KAN-540).
 
-**Status: held research. No person has verified any of the pages cited.** Almost
-all rows were proposed by AI, mostly from machine-read (OCR) text. Some dates and the first summaries
+**Status: held research. No person has read any of the pages cited.** The rows were
+proposed by AI, mostly from machine-read (OCR) text. Some dates and the first summaries
 come from general knowledge, as the notes say. Every locator is `pending`. Nothing here is drawn on the
 Atlas, cited by an essay or shown to readers.
 
@@ -14,25 +14,19 @@ Atlas, cited by an essay or shown to readers.
 | Princely seats | KAN-554 | 89 intervals, 169 charters               | One prince is attested holding court at one seat over a span  |
 | Vlach mentions | KAN-558 | 14 mentions, 15 passages                 | One source places the Vlachs, or Romance speech, at one place |
 | River names    | KAN-559 | 11 forms, 8 derivations with 8 citations | One source writes a river's name in one form, at one date     |
-| Corridors      | KAN-596 | 4 lines                                  | A connection ran between these places, by this pass or plain  |
-| Printed books  | KAN-595 | 4 editions, 7 passages                   | One book was made at one place, and who printed it            |
 
 ```text
 data/danube-lands/
   residence-intervals.csv   princely seats
   vlach-mentions.csv        6th to 13th century
   hydronym-forms.csv        written forms of river names
-  corridors.geojson         routes across the Carpathians
   hydronym-derivations.csv  how scholars say each name reached Romanian
-  editions.csv  edition-places.csv  edition-people.csv  printers.csv
-                            printed books, 1508 to the 1560s
   evidence.csv              the charter, passage or study behind each row
   sources.csv  places.csv  princes.csv
 ```
 
 `npm run danube:validate` checks the tables, and runs inside `npm run build`.
-`npm run danube:test` tests the rules. A new table also has to be listed in
-`data/contracts/registry-sources.json`, which `npm run registries:validate` reads.
+`npm run danube:test` tests the rules.
 
 `sources.csv` also holds the sources for the
 [Transylvania programme](../transylvania/romanian-emergence-sources.md) that no row cites
@@ -51,10 +45,9 @@ yet. The early maps of the region are in [Maps before 1570](pre-1570-witnesses.m
   `possible`, `conjectural`, `unsupported`, `unknown`). Do not convert it to
   `high`, `medium` and `low`: the criteria differ.
 - **`origin_id`** is the record's number in the archived repository. The `ri-`, `vm-`,
-  `hf-`, `hd-`, `cor-`, `evidence-` and `bibliography_entry-` ids are unchanged. Never reuse or renumber an id.
+  `hf-`, `hd-` and `evidence-` ids are unchanged. Never reuse or renumber an id.
 - **`note`** keeps the archived record's reading notes word for word. They mention
-  `TCX-` tickets, `ADR` decisions and "the plan" from that repository. The printed
-  books are the exception: their notes were rewritten on the move.
+  `TCX-` tickets, `ADR` decisions and "the plan" from that repository.
 
 To record that you have read a page, set `locator_state` to `verified` and fill in
 `reviewer` and `review_date`. The validator refuses one without the other.
@@ -100,33 +93,6 @@ To record that you have read a page, set `locator_state` to `verified` and fill 
 - When the Corpus Nominum Daciae takes in rivers, give each form its
   `cnd_attestation_id`.
 
-### Corridors
-
-- A corridor is a schematic line with one point per place named in `via`. It says that a
-  connection ran this way. **It is not the course of a road**, and nothing was surveyed
-  or traced from a map, so `geometry_provenance` is always `generalized_editorial`.
-- No evidence is filed for any of the four yet. Until some is, a corridor stays at `low`
-  confidence and `candidate`. To file it, use the corridor's id as the `target_id` in
-  `evidence.csv`.
-- The file is unchanged from the archive, where it was the layer
-  [`layer-000001`](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/content/layer/layer-000001.yaml).
-- Confidence here is on the Atlas scale (`high`, `medium`, `low`), not the scale of the
-  tables.
-- A waypoint this repository already places must sit at the same coordinates. The other
-  waypoints are not place records, and their coordinates have no cited source.
-
-| Corridor                | Through                                                                |
-| ----------------------- | ---------------------------------------------------------------------- |
-| `cor-olt-red-tower`     | Sibiu, the Red Tower pass, Râmnicu Vâlcea, Curtea de Argeș, Târgoviște |
-| `cor-bran-rucar`        | Brașov, Bran, Rucăr, Câmpulung, Târgoviște                             |
-| `cor-oituz`             | Brașov, Târgu Secuiesc, the Oituz pass, Onești, Bacău                  |
-| `cor-targoviste-braila` | Târgoviște, Ploiești, Buzău, Brăila                                    |
-
-### Printed books
-
-The rules, the leads and what is still to do are in
-[The printing network](printing-network.md).
-
 ## Still to do
 
 **Before any of this is published**, someone has to read the cited pages and decide on
@@ -141,9 +107,6 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
 - **River names.** Find a form for the Someș, which has none. Add the other scholars'
   derivations: all eight so far come from Drăganu (1933). Decide whether the Maris,
   the Marisos and Jordanes's Aluta are contested identifications.
-- **Corridors.** File evidence for each one. The years 1400 to 1700 are one span given to
-  all four, with no source. Draw the Prahova valley route, which the archive names as
-  missing. Check that every waypoint was a stop in the period. Ploiești is worth checking first: Târgșor, a princely seat in these tables, is close to it.
 
 ## Not moved here
 
