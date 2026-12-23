@@ -150,3 +150,18 @@ def test_secure_edition_needs_a_page_someone_read(data, claim):
 def test_verified_locator_with_a_reader_passes(data):
     edit(data, "evidence", "evidence-000229", locator_state="verified", reviewer="A Reader", review_date="2027-01-10")
     assert errors() == []
+
+
+def test_settlement_years_need_the_records_own_century(data):
+    edit(data, "settlement-records", "ran-1026.05", valid_from="0301", valid_to="0400")
+    assert any("century_wording, valid_from and valid_to go together" in error for error in errors())
+
+
+def test_settlement_record_must_fall_in_the_period(data):
+    edit(data, "settlement-records", "ran-1026.05", filed_275_620="no")
+    assert any("nothing in the row places it between 271 and 1200" in error for error in errors())
+
+
+def test_settlement_record_names_a_known_source(data):
+    edit(data, "settlement-records", "ran-1026.05", source_id="src-nobody")
+    assert any("unknown source_id 'src-nobody'" in error for error in errors())

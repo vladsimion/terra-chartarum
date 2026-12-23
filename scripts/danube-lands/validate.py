@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""Validate the Danube lands research tables (KAN-554, KAN-558, KAN-559, KAN-595, KAN-596).
+"""Validate the Danube lands research tables (KAN-554, KAN-558, KAN-559, KAN-595, KAN-596, KAN-600).
 
 Five held datasets ported from the archived terra-chartarum-next, with the
-rules its build enforced on them:
+rules its build enforced on them, and one gathered since:
 
   residence-intervals   one prince at one princely seat, bounded by charters
   vlach-mentions        passages that place the Vlachs, or Romance speech
   hydronym-*            dated forms of river names, and scholars' derivations
   editions              where early printed books were made, and by whom
   corridors             schematic routes, each an ordered list of places
+  settlement-records    candidate sites copied from the national archaeological record
 
 `docs/danube-lands/README.md` explains the model. The rules exist so that a row
 can never say more than the evidence filed against it.
@@ -44,6 +45,7 @@ TABLES = {
     "hydronym-derivations": ("derivation_id", r"hd-\d{4}", ("river_id", "path")),
     "editions": ("edition_id", r"ed-[a-z0-9]+(?:-[a-z0-9]+)*", ("title", "language", "date", "survival", "produced_at", "produced_basis", "produced_confidence", "produced_evidence")),
     "corridors": ("corridor_id", r"cor-[a-z0-9]+(?:-[a-z0-9]+)*", ("name", "stops", "valid_from", "valid_to", "geometry_provenance", "geometry_confidence", "review_status", "citation")),
+    "settlement-records": ("record_id", r"ran-\d+\.\d+", ("source_id", "title", "county", "region", "site_kind", "periods_source", "filed_275_620", "link", "read_on", "review_status")),
 }
 
 # The scale these rows were graded on. It is not the shared high/medium/low, and
@@ -60,6 +62,9 @@ VOCABULARIES = {
     "location_status": {"located", "unlocated"},
     "reconstruction": {"yes", "no"},
     "contested": {"yes", "no"},
+    "filed_275_620": {"yes", "no"},
+    # Groups of modern counties, for sorting. They are not historical regions.
+    "region": {"transylvania", "north-west", "banat-arad", "oltenia"},
     "survival": {"surviving", "none_known", "unknown"},
     # `stated`: the book itself says so. `attributed`: scholarship assigns it.
     "produced_basis": {"stated", "attributed"},
@@ -322,6 +327,20 @@ def check_corridors(errors: list[str], rows: dict[str, Row], places: dict[str, R
             errors.append(f"{label}: a line through named stops allows only low geometry_confidence")
 
 
+def check_settlement_records(errors: list[str], rows: dict[str, Row], sources: dict[str, Row]) -> None:
+    for row_id, row in rows.items():
+        label = f"settlement-records[{row_id}]"
+        if row["source_id"] not in sources:
+            errors.append(f"{label}: unknown source_id '{row['source_id']}'")
+        # Years come only from a century the record itself names.
+        if len({bool(row[column]) for column in ("century_wording", "valid_from", "valid_to")}) > 1:
+            errors.append(f"{label}: century_wording, valid_from and valid_to go together")
+        elif row["valid_from"] and span(row["valid_from"])[0] > span(row["valid_to"])[1]:
+            errors.append(f"{label}: valid_to is before valid_from")
+        if row["filed_275_620"] == "no" and not row["early_medieval_wording"] and not row["century_wording"]:
+            errors.append(f"{label}: nothing in the row places it between 271 and 1200")
+
+
 def validate_inputs() -> tuple[list[str], dict[str, dict[str, Row]]]:
     errors: list[str] = []
     tables = load(errors)
@@ -361,6 +380,7 @@ def validate_inputs() -> tuple[list[str], dict[str, dict[str, Row]]]:
     )
     check_editions(errors, tables["editions"], tables["printers"], places, by_target)
     check_corridors(errors, tables["corridors"], places)
+    check_settlement_records(errors, tables["settlement-records"], tables["sources"])
     return errors, tables
 
 
