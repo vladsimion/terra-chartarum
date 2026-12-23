@@ -37,6 +37,12 @@ Register A2 · verdict verify · v2 · task T031 · **the highest priority: it h
    - Author's forename, year, issue and pages are still to be identified.
    - It is a lead to Westrem's number, not a substitute for it.
 
+## Added 23 December 2026 (KAN-593; drafted by AI, to be confirmed)
+
+Miller's transcription of 1896 (_Mappaemundi_ IV, pp. 16-17) has one Dacia, "Hec et Rusia", north of the Danube,
+and none in Scandinavia. It counts against the northern reading below. Details are in
+[the name ledger](../../../dacia/nomen-errans-ledger.md). Westrem has still not been read.
+
 ## What a photograph shows (17 December 2026; a lead, not a reading)
 
 **Copy looked at.**
