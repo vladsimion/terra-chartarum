@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">The Taste of a Place</title>
+  <desc id="desc">The outline of a volcano above a coast. A single curved label runs along its foot. Further down the coast an unlabelled town stands beside the sea.</desc>
+  <rect width="1200" height="630" fill="#0a0806"/>
+  <g fill="none" stroke="#e8dec5" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M560 330C640 300 690 210 742 128L770 140L798 126C846 206 900 292 1000 322"/>
+    <path d="M742 128L726 190M798 126L818 196M770 140L770 214M700 214L684 262M846 214L868 264" opacity=".45"/>
+    <path d="M1080 60C1052 130 1096 190 1066 250C1044 298 1072 342 1040 392C1010 440 962 430 920 476C884 516 820 520 772 566" stroke-width="3"/>
+    <path d="M1098 60C1070 132 1114 192 1084 254C1062 302 1090 346 1056 400C1024 450 976 442 934 488C898 528 834 534 788 578" opacity=".3"/>
+    <path d="M806 446h28v24h-28z"/>
+    <path d="M820 446v-14" />
+  </g>
+  <path id="foot" d="M556 372C680 430 868 430 1006 362" fill="none"/>
+  <text fill="#c4798c" font-family="serif" font-style="italic" font-size="34" letter-spacing="5"><textPath href="#foot" startOffset="50%" text-anchor="middle">Vigne de Catanesi</textPath></text>
+  <text x="80" y="486" fill="#e8dec5" font-family="serif" font-size="72">The Taste</text>
+  <text x="80" y="560" fill="#e8dec5" font-family="serif" font-size="72">of a Place</text>
+  <text x="84" y="600" fill="#c4798c" font-family="monospace" font-size="20" letter-spacing="3">WINE ON THE MAPS OF SICILY</text>
+</svg>

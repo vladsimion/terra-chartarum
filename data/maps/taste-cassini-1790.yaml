@@ -1,0 +1,37 @@
+# The Taste of a Place (KAN-537). Held with its essay.
+
+id: taste-cassini-1790
+releaseAt: '2099-01-01'
+room: map
+secondaryRooms:
+  - earth
+title: "L'Isola di Sicilia divisa nelle sue valli"
+year: 1790
+essaySlug: the-taste-of-a-place
+region: Sicily
+coords: [14.2, 37.55]
+blurb: 'Still letters the vineyards of Catania, and names Vittoria and li Scoglietti without a word on wine.'
+cartographer: 'Giovanni Maria Cassini'
+publisher: 'Calcografia Camerale, Rome'
+edition: '1790'
+medium: Engraved map
+custody: institutional
+repository: 'Boston Public Library, Norman B. Leventhal Map & Education Center'
+repositoryId: 'ww72bq207'
+sourceUrl: https://ark.digitalcommonwealth.org/ark:/50959/ww72bq207
+rightsStatement: 'No known copyright restrictions'
+attribution: 'Boston Public Library, Norman B. Leventhal Map & Education Center'
+images:
+  - src: /images/the-taste-of-a-place/cassini-vittoria.jpg
+    alt: "Part of the south coast on Cassini's map: la Vittoria with the sign of a town, and li Scoglietti lettered on the sea to its left. Neither has a note about wine."
+    credit: 'Boston Public Library, Norman B. Leventhal Map & Education Center; detail'
+    license: 'No known copyright restrictions'
+    iiif: https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:ww72bq21h/info.json
+uncertainties:
+  - field: attribution
+    question: "The label is close to Delisle's in wording. Which map Cassini followed has not been traced."
+    wouldResolve: 'A comparison with Italian maps printed between 1717 and 1790.'
+tags:
+  - Sicily
+  - wine
+  - vineyards

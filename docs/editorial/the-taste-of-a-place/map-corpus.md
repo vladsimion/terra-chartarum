@@ -125,8 +125,9 @@ scattered dots. Neither map explains the sign, so they should not be called vine
 
 **Marsala and Vittoria.** Marsala is named on all sixteen maps, sometimes as _Marsella_ (Blaeu,
 Lagniet) or _Marsalla_ (Cassini). Vittoria is on Delisle, Schmettau, Homann, Bellin, Zatta and Cassini,
-all of 1717 or later, and was not seen on the earlier ones. The absence may only mean
-old plates: Vittoria's founding date has to be checked first.
+all of 1717 or later, and was not seen on the earlier ones. The town was
+settled in 1607, so the plates made before then could not have shown it. On Magini, Blaeu, Lagniet, Cantelli, De Ram and
+Jaillot the town existed and is missing, perhaps because they follow older plates. Source: the [chronology](wine-source-chronology.md).
 
 ## Proposed captions
 

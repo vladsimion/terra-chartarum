@@ -1,0 +1,102 @@
+{
+  "slug": "the-taste-of-a-place",
+  "title": "The Taste of a Place",
+  "stage": "concept",
+  "programme": "taste-of-a-place",
+  "thesis": "Maps of Sicily between 1570 and 1790 recorded wine where a book had already given them a name for it, and missed it where only merchants knew. Their silence is mostly evidence about their sources, and very little about the vineyards.",
+  "whyThisSite": "Sixteen maps of one island, read whole, let a reader see one label pass from a book of 1558 to a map of 1790, while a trade documented in Malta stays off every sheet. It is a worked example of telling kinds of cartographic silence apart.",
+  "concept": {
+    "source": "https://vladsimion.atlassian.net/browse/KAN-531",
+    "logged": "2026-12-23"
+  },
+  "corpus": [
+    {
+      "id": "taste-mercator-1607",
+      "title": "Siciliae Regnum",
+      "maker": "Gerard Mercator",
+      "year": 1607,
+      "holding": "Stanford University Libraries, zb256fq5744",
+      "sourceUrl": "https://purl.stanford.edu/zb256fq5744",
+      "rights": "Public domain mark (Stanford University Libraries).",
+      "scanQuality": "IIIF image; the detail the essay uses is legible",
+      "hero": false
+    },
+    {
+      "id": "taste-lagniet-1674",
+      "title": "Royaume de Sicile",
+      "maker": "Jacques Lagniet",
+      "year": 1674,
+      "holding": "David Rumsey Map Collection, 15185.012",
+      "sourceUrl": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~344438~90112500",
+      "rights": "CC BY-NC-SA 3.0. Cleared for this essay by the author on 23 December 2026; same licence for the crop.",
+      "scanQuality": "IIIF image; the detail the essay uses is legible",
+      "hero": false
+    },
+    {
+      "id": "taste-cantelli-1682",
+      "title": "Isola e Regno di Sicilia",
+      "maker": "Giacomo Cantelli",
+      "year": 1682,
+      "holding": "David Rumsey Map Collection, 11438.123",
+      "sourceUrl": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~290609~90067227",
+      "rights": "CC BY-NC-SA 3.0. Cleared for this essay by the author on 23 December 2026; same licence for the crop.",
+      "scanQuality": "IIIF image; the detail the essay uses is legible",
+      "hero": true
+    },
+    {
+      "id": "taste-delisle-1717",
+      "title": "Carte de l'Isle et Royaume de Sicile",
+      "maker": "Guillaume Delisle",
+      "year": 1717,
+      "holding": "David Rumsey Map Collection, 4764.061",
+      "sourceUrl": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~2891~300023",
+      "rights": "CC BY-NC-SA 3.0. Cleared for this essay by the author on 23 December 2026; same licence for the crop.",
+      "scanQuality": "IIIF image; the detail the essay uses is legible",
+      "hero": false
+    },
+    {
+      "id": "taste-homann-1747",
+      "title": "Regni & Insulae Siciliae tabula geographica",
+      "maker": "Homann Heirs",
+      "year": 1747,
+      "holding": "David Rumsey Map Collection, 12138.024",
+      "sourceUrl": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~290978~90067331",
+      "rights": "CC BY-NC-SA 3.0. Cleared for this essay by the author on 23 December 2026; same licence for the crop.",
+      "scanQuality": "IIIF image; the detail the essay uses is legible",
+      "hero": false
+    },
+    {
+      "id": "taste-zatta-1782",
+      "title": "L'Isola di Sicilia divisa nelle sue valli",
+      "maker": "Antonio Zatta",
+      "year": 1782,
+      "holding": "David Rumsey Map Collection, 11598.191",
+      "sourceUrl": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~295436~90066580",
+      "rights": "CC BY-NC-SA 3.0. Cleared for this essay by the author on 23 December 2026; same licence for the crop.",
+      "scanQuality": "IIIF image; the detail the essay uses is legible",
+      "hero": false
+    },
+    {
+      "id": "taste-cassini-1790",
+      "title": "L'Isola di Sicilia divisa nelle sue valli",
+      "maker": "Giovanni Maria Cassini",
+      "year": 1790,
+      "holding": "Boston Public Library, Norman B. Leventhal Map & Education Center, ww72bq207",
+      "sourceUrl": "https://ark.digitalcommonwealth.org/ark:/50959/ww72bq207",
+      "rights": "No known copyright restrictions.",
+      "scanQuality": "IIIF image; the detail the essay uses is legible",
+      "hero": false
+    },
+    {
+      "id": "taste-bellin-1764",
+      "title": "Isle de Sicile",
+      "maker": "Jacques-Nicolas Bellin",
+      "year": 1764,
+      "holding": "David Rumsey Map Collection, 6903.449",
+      "sourceUrl": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~233463~5509879",
+      "rights": "CC BY-NC-SA 3.0. Discussed and not reproduced.",
+      "scanQuality": "IIIF image; Vigne di Catania is legible",
+      "hero": false
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+# The Taste of a Place (KAN-537). Held with its essay.
+
+id: taste-mercator-1607
+releaseAt: '2099-01-01'
+room: map
+secondaryRooms:
+  - earth
+title: 'Siciliae Regnum'
+year: 1607
+essaySlug: the-taste-of-a-place
+region: Sicily
+coords: [14.2, 37.55]
+blurb: 'The atlas text praises Sicilian wine. The engraved map carries trees on Etna and no word for vines.'
+cartographer: 'Gerard Mercator'
+publisher: 'Jodocus Hondius, Amsterdam'
+edition: "Plate of Mercator's; this impression is from a Janssonius atlas of 1639"
+medium: Engraved map
+custody: institutional
+repository: 'Stanford University Libraries'
+repositoryId: 'zb256fq5744'
+sourceUrl: https://purl.stanford.edu/zb256fq5744
+rightsStatement: 'Public domain mark (Stanford University Libraries)'
+attribution: 'Stanford University Libraries'
+images:
+  - src: /images/the-taste-of-a-place/mercator-etna.jpg
+    alt: "Mercator's engraving of eastern Sicily: Etna in flames, small trees on its slopes, towns and rivers named, and no word for vines or wine."
+    credit: 'Stanford University Libraries; detail'
+    license: 'Public domain'
+    iiif: https://stacks.stanford.edu/image/iiif/zb256fq5744%2Fzb256fq5744_00_0001/info.json
+uncertainties:
+  - field: date
+    question: 'The plate was cut before the 1607 atlas and printed for decades after it. 1607 is the year of the atlas whose text the essay quotes, and the copy shown is of 1639.'
+    wouldResolve: 'Comparing the Stanford copy with the 1607 impression in the Rumsey collection, list no. 10501.428.'
+tags:
+  - Sicily
+  - wine
+  - vineyards

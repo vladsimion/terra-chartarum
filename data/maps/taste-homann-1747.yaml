@@ -1,0 +1,37 @@
+# The Taste of a Place (KAN-537). Held with its essay.
+
+id: taste-homann-1747
+releaseAt: '2099-01-01'
+room: map
+secondaryRooms:
+  - earth
+title: 'Regni & Insulae Siciliae tabula geographica'
+year: 1747
+essaySlug: the-taste-of-a-place
+region: Sicily
+coords: [14.2, 37.55]
+blurb: "A reduction of Schmettau's survey. It names the villages of Etna one by one and has no vineyard label."
+cartographer: 'Homann Heirs'
+publisher: 'Homann Heirs, Nuremberg'
+edition: '1747'
+medium: Engraved map
+custody: institutional
+repository: 'David Rumsey Map Collection'
+repositoryId: '12138.024'
+sourceUrl: https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~290978~90067331
+rightsStatement: 'CC BY-NC-SA 3.0'
+attribution: 'David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries'
+images:
+  - src: /images/the-taste-of-a-place/homann-etna.jpg
+    alt: "The Homann heirs' map around Mount Etna, crowded with the names of single villages and without any label for vineyards."
+    credit: 'David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries; detail'
+    license: 'CC BY-NC-SA 3.0'
+    iiif: https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~290978~90067331/info.json
+uncertainties:
+  - field: attribution
+    question: "What the reduction dropped from Schmettau's larger map has only been compared from an image that is not a library's."
+    wouldResolve: "A library scan of Schmettau's printed map."
+tags:
+  - Sicily
+  - wine
+  - vineyards
