@@ -15,7 +15,7 @@ Atlas, cited by an essay or shown to readers.
 | Princely seats | KAN-554 | 89 intervals, 169 charters               | One prince is attested holding court at one seat over a span  |
 | Vlach mentions | KAN-558 | 14 mentions, 15 passages                 | One source places the Vlachs, or Romance speech, at one place |
 | River names    | KAN-559 | 11 forms, 8 derivations with 8 citations | One source writes a river's name in one form, at one date     |
-| Printing       | KAN-595 | 6 editions, 4 printers, 17 citations     | One edition was made at one place, by one printer             |
+| Printing       | KAN-595 | 6 editions, 4 printers, 19 citations     | One edition was made at one place, by one printer             |
 | Corridors      | KAN-596 | 5 corridors, 18 citations                | A route joined these places, in this order                    |
 
 ```text
@@ -147,39 +147,41 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
 - **River names.** Find a form for the Someș, which has none. Add the other scholars'
   derivations: all eight so far come from Drăganu (1933). Decide whether the Maris,
   the Marisos and Jordanes's Aluta are contested identifications.
-- **Printing network (KAN-598).** The seven citations to _Bibliografia românească veche_
-  I were checked on the page on 2026-12-23. The other ten are still to be read. Two of
-  their books have not been reached: the 1961 facsimile of the 1508 Liturghier with
-  Panaitescu's study, and Demény and Demény (1986) on the 1544 catechism.
+- **Printing network (KAN-598).** Seven of the 19 citations are verified. The other twelve
+  are still to be read by a person. All but one can be read online. The exception is
+  Demény and Demény (1986) on the 1544 catechism, which has not been reached; the two
+  documents behind the catechism are already verified from BRV I.
 - **Where Macarie printed.** The editor's decision (2026-12-23): the 1508 book stays at
   Dealu Monastery, the strongest consensus, and those of 1510 and 1512 at Târgoviște, as
   the catalogues list them. Wherever they are drawn, say that Macarie may have gone on
   working at the monastery, just outside the town: Erich and Vârgolici (2009, p. 149) place
-  all three there. No source read so far says that the press moved. Panaitescu's study is
-  still to be read on this.
-- **Copies of the 1508 edition.** The count is 12 if Moscow holds four copies, not five.
-  [Negoiță](https://mapping.apjan.co/item/the-slavonic-leitourgikon-of-macarie-1508) says
-  12 but names 13, with five in Russia.
-  [Pavel](https://www.diacronia.ro/ro/indexing/details/B12/pdf/03) (2012, p. 32) counts 11
-  in public libraries, with two each at the State Library and the State Historical Museum
-  in Moscow. Hilandar, which Pavel leaves out, makes 12.
+  all three there, and so do Eșanu and Eșanu (2015, pp. 29, 37 and 40). No source read so
+  far says that the press moved. Panaitescu's study of 1961 has not been reached, and
+  reports of his view conflict: Erich and Vârgolici (p. 146) list him for Bistrița,
+  [Petrescu](https://www.diacronia.ro/indexing/details/A22726/pdf) (2015) for Târgoviște
+  or Dealu. [Mareș](https://dspace.bcu-iasi.ro/handle/123456789/29482) (2010, p. 279) calls
+  Târgoviște an opinion that nothing has proved.
+- **Copies of the 1508 edition.** Eleven are known for certain, by the survey of
+  [Eșanu and Eșanu](https://ibn.idsi.md/sites/default/files/imag_file/Anuarul%20nr.%204-1-21-64.pdf)
+  (2015, pp. 29–37). The five in Romania are also in the
+  [national catalogue](http://cimec.ro/carte/cartev/liturghier.htm).
 
-  | Holder                                 | Copies | Described in                     |
-  | -------------------------------------- | ------ | -------------------------------- |
-  | Romanian Academy, Bucharest            | 3      | Erich and Vârgolici, pp. 153–154 |
-  | National Library of Romania, Bucharest | 1      | Erich and Vârgolici, p. 154      |
-  | Orthodox Metropolitan Library, Sibiu   | 1      | Erich and Vârgolici, p. 154      |
-  | State Library, Moscow                  | 2      | Pavel, p. 32 (count only)        |
-  | State Historical Museum, Moscow        | 2      | Pavel, p. 32 (count only)        |
-  | National Library of Serbia, Belgrade   | 1      | Pavel, p. 32 (count only)        |
-  | Széchényi Library, Budapest            | 1      | Pavel, p. 32 (count only)        |
-  | Hilandar Monastery, Mount Athos        | 1      | Negoiță (count only)             |
+  | Holder                                 | Copies | Shelf mark                | Page  |
+  | -------------------------------------- | ------ | ------------------------- | ----- |
+  | Romanian Academy, Bucharest            | 3      | II.170567 CRV 1, inv. 1–3 | 30–31 |
+  | National Library of Romania, Bucharest | 1      | CR XVI II 2, inv. 567560  | 31–32 |
+  | Orthodox Metropolitan Library, Sibiu   | 1      | inv. I/1                  | 32    |
+  | Regional Library, Ruse                 | 1      | not given                 | 32–33 |
+  | State Library, Moscow                  | 2      | 3021 and 4452             | 33    |
+  | State Historical Museum, Moscow        | 2      | Меньш. 1422 and 1423      | 33–34 |
+  | Hungarian National Museum, Budapest    | 1      | not given                 | 35    |
 
-  The [Bulgarian Patriarchate](https://bg-patriarshia.bg/news/515-g-ot-otpechatvaneto-na-sluzhebnika-na-yerom-makariy-1508)
-  also reports a copy at Ruse, which came from Hilandar in the 19th century. It may be a
-  13th, or the one counted at Hilandar. No holder's catalogue has been read, and only the
-  Sibiu copy has a start date (given on 8 November 1898, Old Style). So copies have no
-  table yet. When they do, each needs a holder and a start date, and an edition marked
+  Earlier lists differ for reasons that can be seen. Pavel (2012, p. 32) counts a copy at
+  Belgrade, but all three there burned in April 1941 (p. 35), and leaves out Ruse.
+  Negoiță counts one at Hilandar: the Ruse copy came from there, and the survey lists only
+  the 1510 Octoih at Hilandar today. Pavel puts the Budapest copy in the Széchényi Library.
+  Copies have no table yet: each needs a holder and a start date, and few have one (Sibiu,
+  8 November 1898, Old Style; one of the Historical Museum's, 1905). An edition marked
   `none_known` can have no current copy.
 
 - **Coresi's first editions.** They are the Octoih printed at Brașov with Oprea, 12 June
@@ -187,7 +189,9 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
   1557 to 30 July 1558. The dates are from
   [Drăgulescu](https://www.diacronia.ro/indexing/details/A26113/pdf) (2016). The epilogues have to be
   read before either gets a row. BRV I (1903) has neither under these dates.
-- **Printers' life dates.** None of the sources read gives any, for any of the four.
+- **Printers' life dates.** None is recorded. For Macarie the literature disagrees: some
+  give a birth about 1450 or 1455 and a death in 1521, others no dates (Eșanu and Eșanu,
+  p. 21). Nothing has been found for the other three.
 - **Corridors (KAN-599).** All 18 citations are verified, and the stops'
   coordinates are confirmed. Still open:
   - **The Olt route.** No source read joins Râmnicu Vâlcea, Curtea de Argeș and

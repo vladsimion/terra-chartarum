@@ -1,5 +1,5 @@
 printer_id,origin_id,reference_name,names,note
-prs-macarie,person-000001,Macarie,ro:Macarie,"No source read so far gives life dates, so none is written. Whether this is the Macarie who printed at Cetinje in 1493 to 1496 is disputed: Negoiță thinks it the most plausible view."
+prs-macarie,person-000001,Macarie,ro:Macarie,"No life dates are written, because the literature disagrees: Eșanu and Eșanu (2015, p. 21) report a birth about 1450 or 1455 and a death at Târgoviște in 1521 as the view of some, while others give no dates. Whether this is the Macarie who printed at Cetinje in 1493 to 1496 is disputed: Negoiță thinks it the most plausible view."
 prs-moisi,,Moisi,ro:Moisi,"A monk, known from the colophon of the 1545 Molitvenic. No life dates recorded."
 prs-dimitrije-ljubavic,person-000002,Dimitrije Ljubavić,sr:Dimitrije Ljubavić|ro:Dimitrie Liubavici,"No life dates recorded. In the 1547 Apostol he calls himself Dimitrije the logothete, Božidar's grandson or nephew (nepotul)."
 prs-coresi,person-000003,Coresi,ro:Coresi,"No life dates recorded. No edition is linked to Coresi yet: see ""Still to do"" in docs/danube-lands/README.md."
