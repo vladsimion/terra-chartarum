@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rule tests for the Danube lands tables (KAN-554, KAN-558, KAN-559).
+"""Rule tests for the Danube lands tables (KAN-554, KAN-558, KAN-559, KAN-596).
 
 Each test breaks one rule in a private copy of the committed tables and asserts
 that the validator names it. Run with `npm run danube:test`.
@@ -101,6 +101,11 @@ BROKEN = {
     "secure form nobody read": ("hydronym-forms", "hf-0001", {"confidence": "secure"}, "secure needs a verified locator"),
     "derivation without a scholar": ("evidence", "evidence-000140", {"evidence_type": "archival"}, "citing the scholar"),
     "unexplained path": ("hydronym-derivations", "hd-0001", {"path": "other", "note": ""}, "path other needs a note"),
+    "corridor of one stop": ("corridors", "cor-oituz", {"stops": "plc-brasov"}, "two or more places"),
+    "corridor through one place twice": ("corridors", "cor-oituz", {"stops": "plc-brasov|plc-bacau|plc-brasov"}, "each named once"),
+    "corridor through a region": ("corridors", "cor-oituz", {"stops": "plc-brasov|plc-haemus"}, "stop 'plc-haemus' is not a located place"),
+    "corridor claimed as traced": ("corridors", "cor-oituz", {"geometry_provenance": "georeferenced_trace"}, "is not in the vocabulary"),
+    "corridor drawn with confidence": ("corridors", "cor-oituz", {"geometry_confidence": "medium"}, "allows only low"),
 }
 
 

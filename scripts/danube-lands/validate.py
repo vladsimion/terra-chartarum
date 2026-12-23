@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Validate the Danube lands research tables (KAN-554, KAN-558, KAN-559).
+"""Validate the Danube lands research tables (KAN-554, KAN-558, KAN-559, KAN-596).
 
-Three held datasets ported from the archived terra-chartarum-next, with the
+Four held datasets ported from the archived terra-chartarum-next, with the
 rules its build enforced on them:
 
   residence-intervals   one prince at one princely seat, bounded by charters
   vlach-mentions        passages that place the Vlachs, or Romance speech
   hydronym-*            dated forms of river names, and scholars' derivations
+  corridors             schematic routes, each an ordered list of places
 
 `docs/danube-lands/README.md` explains the model. The rules exist so that a row
 can never say more than the evidence filed against it.
@@ -39,6 +40,7 @@ TABLES = {
     "vlach-mentions": ("mention_id", r"vm-\d{4}", ("kind", "place_id", "valid_from", "valid_to", "confidence", "contested")),
     "hydronym-forms": ("form_id", r"hf-\d{4}", ("river_id", "source_id", "form", "form_language", "valid_from", "valid_to", "locator", "locator_state", "confidence", "contested")),
     "hydronym-derivations": ("derivation_id", r"hd-\d{4}", ("river_id", "path")),
+    "corridors": ("corridor_id", r"cor-[a-z0-9]+(?:-[a-z0-9]+)*", ("name", "stops", "valid_from", "valid_to", "geometry_provenance", "geometry_confidence", "review_status", "citation")),
 }
 
 # The scale these rows were graded on. It is not the shared high/medium/low, and
@@ -55,6 +57,12 @@ VOCABULARIES = {
     "location_status": {"located", "unlocated"},
     "reconstruction": {"yes", "no"},
     "contested": {"yes", "no"},
+    # The only provenance a line through named stops can have. A traced or surveyed
+    # course needs its own geometry, which this table does not hold.
+    "geometry_provenance": {"generalized_editorial"},
+    # The archived layer's own scale for how far to trust the drawn line.
+    "geometry_confidence": {"high", "medium", "low"},
+    "review_status": {"candidate", "reviewed"},
 }
 
 # The part of EDTF these tables use: a year, month or day, optionally approximate.
@@ -267,6 +275,19 @@ def check_hydronyms(
             errors.append(f"{label}: path other needs a note")
 
 
+def check_corridors(errors: list[str], rows: dict[str, Row], places: dict[str, Row]) -> None:
+    for row_id, row in rows.items():
+        label = f"corridors[{row_id}]"
+        stops = row["stops"].split("|")
+        if len(stops) < 2 or len(set(stops)) < len(stops):
+            errors.append(f"{label}: stops needs two or more places, each named once")
+        for stop in stops:
+            if places.get(stop, {}).get("location_status") != "located":
+                errors.append(f"{label}: stop '{stop}' is not a located place")
+        if row["geometry_confidence"] != "low":
+            errors.append(f"{label}: a line through named stops allows only low geometry_confidence")
+
+
 def validate_inputs() -> tuple[list[str], dict[str, dict[str, Row]]]:
     errors: list[str] = []
     tables = load(errors)
@@ -279,7 +300,7 @@ def validate_inputs() -> tuple[list[str], dict[str, dict[str, Row]]]:
     places = {**cnd, **tables["places"]}
     targets = {
         row_id
-        for name in ("residence-intervals", "vlach-mentions", "hydronym-derivations")
+        for name in ("residence-intervals", "vlach-mentions", "hydronym-derivations", "corridors")
         for row_id in tables[name]
     }
     by_target: dict[str, list[Row]] = {}
@@ -293,13 +314,14 @@ def validate_inputs() -> tuple[list[str], dict[str, dict[str, Row]]]:
     check_places(errors, tables["places"], cnd)
     for name in ("evidence", "hydronym-forms"):
         check_locators(errors, name, tables[name])
-    for name in ("residence-intervals", "vlach-mentions", "hydronym-forms"):
+    for name in ("residence-intervals", "vlach-mentions", "hydronym-forms", "corridors"):
         check_order(errors, name, tables[name])
     check_intervals(errors, tables["residence-intervals"], tables["princes"], places, by_target)
     check_mentions(errors, tables["vlach-mentions"], places, by_target)
     check_hydronyms(
         errors, tables["hydronym-forms"], tables["hydronym-derivations"], tables["sources"], places, by_target
     )
+    check_corridors(errors, tables["corridors"], places)
     return errors, tables
 
 

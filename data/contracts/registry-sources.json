@@ -325,6 +325,17 @@
       }
     },
     {
+      "name": "dnl-corridors",
+      "authority": "dnl",
+      "family": "route",
+      "idField": "corridor_id",
+      "idPattern": "^cor-[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "source": {
+        "format": "csv",
+        "path": "data/danube-lands/corridors.csv"
+      }
+    },
+    {
       "name": "hse-places",
       "authority": "hse",
       "family": "place",

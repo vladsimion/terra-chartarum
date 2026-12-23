@@ -1,11 +1,11 @@
-# Danube lands: princely seats, Vlach mentions and river names
+# Danube lands: princely seats, Vlach mentions, river names and corridors
 
-Three research datasets that were built in `terra-chartarum-next` and moved here
+Four research datasets that were built in `terra-chartarum-next` and moved here
 when that repository was archived. They serve two programmes: Wallachia and
 Moldavia (KAN-541) and Transylvania (KAN-540).
 
 **Status: held research. No person has read any of the pages cited.** The rows were
-proposed by AI, mostly from machine-read (OCR) text. Some dates and the first summaries
+proposed by AI, mostly from machine-read (OCR) text. The corridors cite no source at all. Some dates and the first summaries
 come from general knowledge, as the notes say. Every locator is `pending`. Nothing here is drawn on the
 Atlas, cited by an essay or shown to readers.
 
@@ -14,6 +14,7 @@ Atlas, cited by an essay or shown to readers.
 | Princely seats | KAN-554 | 89 intervals, 169 charters               | One prince is attested holding court at one seat over a span  |
 | Vlach mentions | KAN-558 | 14 mentions, 15 passages                 | One source places the Vlachs, or Romance speech, at one place |
 | River names    | KAN-559 | 11 forms, 8 derivations with 8 citations | One source writes a river's name in one form, at one date     |
+| Corridors      | KAN-596 | 4 corridors                              | A route joined these places, in this order                    |
 
 ```text
 data/danube-lands/
@@ -21,6 +22,7 @@ data/danube-lands/
   vlach-mentions.csv        6th to 13th century
   hydronym-forms.csv        written forms of river names
   hydronym-derivations.csv  how scholars say each name reached Romanian
+  corridors.csv             schematic routes across the Carpathians
   evidence.csv              the charter, passage or study behind each row
   sources.csv  places.csv  princes.csv
 ```
@@ -34,14 +36,16 @@ data/danube-lands/
   study, and `target_id` names the row it supports. River-name forms carry their own
   source and locator instead.
 - **Places already in the Corpus Nominum Daciae are referenced, not copied.** The
-  five main seats are in `data/dacia/places.csv`. `places.csv` here holds the rest.
+  five main seats, and six of the corridor stops, are in `data/dacia/places.csv`. `places.csv` here holds the rest.
 - **Dates** are EDTF: a year, month or day, with `~` for approximate. Negative years
   are astronomical, so `-0439` is 440 BC.
 - **Confidence** uses the scale the rows were graded on (`secure`, `probable`,
   `possible`, `conjectural`, `unsupported`, `unknown`). Do not convert it to
   `high`, `medium` and `low`: the criteria differ.
+- **`geometry_confidence`** on a corridor is a different scale again (`high`, `medium`,
+  `low`). It rates the drawn line, not whether the route was used.
 - **`origin_id`** is the record's number in the archived repository. The `ri-`, `vm-`,
-  `hf-`, `hd-` and `evidence-` ids are unchanged. Never reuse or renumber an id.
+  `hf-`, `hd-`, `cor-` and `evidence-` ids are unchanged. Never reuse or renumber an id.
 - **`note`** keeps the archived record's reading notes word for word. They mention
   `TCX-` tickets, `ADR` decisions and "the plan" from that repository.
 
@@ -89,6 +93,16 @@ To record that you have read a page, set `locator_state` to `verified` and fill 
 - When the Corpus Nominum Daciae takes in rivers, give each form its
   `cnd_attestation_id`.
 
+### Corridors
+
+- A corridor says that a connection ran this way. It is not the course of a road: the
+  line only joins the places in `stops`, in order. Say so wherever it is drawn.
+- `stops` is the geometry. To move a line, correct the place.
+- `geometry_provenance` is always `generalized_editorial` and `geometry_confidence`
+  always `low`. A surveyed or traced course needs its own geometry, not a row here.
+- The span 1400 to 1700 is the archived layer's editorial envelope. No source dates it.
+- A source for a route goes in `evidence.csv`, with the corridor as `target_id`.
+
 ## Still to do
 
 **Before any of this is published**, someone has to read the cited pages and decide on
@@ -103,9 +117,16 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
 - **River names.** Find a form for the Someș, which has none. Add the other scholars'
   derivations: all eight so far come from Drăganu (1933). Decide whether the Maris,
   the Marisos and Jordanes's Aluta are contested identifications.
+- **Corridors.** File evidence for each route, and for its dates. Confirm the ten stops
+  added to `places.csv`. Add the Prahova valley route, the other way from Brașov to
+  Târgoviște.
 
 ## Not moved here
 
+- **The corridor layer's GeoJSON (KAN-596).** Its lines are rebuilt exactly by joining
+  `stops`. The [original](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/data/layers/layer-000001.geojson)
+  and its [layer record](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/content/layer/layer-000001.yaml)
+  stay in the archive.
 - **"Dacia" as a moving name (KAN-560).** Merged into the Corpus Nominum Daciae
   instead: see [the Nomen Errans ledger](../dacia/nomen-errans-ledger.md#merged-from-the-archived-dacia-layer-kan-560).
 - **The research plans**, with the reading of each volume, stay in the archive:
