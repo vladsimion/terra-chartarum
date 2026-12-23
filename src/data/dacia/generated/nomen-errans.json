@@ -289,6 +289,53 @@
     },
     {
       "atlas": {
+        "coverage": "no_layer_yet",
+        "feature": null,
+        "layers": [],
+        "note": "The map letters Dacia north of the Danube but draws no extent the Atlas could compile. The Trajanic baseline would show a province the map does not claim to show.",
+        "reviewState": "normalized",
+        "year": null
+      },
+      "confidence": "medium",
+      "confidenceDefinition": "Supported, but through a chain the editor has not closed to the witness.",
+      "confidenceLabel": "Medium",
+      "datePrecision": "circa",
+      "datePrecisionLabel": "Circa",
+      "fateClass": "applicatio",
+      "fateClassDefinition": "The name is applied to a new administrative or institutional entity.",
+      "fateClassLabel": "Applicatio",
+      "id": "nmu-dacia-hereford",
+      "institution": "Latin geographical usage",
+      "lexicalForm": "Dacia",
+      "locator": "North of the Danube, read through Bevan and Phillott, Mediaeval Geography (London, 1873), pp. 137-138; the single membrane has no folio or sheet division",
+      "locatorType": "whole_work",
+      "locatorTypeLabel": "Whole work",
+      "note": "Bevan and Phillott, Mediaeval Geography (London, 1873), p. 137: \"Northward of Moesia and of the Danube lies Dacia\", with the words \"hec et Rusia\" added, they surmise to avoid confusion with Denmark. They record no other Dacia: the Danes appear in \"Terminus Danorum et Saxonum\" (p. 157) and of Scandinavia only Norway is named, as Noreya (p. 158). Checked on page images of the book, pp. 137-138 and 157-158, not on the map. Not compared with Westrem's transcription (2001). fate_class is proposed.",
+      "periodFrom": 1300,
+      "periodLabel": "c. 1300",
+      "periodTo": 1300,
+      "referentKind": "region",
+      "referentKindLabel": "Region",
+      "referentLabel": "Dacia north of the Danube, glossed \"hec et Rusia\"",
+      "referentPlaceId": null,
+      "reviewDate": "2026-12-22",
+      "reviewState": "reviewed",
+      "reviewer": "Vlad Simion",
+      "source": {
+        "citation": "Hereford Mappa Mundi",
+        "creator": "Circle of Richard of Haldingham (attrib.)",
+        "dateLabel": "c. A.D. 1300",
+        "family": "mappa_mundi",
+        "id": "src-hereford-mappa",
+        "repository": "Hereford Cathedral",
+        "reviewState": "normalized",
+        "rightsStatement": "public_domain",
+        "shortTitle": "Herefordia",
+        "title": "Hereford Mappa Mundi"
+      }
+    },
+    {
+      "atlas": {
         "coverage": "in_coverage",
         "feature": "att-0006",
         "layers": [
@@ -436,13 +483,6 @@
       "fateClassLabel": "Translatio",
       "id": "nmu-dacia-ecclesiastical",
       "referentLabel": "The Scandinavian province represented at the Dominican general chapter",
-      "reviewState": "normalized"
-    },
-    {
-      "fateClass": "applicatio",
-      "fateClassLabel": "Applicatio",
-      "id": "nmu-dacia-hereford",
-      "referentLabel": "Dacia north of the Danube, glossed \"hec et Rusia\"",
       "reviewState": "normalized"
     },
     {

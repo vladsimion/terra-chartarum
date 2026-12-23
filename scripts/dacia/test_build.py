@@ -354,7 +354,7 @@ def test_the_flow_never_draws_an_unreviewed_relationship():
         "nue-dacia-aureliana-mediterranea",
     }
     # Every withheld edge needs a reason, and each reason has to be the only one
-    # for some edge. The two edges to the late provinces (KAN-560) join visible
+    # for some edge. The edges to the two late provinces and to Hereford join visible
     # nodes, so only their own review state keeps them off the figure.
     only_endpoint, only_review = set(), set()
     for relation in slice_["withheldRelations"]:
@@ -371,7 +371,11 @@ def test_the_flow_never_draws_an_unreviewed_relationship():
         "nue-dacia-coin-scandinavia",
         "nue-dacia-diocese-scandinavia",
     }
-    assert only_review == {"nue-dacia-aureliana-ripensis", "nue-dacia-aureliana-mediterranea"}
+    assert only_review == {
+        "nue-dacia-aureliana-ripensis",
+        "nue-dacia-aureliana-mediterranea",
+        "nue-dacia-province-hereford",
+    }
 
 
 def test_a_reviewed_relationship_reaches_the_flow_from_the_ledger():
