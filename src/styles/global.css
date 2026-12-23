@@ -59,18 +59,52 @@
     text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
   }
   /* Running text of a native essay. Tailwind's reset zeroes every block margin,
-     so the flow is restored here. Only direct children of the essay and its
-     sections match: islands lay out their own insides. :where() keeps the
+     so the flow is restored here. Only direct children of the essay, its
+     sections and the two wrappers that hold authored prose (the lapidarium and
+     scrollytelling steps) match: other islands lay out their own insides. :where() keeps the
      specificity at a bare element's, so any component class still wins. */
-  :where(.native-essay, .essay-section) > :is(p, ul, ol, blockquote) {
+  :where(.native-essay, .essay-section, .lapidarium, [data-scrolly-step])
+    > :is(p, ul, ol, blockquote) {
     max-width: var(--essay-text-max);
     margin-block: 0 1.1em;
   }
-  :where(.native-essay, .essay-section) > :is(ul, ol) > li + li {
+  :where(.native-essay, .essay-section, .lapidarium, [data-scrolly-step]) > :is(ul, ol) > li + li {
     margin-block-start: 0.4em;
   }
-  :where(.native-essay, .essay-section) > :is(h1, h2, h3, h4) {
-    margin-block: 2em 0.7em;
+  /* The reset also strips list markers and sets every heading at body size. */
+  :where(.native-essay, .essay-section, .lapidarium, [data-scrolly-step]) > :is(ul, ol) {
+    padding-inline-start: 1.4em;
+    list-style: disc;
+  }
+  :where(.native-essay, .essay-section, .lapidarium, [data-scrolly-step]) > ol {
+    list-style: decimal;
+  }
+  :where(.native-essay, .essay-section, .lapidarium, [data-scrolly-step])
+    > :is(ul, ol)
+    > li::marker {
+    color: var(--ink-muted);
+  }
+  :where(.native-essay, .essay-section, .lapidarium, [data-scrolly-step]) > :is(h1, h2, h3, h4) {
+    margin-block: 1.6em 0.6em;
+  }
+  :where(.native-essay) > h1,
+  :where(.native-essay) > h1 + h2 {
+    margin-block-start: 0;
+  }
+  :where([data-scrolly-step]) > :first-child {
+    margin-block-start: 0;
+  }
+  :where([data-scrolly-step]) > :last-child {
+    margin-block-end: 0;
+  }
+  :where(.native-essay) > h1 {
+    font-size: var(--step-4);
+  }
+  :where(.native-essay, .essay-section, .lapidarium, .section-head) > h2 {
+    font-size: var(--step-2);
+  }
+  :where(.native-essay, .essay-section, .lapidarium, .section-head) > h3 {
+    font-size: var(--step-1);
   }
   :where(.native-essay) > section:where(.essay-section) {
     margin-block-start: 3rem;

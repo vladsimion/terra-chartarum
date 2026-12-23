@@ -136,6 +136,31 @@ test.describe('editorial content width', () => {
     }
   });
 
+  test('essay headings step up in size and lists carry their markers', async ({ page }) => {
+    await page.setViewportSize(VIEWPORTS[0]);
+    await page.goto('/essays/dacia/');
+    const type = await page.evaluate(() => {
+      const size = (selector: string) =>
+        parseFloat(getComputedStyle(document.querySelector(selector)!).fontSize);
+      return {
+        chapter: size('.section-title'),
+        subhead: size('.essay-section > h3'),
+        body: size('.essay-section > p'),
+        marker: getComputedStyle(document.querySelector('.native-essay > ul')!).listStyleType,
+        rooms: getComputedStyle(document.querySelector('.section-rooms')!).listStyleType,
+      };
+    });
+    expect(type.chapter).toBeGreaterThan(type.subhead);
+    expect(type.subhead).toBeGreaterThan(type.body);
+    expect(type.marker).toBe('disc');
+    expect(type.rooms, 'room chips are not a bulleted list').toBe('none');
+
+    // The lapidarium wraps authored prose, so the essay's text rules reach into it.
+    const essay = await boxOf(page, '.native-essay');
+    const stela = await boxOf(page, '.lapidarium > p:not([class])');
+    expect(stela.width).toBeLessThan(essay.contentWidth * 0.7);
+  });
+
   test('deliberate narrow blocks keep their own measure', async ({ page }) => {
     await page.setViewportSize(VIEWPORTS[0]);
 
