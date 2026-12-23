@@ -1,0 +1,76 @@
+# The 1740s survey sheet of Fuerteventura (KAN-587)
+
+For the field note _Fuerteventura: From Sea to Land_ (KAN-582).
+
+**Status: drafted by AI, 23 December 2026.** Nobody has seen the sheet or the 1997 edition.
+Everything here comes from two reviews, the author of the edition's own blog and library
+records. A person has to confirm it.
+
+## Verdict
+
+**The sheet exists, but it is not Riviere's own work, and its image is not cleared.** It is
+attributed to Claudio de Lisle, one of Riviere's engineers. Use Torriani's map as the third
+map ([Torriani](torriani.md)) and mention the survey in the text.
+
+## What is known
+
+| Question                           | Answer                                                                                                                                  | Source                                                                                                                                               |
+| ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Is there a Fuerteventura sheet?    | Yes, at 1:72,000, the largest scale used for the island in the 18th and 19th centuries                                                  | Tous Meliá, [blog on his 2018 atlas](http://cartocan.blogspot.com/2018/04/fuerteventura-traves-de-la-cartografia.html)                               |
+| Who made it?                       | Attributed to Captain Claudio de Lisle, with the help of Captain Manuel Hernández                                                       | The same                                                                                                                                             |
+| When?                              | **The sources disagree: about 1743, or mostly 1745.** See below                                                                         | Tous Meliá; Capel                                                                                                                                    |
+| Where is it?                       | The set's maps and plans are in the map library of the Servicio Geográfico del Ejército, Madrid, now the Centro Geográfico del Ejército | [Page on the edition](https://amigos25julio.com/descripcin-geogrfica-de-las-islas-canarias-por-don-antonio-riviere-1740-43/)                         |
+| Which shelfmark?                   | Probably **Ar.G bis-T.4-C.2-48**, "Mapa de la Isla de Fuerteventura". Not confirmed                                                     | Search result for the [Biblioteca Virtual de Defensa](https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/catalogo_imagenes/grupo.do?path=316261) |
+| Is it the Cabildo's "1742-43" map? | Probably: the date fits De Lisle's. Not confirmed                                                                                       | Inference                                                                                                                                            |
+| Who used it later?                 | Tomás López reduced it in 1780, and Coello in 1849                                                                                      | Tous Meliá                                                                                                                                           |
+
+The shelfmark is probable because a 1:72,000 map of El Hierro that names Riviere is in the
+same drawer (Ar.G bis-T.4-C.4-143). The library's site blocks automated reading, so its
+record has not been opened. It opens in an ordinary browser.
+
+## The date
+
+- Tous Meliá, who edited the survey, dates the map to **about 1743**.
+- Capel, reviewing that edition, says Riviere died in 1743 with four islands finished, and
+  that Fuerteventura was done **mostly in 1745**.
+- De Lisle died on Fuerteventura on **15 June 1743**, according to the Real Academia de la
+  Historia's biography (seen in a search result only).
+
+Both can be true if De Lisle surveyed the island by June 1743 and others finished the
+description and drawings in 1745. That is a guess. Until the edition is read, write
+"in the 1740s".
+
+## Did the attacks of October 1740 cause the survey?
+
+**No, not the survey as a whole.** The commission was appointed on 23 November 1738, almost
+two years before the attacks (Capel). They may still have changed what was done on
+Fuerteventura: its coastal towers were built from 1741. The concept's hypothesis should be
+narrowed to that.
+
+## The edition and its reviews
+
+- Tous Meliá, Juan, ed. _Descripción Geográfica de las Islas Canarias (1740-1743) de Dn.
+  Antonio Riviere y su equipo de ingenieros militares._ Madrid: Tabapress / Museo Militar de
+  Canarias, 1997. 302 pp. in Capel, 305 in the publisher's page. It prints all the
+  maps and transcribes the descriptions. Large copies of the seven island maps were
+  published with it.
+- Capel, Horacio. Review. [_Biblio 3W_ 71](https://www.ub.edu/geocrit/b3w-71.htm)
+  (2 March 1998). Read. It gives Fuerteventura 1,410 families and 6,377 people.
+- Camarero Bullón, Concepción. "La descripción geográfica de las Islas Canarias de Antonio
+  Riviere." _Estudios Geográficos_ 59, no. 231 (1998): 345-354. **Not read.**
+- Tous Meliá, Juan. _Fuerteventura a través de la cartografía [1507-1899]._ 2018. 280 pp.,
+  39 maps. It has an entry on this map, and is the book to get first.
+
+## Corrections to the concept page
+
+- **M3:** not "Antonio Riviere, 1740/1743" but "attributed to Claudio de Lisle, with Manuel
+  Hernández, for Riviere's commission, about 1743 to 1745".
+- **W7:** the commission worked from 1738. Riviere signed the work of 1740 to 1743. Three
+  islands, Fuerteventura among them, were finished after his death, by Capel's account.
+- **Sub-question 4 and W7's note:** narrow the hypothesis as above.
+
+## For the author
+
+1. Open the library record above. Confirm the title, maker, date and shelfmark.
+2. Ask the Centro Geográfico del Ejército for its reproduction terms. None were found.
+3. At the Archivo General Insular, ask for the 2018 atlas. It was presented there.
