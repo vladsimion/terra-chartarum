@@ -233,11 +233,11 @@ The rubric has two parts that are never added together. **Context** describes wh
 
 **Partial support (decided by the author, 24 November 2026).** For P1 and P2, a claim whose followed citation supports it only in part counts as half a claim, and a citation from outside the text's own bibliography counts for neither. The rule applies to every sheet, so both traditions are scored the same way.
 
-**Why these rules (amended 24 November 2026).** The ET1986 test sheet (`docs/research/transylvania/bias-audit/test-et1986-271-900.md`) showed that a rubric counting only claim-level notes scores 0 for any text that cites by section bibliography, as all four editions of the 1986 synthesis do. That says nothing about the text's practice. The same test found its engagement with the opposing works only in the notes, and funding that differs from one edition to the next.
+**Why these rules (amended 24 November 2026).** The ET1986 test sheet (`docs/transylvania/bias-audit/test-et1986-271-900.md`) showed that a rubric counting only claim-level notes scores 0 for any text that cites by section bibliography, as all four editions of the 1986 synthesis do. That says nothing about the text's practice. The same test found its engagement with the opposing works only in the notes, and funding that differs from one edition to the next.
 
 **Recording.** One sheet per unit:
 
-- the text, edition siglum (`docs/research/transylvania/edition-register.md`), chapter and pages;
+- the text, edition siglum (`docs/transylvania/edition-register.md`), chapter and pages;
 - the sample (start, step, pages);
 - each score with its evidence;
 - the scorer and date.
