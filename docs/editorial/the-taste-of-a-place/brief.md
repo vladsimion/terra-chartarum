@@ -3,7 +3,8 @@
 > **Restarted on 23 December 2026.** Vlad Simion took this essay up again after it had been
 > retired. `data/programmes/taste-of-a-place.yaml` records it at concept stage, and the work is
 > tracked in KAN-531 to KAN-539. This brief is canonical where those tickets still describe the
-> earlier framing. The next stage is the map corpus: a list of maps, each with its rights.
+> earlier framing. The map corpus is under way: see the [working list](corpus.md), which also
+> corrects the title of the Coronelli sheet to _Trinacria oggidì Sicilia_.
 
 > **Carried over, not a build gate.** Copied from
 > [`docs/essays/taste-of-a-place-concept.md`](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/essays/taste-of-a-place-concept.md)
