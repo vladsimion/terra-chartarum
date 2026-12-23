@@ -5,13 +5,19 @@ secondaryRooms:
   - theatre
 coveragePath: /geo/coverage.geojson#fra-mauro
 title: Fra Mauro world map
-year: 1459
+# The Marciana, which holds the map, dates it "all'anno 1450 ca.".
+year: 1450
 essaySlug: venice-sicily
 region: Venice
 coords: [12.34, 45.44]
 blurb: Venice's encyclopaedic world, drawn south-up.
 cartographer: Fra Mauro
 cartographerId: fra-mauro
+dimensions: Approximately 230 × 230 cm
+medium: Manuscript on parchment, mounted on a wooden support
+custody: institutional
+repository: Biblioteca Nazionale Marciana, Venice
+sourceUrl: https://bibliotecanazionalemarciana.cultura.gov.it/patrimonio/patrimonio-librario/il-mappamondo-di-fra-mauro/
 bibliography:
   - harley-2001
   - brotton-2012

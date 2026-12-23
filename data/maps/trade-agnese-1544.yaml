@@ -11,9 +11,19 @@ coords: [12.34, 45.44]
 blurb: Battista Agnese’s workshop joins navigational charts and a world map in a richly illuminated Venetian atlas.
 cartographer: Battista Agnese
 cartographerId: battista-agnese
+dimensions: 15 leaves, 26 cm
+medium: Manuscript atlas on vellum, coloured
+custody: institutional
+repository: Library of Congress, Geography and Map Division
+repositoryId: G1001 .A4 1544
+sourceUrl: https://www.loc.gov/item/98687206/
 bibliography:
   - campbell-1987
   - lane-1973
+uncertainties:
+  - field: date
+    question: The Library of Congress dates the atlas "ca. 1544". The year is approximate.
+    wouldResolve: A dated colophon or a study placing this copy among the workshop's atlases.
 tags:
   - atlas
   - portolan

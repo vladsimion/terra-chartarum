@@ -11,14 +11,20 @@ coords: [23, 38]
 blurb: Pietro Vesconte’s signed chart presents the eastern Mediterranean as an ordered sequence of coasts and crossings.
 cartographer: Pietro Vesconte
 cartographerId: pietro-vesconte
+custody: institutional
+repository: Archivio di Stato di Firenze
 bibliography:
   - campbell-1987
+uncertainties:
+  - field: provenance
+    question: The image is a modern line drawing after the chart, not a photograph of it. Wikimedia Commons calls the file a sketch of the 1311 chart and names neither its maker nor its date.
+    wouldResolve: A photograph of the chart itself from the Archivio di Stato di Firenze, with its shelfmark and reproduction terms.
 relatedMapIds:
   - trade-vesconte-1321
 images:
   - src: https://commons.wikimedia.org/wiki/Special:FilePath/1311%20portolan%20of%20Pietro%20Vesconte.jpg?width=1400
-    alt: Pietro Vesconte portolan chart dated 1311
-    credit: Archivio di Stato di Firenze via Wikimedia Commons
+    alt: Modern line drawing after Pietro Vesconte’s 1311 portolan chart, not a photograph of the chart
+    credit: Drawing after the 1311 chart in the Archivio di Stato di Firenze, maker and date unknown, via Wikimedia Commons
     license: Public domain
 tags:
   - portolan
