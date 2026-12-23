@@ -1,0 +1,28 @@
+# Ada Kaleh (KAN-513). Held with its essay.
+
+id: ada-kaleh-spezialkarte-6169-1898
+releaseAt: '2099-01-01'
+room: earth
+secondaryRooms:
+  - border
+title: 'Ó-(Alt-)Orsova und Turnu-Severinu, Zone 27, Col. XXVII of the Spezialkarte'
+year: 1898
+essaySlug: ada-kaleh
+region: Danube
+coords: [22.4505, 44.7135]
+blurb: The same drawing with the northern border line removed, so that the island reads as Hungarian.
+cartographer: K.u.k. Militärgeographisches Institut
+publisher: K.u.k. Militärgeographisches Institut, Vienna
+edition: Additions to 11 October 1898 (as printed on the sheet)
+medium: Printed map, 1:75,000
+custody: institutional
+repository: Library of Congress, Geography and Map Division
+repositoryId: LCCN 2016431073, sheet 6169, edition 004
+sourceUrl: https://data.labs.loc.gov/austro-hungarian-maps/data/sheets_img/6169_004_img.tif
+rightsStatement: The Library of Congress is unaware of any copyright or other restrictions; free to use and reuse
+attribution: Library of Congress, Geography and Map Division
+tags:
+  - Danube
+  - Iron Gates
+  - Ada Kaleh
+  - military survey

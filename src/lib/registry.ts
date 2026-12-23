@@ -165,6 +165,15 @@ export const CROSSWALK: Record<string, Partial<Record<CanonicalDimension, number
   dominium: { power: 1 },
   centrum: { cosmos: 0.75, use: 0.25 },
   memoria: { cosmos: 0.5, witness: 0.5 },
+  // Ada Kaleh (KAN-514). `Survey` and `Silence` are already mapped above and mean
+  // the same here. An omission is what a text leaves out, so it is wholly Silence.
+  // A contour is a measured line that also decides what goes under water.
+  // Displacement is done to people by a state and is thinly recorded afterwards.
+  // Evidence is what a document shows whatever it was made for.
+  Omission: { silence: 1 },
+  Contour: { measure: 0.5, power: 0.5 },
+  Displacement: { power: 0.75, silence: 0.25 },
+  Evidence: { witness: 1 },
 };
 
 export interface LensAuditEssay {

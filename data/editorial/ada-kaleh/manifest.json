@@ -1,0 +1,80 @@
+{
+  "slug": "ada-kaleh",
+  "title": "Ada Kaleh: the island drawn out of existence",
+  "stage": "concept",
+  "programme": "ada-kaleh",
+  "thesis": "The map was the instrument of the island's erasure, not its record. In November 1963 a convention between Yugoslavia and Romania ordered the edge of the future lake to be marked on large-scale maps, years before the water arrived.",
+  "whyThisSite": "Ada Kaleh was a lived-in Danube island whose legal standing and whose end were both settled in documents about something else. The treaties, two pre-flood map series and a set of reconnaissance frames let a reader compare what was written, what was drawn and what was there.",
+  "concept": {
+    "source": "https://vladsimion.atlassian.net/browse/KAN-510",
+    "logged": "2026-08-28"
+  },
+  "corpus": [
+    {
+      "id": "ada-kaleh-spezialkarte-6169",
+      "title": "Orsova und Turnu-Severin, sheet 6169, 4th edition, corrected to 1917",
+      "maker": "K.u.k. Militärgeographisches Institut, Vienna",
+      "year": 1917,
+      "holding": "Library of Congress, Geography and Map Division",
+      "sourceUrl": "https://data.labs.loc.gov/austro-hungarian-maps/data/sheets_img/6169_000_img.tif",
+      "rights": "The Library of Congress is unaware of any copyright or other restrictions; free to use and reuse.",
+      "scanQuality": "TIFF of 6932 x 5341 px at 300 ppi; the island is named and its streets are legible",
+      "hero": false
+    },
+    {
+      "id": "ada-kaleh-spezialkarte-6169-1880s",
+      "title": "Ó-(Alt-)Orsova und Turnu-Severinu, undated, probably before 1889",
+      "maker": "K.u.k. Militärgeographisches Institut, Vienna",
+      "year": 1885,
+      "holding": "Library of Congress, Geography and Map Division",
+      "sourceUrl": "https://data.labs.loc.gov/austro-hungarian-maps/data/sheets_img/6169_005_img.tif",
+      "rights": "The Library of Congress is unaware of any copyright or other restrictions; free to use and reuse.",
+      "scanQuality": "TIFF of 6936 x 5452 px; a border runs along both banks. The year is a placeholder",
+      "hero": false
+    },
+    {
+      "id": "ada-kaleh-spezialkarte-6169-1898",
+      "title": "Ó-(Alt-)Orsova und Turnu-Severinu, additions to 1898",
+      "maker": "K.u.k. Militärgeographisches Institut, Vienna",
+      "year": 1898,
+      "holding": "Library of Congress, Geography and Map Division",
+      "sourceUrl": "https://data.labs.loc.gov/austro-hungarian-maps/data/sheets_img/6169_004_img.tif",
+      "rights": "The Library of Congress is unaware of any copyright or other restrictions; free to use and reuse.",
+      "scanQuality": "TIFF of 6894 x 5438 px; the northern border line has been removed",
+      "hero": false
+    },
+    {
+      "id": "ada-kaleh-plan-director-2347",
+      "title": "Plan Director de Tragere, sheet 2347, Ada Kaleh, 1:20,000",
+      "maker": "Serviciul Geografic al Armatei, Bucharest",
+      "year": 1930,
+      "holding": "Scan published by geo-spatial.org (eHarta project)",
+      "sourceUrl": "https://www.geo-spatial.org/vechi/download/planurile-directoare-de-tragere",
+      "rights": "Unclear. The site is CC BY-SA 3.0, but no licence is stated for the sheet itself. Ask before publishing.",
+      "scanQuality": "GeoTIFF of 8897 x 5974 px; single buildings and the ramparts are legible",
+      "hero": true
+    },
+    {
+      "id": "ada-kaleh-corona-1104-aft",
+      "title": "Corona frame DS1104-2155DA024, 17 August 1968, aft camera",
+      "maker": "United States reconnaissance programme (KH-4B)",
+      "year": 1968,
+      "holding": "USGS EROS Archive",
+      "sourceUrl": "https://earthexplorer.usgs.gov/scene/metadata/full/5e839febdccb64b3/DS1104-2155DA024/",
+      "rights": "US-government work, public domain (programme dossier, 28 August 2026).",
+      "scanQuality": "Already scanned; download needs a free USGS account. Only the browse image has been seen.",
+      "hero": false
+    },
+    {
+      "id": "ada-kaleh-corona-1104-forward",
+      "title": "Corona frame DS1104-2155DF018, 17 August 1968, forward camera",
+      "maker": "United States reconnaissance programme (KH-4B)",
+      "year": 1968,
+      "holding": "USGS EROS Archive",
+      "sourceUrl": "https://earthexplorer.usgs.gov/scene/metadata/full/5e839febdccb64b3/DS1104-2155DF018/",
+      "rights": "US-government work, public domain (programme dossier, 28 August 2026).",
+      "scanQuality": "Already scanned; download needs a free USGS account. Only the browse image has been seen.",
+      "hero": false
+    }
+  ]
+}
