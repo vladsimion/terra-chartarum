@@ -143,11 +143,17 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
   derivations: all eight so far come from Drăganu (1933). Decide whether the Maris,
   the Marisos and Jordanes's Aluta are contested identifications.
 - **Printing network.** Read the 1508 epilogue and Panaitescu's study, _Bibliografia
-  românească veche_ I for 1545 and 1547, Demény and Demény on 1544, and Negoiță on the
-  paper. Then add what the archive never held: the reported copies of the 1508 edition,
+  românească veche_ I for 1545 and 1547, and Demény and Demény on 1544. Then add what the archive never held: the reported copies of the 1508 edition,
   Coresi's first editions, the printers' life dates, and a cited location for Dealu.
   Copies need a table of their own, with a holder and a start date for each. An edition
   marked `none_known` can then have no current copy.
+- **Copies of the 1508 edition: a count to settle.** [Negoiță](https://mapping.apjan.co/item/the-slavonic-leitourgikon-of-macarie-1508)
+  says 12 survive, five in Romania and seven abroad, but the holders named there add up to 13. In Romania: the Romanian Academy (3), the National Library (1) and the Archbishopric
+  of Sibiu (1). Abroad: Russian collections (5), Széchényi Library in Budapest (1), Hilandar
+  (1) and the National Library of Serbia (1). Check each holder's catalogue before
+  recording a copy.
+- **Two more books by Macarie.** Negoiță also gives the Octoechos (26 August 1510) and the
+  Gospels (25 June 1512), both printed at Târgoviște. Neither has a row yet.
 - **Corridors.** File evidence for each route, and for its dates. Confirm the ten stops
   added to `places.csv`. Add the Prahova valley route, the other way from Brașov to
   Târgoviște.
