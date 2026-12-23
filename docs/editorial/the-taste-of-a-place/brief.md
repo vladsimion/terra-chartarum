@@ -6,10 +6,11 @@
 > earlier framing. The next stage is the map corpus: a list of maps, each with its rights.
 >
 > **Research added on 23 December 2026, drafted by AI and awaiting review.** The [map corpus](map-corpus.md)
-> finds the vineyards of Catania named on maps from 1717, which contradicts the expected silence in §2
-> and claim C4. The [source chronology](wine-source-chronology.md) finds Vittoria exporting wine
-> to Malta in 1792, so C5 cannot rest on Marsala alone. Both propose new wording. The
-> decisions and claims below are unchanged until the author accepts it.
+> finds the vineyards of Catania named on maps from 1682, probably after Fazello's book of 1558. This
+> contradicts the expected silence in §2 and claim C4. It also corrects the title of the Coronelli
+> sheet to _Trinacria oggidì Sicilia_. The [source chronology](wine-source-chronology.md) finds
+> Vittoria exporting wine to Malta in 1792, so C5 cannot rest on Marsala alone. Both propose new
+> wording. The decisions and claims below are unchanged until the author accepts it.
 
 > **Carried over, not a build gate.** Copied from
 > [`docs/essays/taste-of-a-place-concept.md`](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/essays/taste-of-a-place-concept.md)
