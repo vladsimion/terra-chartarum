@@ -115,6 +115,27 @@ test.describe('editorial content width', () => {
     expect(essay.contentWidth).toBeGreaterThan(900);
   });
 
+  test('essay paragraphs keep a readable measure and are spaced apart', async ({ page }) => {
+    await page.setViewportSize(VIEWPORTS[0]);
+    for (const path of ['/essays/dacia/', '/essays/maps-that-age/']) {
+      await page.goto(path);
+      const essay = await boxOf(page, '.native-essay');
+      const paragraph = await boxOf(page, '.essay-section > p');
+      const map = await boxOf(page, '.essay-section > figure');
+      expect(paragraph.width, `${path} text is narrower than the page`).toBeLessThan(
+        essay.contentWidth * 0.7,
+      );
+      expect(map.width, `${path} figures keep the full width`).toBeCloseTo(essay.contentWidth, 0);
+
+      const gap = await page.evaluate(() => {
+        const next = document.querySelector('.essay-section > p + p')!;
+        const previous = next.previousElementSibling!;
+        return next.getBoundingClientRect().top - previous.getBoundingClientRect().bottom;
+      });
+      expect(gap, `${path} space between paragraphs`).toBeGreaterThan(10);
+    }
+  });
+
   test('deliberate narrow blocks keep their own measure', async ({ page }) => {
     await page.setViewportSize(VIEWPORTS[0]);
 

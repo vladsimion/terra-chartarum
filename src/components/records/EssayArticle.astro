@@ -359,8 +359,9 @@ const essayChromeScript = `(function () {
      * is a px width, so that layout shift has no way in.
      *
      * The blocks *inside* an essay keep their own measures - the islands, the
-     * pull quotes, the captions - so the full width applies to the column, not
-     * to every element in it.
+     * pull quotes, the captions - and so does the running text, which is held to
+     * --essay-text-max in global.css. The full width is for the column, not for
+     * every element in it.
      */
     max-width: var(--content-max);
   }
