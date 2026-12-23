@@ -76,6 +76,11 @@
      tradeoff the issues asked for, and it is retuned here in one place: give
      --content-max a min() with a measure to pull every surface back at once. */
   --prose-max: 68ch;
+  /* The running text of an essay, about 80 characters a line. Essays are read
+     at length, so their paragraphs step back from the full width #127 gave
+     them; the essay container, its maps and its charts keep --content-max.
+     In rem, not ch, so the fallback face cannot shift the column. */
+  --essay-text-max: 35rem;
   --content-max: var(--shell-max);
   --radius: 4px;
 
