@@ -1,0 +1,1794 @@
+{
+  "censusShares": {
+    "german": 9.8,
+    "hungarian": 31.6,
+    "other": 4.8,
+    "romanian": 53.8
+  },
+  "frontier": {
+    "layerId": "dacia-treaty-frontiers",
+    "note": "Reference only. The geometry stays in the shared layer and is not copied here.",
+    "segmentId": "tf-seg-transylvania-1920"
+  },
+  "generatedBy": "scripts/dacia/build.py",
+  "languages": [
+    "romanian",
+    "hungarian",
+    "german",
+    "other"
+  ],
+  "methods": [
+    {
+      "basis": "area",
+      "blankShareOfLand": 0.0,
+      "claim": "None. This project made the display. An area map favours whoever lives in large, thinly settled counties.",
+      "displayedBy": "Terra Chartarum",
+      "hides": "Every minority, and how few people may live in a large county.",
+      "historicalSource": "Teleki 1919, explanatory text",
+      "historicalUse": "The ordinary area map that Teleki wrote against in 1919: he said that nearly all earlier ethnographic maps disregarded density.",
+      "id": "plurality_fill",
+      "inkShares": {
+        "german": 10.4,
+        "hungarian": 22.0,
+        "other": 0.0,
+        "romanian": 67.6
+      },
+      "inkUnit": "km2",
+      "label": "One colour per county",
+      "population": "all",
+      "smallestUnit": "county",
+      "transformation": "The whole area of a unit takes the colour of its largest language group. All other groups vanish.",
+      "units": [
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 0,
+            "hungarian": 0,
+            "other": 0,
+            "romanian": 3646
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-also-feher"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 0,
+            "hungarian": 0,
+            "other": 0,
+            "romanian": 6005
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-arad-csanad"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 0,
+            "hungarian": 0,
+            "other": 0,
+            "romanian": 4333
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-beszterce-naszod"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 0,
+            "hungarian": 0,
+            "other": 0,
+            "romanian": 7897
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-bihar"
+        },
+        {
+          "absoluteMajority": false,
+          "ink": {
+            "blank": 0,
+            "german": 0,
+            "hungarian": 1492,
+            "other": 0,
+            "romanian": 0
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-brasso"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 0,
+            "hungarian": 5064,
+            "other": 0,
+            "romanian": 0
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-csik"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 0,
+            "hungarian": 0,
+            "other": 0,
+            "romanian": 2444
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-fogaras"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 0,
+            "hungarian": 3889,
+            "other": 0,
+            "romanian": 0
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-haromszek"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 0,
+            "hungarian": 0,
+            "other": 0,
+            "romanian": 7809
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-hunyad"
+        },
+        {
+          "absoluteMajority": false,
+          "ink": {
+            "blank": 0,
+            "german": 0,
+            "hungarian": 0,
+            "other": 0,
+            "romanian": 1724
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-kis-kukullo"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 0,
+            "hungarian": 0,
+            "other": 0,
+            "romanian": 5006
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-kolozs"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 0,
+            "hungarian": 0,
+            "other": 0,
+            "romanian": 11074
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-krasso-szoreny"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 0,
+            "hungarian": 0,
+            "other": 0,
+            "romanian": 3417
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-maramaros"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 0,
+            "hungarian": 4203,
+            "other": 0,
+            "romanian": 0
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-maros-torda"
+        },
+        {
+          "absoluteMajority": false,
+          "ink": {
+            "blank": 0,
+            "german": 3337,
+            "hungarian": 0,
+            "other": 0,
+            "romanian": 0
+          },
+          "largestGroup": "german",
+          "unitId": "crc-nagy-kukullo"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 0,
+            "hungarian": 4875,
+            "other": 0,
+            "romanian": 0
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-szatmar-ugocsa"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 0,
+            "hungarian": 0,
+            "other": 0,
+            "romanian": 3619
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-szeben"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 0,
+            "hungarian": 0,
+            "other": 0,
+            "romanian": 3815
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-szilagy"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 0,
+            "hungarian": 0,
+            "other": 0,
+            "romanian": 4786
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-szolnok-doboka"
+        },
+        {
+          "absoluteMajority": false,
+          "ink": {
+            "blank": 0,
+            "german": 7313,
+            "hungarian": 0,
+            "other": 0,
+            "romanian": 0
+          },
+          "largestGroup": "german",
+          "unitId": "crc-temes-torontal"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 0,
+            "hungarian": 0,
+            "other": 0,
+            "romanian": 3514
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-torda-aranyos"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 0,
+            "hungarian": 2938,
+            "other": 0,
+            "romanian": 0
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-udvarhely"
+        }
+      ]
+    },
+    {
+      "basis": "area",
+      "blankShareOfLand": 0.0,
+      "claim": "None. This project made the display.",
+      "displayedBy": "Terra Chartarum",
+      "hides": "Where in the county each group lived, and the density of settlement.",
+      "historicalSource": "",
+      "historicalUse": "An analytical control. It keeps the weight of area and removes the winner-takes-all rule. It does not copy a named map.",
+      "id": "proportional_fill",
+      "inkShares": {
+        "german": 9.1,
+        "hungarian": 32.2,
+        "other": 4.8,
+        "romanian": 53.8
+      },
+      "inkUnit": "km2",
+      "label": "Shares of each county",
+      "population": "all",
+      "smallestUnit": "county",
+      "transformation": "The area of a unit is divided between the groups in proportion to their numbers.",
+      "units": [
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 113,
+            "hungarian": 643,
+            "other": 69,
+            "romanian": 2821
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-also-feher"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 452,
+            "hungarian": 1740,
+            "other": 265,
+            "romanian": 3548
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-arad-csanad"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 716,
+            "hungarian": 364,
+            "other": 285,
+            "romanian": 2968
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-beszterce-naszod"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 43,
+            "hungarian": 3513,
+            "other": 201,
+            "romanian": 4140
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-bihar"
+        },
+        {
+          "absoluteMajority": false,
+          "ink": {
+            "blank": 0,
+            "german": 433,
+            "hungarian": 521,
+            "other": 20,
+            "romanian": 517
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-brasso"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 12,
+            "hungarian": 4375,
+            "other": 51,
+            "romanian": 627
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-csik"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 78,
+            "hungarian": 166,
+            "other": 31,
+            "romanian": 2168
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-fogaras"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 15,
+            "hungarian": 3244,
+            "other": 27,
+            "romanian": 603
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-haromszek"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 162,
+            "hungarian": 1210,
+            "other": 200,
+            "romanian": 6237
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-hunyad"
+        },
+        {
+          "absoluteMajority": false,
+          "ink": {
+            "blank": 0,
+            "german": 298,
+            "hungarian": 518,
+            "other": 82,
+            "romanian": 825
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-kis-kukullo"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 126,
+            "hungarian": 1946,
+            "other": 118,
+            "romanian": 2816
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-kolozs"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 1278,
+            "hungarian": 794,
+            "other": 989,
+            "romanian": 8013
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-krasso-szoreny"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 69,
+            "hungarian": 668,
+            "other": 966,
+            "romanian": 1715
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-maramaros"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 126,
+            "hungarian": 2568,
+            "other": 133,
+            "romanian": 1376
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-maros-torda"
+        },
+        {
+          "absoluteMajority": false,
+          "ink": {
+            "blank": 0,
+            "german": 1387,
+            "hungarian": 414,
+            "other": 181,
+            "romanian": 1354
+          },
+          "largestGroup": "german",
+          "unitId": "crc-nagy-kukullo"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 83,
+            "hungarian": 2688,
+            "other": 66,
+            "romanian": 2037
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-szatmar-ugocsa"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 1009,
+            "hungarian": 208,
+            "other": 77,
+            "romanian": 2325
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-szeben"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 4,
+            "hungarian": 1447,
+            "other": 107,
+            "romanian": 2256
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-szilagy"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 40,
+            "hungarian": 991,
+            "other": 156,
+            "romanian": 3599
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-szolnok-doboka"
+        },
+        {
+          "absoluteMajority": false,
+          "ink": {
+            "blank": 0,
+            "german": 2814,
+            "hungarian": 1220,
+            "other": 810,
+            "romanian": 2468
+          },
+          "largestGroup": "german",
+          "unitId": "crc-temes-torontal"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 4,
+            "hungarian": 899,
+            "other": 78,
+            "romanian": 2532
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-torda-aranyos"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 50,
+            "hungarian": 2803,
+            "other": 18,
+            "romanian": 67
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-udvarhely"
+        }
+      ]
+    },
+    {
+      "basis": "people",
+      "blankShareOfLand": 48.5,
+      "claim": "Teleki presented the rule as a correction in favour of towns, which he called the 'higher civilised and leading element of the country'. Red was used for Hungarian. The ink shares cannot show the effect of colour or placement.",
+      "displayedBy": "Terra Chartarum",
+      "hides": "Nothing in the totals. It leaves the mapmaker to choose where the colour goes and which land stays white, and this package makes neither choice.",
+      "historicalSource": "Teleki 1919, explanatory text",
+      "historicalUse": "Pál Teleki, Ethnographical map of Hungary based on the density of population (Budapest, 1919). Teleki applied it by county district. This package has only counties.",
+      "id": "condensed_density",
+      "inkShares": {
+        "german": 9.8,
+        "hungarian": 31.6,
+        "other": 4.8,
+        "romanian": 53.8
+      },
+      "inkUnit": "km2",
+      "label": "Teleki's rule: 100 people to a square kilometre",
+      "peoplePerKm2": 100,
+      "population": "all",
+      "smallestUnit": "county",
+      "transformation": "Each 100 inhabitants colour one square kilometre, which is one square millimetre at 1:1,000,000. The rest of the unit stays white. Townspeople use the same key.",
+      "units": [
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 1430,
+            "german": 69,
+            "hungarian": 391,
+            "other": 42,
+            "romanian": 1715
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-also-feher"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 1814,
+            "german": 316,
+            "hungarian": 1214,
+            "other": 185,
+            "romanian": 2476
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-arad-csanad"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 3055,
+            "german": 211,
+            "hungarian": 107,
+            "other": 84,
+            "romanian": 876
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-beszterce-naszod"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 3012,
+            "german": 27,
+            "hungarian": 2173,
+            "other": 125,
+            "romanian": 2561
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-bihar"
+        },
+        {
+          "absoluteMajority": false,
+          "ink": {
+            "blank": 480,
+            "german": 294,
+            "hungarian": 354,
+            "other": 14,
+            "romanian": 351
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-brasso"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 3607,
+            "german": 3,
+            "hungarian": 1259,
+            "other": 15,
+            "romanian": 180
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-csik"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 1492,
+            "german": 30,
+            "hungarian": 65,
+            "other": 12,
+            "romanian": 844
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-fogaras"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 2408,
+            "german": 6,
+            "hungarian": 1235,
+            "other": 10,
+            "romanian": 230
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-haromszek"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 4408,
+            "german": 70,
+            "hungarian": 527,
+            "other": 87,
+            "romanian": 2717
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-hunyad"
+        },
+        {
+          "absoluteMajority": false,
+          "ink": {
+            "blank": 563,
+            "german": 201,
+            "hungarian": 349,
+            "other": 56,
+            "romanian": 556
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-kis-kukullo"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 2139,
+            "german": 72,
+            "hungarian": 1114,
+            "other": 67,
+            "romanian": 1613
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-kolozs"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 6392,
+            "german": 540,
+            "hungarian": 336,
+            "other": 418,
+            "romanian": 3388
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-krasso-szoreny"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 1953,
+            "german": 29,
+            "hungarian": 286,
+            "other": 414,
+            "romanian": 735
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-maramaros"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 2007,
+            "german": 66,
+            "hungarian": 1342,
+            "other": 69,
+            "romanian": 719
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-maros-torda"
+        },
+        {
+          "absoluteMajority": false,
+          "ink": {
+            "blank": 1849,
+            "german": 619,
+            "hungarian": 185,
+            "other": 81,
+            "romanian": 604
+          },
+          "largestGroup": "german",
+          "unitId": "crc-nagy-kukullo"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 1782,
+            "german": 53,
+            "hungarian": 1706,
+            "other": 42,
+            "romanian": 1293
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-szatmar-ugocsa"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 1850,
+            "german": 493,
+            "hungarian": 102,
+            "other": 38,
+            "romanian": 1137
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-szeben"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 1514,
+            "german": 3,
+            "hungarian": 873,
+            "other": 65,
+            "romanian": 1361
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-szilagy"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 2267,
+            "german": 21,
+            "hungarian": 522,
+            "other": 82,
+            "romanian": 1894
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-szolnok-doboka"
+        },
+        {
+          "absoluteMajority": false,
+          "ink": {
+            "blank": 2080,
+            "german": 2014,
+            "hungarian": 873,
+            "other": 580,
+            "romanian": 1766
+          },
+          "largestGroup": "german",
+          "unitId": "crc-temes-torontal"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 1770,
+            "german": 2,
+            "hungarian": 446,
+            "other": 39,
+            "romanian": 1257
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-torda-aranyos"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 1696,
+            "german": 21,
+            "hungarian": 1185,
+            "other": 7,
+            "romanian": 28
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-udvarhely"
+        }
+      ]
+    },
+    {
+      "basis": "people",
+      "blankShareOfLand": null,
+      "claim": "None. This project made the display, and Kaba did not map this territory.",
+      "displayedBy": "Terra Chartarum",
+      "hides": "Everyone outside the 40 towns: 87 people in every 100.",
+      "historicalSource": "cr-map-kaba-1919",
+      "historicalUse": "John Kaba's map of Bessarabia (1919) used coloured circles for towns. It covers another province. Only the technique is borrowed.",
+      "id": "town_circles",
+      "inkShares": {
+        "german": 14.3,
+        "hungarian": 64.7,
+        "other": 3.4,
+        "romanian": 17.6
+      },
+      "inkUnit": "people",
+      "label": "Circles for towns only",
+      "population": "urban",
+      "smallestUnit": "county",
+      "transformation": "Each town gets a circle with an area in proportion to its population, divided by language. The countryside is not drawn. Results are summed by county.",
+      "units": [
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 856,
+            "hungarian": 14131,
+            "other": 830,
+            "romanian": 11456
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-also-feher"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 4139,
+            "hungarian": 46085,
+            "other": 2663,
+            "romanian": 10279
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-arad-csanad"
+        },
+        {
+          "absoluteMajority": false,
+          "ink": {
+            "blank": 0,
+            "german": 5535,
+            "hungarian": 2824,
+            "other": 407,
+            "romanian": 4470
+          },
+          "largestGroup": "german",
+          "unitId": "crc-beszterce-naszod"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 1131,
+            "hungarian": 58421,
+            "other": 1013,
+            "romanian": 3604
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-bihar"
+        },
+        {
+          "absoluteMajority": false,
+          "ink": {
+            "blank": 0,
+            "german": 10741,
+            "hungarian": 17831,
+            "other": 698,
+            "romanian": 11786
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-brasso"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 60,
+            "hungarian": 12140,
+            "other": 207,
+            "romanian": 199
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-csik"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 903,
+            "hungarian": 3357,
+            "other": 145,
+            "romanian": 2174
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-fogaras"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 195,
+            "hungarian": 14331,
+            "other": 60,
+            "romanian": 158
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-haromszek"
+        },
+        {
+          "absoluteMajority": false,
+          "ink": {
+            "blank": 0,
+            "german": 1743,
+            "hungarian": 11867,
+            "other": 819,
+            "romanian": 9541
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-hunyad"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 464,
+            "hungarian": 5823,
+            "other": 641,
+            "romanian": 1897
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-kis-kukullo"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 1231,
+            "hungarian": 50704,
+            "other": 1311,
+            "romanian": 7562
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-kolozs"
+        },
+        {
+          "absoluteMajority": false,
+          "ink": {
+            "blank": 0,
+            "german": 8320,
+            "hungarian": 8288,
+            "other": 1066,
+            "romanian": 10143
+          },
+          "largestGroup": "romanian",
+          "unitId": "crc-krasso-szoreny"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 157,
+            "hungarian": 17542,
+            "other": 1670,
+            "romanian": 2001
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-maramaros"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 3217,
+            "hungarian": 25737,
+            "other": 845,
+            "romanian": 3028
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-maros-torda"
+        },
+        {
+          "absoluteMajority": false,
+          "ink": {
+            "blank": 0,
+            "german": 9352,
+            "hungarian": 4402,
+            "other": 699,
+            "romanian": 5760
+          },
+          "largestGroup": "german",
+          "unitId": "crc-nagy-kukullo"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 474,
+            "hungarian": 63007,
+            "other": 679,
+            "romanian": 4109
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-szatmar-ugocsa"
+        },
+        {
+          "absoluteMajority": false,
+          "ink": {
+            "blank": 0,
+            "german": 18877,
+            "hungarian": 8127,
+            "other": 1185,
+            "romanian": 13804
+          },
+          "largestGroup": "german",
+          "unitId": "crc-szeben"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 39,
+            "hungarian": 13507,
+            "other": 113,
+            "romanian": 1288
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-szilagy"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 145,
+            "hungarian": 12621,
+            "other": 751,
+            "romanian": 4792
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-szolnok-doboka"
+        },
+        {
+          "absoluteMajority": false,
+          "ink": {
+            "blank": 0,
+            "german": 29383,
+            "hungarian": 28552,
+            "other": 7054,
+            "romanian": 7566
+          },
+          "largestGroup": "german",
+          "unitId": "crc-temes-torontal"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 100,
+            "hungarian": 9674,
+            "other": 292,
+            "romanian": 3389
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-torda-aranyos"
+        },
+        {
+          "absoluteMajority": true,
+          "ink": {
+            "blank": 0,
+            "german": 212,
+            "hungarian": 9888,
+            "other": 29,
+            "romanian": 115
+          },
+          "largestGroup": "hungarian",
+          "unitId": "crc-udvarhely"
+        }
+      ]
+    }
+  ],
+  "publicReady": false,
+  "reviewStatus": "candidate",
+  "schemaVersion": 1,
+  "source": {
+    "knownDiscrepancies": [
+      "The county rows give 260 more German speakers and 260 fewer others than the summary table, and one Hungarian speaker fewer.",
+      "Printed parts and printed totals differ by one person in rural Maros-Torda and by eight in the towns of Alsó-Fehér. The printed figures are kept, and parts_residual records the gap."
+    ],
+    "publishedTotals": {
+      "areaKm2": 102200,
+      "german": 515717,
+      "hungarian": 1664324,
+      "other": 253316,
+      "population": 5263282,
+      "romanian": 2829925,
+      "ruralPopulation": 4584859,
+      "urbanPopulation": 678423
+    },
+    "question": "The tables give mother tongue for 1910. Mother tongue is not the same as nationality.",
+    "readFrom": "Károly R. Nyárády, Erdély népesedéstörténete, ed. Árpád E. Varga (Budapest: KSH Levéltár, 2003), tables 4, 38/I, 40 and 42",
+    "statisticalSourceId": "cr-stat-hungary-census-1910",
+    "table": "reference/carta-rubra-census-1910.csv",
+    "territory": "The land assigned to Romania in 1920, in 22 units: the old counties, or the parts of them that lay on the Romanian side. The compiler drew the units after the event. No census office published them in 1910.",
+    "url": "https://mek.oszk.hu/04700/04757"
+  },
+  "ticket": "KAN-355",
+  "trench": "ccd-d",
+  "units": [
+    {
+      "all": {
+        "german": 6871,
+        "hungarian": 39107,
+        "other": 4165,
+        "population": 221618,
+        "romanian": 171483
+      },
+      "areaKm2": 3646,
+      "frontierSplit": false,
+      "name": "Alsó-Fehér",
+      "rural": {
+        "german": 6015,
+        "hungarian": 24976,
+        "other": 3335,
+        "population": 194353,
+        "romanian": 160027
+      },
+      "unitId": "crc-also-feher",
+      "urban": {
+        "german": 856,
+        "hungarian": 14131,
+        "other": 830,
+        "population": 27265,
+        "romanian": 11456
+      }
+    },
+    {
+      "all": {
+        "german": 31566,
+        "hungarian": 121419,
+        "other": 18500,
+        "population": 419120,
+        "romanian": 247635
+      },
+      "areaKm2": 6005,
+      "frontierSplit": true,
+      "name": "Arad-Csanád",
+      "rural": {
+        "german": 27427,
+        "hungarian": 75334,
+        "other": 15837,
+        "population": 355954,
+        "romanian": 237356
+      },
+      "unitId": "crc-arad-csanad",
+      "urban": {
+        "german": 4139,
+        "hungarian": 46085,
+        "other": 2663,
+        "population": 63166,
+        "romanian": 10279
+      }
+    },
+    {
+      "all": {
+        "german": 21133,
+        "hungarian": 10737,
+        "other": 8409,
+        "population": 127843,
+        "romanian": 87564
+      },
+      "areaKm2": 4333,
+      "frontierSplit": false,
+      "name": "Beszterce-Naszód",
+      "rural": {
+        "german": 15598,
+        "hungarian": 7913,
+        "other": 8002,
+        "population": 114607,
+        "romanian": 83094
+      },
+      "unitId": "crc-beszterce-naszod",
+      "urban": {
+        "german": 5535,
+        "hungarian": 2824,
+        "other": 407,
+        "population": 13236,
+        "romanian": 4470
+      }
+    },
+    {
+      "all": {
+        "german": 2686,
+        "hungarian": 217275,
+        "other": 12452,
+        "population": 488465,
+        "romanian": 256052
+      },
+      "areaKm2": 7897,
+      "frontierSplit": true,
+      "name": "Bihar",
+      "rural": {
+        "german": 1555,
+        "hungarian": 158854,
+        "other": 11439,
+        "population": 424296,
+        "romanian": 252448
+      },
+      "unitId": "crc-bihar",
+      "urban": {
+        "german": 1131,
+        "hungarian": 58421,
+        "other": 1013,
+        "population": 64169,
+        "romanian": 3604
+      }
+    },
+    {
+      "all": {
+        "german": 29360,
+        "hungarian": 35372,
+        "other": 1376,
+        "population": 101199,
+        "romanian": 35091
+      },
+      "areaKm2": 1492,
+      "frontierSplit": false,
+      "name": "Brassó",
+      "rural": {
+        "german": 18619,
+        "hungarian": 17541,
+        "other": 678,
+        "population": 60143,
+        "romanian": 23305
+      },
+      "unitId": "crc-brasso",
+      "urban": {
+        "german": 10741,
+        "hungarian": 17831,
+        "other": 698,
+        "population": 41056,
+        "romanian": 11786
+      }
+    },
+    {
+      "all": {
+        "german": 341,
+        "hungarian": 125888,
+        "other": 1459,
+        "population": 145720,
+        "romanian": 18032
+      },
+      "areaKm2": 5064,
+      "frontierSplit": false,
+      "name": "Csík",
+      "rural": {
+        "german": 281,
+        "hungarian": 113748,
+        "other": 1252,
+        "population": 133114,
+        "romanian": 17833
+      },
+      "unitId": "crc-csik",
+      "urban": {
+        "german": 60,
+        "hungarian": 12140,
+        "other": 207,
+        "population": 12606,
+        "romanian": 199
+      }
+    },
+    {
+      "all": {
+        "german": 3050,
+        "hungarian": 6466,
+        "other": 1222,
+        "population": 95174,
+        "romanian": 84436
+      },
+      "areaKm2": 2444,
+      "frontierSplit": false,
+      "name": "Fogaras",
+      "rural": {
+        "german": 2147,
+        "hungarian": 3109,
+        "other": 1077,
+        "population": 88595,
+        "romanian": 82262
+      },
+      "unitId": "crc-fogaras",
+      "urban": {
+        "german": 903,
+        "hungarian": 3357,
+        "other": 145,
+        "population": 6579,
+        "romanian": 2174
+      }
+    },
+    {
+      "all": {
+        "german": 562,
+        "hungarian": 123518,
+        "other": 1037,
+        "population": 148080,
+        "romanian": 22963
+      },
+      "areaKm2": 3889,
+      "frontierSplit": false,
+      "name": "Háromszék",
+      "rural": {
+        "german": 367,
+        "hungarian": 109187,
+        "other": 977,
+        "population": 133336,
+        "romanian": 22805
+      },
+      "unitId": "crc-haromszek",
+      "urban": {
+        "german": 195,
+        "hungarian": 14331,
+        "other": 60,
+        "population": 14744,
+        "romanian": 158
+      }
+    },
+    {
+      "all": {
+        "german": 7037,
+        "hungarian": 52720,
+        "other": 8703,
+        "population": 340135,
+        "romanian": 271675
+      },
+      "areaKm2": 7809,
+      "frontierSplit": false,
+      "name": "Hunyad",
+      "rural": {
+        "german": 5294,
+        "hungarian": 40853,
+        "other": 7884,
+        "population": 316165,
+        "romanian": 262134
+      },
+      "unitId": "crc-hunyad",
+      "urban": {
+        "german": 1743,
+        "hungarian": 11867,
+        "other": 819,
+        "population": 23970,
+        "romanian": 9541
+      }
+    },
+    {
+      "all": {
+        "german": 20053,
+        "hungarian": 34902,
+        "other": 5551,
+        "population": 116091,
+        "romanian": 55585
+      },
+      "areaKm2": 1724,
+      "frontierSplit": false,
+      "name": "Kis-Küküllő",
+      "rural": {
+        "german": 19589,
+        "hungarian": 29079,
+        "other": 4910,
+        "population": 107266,
+        "romanian": 53688
+      },
+      "unitId": "crc-kis-kukullo",
+      "urban": {
+        "german": 464,
+        "hungarian": 5823,
+        "other": 641,
+        "population": 8825,
+        "romanian": 1897
+      }
+    },
+    {
+      "all": {
+        "german": 7234,
+        "hungarian": 111439,
+        "other": 6735,
+        "population": 286687,
+        "romanian": 161279
+      },
+      "areaKm2": 5006,
+      "frontierSplit": false,
+      "name": "Kolozs",
+      "rural": {
+        "german": 6003,
+        "hungarian": 60735,
+        "other": 5424,
+        "population": 225879,
+        "romanian": 153717
+      },
+      "unitId": "crc-kolozs",
+      "urban": {
+        "german": 1231,
+        "hungarian": 50704,
+        "other": 1311,
+        "population": 60808,
+        "romanian": 7562
+      }
+    },
+    {
+      "all": {
+        "german": 54012,
+        "hungarian": 33581,
+        "other": 41819,
+        "population": 468184,
+        "romanian": 338772
+      },
+      "areaKm2": 11074,
+      "frontierSplit": false,
+      "name": "Krassó-Szörény",
+      "rural": {
+        "german": 45692,
+        "hungarian": 25293,
+        "other": 40753,
+        "population": 440367,
+        "romanian": 328629
+      },
+      "unitId": "crc-krasso-szoreny",
+      "urban": {
+        "german": 8320,
+        "hungarian": 8288,
+        "other": 1066,
+        "population": 27817,
+        "romanian": 10143
+      }
+    },
+    {
+      "all": {
+        "german": 2940,
+        "hungarian": 28631,
+        "other": 41385,
+        "population": 146446,
+        "romanian": 73490
+      },
+      "areaKm2": 3417,
+      "frontierSplit": true,
+      "name": "Máramaros",
+      "rural": {
+        "german": 2783,
+        "hungarian": 11089,
+        "other": 39715,
+        "population": 125076,
+        "romanian": 71489
+      },
+      "unitId": "crc-maramaros",
+      "urban": {
+        "german": 157,
+        "hungarian": 17542,
+        "other": 1670,
+        "population": 21370,
+        "romanian": 2001
+      }
+    },
+    {
+      "all": {
+        "german": 6587,
+        "hungarian": 134165,
+        "other": 6927,
+        "population": 219589,
+        "romanian": 71909
+      },
+      "areaKm2": 4203,
+      "frontierSplit": false,
+      "name": "Maros-Torda",
+      "rural": {
+        "german": 3370,
+        "hungarian": 108428,
+        "other": 6082,
+        "population": 186762,
+        "romanian": 68881
+      },
+      "unitId": "crc-maros-torda",
+      "urban": {
+        "german": 3217,
+        "hungarian": 25737,
+        "other": 845,
+        "population": 32827,
+        "romanian": 3028
+      }
+    },
+    {
+      "all": {
+        "german": 61880,
+        "hungarian": 18474,
+        "other": 8091,
+        "population": 148826,
+        "romanian": 60381
+      },
+      "areaKm2": 3337,
+      "frontierSplit": false,
+      "name": "Nagy-Küküllő",
+      "rural": {
+        "german": 52528,
+        "hungarian": 14072,
+        "other": 7392,
+        "population": 128613,
+        "romanian": 54621
+      },
+      "unitId": "crc-nagy-kukullo",
+      "urban": {
+        "german": 9352,
+        "hungarian": 4402,
+        "other": 699,
+        "population": 20213,
+        "romanian": 5760
+      }
+    },
+    {
+      "all": {
+        "german": 5262,
+        "hungarian": 170572,
+        "other": 4203,
+        "population": 309295,
+        "romanian": 129258
+      },
+      "areaKm2": 4875,
+      "frontierSplit": true,
+      "name": "Szatmár-Ugocsa",
+      "rural": {
+        "german": 4788,
+        "hungarian": 107565,
+        "other": 3524,
+        "population": 241026,
+        "romanian": 125149
+      },
+      "unitId": "crc-szatmar-ugocsa",
+      "urban": {
+        "german": 474,
+        "hungarian": 63007,
+        "other": 679,
+        "population": 68269,
+        "romanian": 4109
+      }
+    },
+    {
+      "all": {
+        "german": 49335,
+        "hungarian": 10159,
+        "other": 3755,
+        "population": 176921,
+        "romanian": 113672
+      },
+      "areaKm2": 3619,
+      "frontierSplit": false,
+      "name": "Szeben",
+      "rural": {
+        "german": 30458,
+        "hungarian": 2032,
+        "other": 2570,
+        "population": 134928,
+        "romanian": 99868
+      },
+      "unitId": "crc-szeben",
+      "urban": {
+        "german": 18877,
+        "hungarian": 8127,
+        "other": 1185,
+        "population": 41993,
+        "romanian": 13804
+      }
+    },
+    {
+      "all": {
+        "german": 263,
+        "hungarian": 87312,
+        "other": 6478,
+        "population": 230140,
+        "romanian": 136087
+      },
+      "areaKm2": 3815,
+      "frontierSplit": false,
+      "name": "Szilágy",
+      "rural": {
+        "german": 224,
+        "hungarian": 73805,
+        "other": 6365,
+        "population": 215193,
+        "romanian": 134799
+      },
+      "unitId": "crc-szilagy",
+      "urban": {
+        "german": 39,
+        "hungarian": 13507,
+        "other": 113,
+        "population": 14947,
+        "romanian": 1288
+      }
+    },
+    {
+      "all": {
+        "german": 2095,
+        "hungarian": 52181,
+        "other": 8217,
+        "population": 251936,
+        "romanian": 189443
+      },
+      "areaKm2": 4786,
+      "frontierSplit": false,
+      "name": "Szolnok-Doboka",
+      "rural": {
+        "german": 1950,
+        "hungarian": 39560,
+        "other": 7466,
+        "population": 233627,
+        "romanian": 184651
+      },
+      "unitId": "crc-szolnok-doboka",
+      "urban": {
+        "german": 145,
+        "hungarian": 12621,
+        "other": 751,
+        "population": 18309,
+        "romanian": 4792
+      }
+    },
+    {
+      "all": {
+        "german": 201368,
+        "hungarian": 87317,
+        "other": 57970,
+        "population": 523265,
+        "romanian": 176610
+      },
+      "areaKm2": 7313,
+      "frontierSplit": true,
+      "name": "Temes-Torontál",
+      "rural": {
+        "german": 171985,
+        "hungarian": 58765,
+        "other": 50916,
+        "population": 450710,
+        "romanian": 169044
+      },
+      "unitId": "crc-temes-torontal",
+      "urban": {
+        "german": 29383,
+        "hungarian": 28552,
+        "other": 7054,
+        "population": 72555,
+        "romanian": 7566
+      }
+    },
+    {
+      "all": {
+        "german": 215,
+        "hungarian": 44630,
+        "other": 3862,
+        "population": 174375,
+        "romanian": 125668
+      },
+      "areaKm2": 3514,
+      "frontierSplit": false,
+      "name": "Torda-Aranyos",
+      "rural": {
+        "german": 115,
+        "hungarian": 34956,
+        "other": 3570,
+        "population": 160920,
+        "romanian": 122279
+      },
+      "unitId": "crc-torda-aranyos",
+      "urban": {
+        "german": 100,
+        "hungarian": 9674,
+        "other": 292,
+        "population": 13455,
+        "romanian": 3389
+      }
+    },
+    {
+      "all": {
+        "german": 2127,
+        "hungarian": 118458,
+        "other": 748,
+        "population": 124173,
+        "romanian": 2840
+      },
+      "areaKm2": 2938,
+      "frontierSplit": false,
+      "name": "Udvarhely",
+      "rural": {
+        "german": 1915,
+        "hungarian": 108570,
+        "other": 719,
+        "population": 113929,
+        "romanian": 2725
+      },
+      "unitId": "crc-udvarhely",
+      "urban": {
+        "german": 212,
+        "hungarian": 9888,
+        "other": 29,
+        "population": 10244,
+        "romanian": 115
+      }
+    }
+  ]
+}

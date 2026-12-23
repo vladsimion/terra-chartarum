@@ -362,6 +362,10 @@
       "bytes": 3022,
       "sha256": "37650d788ec3db83cdca8381a592a59544e3937597800da2e7acd588bad2572a"
     },
+    "src/data/dacia/generated/carta-rubra-methods.json": {
+      "bytes": 45370,
+      "sha256": "b0b55ea8be7272f553fddc9706a7cc3e11cb75f8a5448f5158bd210c26ac91ae"
+    },
     "src/data/dacia/generated/hiatus-timeline.json": {
       "bytes": 5785,
       "sha256": "e6229349fb0f9fa20505518b3b55bc7bf5a775c9aacdba474a6177abb06e0b28"

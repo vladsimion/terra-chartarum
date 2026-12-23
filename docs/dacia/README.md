@@ -44,7 +44,8 @@ rights boundaries.
 
 The next research tranche adds the filterable
 [Hiatus timeline](./hiatus-timeline.md), the
-[Carta Rubra evidence package](./carta-rubra-evidence-package.md), and the
+[Carta Rubra evidence package](./carta-rubra-evidence-package.md) with its
+[method comparison](./carta-rubra-methods.md), and the
 [bounded Borroczyn seam](./borroczyn-seam-source-package.md). Their tables and
 the seam GeoJSON are hash-frozen in
 [`research-package-manifest.json`](../../data/dacia/reference/research-package-manifest.json).
