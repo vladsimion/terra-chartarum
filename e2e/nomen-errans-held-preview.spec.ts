@@ -213,7 +213,7 @@ test.describe('the migration map and relationship gate', () => {
   test('reviewed relationships are drawn and withheld ones are only counted', async ({ page }) => {
     await page.goto(ESSAY);
 
-    await expect(page.locator(`${MIGRATION} [data-flow-node]`)).toHaveCount(7);
+    await expect(page.locator(`${MIGRATION} [data-flow-node]`)).toHaveCount(8);
     await expect(page.locator(`${MIGRATION} .nm-flow-edge`)).toHaveCount(5);
     await expect(page.locator(`${MIGRATION} .nm-flow-gate`)).toContainText(
       'Every line above resolves to a human-reviewed relationship row.',

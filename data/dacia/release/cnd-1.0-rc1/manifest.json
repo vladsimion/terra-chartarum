@@ -221,7 +221,7 @@
   "inputs": {
     "data/dacia/attestations.csv": "6f2c293c1056620caa25428172754894a27b6b443cfa1b185778efc5db4b9d34",
     "data/dacia/name-use-edges.csv": "e6b8e02b214eb8b31b304eb4776bb6ea024cce0ade0e4931b47bcfb436233a26",
-    "data/dacia/name-uses.csv": "9490d742cb0a1694b200bc21e160a789822621212d89a74f091c8cc51f87681f",
+    "data/dacia/name-uses.csv": "a8d50afaed285f0e824964a64eea383aa63d9768673a1fb854a483d6563964d1",
     "data/dacia/places.csv": "c5a2ed3917e1d42db72d388df2a5abe3d5b7b3513612e861864a21f8d0a83e76",
     "data/dacia/reference/cnd-id-migrations.csv": "d8c4866a8df5db0d02b433bfaa692dad2b246f057658e92e4e074cc468027e5d",
     "data/dacia/reference/cnd-v1-qa.json": "91dc5dd2188256d12e045888b9704346cfbd2e5dce6cb38a8c7a749a3942f616",
@@ -287,8 +287,8 @@
       "sha256": "fb64586e396b238fe3d26bad346389387f6d59e34908e69743a883121b1e5423"
     },
     "data/dacia/release/cnd-1.0-rc1/cnd.jsonld": {
-      "bytes": 306968,
-      "sha256": "e5f1bbccd5e5e8676068f699b03602d1803650770b2e2cb4cdcd34c37b33a410"
+      "bytes": 307219,
+      "sha256": "22932012c15e5f0bc65886ed165dd37e5afe1850aea2ee27a2e18d91244311db"
     },
     "data/dacia/release/cnd-1.0-rc1/name-use-edges.csv": {
       "bytes": 7243,
@@ -299,12 +299,12 @@
       "sha256": "c981469f9c29a25b6df9917b2947027ae9a00c1d98f76c3da6b8c033c805b95f"
     },
     "data/dacia/release/cnd-1.0-rc1/name-uses.csv": {
-      "bytes": 11114,
-      "sha256": "971507359c871c7dc57894a34a7ac8de2496b6b749ab40446727a1382bc6c6ef"
+      "bytes": 11365,
+      "sha256": "62ec2c46f024b7c93843cf979267167cb36b5c541c55dbf024db527ab141904b"
     },
     "data/dacia/release/cnd-1.0-rc1/name-uses.parquet": {
-      "bytes": 8130,
-      "sha256": "be6923cbd17026b2ed0641728fe2b01781d5b3d449c0846f778ef3e316d32dc4"
+      "bytes": 8239,
+      "sha256": "044ab771e2ebf67d61ee0449bbf5eb5c78d92c793db43903a72e617c19f3777d"
     },
     "data/dacia/release/cnd-1.0-rc1/places.csv": {
       "bytes": 31525,
@@ -361,8 +361,8 @@
     },
     "name-uses": {
       "byState": {
-        "normalized": 8,
-        "reviewed": 9
+        "normalized": 7,
+        "reviewed": 10
       },
       "firstReviewed": "2026-08-25",
       "lastReviewed": "2026-12-22"

@@ -131,9 +131,14 @@ Bevan and Phillott, [_Mediæval Geography_](https://archive.org/details/cu319240
 
 So the row lost its review and is withheld with its four edges. Its candidate source is now
 the Anglo-Saxon map's "Dacia ubi et Gothia", which the same book (p. xxxv) reads as Denmark.
-The Hereford map has its own row, `nmu-dacia-hereford`, for Dacia on the Danube. Neither row
-is reviewed. Westrem's transcription (2001) has not been compared. No reviewed use is a
-`translatio` until one of them, or the 1228 row, is cleared.
+That is the book's reading. On p. 137 it traces the phrase to Orosius, who puts this Dacia
+between Alania and Germany, which could be the old Dacia, so the position of the words on
+the leaf has to be checked before review.
+
+The Hereford map has its own row, `nmu-dacia-hereford`, for Dacia on the Danube. Vlad Simion
+reviewed it on 2026-12-22 against page images of the book, pp. 137-138 and 157-158. Westrem's
+transcription (2001) has not been compared. No reviewed use is a `translatio` until the
+Anglo-Saxon row or the 1228 row is cleared.
 
 Sections below that count reviewed uses, edges and lines describe the ledger before this
 correction. Run `python3 scripts/dacia/review.py coverage` for the current state.
