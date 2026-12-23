@@ -4,8 +4,8 @@ Five research datasets that were built in `terra-chartarum-next` and moved here
 when that repository was archived. They serve two programmes: Wallachia and
 Moldavia (KAN-541) and Transylvania (KAN-540).
 
-**Status: held research. A person has checked only 25 citations: seven in the printing
-network and all 18 for the corridors.** Every other locator is `pending`. Most rows were proposed by AI from
+**Status: held research. A person has checked only 36 citations: 18 of the 19 in the
+printing network and all 18 for the corridors.** Every other locator is `pending`. Most rows were proposed by AI from
 machine-read (OCR) text. Some dates and the first
 summaries come from general knowledge, as the notes say. Nothing here is drawn on the
 Atlas, cited by an essay or shown to readers.
@@ -147,8 +147,7 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
 - **River names.** Find a form for the Someș, which has none. Add the other scholars'
   derivations: all eight so far come from Drăganu (1933). Decide whether the Maris,
   the Marisos and Jordanes's Aluta are contested identifications.
-- **Printing network (KAN-598).** Seven of the 19 citations are verified. The other twelve
-  are still to be read by a person. All but one can be read online. The exception is
+- **Printing network (KAN-598).** 18 of the 19 citations are verified. The last cites
   Demény and Demény (1986) on the 1544 catechism, which has not been reached; the two
   documents behind the catechism are already verified from BRV I.
 - **Where Macarie printed.** The editor's decision (2026-12-23): the 1508 book stays at
