@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Validate the Danube lands research tables (KAN-554, KAN-558, KAN-559, KAN-596).
+"""Validate the Danube lands research tables (KAN-554, KAN-558, KAN-559, KAN-595, KAN-596).
 
-Four held datasets ported from the archived terra-chartarum-next, with the
+Five held datasets ported from the archived terra-chartarum-next, with the
 rules its build enforced on them:
 
   residence-intervals   one prince at one princely seat, bounded by charters
   vlach-mentions        passages that place the Vlachs, or Romance speech
   hydronym-*            dated forms of river names, and scholars' derivations
+  editions              where early printed books were made, and by whom
   corridors             schematic routes, each an ordered list of places
 
 `docs/danube-lands/README.md` explains the model. The rules exist so that a row
@@ -35,11 +36,13 @@ TABLES = {
     "sources": ("source_id", r"src-[a-z0-9]+(?:-[a-z0-9]+)*", ("origin_id", "short_title", "title", "year")),
     "places": ("place_id", r"plc-[a-z0-9]+(?:-[a-z0-9]+)*", ("reference_name", "names", "place_type", "location_status")),
     "princes": ("prince_id", r"prs-[a-z0-9]+(?:-[a-z0-9]+)*", ("reference_name", "names")),
-    "evidence": ("evidence_id", r"evidence-\d{6}", ("target_id", "source_id", "evidence_type", "date", "locator", "locator_state", "confidence", "title")),
+    "printers": ("printer_id", r"prs-[a-z0-9]+(?:-[a-z0-9]+)*", ("reference_name", "names")),
+    "evidence": ("evidence_id", r"evidence-\d{6}", ("target_id", "source_id", "evidence_type", "locator", "locator_state", "confidence", "title")),
     "residence-intervals": ("interval_id", r"ri-\d{4}", ("place_id", "prince_id", "valid_from", "valid_to", "confidence", "reconstruction")),
     "vlach-mentions": ("mention_id", r"vm-\d{4}", ("kind", "place_id", "valid_from", "valid_to", "confidence", "contested")),
     "hydronym-forms": ("form_id", r"hf-\d{4}", ("river_id", "source_id", "form", "form_language", "valid_from", "valid_to", "locator", "locator_state", "confidence", "contested")),
     "hydronym-derivations": ("derivation_id", r"hd-\d{4}", ("river_id", "path")),
+    "editions": ("edition_id", r"ed-[a-z0-9]+(?:-[a-z0-9]+)*", ("title", "language", "date", "survival", "produced_at", "produced_basis", "produced_confidence", "produced_evidence")),
     "corridors": ("corridor_id", r"cor-[a-z0-9]+(?:-[a-z0-9]+)*", ("name", "stops", "valid_from", "valid_to", "geometry_provenance", "geometry_confidence", "review_status", "citation")),
 }
 
@@ -57,6 +60,12 @@ VOCABULARIES = {
     "location_status": {"located", "unlocated"},
     "reconstruction": {"yes", "no"},
     "contested": {"yes", "no"},
+    "survival": {"surviving", "none_known", "unknown"},
+    # `stated`: the book itself says so. `attributed`: scholarship assigns it.
+    "produced_basis": {"stated", "attributed"},
+    "printer_basis": {"stated", "attributed"},
+    "produced_confidence": set(CONFIDENCE),
+    "printer_confidence": set(CONFIDENCE),
     # The only provenance a line through named stops can have. A traced or surveyed
     # course needs its own geometry, which this table does not hold.
     "geometry_provenance": {"generalized_editorial"},
@@ -275,6 +284,31 @@ def check_hydronyms(
             errors.append(f"{label}: path other needs a note")
 
 
+def check_editions(
+    errors: list[str], rows: dict[str, Row], printers: dict[str, Row],
+    places: dict[str, Row], evidence: dict[str, list[Row]],
+) -> None:
+    for row_id, row in rows.items():
+        label = f"editions[{row_id}]"
+        if places.get(row["produced_at"], {}).get("location_status") != "located":
+            errors.append(f"{label}: produced_at '{row['produced_at']}' is not a located place")
+
+        printer = [row[c] for c in ("printer_id", "printer_basis", "printer_confidence", "printer_evidence")]
+        if any(printer) and not all(printer):
+            errors.append(f"{label}: a printer needs a basis, a confidence and evidence")
+        elif row["printer_id"] and row["printer_id"] not in printers:
+            errors.append(f"{label}: unknown printer_id '{row['printer_id']}'")
+
+        filed = {e["evidence_id"]: e for e in evidence.get(row_id, [])}
+        for claim in ("produced", "printer"):
+            cited = [part for part in row[f"{claim}_evidence"].split("|") if part]
+            for stray in sorted(set(cited) - set(filed)):
+                errors.append(f"{label}: {claim}_evidence '{stray}' is not evidence for this edition")
+            verified = any(filed[e]["locator_state"] == "verified" for e in cited if e in filed)
+            if row[f"{claim}_confidence"] == "secure" and not verified:
+                errors.append(f"{label}: secure {claim} needs a verified locator")
+
+
 def check_corridors(errors: list[str], rows: dict[str, Row], places: dict[str, Row]) -> None:
     for row_id, row in rows.items():
         label = f"corridors[{row_id}]"
@@ -300,16 +334,20 @@ def validate_inputs() -> tuple[list[str], dict[str, dict[str, Row]]]:
     places = {**cnd, **tables["places"]}
     targets = {
         row_id
-        for name in ("residence-intervals", "vlach-mentions", "hydronym-derivations", "corridors")
+        for name in ("residence-intervals", "vlach-mentions", "hydronym-derivations", "editions", "corridors")
         for row_id in tables[name]
     }
     by_target: dict[str, list[Row]] = {}
     for evidence_id, row in tables["evidence"].items():
-        by_target.setdefault(row["target_id"], []).append(row)
         if row["target_id"] not in targets:
             errors.append(f"evidence[{evidence_id}]: unknown target_id '{row['target_id']}'")
         if row["source_id"] not in tables["sources"]:
             errors.append(f"evidence[{evidence_id}]: unknown source_id '{row['source_id']}'")
+        # The rules below compare these dates. An edition carries its own.
+        if not row["date"] and row["target_id"] not in tables["editions"]:
+            errors.append(f"evidence[{evidence_id}]: date is required")
+            continue
+        by_target.setdefault(row["target_id"], []).append(row)
 
     check_places(errors, tables["places"], cnd)
     for name in ("evidence", "hydronym-forms"):
@@ -321,6 +359,7 @@ def validate_inputs() -> tuple[list[str], dict[str, dict[str, Row]]]:
     check_hydronyms(
         errors, tables["hydronym-forms"], tables["hydronym-derivations"], tables["sources"], places, by_target
     )
+    check_editions(errors, tables["editions"], tables["printers"], places, by_target)
     check_corridors(errors, tables["corridors"], places)
     return errors, tables
 
