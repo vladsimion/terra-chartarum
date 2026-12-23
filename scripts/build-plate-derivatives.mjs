@@ -144,6 +144,30 @@ const PLATES = [
   },
   { essay: 'maps-that-age', file: 'ortelius-1579.jpg', fallback: 'jpeg', widths: [640, 960, 1120] },
   { essay: 'maps-that-age', file: 'ortelius-1587.jpg', fallback: 'jpeg', widths: [640, 800] },
+  // Ada Kaleh and The Taste of a Place show crops, already cut to the detail the
+  // text discusses. sheet-1917-wide.jpg has no ladder: it is the deep-zoom source
+  // and loads only when a reader opens the viewer.
+  ...['sheet-1917', 'sentinel-2026', 'border-1884', 'border-1898'].map((name) => ({
+    essay: 'ada-kaleh',
+    file: `${name}.jpg`,
+    fallback: 'jpeg',
+    widths: [640, 1120],
+  })),
+  ...[
+    'mercator-etna',
+    'lagniet-text',
+    'cantelli-vigne',
+    'delisle-vignes',
+    'homann-etna',
+    'zatta-barrels',
+    'cassini-etna',
+    'cassini-vittoria',
+  ].map((name) => ({
+    essay: 'the-taste-of-a-place',
+    file: `${name}.jpg`,
+    fallback: 'jpeg',
+    widths: [640, 1120],
+  })),
 ];
 
 /**

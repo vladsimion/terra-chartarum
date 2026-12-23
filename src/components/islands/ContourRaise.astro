@@ -1,0 +1,190 @@
+---
+/**
+ * ContourRaise (KAN-517)
+ *
+ * The reader raises a level over the 1917 sheet and watches the heights printed on
+ * it go under, one by one. It marks heights and draws no shoreline: see
+ * src/lib/flood-levels.ts for why.
+ *
+ * Server-rendered at the convention's 68.00 m, so the argument stands without
+ * script. The slider appears once the script runs. Inside a Scrollytelling, a step
+ * carrying `data-level` sets the level as it becomes active.
+ */
+import Plate from '../Plate.astro';
+import { FRAME, MAX_LEVEL, MIN_LEVEL, SPOT_HEIGHTS, describeLevel } from '../../lib/flood-levels';
+
+const START = 68;
+---
+
+<figure class="raise" data-raise>
+  <div class="raise-stage">
+    <Plate
+      essay="ada-kaleh"
+      name="sheet-1917"
+      width={FRAME.width}
+      height={FRAME.height}
+      sizes="(min-width: 1200px) 560px, 92vw"
+      alt="Part of the Austro-Hungarian 1:75,000 sheet as corrected to 1917. The Danube bends past Orsova; a long island in the bend is lettered Ada Kaleh, with (48) beneath the name. Heights of 44 to 69 metres are printed along the valley floor."
+    />
+    <svg viewBox={`0 0 ${FRAME.width} ${FRAME.height}`} aria-hidden="true">
+      {
+        SPOT_HEIGHTS.map((spot) => (
+          <g
+            data-raise-spot={spot.metres}
+            data-under={spot.metres <= START ? '' : undefined}
+            transform={`translate(${spot.x} ${spot.y})`}
+          >
+            <circle r="17" />
+            <rect x="24" y="-29" width="66" height="54" rx="8" />
+            <text x="57" y="13" text-anchor="middle">
+              {spot.metres}
+            </text>
+          </g>
+        ))
+      }
+    </svg>
+  </div>
+  <label class="raise-control" data-raise-control hidden>
+    <span>Level, metres above the Adriatic</span>
+    <input type="range" min={MIN_LEVEL} max={MAX_LEVEL} step="0.5" value={START} />
+  </label>
+  <output class="raise-readout" data-raise-readout>{describeLevel(START)}</output>
+  <figcaption>
+    <span class="raise-key"><i class="under"></i> at or below the level</span>
+    <span class="raise-key"><i></i> above it</span>
+    <p>
+      Spot heights from the sheet corrected to 1917. The sheet and the treaty may not measure from
+      the same sea level, so read the gaps in metres, not in centimetres. Library of Congress,
+      Geography and Map Division; cropped, with heights marked.
+    </p>
+  </figcaption>
+</figure>
+
+<script>
+  import { describeLevel } from '../../lib/flood-levels';
+
+  function initRaise(root: HTMLElement) {
+    if (root.dataset.raiseReady) return;
+    root.dataset.raiseReady = '1';
+    const control = root.querySelector<HTMLElement>('[data-raise-control]')!;
+    const input = control.querySelector('input')!;
+    const readout = root.querySelector<HTMLOutputElement>('[data-raise-readout]')!;
+    const spots = root.querySelectorAll<SVGGElement>('[data-raise-spot]');
+
+    const show = () => {
+      const level = Number(input.value);
+      const text = describeLevel(level);
+      spots.forEach((s) => s.toggleAttribute('data-under', Number(s.dataset.raiseSpot) <= level));
+      readout.textContent = text;
+      input.setAttribute('aria-valuetext', text);
+    };
+
+    input.addEventListener('input', show);
+    const follow = (step?: HTMLElement | null) => {
+      if (!step?.dataset.level) return;
+      input.value = step.dataset.level;
+      show();
+    };
+    const scrolly = root.closest<HTMLElement>('[data-scrolly]');
+    scrolly?.addEventListener('scrolly:step', (event) =>
+      follow((event as CustomEvent<{ step: HTMLElement }>).detail.step),
+    );
+    control.hidden = false;
+    show();
+    // The scroller announces its first step once, which may be before this script runs.
+    follow(scrolly?.querySelector<HTMLElement>('[data-scrolly-step][data-active]'));
+  }
+
+  const boot = () => document.querySelectorAll<HTMLElement>('[data-raise]').forEach(initRaise);
+  boot();
+  document.addEventListener('astro:page-load', boot);
+</script>
+
+<style>
+  .raise {
+    margin: 0;
+    width: 100%;
+    display: grid;
+    gap: 0.75rem;
+  }
+  .raise-stage {
+    position: relative;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .raise-stage :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .raise-stage svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  circle {
+    fill: none;
+    stroke: var(--canvas);
+    stroke-width: 7;
+  }
+  rect {
+    fill: var(--ink);
+  }
+  text {
+    fill: var(--canvas);
+    font-family: var(--font-mono);
+    font-size: 40px;
+  }
+  [data-under] circle {
+    fill: var(--accent-ada-kaleh);
+  }
+  [data-under] rect {
+    fill: var(--canvas);
+  }
+  [data-under] text {
+    fill: var(--ink);
+  }
+  .raise-control {
+    display: grid;
+    gap: 0.35rem;
+    font-size: var(--step--1);
+    color: var(--ink-muted);
+  }
+  .raise-control[hidden] {
+    display: none;
+  }
+  .raise-control input {
+    width: 100%;
+    min-height: 1.75rem;
+    accent-color: var(--gold);
+  }
+  .raise-readout {
+    min-height: 4.5em;
+    font-size: var(--step--1);
+    color: var(--ink);
+  }
+  figcaption {
+    font-size: var(--step--2);
+    color: var(--ink-muted);
+  }
+  figcaption p {
+    margin: 0.35rem 0 0;
+  }
+  .raise-key {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-right: 1rem;
+  }
+  .raise-key i {
+    width: 0.8rem;
+    height: 0.8rem;
+    border-radius: 50%;
+    border: 2px solid var(--ink);
+  }
+  .raise-key i.under {
+    background: var(--accent-ada-kaleh);
+  }
+</style>

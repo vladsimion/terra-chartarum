@@ -41,6 +41,20 @@ the name at San Stefano only. The French original has not been checked.
 Both articles support the omission and the word "forgotten". Neither, as far as it was read, explains why San Stefano
 names the island and Berlin does not. Özel uses Ottoman archives and is the one to read in full.
 
+## Added while drafting: Do Paço (2025)
+
+David Do Paço, ["Once Upon a Time Ada Kaleh"](https://nec.ro/wp-content/uploads/2025/05/PACO.pdf), _New Europe College Yearbook 2024-2025_, vol. 2 (2025), from p. 105, was read in
+its main parts, in machine-read text. It is now the essay's main secondary source.
+
+- **It disagrees with this note on Berlin, and the treaty text is against it.** Do Paço writes (p. 117) that Article 14 "explicitly confirmed that the
+  'village of Adacali' belonged to the Ottoman Empire". In Hertslet (pp. 2774-2775) that article traces the southern frontier of
+  Eastern Roumelia, and Adacali is a village near the river Arda. It is not the island. The verdict above stands.
+- **The occupation is earlier.** He has the Austro-Hungarian army in occupation "from 1877" (pp. 116-117), not from May 1878. The draft gives
+  both.
+- **The islanders petitioned.** In March 1878 they asked Francis Joseph for leave to stay, or for compensation. Vienna considered moving them all to Bosnia (p. 117).
+- **1913** was Budapest's own decision, without the consent of Vienna or Istanbul (p. 118).
+- **The flood has two dates in the same article:** 1970 (p. 106) and 1971 (p. 129).
+
 ## Acceptance, point by point
 
 | Asked for                             | Result                                                                                        |

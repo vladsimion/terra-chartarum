@@ -6,14 +6,14 @@ room: earth
 secondaryRooms:
   - border
 title: 'Ó-(Alt-)Orsova und Turnu-Severinu, Zone 27, Col. XXVII of the Spezialkarte'
-year: 1885
+year: 1884
 essaySlug: ada-kaleh
 region: Danube
 coords: [22.4505, 44.7135]
 blurb: An early state that rules a border along both banks and leaves the island, here Neu Orsova, between the two.
 cartographer: K.u.k. Militärgeographisches Institut
 publisher: K.u.k. Militärgeographisches Institut, Vienna
-edition: Undated; the K.k. imprint suggests before 1889
+edition: 1884, printed in the lower right corner of the frame
 medium: Printed map, 1:75,000
 custody: institutional
 repository: Library of Congress, Geography and Map Division
@@ -23,8 +23,8 @@ rightsStatement: The Library of Congress is unaware of any copyright or other re
 attribution: Library of Congress, Geography and Map Division
 uncertainties:
   - field: date
-    question: No date is printed. 1885 is a placeholder within a range inferred from the K.k. imprint and the survey of 1881.
-    wouldResolve: A dated copy of the same state, or a catalogue of the Spezialkarte editions.
+    question: 1884 is printed on the plate and also stands on the revised state of 1898, so it dates the plate and not this impression. The scan has a U.S. Geological Survey Library stamp of 1887, which gives the latest date.
+    wouldResolve: A catalogue of the Spezialkarte editions.
 tags:
   - Danube
   - Iron Gates

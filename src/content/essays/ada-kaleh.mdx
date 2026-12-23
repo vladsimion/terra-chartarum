@@ -10,10 +10,11 @@ status: native
 eras: [Early Modern, Modern, Contemporary]
 regions: [Danube, Romania, Balkans]
 lenses: [Omission, Survey, Contour, Displacement, Evidence, Silence]
-# Provisional, from the dossier: the draft (KAN-516) settles the range.
-yearFrom: 1717
-yearTo: 1984
-# Planned figures, not counts: 8-10 maps and 3,500-4,500 words (KAN-510).
+# From the Habsburg fortress to the years of the flood.
+yearFrom: 1718
+yearTo: 1971
+# Read or discussed: three states of sheet 6169, Reilly 1790, the Romanian sheet of
+# 1930, the DSAPC plan, one Corona frame, one Sentinel-2 image.
 mapCount: 8
 readingMinutes: 18
 accent: '#5c9c94'
@@ -49,10 +50,10 @@ sections:
     secondaryRooms: [map]
 publishedAt: '2026-12-23'
 updatedAt: '2026-12-23'
-# Scaffold only (KAN-514): the argument is KAN-516, which waits for the two research
-# spikes. Research: docs/editorial/ada-kaleh/. Held until written and reviewed.
+# First draft (KAN-516), written by AI and awaiting the author's review. Research:
+# docs/editorial/ada-kaleh/. Held until the open points below are settled.
 releaseAt: '2099-01-01'
-# Provisional: rescore against the finished draft.
+# Provisional: rescore once the draft is approved.
 metaScores:
   measure: 0.7
   witness: 0.8
@@ -60,9 +61,178 @@ metaScores:
   cosmos: 0.15
   power: 0.9
   silence: 0.9
+thesis: >-
+  Ada Kaleh was ended on paper first. A convention of 1963 fixed the level of the water
+  and ordered it drawn on maps before anything was flooded. It never named the island,
+  and neither had the treaty that left it without a clear owner in 1878.
+notes:
+  - claim: 'In 1690 Marsigli reported on an island he proposed to fortify and could not for lack of time, and fortified a smaller one upstream'
+    source: 'David Do Paço, "Once Upon a Time Ada Kaleh: Introduction to the Danube Society, 17th-20th Century", New Europe College Yearbook 2024-2025, vol. 2 (2025)'
+    locator: 'pp. 109-110'
+    url: https://nec.ro/wp-content/uploads/2025/05/PACO.pdf
+    confidence: probable
+  - claim: 'Habsburg engineers built the modern fortress between 1718 and 1739, and the island was called New Orșova'
+    source: 'David Do Paço, "Once Upon a Time Ada Kaleh: Introduction to the Danube Society, 17th-20th Century", New Europe College Yearbook 2024-2025, vol. 2 (2025)'
+    locator: 'p. 111'
+    url: https://nec.ro/wp-content/uploads/2025/05/PACO.pdf
+    confidence: probable
+  - claim: 'The Ottoman army retook the island in 1738; the name Ada Kaleh means the fortress island'
+    source: 'David Do Paço, "Once Upon a Time Ada Kaleh: Introduction to the Danube Society, 17th-20th Century", New Europe College Yearbook 2024-2025, vol. 2 (2025)'
+    locator: 'pp. 111-112'
+    url: https://nec.ro/wp-content/uploads/2025/05/PACO.pdf
+    confidence: probable
+  - claim: "A floating bridge tied the island to Fort Elisabeth on the Serbian bank until 1878, and Reilly's map of 1790 puts a bridge on the other side"
+    source: 'David Do Paço, "Once Upon a Time Ada Kaleh: Introduction to the Danube Society, 17th-20th Century", New Europe College Yearbook 2024-2025, vol. 2 (2025)'
+    locator: 'p. 112'
+    url: https://nec.ro/wp-content/uploads/2025/05/PACO.pdf
+    confidence: probable
+  - claim: 'In 1913 the census counted 637 inhabitants in 171 households, and boatmen were the largest trade, with 70'
+    source: 'David Do Paço, "Once Upon a Time Ada Kaleh: Introduction to the Danube Society, 17th-20th Century", New Europe College Yearbook 2024-2025, vol. 2 (2025)'
+    locator: 'pp. 122-123'
+    url: https://nec.ro/wp-content/uploads/2025/05/PACO.pdf
+    confidence: probable
+  - claim: 'The Treaty of San Stefano says that Ada-Kale will be evacuated and razed'
+    source: 'Edward Hertslet, The Map of Europe by Treaty, vol. IV (London, 1891)'
+    locator: 'Article III, p. 2677'
+    url: https://archive.org/details/MapOfEuropeByTreatyV4
+    confidence: probable
+  - claim: "The Treaty of Berlin does not name the island in Hertslet's English text; its Article LII orders the fortresses on the Danube from the Iron Gates to the mouths to be razed"
+    source: 'Edward Hertslet, The Map of Europe by Treaty, vol. IV (London, 1891)'
+    locator: 'no. 530; Article LII, p. 2793'
+    url: https://archive.org/details/MapOfEuropeByTreatyV4
+    confidence: probable
+  - claim: "The Adacali of Berlin's Article XIV is a village near the river Arda, on the southern frontier of Eastern Roumelia, and not the island"
+    source: 'Edward Hertslet, The Map of Europe by Treaty, vol. IV (London, 1891)'
+    locator: 'Article XIV, pp. 2774-2775'
+    url: https://archive.org/details/MapOfEuropeByTreatyV4
+    confidence: probable
+  - claim: 'The Austro-Hungarian army occupied the island from 1877, by one scholarly account; popular histories date the occupation to May 1878'
+    source: 'David Do Paço, "Once Upon a Time Ada Kaleh: Introduction to the Danube Society, 17th-20th Century", New Europe College Yearbook 2024-2025, vol. 2 (2025)'
+    locator: 'pp. 116-117'
+    url: https://nec.ro/wp-content/uploads/2025/05/PACO.pdf
+    confidence: possible
+  - claim: 'In March 1878 the islanders asked Francis Joseph to let them stay, or to compensate them for land and lost trade'
+    source: 'David Do Paço, "Once Upon a Time Ada Kaleh: Introduction to the Danube Society, 17th-20th Century", New Europe College Yearbook 2024-2025, vol. 2 (2025)'
+    locator: 'p. 117'
+    url: https://nec.ro/wp-content/uploads/2025/05/PACO.pdf
+    confidence: probable
+  - claim: 'Vienna planned to move the whole population to Bosnia, and the population refused'
+    source: 'David Do Paço, "Once Upon a Time Ada Kaleh: Introduction to the Danube Society, 17th-20th Century", New Europe College Yearbook 2024-2025, vol. 2 (2025)'
+    locator: 'p. 117'
+    url: https://nec.ro/wp-content/uploads/2025/05/PACO.pdf
+    confidence: probable
+  - claim: 'In 1913 Budapest made the island a Hungarian municipality without the consent of Vienna or Istanbul'
+    source: 'David Do Paço, "Once Upon a Time Ada Kaleh: Introduction to the Danube Society, 17th-20th Century", New Europe College Yearbook 2024-2025, vol. 2 (2025)'
+    locator: 'p. 118'
+    url: https://nec.ro/wp-content/uploads/2025/05/PACO.pdf
+    confidence: probable
+  - claim: 'The state of 1884 rules a border along the north bank as well as the south'
+    source: 'Spezialkarte 1:75,000, sheet 6169, Library of Congress, Geography and Map Division'
+    locator: 'edition 005, around 44.71 N, 22.45 E; 1884 in the lower right corner of the frame'
+    url: https://data.labs.loc.gov/austro-hungarian-maps/data/sheets_img/6169_005_img.tif
+    confidence: probable
+  - claim: 'The state with additions to 11 October 1898 has only the southern line, and shipping routes in the channel'
+    source: 'Spezialkarte 1:75,000, sheet 6169, Library of Congress, Geography and Map Division'
+    locator: 'edition 004, around 44.71 N, 22.45 E'
+    url: https://data.labs.loc.gov/austro-hungarian-maps/data/sheets_img/6169_004_img.tif
+    confidence: probable
+  - claim: 'The fourth edition, corrected to 1917, letters the island Ada Kaleh and prints 48 beneath the name'
+    source: 'Spezialkarte 1:75,000, sheet 6169, Library of Congress, Geography and Map Division'
+    locator: 'edition 000, around 44.71 N, 22.45 E'
+    url: https://data.labs.loc.gov/austro-hungarian-maps/data/sheets_img/6169_000_img.tif
+    confidence: probable
+  - claim: 'The Treaty of Lausanne does not name the island, though the conference discussed it'
+    source: 'Sabahattin Özel, "Tuna''da bir Türk adası «Adakale»", Yakın Dönem Türkiye Araştırmaları 1, no. 1 (2002): 227-250'
+    locator: 'abstract and notes only; the article has not been read in full'
+    confidence: possible
+  - claim: 'Water at the dam may stand as high as 69.50 metres above the Adriatic'
+    source: 'Agreement and conventions on the Iron Gates system, 30 November 1963, United Nations Treaty Series 512, no. 7438'
+    locator: 'Agreement, Article 3, p. 44'
+    url: https://treaties.un.org/doc/Publication/UNTS/Volume%20512/v512.pdf
+    confidence: probable
+  - claim: 'The convention takes the contour line of 68.00 metres as the upper limit of flooded land from the dam to the mouth of the Nera, to be marked on maps of at least 1:2,500'
+    source: 'Agreement and conventions on the Iron Gates system, 30 November 1963, United Nations Treaty Series 512, no. 7438'
+    locator: 'rules 3 and 4, p. 216'
+    url: https://treaties.un.org/doc/Publication/UNTS/Volume%20512/v512.pdf
+    confidence: probable
+  - claim: 'A building counts as damaged below 70.50 metres, measured at the lowest point of the land under it'
+    source: 'Agreement and conventions on the Iron Gates system, 30 November 1963, United Nations Treaty Series 512, no. 7438'
+    locator: 'rule 8, p. 218'
+    url: https://treaties.un.org/doc/Publication/UNTS/Volume%20512/v512.pdf
+    confidence: probable
+  - claim: 'Housing is compensated at US$340 a head for people resident by 31 December 1962'
+    source: 'Agreement and conventions on the Iron Gates system, 30 November 1963, United Nations Treaty Series 512, no. 7438'
+    locator: 'rule 10, p. 220'
+    url: https://treaties.un.org/doc/Publication/UNTS/Volume%20512/v512.pdf
+    confidence: probable
+  - claim: 'Historic monuments in the flooded zone are to be listed by mixed teams, and the cost of moving one is dismantling, packing, transporting and reassembling it'
+    source: 'Agreement and conventions on the Iron Gates system, 30 November 1963, United Nations Treaty Series 512, no. 7438'
+    locator: 'rules 36 and 38, p. 232'
+    url: https://treaties.un.org/doc/Publication/UNTS/Volume%20512/v512.pdf
+    confidence: probable
+  - claim: 'A plan by the state design office in Timișoara letters Ada-Kaleh across the future lake'
+    source: 'Radu Radoslav, "Systematization sketch 1960-1965", Arhitectura (2023)'
+    locator: 'fig. 6a'
+    url: https://arhitectura-1906.ro/en/2023/04/systematization-sketch-1960-1965/
+    confidence: possible
+  - claim: 'Frame DS1104-2155DA024 was exposed on 17 August 1968 and its footprint takes in the island'
+    source: 'USGS EarthExplorer, scene record DS1104-2155DA024'
+    locator: 'acquisition date and corner coordinates'
+    url: https://earthexplorer.usgs.gov/scene/metadata/full/5e839febdccb64b3/DS1104-2155DA024/
+    confidence: probable
+  - claim: 'The KH-4B camera had a ground resolution of about six feet'
+    source: 'USGS EROS Archive, Declassified Satellite Imagery - 1'
+    locator: 'table of camera systems'
+    url: https://www.usgs.gov/centers/eros/science/usgs-eros-archive-declassified-data-declassified-satellite-imagery-1
+    confidence: probable
+  - claim: 'The photographs were released by an executive order of 22 February 1995'
+    source: 'Executive Order 12951, Release of Imagery Acquired by Space-Based National Intelligence Reconnaissance Systems'
+    locator: 'section 1'
+    url: https://www.presidency.ucsb.edu/documents/executive-order-12951-release-imagery-acquired-space-based-national-intelligence
+    confidence: probable
+  - claim: 'The Institute of Architecture in Bucharest assessed the buildings between 1962 and 1965 and proposed to move several to Șimian'
+    source: 'David Do Paço, "Once Upon a Time Ada Kaleh: Introduction to the Danube Society, 17th-20th Century", New Europe College Yearbook 2024-2025, vol. 2 (2025)'
+    locator: 'p. 129'
+    url: https://nec.ro/wp-content/uploads/2025/05/PACO.pdf
+    confidence: probable
+  - claim: 'The tomb of Miskin Baba was moved and the project stopped there'
+    source: 'David Do Paço, "Once Upon a Time Ada Kaleh: Introduction to the Danube Society, 17th-20th Century", New Europe College Yearbook 2024-2025, vol. 2 (2025)'
+    locator: 'p. 129'
+    url: https://nec.ro/wp-content/uploads/2025/05/PACO.pdf
+    confidence: probable
+  - claim: 'The island was dynamited in 1968; the same article gives both 1970 and 1971 for its submergence'
+    source: 'David Do Paço, "Once Upon a Time Ada Kaleh: Introduction to the Danube Society, 17th-20th Century", New Europe College Yearbook 2024-2025, vol. 2 (2025)'
+    locator: 'pp. 106, 129'
+    url: https://nec.ro/wp-content/uploads/2025/05/PACO.pdf
+    confidence: probable
+  - claim: 'Islanders went to Orșova, Turnu Severin, Istanbul, Thrace and Babadağ'
+    source: 'David Do Paço, "Once Upon a Time Ada Kaleh: Introduction to the Danube Society, 17th-20th Century", New Europe College Yearbook 2024-2025, vol. 2 (2025)'
+    locator: 'pp. 129-130'
+    url: https://nec.ro/wp-content/uploads/2025/05/PACO.pdf
+    confidence: probable
+  - claim: 'Ahmed Engur said that the graves were moved to Șimian and that the authorities mixed them up'
+    source: 'Nick Thorpe, The Danube (2013), as quoted by Do Paço'
+    locator: 'Thorpe, p. 117; Do Paço, p. 131'
+    url: https://nec.ro/wp-content/uploads/2025/05/PACO.pdf
+    confidence: probable
+stillOpen:
+  - 'The satellite frame of 17 August 1968 has not been opened at full size. Section IV says what the record shows, not what the photograph shows.'
+  - 'When Austro-Hungarian troops occupied the island: 1877 or May 1878. An archival source would settle it.'
+  - 'Whether the 1:2,500 maps with the 68-metre line were ever drawn for this stretch of the river, and where they are.'
+  - 'Whether the French text of the Treaty of Berlin, or the protocols of the Congress, mention the island.'
+  - 'How many people were moved, when, and how many reached Șimian. The doctoral thesis of M. Iancu (UCL, 2016) has not been read.'
+changelog:
+  - version: v1
+    on: '2026-12-23'
+    note: First full draft, written by AI from the research notes. Awaiting the author's review.
 ---
 
 import Section from '../../components/Section.astro';
+import Plate from '../../components/Plate.astro';
+import CompareSlider from '../../components/islands/CompareSlider.astro';
+import ContourRaise from '../../components/islands/ContourRaise.astro';
+import DeepZoomViewer from '../../components/islands/DeepZoomViewer.astro';
+import Scrollytelling from '../../components/islands/Scrollytelling.astro';
 
 <p class="essay-kicker">The Earth · The Archive · The Border</p>
 
@@ -70,40 +240,403 @@ import Section from '../../components/Section.astro';
 
 ## The island drawn out of existence
 
-_This essay has not been written yet. The section headings below are its plan._
+In March 1878 a treaty gave Ada Kaleh one sentence. The island, it said, "will be
+evacuated and razed". In July the treaty that replaced it did not mention the island at
+all. Ada Kaleh was not razed, and nobody was told whose it was. For decades its people
+lived in the space between the two texts.
+
+In November 1963 two other governments signed a convention about a dam. It set the height
+of the water in metres above the Adriatic and ordered the line to be marked on maps. It
+listed what would be paid for a hectare, a factory and a person. As far as a search of its
+text can show, it did not mention the island either. The maps of the day printed a height
+beneath the island's name, and that height was twenty metres below the line.
+
+This essay reads those documents beside the maps of the same stretch of river. The maps
+run from an Austrian military sheet of 1884 to a satellite image of August 2026, and all of
+them show the same bend of the Danube, just below Orșova. The question is a narrow one:
+what did each document have to know about the island in order to decide its fate?
+
+The answer is very little. An island can be a fortress, a parish, a tax exemption and an
+address for several hundred people. To the texts that settled its future it was a point
+with a height, or it was nothing. The map was the instrument of the island's end, and not
+its record. The line was agreed first, and the water was brought up to it.
+
+Two limits need stating now. The large-scale maps that should carry the line have not been
+found, so the argument rests on the order to draw it. And where the islanders appear below,
+it is through historians who worked with their petitions, their census and their testimony.
+Nothing about what they felt is guessed here.
 
 <Section id="fortified-island" title="The fortified island" rooms={['border', 'map']}>
 
-_To write: the island becomes visible to cartography when it becomes useful to power._
+The island first drew the attention of mapmakers as a problem in artillery. In 1690 Luigi
+Ferdinando Marsigli, an engineer in Habsburg service, was looking for a way to stop the
+Ottoman river fleet at the head of the Iron Gates. He fortified a small island and named it
+after an archduke. On the maps he sent to Vienna a larger island lay just downstream. He
+marked it as "the island proposed for fortification", and explained that its size "demands
+a considerable undertaking" for which there was no time.
+
+That is a useful first appearance. The island is on the map because of something it might
+become. What was already there, if anything, is not recorded in the sentence.
+
+The undertaking came a generation later. The Habsburgs took the region in the war of 1716
+to 1718, and between then and 1739 their engineers built a modern fortress over most of
+the island. They called it New Orșova. An Ottoman army took it back in 1738, and from the
+Ottoman side it acquired the name that lasted: Ada Kaleh, the fortress island. The walls
+that both empires fought over were the same walls.
+
+A fortress needs a crossing. Under Ottoman rule a floating bridge ran from the island to a
+fort on the Serbian bank, which had been built by the Habsburgs and was called Fort
+Elisabeth. On the other side, towards Orșova, there was no bridge. But in 1790 the Vienna
+publisher Franz Johann Joseph von Reilly issued a map of Wallachia with one. David Do Paço,
+whose study of the island is the main secondary source for this essay, offers two readings.
+Reilly may have put the real bridge in the wrong place. Or he may have drawn a link to the
+Habsburg bank on purpose, at a moment when Habsburg troops had just retaken the island.
+
+The map does not say which. It is still the first case here of a pattern that returns: a
+line on paper joins the island to one side or the other, and the reader cannot tell a claim
+from a slip.
+
+People lived inside this drawing. When the island was counted in May 1913 it had 637
+inhabitants in 171 households, and a third of them had been born elsewhere. The largest
+trade was not soldiering. It was rowing: seventy boatmen, against twenty-four traders and
+two imams. More than a quarter of the households lived in the vaulted casemates of the
+fortress, which the islanders called the _kemerfs_. The military plan had turned into a
+housing plan. No map discussed in this essay shows that.
 
 </Section>
 
 <Section id="enclave" title="The enclave that outlived its empire" rooms={['border', 'archive']}>
 
-_To write: what the treaties of 1878 and 1923 say about the island, and what they leave out._
+The usual story is that Ada Kaleh was forgotten at the Congress of Berlin. It is a good
+story, and it is half true.
+
+The preliminary peace of San Stefano, signed on 3 March 1878 between Russia and the Ottoman
+Empire, dealt with Serbia's frontier in its third article. The island is there by name:
+"Ada-Kale will be evacuated and razed." The Great Powers then met in Berlin to replace that
+treaty. The text they signed on 13 July orders all the fortresses on the Danube to be razed,
+from the Iron Gates to the mouths. It names other islands, in the Delta and at sea. It does
+not name this one.
+
+So the omission is real, at least in the English translation used here. "Forgotten" is a
+different claim. It says what was in the diplomats' minds, and a treaty text cannot show
+that. An island named in March and missing in July may have been overlooked. It may also have
+been left out because the matter was awkward, or because it had been settled on the ground.
+
+There is a trap here for anyone searching the text. Article 14 of the treaty mentions a
+village called Adacali, and at least one recent study takes it for the island. Read in full,
+the article is tracing the southern frontier of Eastern Roumelia through the hills near the
+river Arda. That is hundreds of kilometres away. A name is not a location, and a frontier
+clause has to be followed with a finger on the map.
+
+On the ground, Austria-Hungary was already present. Do Paço has its army in occupation from 1877. Popular histories give May 1878. The two have not been reconciled, and the difference
+matters: the earlier date puts foreign soldiers on the island before either treaty was
+signed.
+
+The islanders did not wait to be told. In March 1878, the month of San Stefano, they
+petitioned Francis Joseph. They asked to be allowed to stay. If that was refused, they asked
+to be compensated for their farmland and their lost trade. They described themselves in two
+groups, shopkeepers with a house and garden, and farmers living in the casemates. Vienna was
+considering moving all of them to Bosnia. They declined to go, and the plan was dropped.
+
+It is worth keeping that petition in mind, because the same three terms come back
+eighty-five years later. Stay, be moved, be paid. In 1878 the people on the island put them
+forward themselves.
+
+### One sheet, three answers
+
+What followed was an arrangement without a document. A Hungarian garrison held the fortress,
+the Ottoman state remained sovereign in name, and an Ottoman consul in Orșova looked after
+the islanders. How does a military surveyor draw that?
+
+The Austro-Hungarian general staff mapped the region at 1:75,000, in sheets kept up to date
+for decades. The Library of Congress holds six scans of the sheet that covers Orșova. They
+come from one institute and largely from one drawing, so whatever changes between them was
+changed by somebody.
+
+<CompareSlider
+  ratio="16 / 9"
+  beforeLabel="State of 1884"
+  afterLabel="Additions to 1898"
+  caption="The same sheet in two states. In 1884 a chain-like border symbol runs along the north bank, above the island, as well as along the south. By 1898 the northern line has gone and dashed shipping routes run through the channel. Library of Congress, Geography and Map Division, sheet 6169, editions 005 and 004; cropped, and aligned by their printed corners."
+>
+  <Plate
+    slot="before"
+    essay="ada-kaleh"
+    name="border-1884"
+    width={1280}
+    height={720}
+    alt="State of 1884. The island, lettered Neu Orsova (Ada-Kaleh, Ostrov) and 48, lies between two broken lines of border symbols, one below the railway on the north bank and one along the south bank. The land south of the river is blank."
+  />
+  <Plate
+    slot="after"
+    essay="ada-kaleh"
+    name="border-1898"
+    width={1280}
+    height={720}
+    alt="State with additions to 1898. The island and its lettering are unchanged. The border symbols on the north bank are gone; those on the south bank remain. Dashed lines of shipping routes pass on both sides of the island."
+  />
+</CompareSlider>
+
+The state of 1884 gives the most careful answer. The border symbol runs along the south bank,
+which divides the river from Serbia. It also runs along the north bank, which divides the
+island from Hungary. Ada Kaleh lies between two frontiers and belongs to neither side. As a
+description of a legal oddity that is hard to improve.
+
+By 1898 the northern line is gone. The rest of the frontier is where it was, and now it has
+only one meaning: Hungary reaches to the south bank, and the island is inside it. Budapest
+would not make that official until 1913, when it turned the island into a Hungarian
+municipality, by its own decision and without the consent of Istanbul. The sheet had been
+showing it for fifteen years.
+
+It would be easy to call this annexation by engraver. The evidence does not go that far. The
+same revision added shipping routes in exactly the stretch of water where the line had been,
+and a draughtsman may simply have wanted the space. Whatever the reason, an officer who used
+the sheet of 1898 would have had no way of knowing that the island's status was in doubt. The
+line that recorded the doubt had been tidied away.
+
+The edition corrected to 1917 changes the name. _Neu Orsova_ had been the main title, with
+_Ada-Kaleh_ in brackets below. Now the sheet says _Ada Kaleh_ and nothing else. It also fills
+in the Serbian side, which the earlier states had left as blank paper. Beneath the name all
+three states print the same small figure: 48.
+
+The empires that had shared the island were gone within a few years. Romanian troops arrived
+in 1919 and the Treaty of Trianon followed in 1920. At Lausanne in 1923 Turkey gave up its
+remaining claims through general articles. The island was discussed at the conference and is
+not named in the treaty. For the second time its position was settled in a text that did not
+say so.
 
 </Section>
 
 <Section id="line-before-water" title="The line before the water" rooms={['earth', 'archive']}>
 
-_To write: the convention of 30 November 1963, which ordered the edge of the lake to be marked on maps._
+Forty years later the document was about electricity. On 30 November 1963 Romania and
+Yugoslavia signed an agreement in Belgrade to dam the Danube at the Iron Gates, together with
+a set of conventions on how to do it. They were deposited with the United Nations and printed
+in its _Treaty Series_, where anyone can read them.
+
+One of the conventions deals with compensation. It is a patient text. It says how to value an
+orchard, how to count the lost output of a sawmill while its machines are being moved, and
+what to pay for a kilometre of telegraph line. And because every payment depends on what will
+be under water, it first has to say where the water will be.
+
+It does so with contour lines. That makes it a cartographic document, and an unusual one. A
+contour normally records a shape that already exists. This one was chosen, and the land was to
+be made to agree with it. The rules require the limits of the flooded land to be marked on
+maps "on a scale of not less than 1 : 2,500". At that scale a house is a rectangle several
+millimetres long. In principle every household on the island could have found its own roof.
+
+Three levels matter, and they do different work. The figure lets you raise the water to each
+of them over the heights printed on the sheet of 1917.
+
+<Scrollytelling align="right" label="Three levels over one sheet" returnLabel="Levels">
+  <ContourRaise slot="graphic" />
+
+  <div data-scrolly-step data-level="48">
+
+**48 metres: the island.** This is the figure printed under the name in 1884, in 1898 and in 1917. The Romanian army's sheet of 1930 prints it again. That is probably one measurement
+copied forward, and not four that agree. The land dips lower at the western tip.
+
+  </div>
+
+  <div data-scrolly-step data-level="68">
+
+**68 metres: the land.** From the dam up to the mouth of the river Nera, this contour is the
+upper limit of flooded land. The printed ground of the island is twenty metres below it. So is the old road at
+Vârciorova, and so is Zsupány on the edge of Orșova. The valley floor is going, and the
+island is one item in it.
+
+  </div>
+
+  <div data-scrolly-step data-level="69.5">
+
+**69.50 metres: the water.** The agreement lets the level at the dam vary up to this height.
+The convention treats it as a short-term level. The lower line, 68 metres, is the long-term level at the mouth of the Nera.
+
+  </div>
+
+  <div data-scrolly-step data-level="70.5">
+
+**70.50 metres: the house.** A building counts as lost if it stands below this line. The rules
+define a building's altitude as "the lowest altitude of the land on which it is built". At
+Tuffás, printed at 69 metres, a field could be safe and the house beside it condemned.
+
+  </div>
+</Scrollytelling>
+
+Read with the levels in place, the money is easier to follow. Rule 10 of the convention sets
+the compensation for housing. It is counted by the person and not by the house: "$US340 per
+head". The sum is an average cost of rebuilding, reduced for the wear of the existing houses
+and for materials that could be used again. Only people who had settled by 31 December 1962
+would count. That date was eleven months before the signature.
+
+The payment ran between governments. The convention shares the cost of the damage between two
+states, and nothing in the rule promises an islander $340. But it does show what an islander
+was for the purposes of the plan: one unit, if present on the date.
+
+Monuments have rules of their own. Those below 70.50 metres that had to be protected or moved
+were to be listed by mixed teams of experts. The cost of moving one is spelled out as
+"dismantling, packing, transporting and reassembling". It is almost the phrase used earlier
+in the same document for factory equipment.
+
+None of these texts names Ada Kaleh, as far as a search of the printed volume can show. They
+did not have to. San Stefano needed the name because it was ordering something to be done to a
+particular place. The convention needed only a height. Anything below it was included.
+
+The maps ordered in 1963 may survive in an archive in Drobeta-Turnu Severin, Bucharest or
+Belgrade. They have not been found for this essay. One planning drawing from the same years
+has been published. It comes from the state design office in Timișoara, and it shows the
+future lake as a broad band over the old course of the river. The name _Ada-Kaleh_ is written
+across the band. In the published scan no outline of an island can be made out. It is tempting
+to say that the planners had already stopped drawing it. That will have to wait for a sharper
+image.
 
 </Section>
 
 <Section id="satellite" title="What the satellite saw" rooms={['archive', 'earth']}>
 
-_To write: the reconnaissance frames of 17 August 1968._
+On 17 August 1968 an American reconnaissance satellite passed over the lower Danube and
+exposed a strip of film. The programme was called Corona, and its subject was the military
+power of the Soviet Union and its allies. The film went back to earth in a capsule. The
+photographs stayed secret until an executive order of February 1995 released them, and the
+United States Geological Survey now lists them one by one.
+
+Two frames of that pass, taken by a pair of cameras pointing forward and back, cover the bend
+at Orșova. The corner coordinates of both take in the island. The small preview images show a
+clear sky.
+
+It is the only witness in this essay that had no opinion about the place. A treaty names or
+does not name. A surveyor chooses which bank gets the border. The camera had been pointed at
+half a continent, and the island was in the way. Whatever stood on it that morning was
+recorded with the same attention as the hills on either side.
+
+The date is what makes the frame valuable. Demolition on the island began in 1968. The camera
+of that generation could separate objects about six feet apart, so roofs, walls and gaps
+between them should be visible, and with a stereo pair even their heights. The photograph may
+show the town whole, or half taken down. Those are different facts, and no written source used
+here decides between them for August 1968.
+
+This draft cannot say which it is. The full-size frames have to be downloaded through an
+account that has not yet been opened, and in the preview the island is about ten pixels long.
+The comparison that belongs here is that photograph beside the present lake. Until it can be
+made, the older sheet stands in for it.
+
+<CompareSlider
+  ratio="8 / 5"
+  beforeLabel="Sheet · 1917"
+  afterLabel="Satellite · 2026"
+  caption="The same ground before and after the dam, on a sheet corrected to 1917 and in an image of 2 August 2026. The sheet is placed by the longitude and latitude printed at its corners, which can leave it out by a hundred metres or more. Sheet: Library of Congress, Geography and Map Division, 6169, edition 000. Image: contains modified Copernicus Sentinel data 2026. Both cropped to one frame."
+>
+  <Plate
+    slot="before"
+    essay="ada-kaleh"
+    name="sheet-1917"
+    width={1600}
+    height={1000}
+    alt="The 1917 sheet: the Danube bends around Ada Kaleh, with Orsova at the mouth of the Cerna on the left and Vârciorova on the right. Railways and roads follow the river's edge."
+  />
+  <Plate
+    slot="after"
+    essay="ada-kaleh"
+    name="sentinel-2026"
+    width={1600}
+    height={1000}
+    alt="A satellite image of the same frame in 2026. The river is a dark lake several times wider. Its arms fill the lower valleys of the Cerna and the Bahna. There is open water where the island was, and new Orșova stands on the slope to the left."
+  />
+</CompareSlider>
+
+Drag the handle across the bend. The island goes, and so does nearly everything the sheet had
+troubled to letter on the valley floor. Old Orșova is under the lake. The town of that name
+today stands to one side of it, higher up. The mouth of the Cerna, once a narrow stream
+between orchards, is a bay. Vârciorova, where the railway used to cross from Hungary into
+Romania, is water. The island was not singled out. It was included.
 
 </Section>
 
 <Section id="unfinished-move" title="The move that did not arrive" rooms={['earth', 'road']}>
 
-_To write: the relocation to Șimian, and where the island's people went, from scholarship only._
+There was a plan to carry the island somewhere else. In outline it was generous. Between 1962
+and 1965 the Institute of Architecture in Bucharest surveyed the buildings and proposed to
+move several of them. The destination, as set out in 1966, was Șimian, another island in the
+river, below the dam near Turnu Severin. The people would go too. They were to have better
+living conditions than before and free electricity from the dam.
+
+Stated as a drawing it makes sense. One island is put in the place of another, with the same
+walls around the same community. It treats a settlement as a set of parts that can be packed
+and reassembled, which is what the convention had said about monuments.
+
+Do Paço's account of what happened is short. The tomb of Miskin Baba, a holy man who had come
+to the island in 1786 and was its patron, was moved to Șimian. "Nevertheless," he writes, "the
+project stopped there." In 1968 Ada Kaleh was dynamited. By 1971 it was under water.
+
+The graves were moved as well, and here there is a witness. Ahmed Engur, a boatman, watched
+the demolition from the bank at Orșova. He told the journalist Nick Thorpe that the mosque and
+its minaret were the first buildings to be blown up. About the graveyard he said:
+
+> Everything was moved, bones and grave-stones and everything went to Șimian, but no one
+> knows who is who now. We moved them piece by piece, but the authorities mixed them all up.
+
+This is one man's testimony, given decades later. It is quoted because it describes a failure
+of record in exact terms. A cemetery is a kind of map: each stone gives a name to a place in
+the ground. According to Engur the stones and the bones arrived, and the relation between them
+did not.
+
+The living did not go to Șimian to wait for a town. They dispersed. Some accepted Turkey's
+offer to receive them and settled in Istanbul or in Thrace. Do Paço finds that most followed
+routes the island already had. They moved to Orșova and to Turnu Severin, where islanders had
+long gone to school and to work, and some still hoped that Șimian would be built. Others joined
+the Muslim community of Babadağ, near the Delta. Part of the mosque's carpet went to Constanța.
+
+How many went to each place is not established here. The figures in circulation come from
+newspapers and travel sites, and they do not agree. A doctoral thesis on the displaced
+islanders exists and has not yet been read for this essay. Until it has been, the honest
+statement is a list of destinations without numbers.
+
+Set beside the petition of 1878, the outcome is plain enough. The islanders had asked to stay,
+or else to be compensated. In 1878 the plan to move them all to one place failed because they
+refused. In the 1960s a plan to move them all to one place failed because it was not carried
+out. The first failure kept the community together. The second did not.
 
 </Section>
 
 <Section id="new-survey" title="A new survey of a place that is gone" rooms={['earth', 'map']}>
 
-_To write: what can still be measured._
+What can still be measured? More than one might expect, and all of it comes from the maps.
+
+On the sheet corrected to 1917, placed by its printed corners, the island is about 1,600
+metres long, from the sand at the western tip to the eastern wall, and about 400 metres across
+at its widest. Its centre was close to 44.71° north, 22.45° east. With 48 metres under the name
+and up to 69.50 metres allowed at the dam, a boat over the middle of the island floats some
+twenty metres above the old ground. These are round numbers on purpose. The sheet was drawn at
+1:75,000, where half a millimetre of ink covers nearly forty metres.
+
+<DeepZoomViewer
+  src="/images/ada-kaleh/display/sheet-1917-1120.jpg"
+  image="/images/ada-kaleh/sheet-1917-wide.jpg"
+  alt="The Danube from Orșova to below Ada Kaleh on the Austro-Hungarian 1:75,000 sheet corrected to 1917"
+  credit="Spezialkarte 1:75,000, sheet 6169, fourth edition, corrected to 1917. Library of Congress, Geography and Map Division; cropped and placed on a modern grid"
+  license="No known restrictions"
+/>
+
+There is an odd consequence. The institute that made this sheet was working for an army that
+wanted to know where to put its guns. Its surveyors drew the streets because troops might have
+to move along them. Half a century after the flood, that drawing is one of the best plans there
+is of the place, along with the Romanian army's larger sheet of 1930, which draws single
+houses. Neither was meant to preserve anything.
+
+The documents that mattered most have the opposite character. San Stefano, Berlin, Lausanne
+and the convention of 1963 all had power over the island, and not one of them can tell you what
+it looked like. The convention comes closest. It asks for maps so detailed that every roof
+would appear on them, and it wanted those maps in order to know what to subtract.
+
+That returns us to the first two texts. It has often been said that Ada Kaleh owed its strange
+career to a lapse of attention, to a name that dropped out of a treaty. The maps suggest a
+harder reading. In 1884 a surveyor could draw the island's uncertain position exactly, with a
+border on either side. By 1898 that position had been simplified, and the island was inside a
+line. In 1963 it was under one. At no point did anyone need to forget it. It was enough each
+time to describe the place in the terms that the task required, and to leave out the rest.
+
+A contour map can be read in two directions. It can tell you how high the land is, or how high
+the water has to come. On the sheet of 1917 the small figure under the name still allows both
+readings: _Ada Kaleh_, and then, in brackets, 48.
 
 </Section>
