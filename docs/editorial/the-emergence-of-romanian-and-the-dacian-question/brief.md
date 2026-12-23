@@ -108,7 +108,7 @@ details.
 | Section        | Data                                                                            | State on 23 December 2026                                                                        |
 | -------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
 | 1. Dacia       | [Name uses](../../dacia/nomen-errans-ledger.md) (KAN-560)                       | In use. _Nomen Errans_ and _Terra Sigillata_ already tell much of this story                     |
-| 2. Settlements | [Source shortlist](../../transylvania/settlement-sources.md) (KAN-600)          | Sources not chosen, no records yet. The thesis depends on them most                              |
+| 2. Settlements | [Chosen sources](../../transylvania/settlement-sources.md) (KAN-600)            | No records yet. The thesis depends on them most                                                  |
 | 3. Rivers      | [11 forms, 8 derivations](../../danube-lands/README.md) (KAN-559)               | Held. No page has been verified by a person                                                      |
 | 4. Vlachs      | [14 mentions](../../danube-lands/README.md) (KAN-558)                           | Held. No page has been verified by a person                                                      |
 | 5. Words       | The word register and the Romanian-Albanian test (KAN-555, KAN-556)             | Still in the archive. Nothing has been coded                                                     |
@@ -135,8 +135,8 @@ _Theatrum_. The archive found Lazius only in a copy licensed for non-commercial 
 
 ## For the author to decide
 
-- **Settlement sources.** Which repertories to use, and the threshold for a gap, before any
-  grading (KAN-600).
+- **Settlements.** Where the test ends, which regions it covers and what counts as a gap,
+  before any grading ([open questions](../../transylvania/settlement-sources.md#for-the-author-to-decide)).
 - **Room.** Is the primary room The Border or The Map?
 - **Tier.** Confirm that this is a research essay.
 - **Where it stops.** At the threshold of the Köpeczi critique, or with a first reading of
