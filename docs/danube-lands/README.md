@@ -4,10 +4,10 @@ Five research datasets that were built in `terra-chartarum-next` and moved here
 when that repository was archived. They serve two programmes: Wallachia and
 Moldavia (KAN-541) and Transylvania (KAN-540).
 
-**Status: held research. No cited page has been verified by a person.** Most rows were
-proposed by AI from machine-read (OCR) text. The printing rows cite sources whose pages
-are still to be found. The corridors cite no source at all. Some dates and the first
-summaries come from general knowledge, as the notes say. Every locator is `pending`. Nothing here is drawn on the
+**Status: held research. A person has checked only seven citations, all in the printing
+network.** Every other locator is `pending`. Most rows were proposed by AI from
+machine-read (OCR) text. The corridors cite no source at all. Some dates and the first
+summaries come from general knowledge, as the notes say. Nothing here is drawn on the
 Atlas, cited by an essay or shown to readers.
 
 | Dataset        | Ticket  | Rows                                     | What a row says                                               |
@@ -15,7 +15,7 @@ Atlas, cited by an essay or shown to readers.
 | Princely seats | KAN-554 | 89 intervals, 169 charters               | One prince is attested holding court at one seat over a span  |
 | Vlach mentions | KAN-558 | 14 mentions, 15 passages                 | One source places the Vlachs, or Romance speech, at one place |
 | River names    | KAN-559 | 11 forms, 8 derivations with 8 citations | One source writes a river's name in one form, at one date     |
-| Printing       | KAN-595 | 4 editions, 3 printers, 7 citations      | One edition was made at one place, by one printer             |
+| Printing       | KAN-595 | 6 editions, 4 printers, 17 citations     | One edition was made at one place, by one printer             |
 | Corridors      | KAN-596 | 4 corridors                              | A route joined these places, in this order                    |
 
 ```text
@@ -52,7 +52,8 @@ yet. The early maps of the region are in [Maps before 1570](pre-1570-witnesses.m
   `high`, `medium` and `low`: the criteria differ.
 - **`geometry_confidence`** on a corridor is a different scale again (`high`, `medium`,
   `low`). It rates the drawn line, not whether the route was used.
-- **`origin_id`** is the record's number in the archived repository. The `ri-`, `vm-`,
+- **`origin_id`** is the record's number in the archived repository. It is blank for a
+  record added here since. The `ri-`, `vm-`,
   `hf-`, `hd-`, `cor-` and `evidence-` ids are unchanged. Never reuse or renumber an id.
 - **`note`** keeps the archived record's reading notes word for word. They mention
   `TCX-` tickets, `ADR` decisions and "the plan" from that repository.
@@ -142,18 +143,47 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
 - **River names.** Find a form for the Someș, which has none. Add the other scholars'
   derivations: all eight so far come from Drăganu (1933). Decide whether the Maris,
   the Marisos and Jordanes's Aluta are contested identifications.
-- **Printing network.** Read the 1508 epilogue and Panaitescu's study, _Bibliografia
-  românească veche_ I for 1545 and 1547, and Demény and Demény on 1544. Then add what the archive never held: the reported copies of the 1508 edition,
-  Coresi's first editions, the printers' life dates, and a cited location for Dealu.
-  Copies need a table of their own, with a holder and a start date for each. An edition
-  marked `none_known` can then have no current copy.
-- **Copies of the 1508 edition: a count to settle.** [Negoiță](https://mapping.apjan.co/item/the-slavonic-leitourgikon-of-macarie-1508)
-  says 12 survive, five in Romania and seven abroad, but the holders named there add up to 13. In Romania: the Romanian Academy (3), the National Library (1) and the Archbishopric
-  of Sibiu (1). Abroad: Russian collections (5), Széchényi Library in Budapest (1), Hilandar
-  (1) and the National Library of Serbia (1). Check each holder's catalogue before
-  recording a copy.
-- **Two more books by Macarie.** Negoiță also gives the Octoechos (26 August 1510) and the
-  Gospels (25 June 1512), both printed at Târgoviște. Neither has a row yet.
+- **Printing network (KAN-598).** The seven citations to _Bibliografia românească veche_
+  I were checked on the page on 2026-12-23. The other ten are still to be read. Two of
+  their books have not been reached: the 1961 facsimile of the 1508 Liturghier with
+  Panaitescu's study, and Demény and Demény (1986) on the 1544 catechism.
+- **Where Macarie printed.** The editor's decision (2026-12-23): the 1508 book stays at
+  Dealu Monastery, the strongest consensus, and those of 1510 and 1512 at Târgoviște, as
+  the catalogues list them. Wherever they are drawn, say that Macarie may have gone on
+  working at the monastery, just outside the town: Erich and Vârgolici (2009, p. 149) place
+  all three there. No source read so far says that the press moved. Panaitescu's study is
+  still to be read on this.
+- **Copies of the 1508 edition.** The count is 12 if Moscow holds four copies, not five.
+  [Negoiță](https://mapping.apjan.co/item/the-slavonic-leitourgikon-of-macarie-1508) says
+  12 but names 13, with five in Russia.
+  [Pavel](https://www.diacronia.ro/ro/indexing/details/B12/pdf/03) (2012, p. 32) counts 11
+  in public libraries, with two each at the State Library and the State Historical Museum
+  in Moscow. Hilandar, which Pavel leaves out, makes 12.
+
+  | Holder                                 | Copies | Described in                     |
+  | -------------------------------------- | ------ | -------------------------------- |
+  | Romanian Academy, Bucharest            | 3      | Erich and Vârgolici, pp. 153–154 |
+  | National Library of Romania, Bucharest | 1      | Erich and Vârgolici, p. 154      |
+  | Orthodox Metropolitan Library, Sibiu   | 1      | Erich and Vârgolici, p. 154      |
+  | State Library, Moscow                  | 2      | Pavel, p. 32 (count only)        |
+  | State Historical Museum, Moscow        | 2      | Pavel, p. 32 (count only)        |
+  | National Library of Serbia, Belgrade   | 1      | Pavel, p. 32 (count only)        |
+  | Széchényi Library, Budapest            | 1      | Pavel, p. 32 (count only)        |
+  | Hilandar Monastery, Mount Athos        | 1      | Negoiță (count only)             |
+
+  The [Bulgarian Patriarchate](https://bg-patriarshia.bg/news/515-g-ot-otpechatvaneto-na-sluzhebnika-na-yerom-makariy-1508)
+  also reports a copy at Ruse, which came from Hilandar in the 19th century. It may be a
+  13th, or the one counted at Hilandar. No holder's catalogue has been read, and only the
+  Sibiu copy has a start date (given on 8 November 1898, Old Style). So copies have no
+  table yet. When they do, each needs a holder and a start date, and an edition marked
+  `none_known` can have no current copy.
+
+- **Coresi's first editions.** They are the Octoih printed at Brașov with Oprea, 12 June
+  1556 to 14 January 1557, and the Triod-Penticostar printed at Târgoviște, from 8 July
+  1557 to 30 July 1558. The dates are from
+  [Drăgulescu](https://www.diacronia.ro/indexing/details/A26113/pdf) (2016). The epilogues have to be
+  read before either gets a row. BRV I (1903) has neither under these dates.
+- **Printers' life dates.** None of the sources read gives any, for any of the four.
 - **Corridors.** File evidence for each route, and for its dates. Confirm the ten stops
   added to `places.csv`. Add the Prahova valley route, the other way from Brașov to
   Târgoviște.

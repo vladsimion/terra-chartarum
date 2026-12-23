@@ -1,4 +1,5 @@
 printer_id,origin_id,reference_name,names,note
-prs-macarie,person-000001,Macarie,ro:Macarie,"No life dates read from a cited source yet, so none is written."
-prs-dimitrije-ljubavic,person-000002,Dimitrije Ljubavić,sr:Dimitrije Ljubavić|ro:Dimitrie Liubavici,No life dates recorded.
-prs-coresi,person-000003,Coresi,ro:Coresi,"No life dates recorded. No edition is linked to Coresi yet: which first Târgoviște and Brașov editions they are, and their dates, wait for BRV I and the colophons to be read (spec 012 T044)."
+prs-macarie,person-000001,Macarie,ro:Macarie,"No source read so far gives life dates, so none is written. Whether this is the Macarie who printed at Cetinje in 1493 to 1496 is disputed: Negoiță thinks it the most plausible view."
+prs-moisi,,Moisi,ro:Moisi,"A monk, known from the colophon of the 1545 Molitvenic. No life dates recorded."
+prs-dimitrije-ljubavic,person-000002,Dimitrije Ljubavić,sr:Dimitrije Ljubavić|ro:Dimitrie Liubavici,"No life dates recorded. In the 1547 Apostol he calls himself Dimitrije the logothete, Božidar's grandson or nephew (nepotul)."
+prs-coresi,person-000003,Coresi,ro:Coresi,"No life dates recorded. No edition is linked to Coresi yet: see ""Still to do"" in docs/danube-lands/README.md."
