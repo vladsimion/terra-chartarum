@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rule tests for the Danube lands tables (KAN-554, KAN-558, KAN-559).
+"""Rule tests for the Danube lands tables (KAN-554, KAN-558, KAN-559, KAN-596).
 
 Each test breaks one rule in a private copy of the committed tables and asserts
 that the validator names it. Run with `npm run danube:test`.
@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import csv
 import importlib.util
+import json
 import shutil
 from pathlib import Path
 
@@ -124,3 +125,31 @@ def test_reconstruction_may_pass_its_charters(data):
 def test_verified_locator_with_a_reader_passes(data):
     edit(data, "evidence", "evidence-000229", locator_state="verified", reviewer="A Reader", review_date="2027-01-10")
     assert errors() == []
+
+
+BROKEN_CORRIDORS = {
+    "line sold as a trace": ({"geometry_provenance": "source_geometry"}, "must be generalized_editorial"),
+    "confidence from nothing": ({"confidence": "medium"}, "without evidence, confidence must be low"),
+    "reviewed from nothing": ({"review_status": "reviewed"}, "without evidence, review_status must be candidate"),
+    "reversed years": ({"valid_to": 1300}, "must be years in order"),
+    "point without a name": ({"via": "Brașov | Bran | Târgoviște"}, "5 points for 3 waypoints"),
+    "town moved": ({"via": "Sibiu | Bran | Rucăr | Câmpulung | Târgoviște"}, "Sibiu is not where plc-sibiu places it"),
+    "no citation": ({"citation": ""}, "citation required"),
+    "bad id": ({"id": "bran"}, "id does not match"),
+    "duplicate id": ({"id": "cor-oituz"}, "duplicate id"),
+}
+
+
+@pytest.mark.parametrize(("changes", "message"), BROKEN_CORRIDORS.values(), ids=BROKEN_CORRIDORS.keys())
+def test_broken_corridor_is_reported(data, changes, message):
+    path = data / "corridors.geojson"
+    layer = json.loads(path.read_text(encoding="utf-8"))
+    [corridor] = [f["properties"] for f in layer["features"] if f["properties"]["id"] == "cor-bran-rucar"]
+    corridor.update(changes)
+    path.write_text(json.dumps(layer), encoding="utf-8")
+    assert any(message in error for error in errors()), errors()
+
+
+def test_missing_corridors_are_reported(data):
+    (data / "corridors.geojson").unlink()
+    assert any("corridors.geojson is missing" in error for error in errors())

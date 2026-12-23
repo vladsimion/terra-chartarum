@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Validate the Danube lands research tables (KAN-554, KAN-558, KAN-559).
+"""Validate the Danube lands research tables (KAN-554, KAN-558, KAN-559, KAN-596).
 
-Three held datasets ported from the archived terra-chartarum-next, with the
+Four held datasets ported from the archived terra-chartarum-next, with the
 rules its build enforced on them:
 
   residence-intervals   one prince at one princely seat, bounded by charters
   vlach-mentions        passages that place the Vlachs, or Romance speech
   hydronym-*            dated forms of river names, and scholars' derivations
+  corridors             schematic lines joining named places, not road courses
 
 `docs/danube-lands/README.md` explains the model. The rules exist so that a row
 can never say more than the evidence filed against it.
@@ -19,6 +20,7 @@ from __future__ import annotations
 
 import calendar
 import csv
+import json
 import re
 import sys
 from datetime import date
@@ -267,9 +269,68 @@ def check_hydronyms(
             errors.append(f"{label}: path other needs a note")
 
 
-def validate_inputs() -> tuple[list[str], dict[str, dict[str, Row]]]:
+def load_corridors(errors: list[str]) -> dict[str, dict]:
+    path = DATA / "corridors.geojson"
+    try:
+        features = json.loads(path.read_text(encoding="utf-8"))["features"]
+    except (OSError, ValueError, KeyError, TypeError):
+        errors.append(f"corridors: {path.name} is missing or is not a GeoJSON FeatureCollection")
+        return {}
+    corridors: dict[str, dict] = {}
+    for line, feature in enumerate(features, start=1):
+        properties = feature.get("properties") or {}
+        corridor_id = str(properties.get("id", ""))
+        label = f"corridors[{corridor_id or f'feature {line}'}]"
+        if not re.fullmatch(r"cor-[a-z0-9]+(?:-[a-z0-9]+)*", corridor_id):
+            errors.append(f"{label}: id does not match cor-<name>")
+            continue
+        if corridor_id in corridors:
+            errors.append(f"{label}: duplicate id")
+            continue
+        blank = [name for name in ("name", "via", "note", "citation") if not properties.get(name)]
+        if blank:
+            errors.append(f"{label}: {', '.join(blank)} required")
+        geometry = feature.get("geometry") or {}
+        if geometry.get("type") != "LineString":
+            errors.append(f"{label}: geometry must be a LineString")
+        if blank or geometry.get("type") != "LineString":
+            continue
+        corridors[corridor_id] = feature
+    return corridors
+
+
+def check_corridors(
+    errors: list[str], corridors: dict[str, dict], places: dict[str, Row], evidence: dict[str, list[Row]]
+) -> None:
+    """A corridor says that a connection ran this way, never where a road went."""
+    located = {row["reference_name"]: row for row in places.values() if row["location_status"] == "located"}
+    for corridor_id, feature in corridors.items():
+        label = f"corridors[{corridor_id}]"
+        properties, line = feature["properties"], feature["geometry"]["coordinates"]
+        if properties.get("geometry_provenance") != "generalized_editorial":
+            errors.append(f"{label}: geometry_provenance must be generalized_editorial")
+        start, end = properties.get("valid_from"), properties.get("valid_to")
+        if not (isinstance(start, int) and isinstance(end, int) and start <= end):
+            errors.append(f"{label}: valid_from and valid_to must be years in order")
+        if corridor_id not in evidence:
+            for column, only in (("confidence", "low"), ("review_status", "candidate")):
+                if properties.get(column) != only:
+                    errors.append(f"{label}: without evidence, {column} must be {only}")
+        # One point per named waypoint, so the line cannot pass for a traced road.
+        waypoints = [name.strip() for name in properties["via"].split("|")]
+        if len(waypoints) != len(line) or len(line) < 2:
+            errors.append(f"{label}: {len(line)} points for {len(waypoints)} waypoints in via")
+            continue
+        for name, point in zip(waypoints, line):
+            place = located.get(name)
+            if place and list(point) != [float(place["ref_lon"]), float(place["ref_lat"])]:
+                errors.append(f"{label}: {name} is not where {place['place_id']} places it")
+
+
+def validate_inputs() -> tuple[list[str], dict[str, dict]]:
     errors: list[str] = []
-    tables = load(errors)
+    tables: dict[str, dict] = load(errors)
+    tables["corridors"] = load_corridors(errors)
     # A broken row is left out of its table, so the joins below would report it
     # again as missing. Report the rows first, then the relations.
     if errors:
@@ -279,7 +340,7 @@ def validate_inputs() -> tuple[list[str], dict[str, dict[str, Row]]]:
     places = {**cnd, **tables["places"]}
     targets = {
         row_id
-        for name in ("residence-intervals", "vlach-mentions", "hydronym-derivations")
+        for name in ("residence-intervals", "vlach-mentions", "hydronym-derivations", "corridors")
         for row_id in tables[name]
     }
     by_target: dict[str, list[Row]] = {}
@@ -300,6 +361,7 @@ def validate_inputs() -> tuple[list[str], dict[str, dict[str, Row]]]:
     check_hydronyms(
         errors, tables["hydronym-forms"], tables["hydronym-derivations"], tables["sources"], places, by_target
     )
+    check_corridors(errors, tables["corridors"], places, by_target)
     return errors, tables
 
 

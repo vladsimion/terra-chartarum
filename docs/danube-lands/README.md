@@ -1,6 +1,6 @@
-# Danube lands: princely seats, Vlach mentions and river names
+# Danube lands: princely seats, Vlach mentions, river names and corridors
 
-Three research datasets that were built in `terra-chartarum-next` and moved here
+Four research datasets that were built in `terra-chartarum-next` and moved here
 when that repository was archived. They serve two programmes: Wallachia and
 Moldavia (KAN-541) and Transylvania (KAN-540).
 
@@ -14,12 +14,14 @@ Atlas, cited by an essay or shown to readers.
 | Princely seats | KAN-554 | 89 intervals, 169 charters               | One prince is attested holding court at one seat over a span  |
 | Vlach mentions | KAN-558 | 14 mentions, 15 passages                 | One source places the Vlachs, or Romance speech, at one place |
 | River names    | KAN-559 | 11 forms, 8 derivations with 8 citations | One source writes a river's name in one form, at one date     |
+| Corridors      | KAN-596 | 4 lines                                  | A connection ran between these places, by this pass or plain  |
 
 ```text
 data/danube-lands/
   residence-intervals.csv   princely seats
   vlach-mentions.csv        6th to 13th century
   hydronym-forms.csv        written forms of river names
+  corridors.geojson         routes across the Carpathians
   hydronym-derivations.csv  how scholars say each name reached Romanian
   evidence.csv              the charter, passage or study behind each row
   sources.csv  places.csv  princes.csv
@@ -93,6 +95,28 @@ To record that you have read a page, set `locator_state` to `verified` and fill 
 - When the Corpus Nominum Daciae takes in rivers, give each form its
   `cnd_attestation_id`.
 
+### Corridors
+
+- A corridor is a schematic line with one point per place named in `via`. It says that a
+  connection ran this way. **It is not the course of a road**, and nothing was surveyed
+  or traced from a map, so `geometry_provenance` is always `generalized_editorial`.
+- No evidence is filed for any of the four yet. Until some is, a corridor stays at `low`
+  confidence and `candidate`. To file it, use the corridor's id as the `target_id` in
+  `evidence.csv`.
+- The file is unchanged from the archive, where it was the layer
+  [`layer-000001`](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/content/layer/layer-000001.yaml).
+- Confidence here is on the Atlas scale (`high`, `medium`, `low`), not the scale of the
+  tables.
+- A waypoint this repository already places must sit at the same coordinates. The other
+  waypoints are not place records, and their coordinates have no cited source.
+
+| Corridor                | Through                                                                |
+| ----------------------- | ---------------------------------------------------------------------- |
+| `cor-olt-red-tower`     | Sibiu, the Red Tower pass, Râmnicu Vâlcea, Curtea de Argeș, Târgoviște |
+| `cor-bran-rucar`        | Brașov, Bran, Rucăr, Câmpulung, Târgoviște                             |
+| `cor-oituz`             | Brașov, Târgu Secuiesc, the Oituz pass, Onești, Bacău                  |
+| `cor-targoviste-braila` | Târgoviște, Ploiești, Buzău, Brăila                                    |
+
 ## Still to do
 
 **Before any of this is published**, someone has to read the cited pages and decide on
@@ -107,6 +131,9 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
 - **River names.** Find a form for the Someș, which has none. Add the other scholars'
   derivations: all eight so far come from Drăganu (1933). Decide whether the Maris,
   the Marisos and Jordanes's Aluta are contested identifications.
+- **Corridors.** File evidence for each one. The years 1400 to 1700 are one span given to
+  all four, with no source. Draw the Prahova valley route, which the archive names as
+  missing. Check that every waypoint was a stop in the period. Ploiești is worth checking first: Târgșor, a princely seat in these tables, is close to it.
 
 ## Not moved here
 
