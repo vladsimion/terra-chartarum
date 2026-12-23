@@ -214,7 +214,7 @@ test.describe('the migration map and relationship gate', () => {
     await page.goto(ESSAY);
 
     await expect(page.locator(`${MIGRATION} [data-flow-node]`)).toHaveCount(8);
-    await expect(page.locator(`${MIGRATION} .nm-flow-edge`)).toHaveCount(5);
+    await expect(page.locator(`${MIGRATION} .nm-flow-edge`)).toHaveCount(7);
     await expect(page.locator(`${MIGRATION} .nm-flow-gate`)).toContainText(
       'Every line above resolves to a human-reviewed relationship row.',
     );
@@ -223,7 +223,7 @@ test.describe('the migration map and relationship gate', () => {
     // description and given no line, which is the gate working rather than the
     // ledger being short.
     await expect(page.locator(`${MIGRATION} #nm-flow-desc`)).toContainText(
-      '12 recorded lines remain withheld',
+      '10 recorded lines remain withheld',
     );
   });
 

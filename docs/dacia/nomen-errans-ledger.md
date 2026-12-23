@@ -91,9 +91,8 @@ archive read the BnF scan
   freti antiquorum scripto, mihi ignotum". The passage names no work by Lazius. It would
   support an edge from `nmu-dacia-transalpina-lazius-1570` once both are reviewed.
 - **Ortelius also cites Sextus Rufus** (212.16) as saying that Aurelian himself made two
-  Dacias, from Moesia and Dardania. That conflicts with Brandis, below, who has Mediterranea
-  added later. Rufus has not been read here, so both edges from Dacia Aureliana stay
-  `normalized`.
+  Dacias, from Moesia and Dardania. Rufus is Festus, and he does say so: see
+  [Aurelian's two Dacias](#aurelians-two-dacias-from-festus-2026-12-23).
 
 The [archived plan](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/transylvania/romanian-emergence/wp2-dacia-moving-name.md)
 keeps the full reading notes. Any outline drawn later belongs to a name use, through
@@ -116,13 +115,32 @@ describe the province:
 So the edge between the two now runs from Ptolemy's Dacia to the province: the province
 took an older name for the land. It is still `normalized`, as is Ptolemy's row.
 
-**Aurelian's Dacia was not simply divided in two.** By Brandis's account (cols. 1975-1976),
-the province Aurelian made is Ripensis itself, and Mediterranea was added beside it at a
-date that is not established. The archived layer's c. 285 has no support there.
+**Brandis has Aurelian make one Dacia.** By his account (cols. 1975-1976), the province
+Aurelian made is Ripensis itself, and Mediterranea was added beside it at a date that is not
+established. The archived layer's c. 285 has no support there. The next section sets Festus
+against this.
 
 **Limits.** Ptolemy was read in the ToposText translation, which warns of errors, and
 Eutropius in an online Latin text. Hodgkin's own article (EHR 2, 1887, pp. 100-103) was not
 read. Brandis wrote about 1900, and newer work has not been checked.
+
+### Aurelian's two Dacias, from Festus (2026-12-23)
+
+Festus, _Breviarium_ 8, says that Dacia was lost under Gallienus, "et per Aurelianum,
+translatis exinde Romanis, duae Daciae in regionibus Moesiae ac Dardaniae factae sunt" (ed.
+Eadie, London, 1967, p. 52). Eadie's appendix (pp. 161-162) sets out the other evidence:
+
+- **For two Dacias early on:** an inscription under Carus and Carinus, in the early 280s, sets
+  a boundary "inter du[as D]acias". Eadie takes it as confirming Festus. Filow published it in
+  1912, after Brandis wrote. Part of the wording is restored.
+- **Against:** a law of 321 still names one Dacia. Festus wrote about a century after
+  Aurelian, so he may describe the provinces of his own day.
+- **The names are later:** Festus names neither province. Eadie finds Ripensis in a law of
+  364 and Mediterranea in one of 386.
+
+Vlad Simion reviewed both edges from `nmu-dacia-aureliana` on 2026-12-23, at medium confidence.
+They claim where the names came from, not when the province was divided. The inscription and
+the laws were read only in Eadie, and work after 1967 has not been checked.
 
 ### The Hereford map, corrected (2026-12-22)
 

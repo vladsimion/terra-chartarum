@@ -8,7 +8,7 @@
     "name-use-edges": 18,
     "name-uses": 17,
     "places": 120,
-    "sources": 31,
+    "sources": 32,
     "transcriptions": 105
   },
   "coverage": {
@@ -18,7 +18,7 @@
       "target": 120
     },
     "sources": {
-      "current": 31,
+      "current": 32,
       "shortfall": 0,
       "target": 25
     }
@@ -67,6 +67,12 @@
         "id": "src-eutropius-breviarium",
         "repository": "Widely held; the text is read through printed editions",
         "title": "Breviarium ab urbe condita"
+      },
+      {
+        "creator": "Festus (the Sextus Rufus of Ortelius)",
+        "id": "src-festus-breviarium",
+        "repository": "Widely held; the text is read through printed editions",
+        "title": "Breviarium"
       },
       {
         "creator": "Jarl Gallen",
@@ -220,14 +226,14 @@
   },
   "inputs": {
     "data/dacia/attestations.csv": "6f2c293c1056620caa25428172754894a27b6b443cfa1b185778efc5db4b9d34",
-    "data/dacia/name-use-edges.csv": "83888edcd59a911db7b15c3667116d5bbeeaa13331a1d387b5a6e3b1d5c512e8",
+    "data/dacia/name-use-edges.csv": "fd92b5651b7686b07951924f50fbd18c091abdbb9bc47744a6d7c0f0f3740d7a",
     "data/dacia/name-uses.csv": "a8d50afaed285f0e824964a64eea383aa63d9768673a1fb854a483d6563964d1",
     "data/dacia/places.csv": "c5a2ed3917e1d42db72d388df2a5abe3d5b7b3513612e861864a21f8d0a83e76",
     "data/dacia/reference/cnd-id-migrations.csv": "d8c4866a8df5db0d02b433bfaa692dad2b246f057658e92e4e074cc468027e5d",
     "data/dacia/reference/cnd-v1-qa.json": "91dc5dd2188256d12e045888b9704346cfbd2e5dce6cb38a8c7a749a3942f616",
     "data/dacia/reference/cnd-v1-release.json": "095a857ea0140559741828d513847f2511107083fad3f0f844cb119a6e488761",
     "data/dacia/reference/verification-debt.csv": "89a73e4f3efa4aa8674de52b2c6cf7e1de12f89ed7b4d9f9f873226d45a8d1c9",
-    "data/dacia/sources.csv": "4bb48f8dfd62a94f63a1110b4dc79ad3a63e5a13825529e9bdec0d1f6257d377",
+    "data/dacia/sources.csv": "3d9f7aa9ea8f0ce039af00aeacf39ba64d0ad243b0b79b0a786ed71b66a574c1",
     "data/dacia/transcriptions.csv": "5f9725c77027044eba2ba5fa4e828aa811534874e49cd1004c266c87db1e8ec9"
   },
   "knownLimits": [
@@ -287,16 +293,16 @@
       "sha256": "fb64586e396b238fe3d26bad346389387f6d59e34908e69743a883121b1e5423"
     },
     "data/dacia/release/cnd-1.0-rc1/cnd.jsonld": {
-      "bytes": 307545,
-      "sha256": "875eac86e26be48a83a8c1088bbd191ad5d3f2f5e25b334ae0bdfdcbf2414154"
+      "bytes": 309387,
+      "sha256": "32dc03d6d2f456b8647617edae400be98f7bd5ad6cc22e2b5352a1869b2a6c8e"
     },
     "data/dacia/release/cnd-1.0-rc1/name-use-edges.csv": {
-      "bytes": 7571,
-      "sha256": "0ef552497a2b15e5f67b68b5d385e5df58c156f224df670537fcb5948bc2ece9"
+      "bytes": 7897,
+      "sha256": "8da1fc4b900331c2807636ce51038a6de1f4c2539f8e9aa3c9f20ba8ea93285f"
     },
     "data/dacia/release/cnd-1.0-rc1/name-use-edges.parquet": {
-      "bytes": 5251,
-      "sha256": "1ebaf7fb22fbe4b78ccc92f2dff99da75880f9c2f5d6a67ee1170a8eb9cfc7de"
+      "bytes": 5412,
+      "sha256": "7733389b62f7519ec0209e8b71c9aa429e1598d08caeb9627ec32b01b3b27c76"
     },
     "data/dacia/release/cnd-1.0-rc1/name-uses.csv": {
       "bytes": 11365,
@@ -316,15 +322,15 @@
     },
     "data/dacia/release/cnd-1.0-rc1/qa.json": {
       "bytes": 4727,
-      "sha256": "be2207da98f86a258b676e04c49e9c9218777002b399c417cfe7c241e8fd2da2"
+      "sha256": "c31759ddd4fb01df862432608b75a407791026b9a7eb3c8d89ef8c09295fb756"
     },
     "data/dacia/release/cnd-1.0-rc1/sources.csv": {
-      "bytes": 22885,
-      "sha256": "d1827b3074a5bef538a5536b06ea3146610652fb4e9e9d6c3fd545d64344bb56"
+      "bytes": 23826,
+      "sha256": "14346b979896249057f0a4ed7f4eaf0256c38bb415eeadba486af2b3a87a816e"
     },
     "data/dacia/release/cnd-1.0-rc1/sources.parquet": {
-      "bytes": 16390,
-      "sha256": "f6165b035b74cee299f11f7753fe78499a92769ea2f7d03e8e58871a1520a392"
+      "bytes": 16750,
+      "sha256": "bb1b16fc5b113f3ae75914a6ca9c822c41d796d5e4d4459de25f6823ee6524d6"
     },
     "data/dacia/release/cnd-1.0-rc1/transcriptions.csv": {
       "bytes": 22362,
@@ -353,11 +359,11 @@
     },
     "name-use-edges": {
       "byState": {
-        "normalized": 8,
-        "reviewed": 10
+        "normalized": 6,
+        "reviewed": 12
       },
       "firstReviewed": "2026-08-25",
-      "lastReviewed": "2026-12-22"
+      "lastReviewed": "2026-12-23"
     },
     "name-uses": {
       "byState": {
@@ -376,7 +382,7 @@
     },
     "sources": {
       "byState": {
-        "normalized": 30,
+        "normalized": 31,
         "raw": 1
       },
       "firstReviewed": null,
@@ -387,7 +393,7 @@
     "sources": {
       "cc_by": 1,
       "in_copyright": 8,
-      "public_domain": 20,
+      "public_domain": 21,
       "rights_unknown": 2
     }
   },
