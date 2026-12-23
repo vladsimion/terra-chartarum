@@ -8,8 +8,9 @@ Numbers follow the grill's questions.
 
 ## Context
 
-- The live site is this edition (#208). The successor build is frozen at
-  next.terra-chartarum.org and is out of scope (Q1).
+- The live site is this edition (#208). The successor build is retired
+  and out of scope (Q1). Its site, next.terra-chartarum.org, was taken down on
+  23 December 2026 (KAN-594).
 - An essay's visibility is decided at build time by `releaseAt`
   (`src/lib/release.ts`): a date on or before the build date is live,
   `2099-01-01` is held. Cloudflare Pages builds only on a push to `main`, so
