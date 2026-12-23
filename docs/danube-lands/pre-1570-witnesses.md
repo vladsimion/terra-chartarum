@@ -37,8 +37,27 @@ read the institution's own catalogue.
   workshop's many atlases was meant. The essay's own manifest already names
   [item 98687206](https://www.loc.gov/item/98687206/).
 
+- **The Library of Congress portolan opens in the zoom viewer**, from the library's own
+  scan. The library says the collection is free to use and reuse.
+
+## What the holders allow
+
+- **BnF (`carta-pisana`, and its Ruscelli).** Gallica's terms, read on 16 December 2026:
+  non-commercial reuse is free with the line "Source gallica.bnf.fr / BnF". Commercial
+  reuse is paid.
+- **Marciana (`fra-mauro`, `trade-bianco-1436`).** Study copies carry a digital watermark,
+  and publishing an image needs an authorisation request.
+- **Austrian National Library, Florence, Lyon, Minnesota.** Not read.
+
+**The Carta Pisana has a zoomable scan that the record does not use yet:**
+`https://gallica.bnf.fr/iiif/ark:/12148/btv1b52503226n/f1/info.json`. Gallica answers a
+browser but refuses scripts, so try it in the site's viewer before adding it, and change the
+credit to Gallica's line.
+
 ## Leads, not facts
 
+- **The Carta Pisana may show the Danube mouths.** The BnF catalogue describes its coasts as
+  running "jusqu'aux bouches du Danube", with part of the Crimea. Start the reading there.
 - **Bianco's shelfmark** may be It. Z. 76 (=4783). A Commons gallery gives "Fondo Ant. It.
   Z.76", and the Marciana lists that number among its digitised manuscripts, without a
   title. Neither is a catalogue record of the atlas.

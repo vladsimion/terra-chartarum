@@ -710,3 +710,55 @@ test.describe('flow: phone chrome', () => {
     await expect(back).toBeHidden();
   });
 });
+
+test.describe('flow: high-resolution scan', () => {
+  const SERVICE = 'https://tile.loc.gov/image-services/iiif/test';
+  const PIXEL = Buffer.from(
+    'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==',
+    'base64',
+  );
+  const open = async (page: Page, up: boolean) => {
+    // Stubbed, so the suite does not depend on the library's or Commons' servers.
+    await page.route('https://commons.wikimedia.org/**', (route) =>
+      route.fulfill({ contentType: 'image/png', body: PIXEL }),
+    );
+    await page.route('https://tile.loc.gov/**', (route) => {
+      if (!up) return route.fulfill({ status: 403, body: 'refused' });
+      if (!route.request().url().endsWith('/info.json')) {
+        return route.fulfill({ contentType: 'image/png', body: PIXEL });
+      }
+      return route.fulfill({
+        headers: { 'access-control-allow-origin': '*' },
+        json: {
+          '@context': 'http://iiif.io/api/image/2/context.json',
+          '@id': SERVICE,
+          protocol: 'http://iiif.io/api/image',
+          width: 1024,
+          height: 768,
+          tiles: [{ width: 512, scaleFactors: [1, 2] }],
+          profile: ['http://iiif.io/api/image/2/level2.json'],
+        },
+      });
+    });
+    await page.goto('/collection/trade-loc-portolan/');
+    await page.getByRole('button', { name: 'Explore in high resolution' }).click();
+  };
+
+  test('opens in place of the static image, with zoom buttons', async ({ page }) => {
+    await open(page, true);
+    await expect(page.locator('[data-dzv-viewer]')).toBeVisible();
+    await expect(page.locator('.dzv-img')).toBeHidden();
+    await expect(page.locator('[data-dzv-open]')).toBeHidden();
+    await page.getByRole('button', { name: 'Zoom in' }).click();
+    await expect(page.locator('[data-dzv-viewer]')).toBeVisible();
+  });
+
+  test('puts the static image back when the scan does not load', async ({ page }) => {
+    await open(page, false);
+    await expect(
+      page.getByRole('button', { name: 'High-resolution viewer unavailable' }),
+    ).toBeVisible();
+    await expect(page.locator('.dzv-img')).toBeVisible();
+    await expect(page.locator('[data-dzv-viewer]')).toBeHidden();
+  });
+});

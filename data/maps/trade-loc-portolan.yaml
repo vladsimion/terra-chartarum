@@ -33,6 +33,7 @@ images:
     alt: Anonymous portolan chart of the Mediterranean and Black Seas
     credit: Library of Congress, Geography and Map Division
     license: Public domain
+    iiif: https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5672:g5672m:ct000821/info.json
 tags:
   - portolan
   - navigation
