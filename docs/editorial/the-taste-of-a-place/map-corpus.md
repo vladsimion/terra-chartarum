@@ -16,7 +16,7 @@ map records until the modelling question (D3) is settled. It combines two lists 
    label on the lower slopes of Etna: Cantelli (1682), Delisle (1717), Bellin (1764), Zatta (1782)
    and Cassini (1790). Ten maps of the island outside this list were checked near Etna, and none has it.
    All sixteen have now been read across the whole island. The possible exceptions are tiny: farm
-   names such as _Vignuci_, near Modica, on Schmettau and Homann. See [below](#vineyard-words-in-small-place-names).
+   names near Modica, _Vinghiazzi_ on Schmettau and, less likely, _Vignuci_ on Schmettau and Homann. See [below](#vineyard-words-in-small-place-names).
 2. **Earlier maps mention the vineyards in sentences.** A manuscript map of Etna from 1635 notes that lava
    near Trecastagni "devoured a very great quantity of trees, vineyards and crops". Lagniet's Paris sheet
    of about 1674 says that Etna "is covered with vines and forests". Neither prints the label.
@@ -77,7 +77,7 @@ Sixteen maps. The corpus stage needs eight, so the author can drop some.
 | Jaillot 1690s   | Whole island                    | No label seen                                                                                                                                                    | Fruit garland; Ceres with wheat                                                                                                                                                       | `source_not_applicable`                                                     |
 | Coronelli       | Whole island, at low resolution | No label seen. Salt works, salt mines, tunny and coral fishing are named                                                                                         | Grapes, wheat and fruit on the title cartouche                                                                                                                                        | open, until a better image is read                                          |
 | Delisle 1717    | Whole island                    | [_Regione Pedemontana ou Vignes de Catane_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~2891~300023/6400,2700,1500,1500/1000,/0/default.jpg)        | Legend has no vineyard sign                                                                                                                                                           | **present**, as a name                                                      |
-| Schmettau 1721  | Whole island                    | No label at Etna; villages named singly. _Vignuci_ near Modica (below). Woods or groves are drawn, with no key                                                   | -                                                                                                                                                                                     | open: the manuscript may differ                                             |
+| Schmettau 1721  | Whole island                    | No label at Etna; villages named singly. _Vinghiazzi_ and _Vignuci_ near Modica (below). Woods or groves are drawn, with no key                                  | -                                                                                                                                                                                     | open: the manuscript may differ                                             |
 | Homann 1747     | Whole island                    | No label at Etna. [_Vignuci_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~290978~90067331/7344,6701,700,400/700,/0/default.jpg) near Modica (below) | Leafy garland, plant not identified                                                                                                                                                   | follows Schmettau                                                           |
 | Bellin 1764     | Whole island                    | [_Vigne di Catania_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~233463~5509879/6400,2600,1300,900/1100,/0/default.jpg)                             | -                                                                                                                                                                                     | **present**, as a name                                                      |
 | Zatta 1782      | Whole island                    | [_R. Pedemontana_ and _Vigne di Catania_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~295436~90066580/6500,3450,1500,1050/1100,/0/default.jpg)      | [Two barrels, a ship, cut wheat](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~295436~90066580/1650,4300,3200,2900/1100,/0/default.jpg); contents of the barrels not shown | **present**, as a name                                                      |
@@ -97,15 +97,27 @@ photograph, and the Schmettau scan is good enough for names but is not a library
 Schmettau and Homann print hundreds of farms and hamlets that the older maps leave out. A few of
 these names may come from _vigna_, vineyard.
 
-| Name                     | Where                                               | On which map      | How sure                                                                                                                                                                                                                               |
-| ------------------------ | --------------------------------------------------- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| _Vignuci_                | On the road from Modica to Spaccaforno (now Ispica) | Schmettau, Homann | The reading is clear; the meaning is not. It looks like "little vineyards", but neighbours such as _Zanco_, _Cannata_ and _Monaco_ look like owners' names, and this may be one too                                                    |
-| _Vinghiazzi_             | East of Scicli, beside _Quartarella_                | Schmettau only    | The reading is clear. It may be a slip for _vignazzi_. Modica has a district called [Vignazza](https://www.lasicilia.it/news/attualita/3042945/modica-sopralluogo-del-pd-al-quartiere-vignazza.html) today, but no link has been shown |
-| _Punta della Pergoletta_ | Coast by Augusta                                    | Homann only       | Weak. A _pergoletta_ is a small pergola, which need not carry vines. Schmettau has _Capo del Perugo_ or _Perago_ near the same spot                                                                                                    |
+| Name                     | Where                                               | On which map      | How sure                                                                                                                                                                                                                                                                                                                                        |
+| ------------------------ | --------------------------------------------------- | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| _Vignuci_                | On the road from Modica to Spaccaforno (now Ispica) | Schmettau, Homann | Reading clear, meaning **doubtful**. An old house called [Vinciucci](https://www.paginebianche.it/scheda/modica/vinciucci_20155379) stands on the Modica-Ispica road today. If it is the same place, the maps may have misheard a name that has nothing to do with vines. Neighbours such as _Zanco_ and _Cannata_ also look like owners' names |
+| _Vinghiazzi_             | East of Scicli, beside _Quartarella_                | Schmettau only    | Reading clear, vineyard meaning **likely, not proved**. It would be a slip for _vignazzi_, "vineyards" in Sicilian. _Quartarella_ is still a district of Modica, but no _Vignazzi_ was found beside it                                                                                                                                          |
+| _Punta della Pergoletta_ | Coast by Augusta                                    | Homann only       | Weak. A _pergoletta_ is a small pergola, which need not carry vines. Schmettau has _Capo del Perugo_ or _Perago_ near the same spot                                                                                                                                                                                                             |
 
 None of these tells us what was growing there in 1721: a name can outlive a vineyard. The two near
-Modica matter because they are in or beside the county of Modica, the same corner of the island as Vittoria. A Sicilian
-place-name dictionary, such as Caracausi's, should settle whether they mean vineyards.
+Modica matter because they are in or beside the county of Modica, the same corner of the island as Vittoria.
+
+**What the dictionaries say**, looked up on 23 December 2026:
+
+- Traina, _Nuovo vocabolario siciliano-italiano_ (1868), has _vignazzu_, "vineyard", and _vignazza_, a
+  pejorative of _vigna_: [Internet Archive](https://archive.org/details/bub_gb_g3hRYCA1qyYC).
+- Pasqualino, _Vocabolario siciliano etimologico_, vol. 5 (1795), explains _vignazza_ as "vigna trasandata,
+  vigna vecchia", a neglected or old vineyard: [Internet Archive](https://archive.org/details/bub_gb_tYxsoEJf5qEC).
+- Neither has _vignuci_ or _vignucci_. Their diminutive of _vigna_ is _vignicedda_.
+- _Vignazzi_ is a real Sicilian place name, for example at [Scopello](https://www.wikicasa.it/annuncio/15058983).
+  Modica itself has an old quarter called [Vignazza](https://www.quotidianodiragusa.it/2026/05/25/politica/modica-pd-vignazza-sicurezza-recupero-quartiere/).
+- **Not consulted:** Caracausi, _Dizionario onomastico della Sicilia_ (1993-1994), the standard work. No
+  readable copy was found online, and the Google Books search could not be used. The entries would be in volume 2, M-Z. A manuscript on the place names of
+  Scicli by Canon G. Pacetto is reported in the Biblioteca Comunale "La Rocca", Scicli.
 
 Schmettau also draws clusters of round signs, in loose rows near Menfi and Campobello and more finely
 north of Alcamo. The larger ones have the look of trees or groves. Homann turns some of them into
@@ -277,8 +289,8 @@ Proposals only. The brief's claims are unchanged.
 
 - **C4** ("maps rarely mark viticulture"): narrow it. In this list, vineyards appear only as one
   district name near Catania, on five maps from 1682 to 1790, and in one
-  printed sentence of about 1674. A manuscript map of Etna from 1635 mentions them too. One or two farm
-  names near Modica, on the maps of about 1721 and 1747, may also come from vineyards.
+  printed sentence of about 1674. A manuscript map of Etna from 1635 mentions them too. A farm name
+  near Modica on Schmettau, _Vinghiazzi_, probably comes from vineyards too.
 - **New claim:** the label comes from Fazello, through Cantelli. The link from Fazello to Cantelli
   is well supported. How it reached Delisle is not known.
 - **Sub-question 2:** turn it round, and ask why the survey dropped a name the atlases kept, while it
@@ -290,7 +302,7 @@ Proposals only. The brief's claims are unchanged.
 1. Find a library image of Coronelli's sheet, with its date. Sellers give 1690, 1693 and 1696.
 2. Find a library image of Schmettau, printed and manuscript. Arcanum publishes the manuscript under
    the shelfmark B VII a 470, which may be the Vienna war archive's; the site refused access from here.
-3. Look up _Vignuci_ and _Vinghiazzi_ in a Sicilian place-name dictionary.
+3. Look up _Vignuci_, _Vinciucci_ and _Vinghiazzi_ in volume 2 of Caracausi, in a library.
 4. Open the Madrid atlas of 1640 and look at Catania on its maps of the island. Then check
    _Sicilia 1477-1861_ for Italian printed maps of 1620 to 1682.
 5. Have a person check the readings and the Latin.
