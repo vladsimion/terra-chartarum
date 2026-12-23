@@ -3003,6 +3003,9 @@ const payload = {
 <style>
   .atlasmap {
     display: grid;
+    /* An auto column grows to the longest essay title in the filter menu, which
+       pushed the map and everything under it off a phone screen. */
+    grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
   }
   .controls {
@@ -3022,12 +3025,15 @@ const payload = {
     font-family: var(--font-mono);
     font-size: var(--step--1);
     padding: 0.5rem 0.75rem;
+    min-width: 0;
+    max-width: 100%;
   }
   .am-search {
     flex: 1 1 16rem;
   }
   .am-time {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 0.6rem;
     font-family: var(--font-mono);
@@ -3596,7 +3602,7 @@ const payload = {
 
   @media (max-width: 800px) {
     .am-platform {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
     }
     .am-context {
       min-height: 12rem;
