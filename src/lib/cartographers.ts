@@ -342,6 +342,28 @@ const RAW: unknown[] = [
       },
     ],
   },
+  // Carried over from terra-chartarum-next, where both profiles were published. Ptolemy's
+  // dates there are approximate (c. 100 to c. 170); these fields cannot say so, so they are
+  // left out.
+  {
+    id: 'ptolemy',
+    room: 'theatre',
+    secondaryRooms: ['map'],
+    name: 'Claudius Ptolemy',
+    sortName: 'Ptolemy, Claudius',
+    places: ['Alexandria'],
+    bio: 'Greek-language mathematician, astronomer and geographer who worked in Roman Egypt in the second century CE. His Geographia is a gazetteer of places with coordinates, together with instructions for drawing maps of the known world; the maps that survive are medieval and Renaissance copies and printings.',
+    essaySlugs: ['speculum', 'dacia'],
+  },
+  {
+    id: 'richard-de-haldingham',
+    room: 'theatre',
+    secondaryRooms: ['map'],
+    name: 'Richard de Haldingham',
+    sortName: 'Haldingham, Richard de',
+    bio: 'Named on the Hereford Mappa Mundi as the author of its making. Whether the legend names the designer, the scribe or the donor, and which Richard he was, is not settled. This profile says nothing beyond what the legend says.',
+    essaySlugs: ['invisible-maps-religion'],
+  },
 ];
 
 export const CARTOGRAPHERS: Cartographer[] = RAW.map((c) => CartographerSchema.parse(c));

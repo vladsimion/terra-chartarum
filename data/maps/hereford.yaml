@@ -13,6 +13,7 @@ region: Hereford
 coords: [-2.72, 52.06]
 blurb: An east-up, encyclopedic Christian world gathered around Jerusalem on a single monumental skin.
 cartographer: Richard of Haldingham (traditional attribution)
+cartographerId: richard-de-haldingham
 dimensions: Approximately 158 × 133 cm; geographic circle 132 cm in diameter
 medium: Ink and pigments on a single sheet of vellum
 # `repository` rather than `provenance` (KAN-391): the cathedral is where

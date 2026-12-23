@@ -4,7 +4,7 @@
 
 Moved from `terra-chartarum-next` on 23 December 2026. The
 [archived brief](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/essays/romanian-emergence.md) and
-[research plan](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/transylvania/romanian-emergence/romanian-emergence-review-and-plan.md) have the full
+[research plan](../../transylvania/romanian-emergence/romanian-emergence-review-and-plan.md) have the full
 record. The essay comes first in the reading order of the Transylvania programme, before
 the critique of Köpeczi's _History of Transylvania_ (decided by the author on 28 November
 2026).
@@ -78,7 +78,7 @@ Section 5 has three possible versions. The data chooses, not the author:
 | **B.** A small agreed core, a disputed fringe | The essay rests on the core only and marks the rest as contested              |
 | **C.** Little agreement at all                | Beyond a few survivals, scholarship offers no stable list; this supports H1.0 |
 
-The [integration note](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/transylvania/romanian-emergence/wp5-essay-integration-concept.md) has the
+The [integration note](../../transylvania/romanian-emergence/wp5-essay-integration-concept.md) has the
 details.
 
 ## Rules for the text
@@ -105,15 +105,15 @@ details.
 
 ## What it can draw on
 
-| Section        | Data                                                                            | State on 23 December 2026                                                                        |
-| -------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| 1. Dacia       | [Name uses](../../dacia/nomen-errans-ledger.md) (KAN-560)                       | In use. _Nomen Errans_ and _Terra Sigillata_ already tell much of this story                     |
-| 2. Settlements | [Chosen sources](../../transylvania/settlement-sources.md) (KAN-600)            | 776 candidate records, 16 with a century. None checked. The thesis depends on them most          |
-| 3. Rivers      | [11 forms, 8 derivations](../../danube-lands/README.md) (KAN-559)               | Held. No page has been verified by a person                                                      |
-| 4. Vlachs      | [14 mentions](../../danube-lands/README.md) (KAN-558)                           | Held. No page has been verified by a person                                                      |
-| 5. Words       | The word register and the Romanian-Albanian test (KAN-555, KAN-556)             | Still in the archive. Nothing has been coded                                                     |
-| 6. Historians  | [Bias-audit sheets](../../transylvania/bias-audit/README.md) (KAN-552, KAN-561) | One sheet scored by the author, but not usable until its pair is. Four are drafts. None for Boia |
-| All            | [Sources](../../transylvania/romanian-emergence-sources.md) (KAN-557)           | 14 recorded, several editions still to choose                                                    |
+| Section        | Data                                                                                                                   | State on 23 December 2026                                                                        |
+| -------------- | ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| 1. Dacia       | [Name uses](../../dacia/nomen-errans-ledger.md) (KAN-560)                                                              | In use. _Nomen Errans_ and _Terra Sigillata_ already tell much of this story                     |
+| 2. Settlements | [Chosen sources](../../transylvania/settlement-sources.md) (KAN-600)                                                   | 776 candidate records, 16 with a century. None checked. The thesis depends on them most          |
+| 3. Rivers      | [11 forms, 8 derivations](../../danube-lands/README.md) (KAN-559)                                                      | Held. No page has been verified by a person                                                      |
+| 4. Vlachs      | [14 mentions](../../danube-lands/README.md) (KAN-558)                                                                  | Held. No page has been verified by a person                                                      |
+| 5. Words       | [The word register and the Romanian-Albanian test](../../transylvania/romanian-emergence/README.md) (KAN-555, KAN-556) | Moved here. Nothing has been coded                                                               |
+| 6. Historians  | [Bias-audit sheets](../../transylvania/bias-audit/README.md) (KAN-552, KAN-561)                                        | One sheet scored by the author, but not usable until its pair is. Four are drafts. None for Boia |
+| All            | [Sources](../../transylvania/romanian-emergence-sources.md) (KAN-557)                                                  | 14 recorded, several editions still to choose                                                    |
 
 ## Maps
 

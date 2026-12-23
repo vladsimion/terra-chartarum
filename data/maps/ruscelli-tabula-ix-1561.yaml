@@ -12,6 +12,7 @@ region: Venice
 coords: [12.34, 45.44]
 blurb: Ptolemy's Dacia, engraved in Venice for Ruscelli's Italian translation of the Geography.
 cartographer: Claudius Ptolemy, translated by Girolamo Ruscelli
+cartographerId: ptolemy
 publisher: Vincenzo Valgrisi, Venice
 edition: La Geografia di Claudio Tolomeo alessandrino (Venice, Valgrisi, 1561)
 custody: institutional

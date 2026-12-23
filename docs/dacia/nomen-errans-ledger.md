@@ -94,7 +94,7 @@ archive read the BnF scan
   Dacias, from Moesia and Dardania. Rufus is Festus, and he does say so: see
   [Aurelian's two Dacias](#aurelians-two-dacias-from-festus-2026-12-23).
 
-The [archived plan](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/transylvania/romanian-emergence/wp2-dacia-moving-name.md)
+The [original plan](../transylvania/romanian-emergence/wp2-dacia-moving-name.md)
 keeps the full reading notes. Any outline drawn later belongs to a name use, through
 its row in `nomen-errans-atlas-states.csv`.
 

@@ -40,6 +40,18 @@ The seven silence states are named in the constitution (principle III) and defin
 in the [glossary](glossary.md#silence_state). Decision 0003 does not
 list them.
 
+These decisions explain rules behind the
+research data, and were added on 23 December 2026:
+[0021 place roles](decisions/0021-place-roles.md),
+[0023 person records](decisions/0023-person-records.md),
+[0024 research registers](decisions/0024-research-registers-and-computed-results.md),
+[0029 residence intervals](decisions/0029-residence-intervals.md),
+[0030 ethnonym mentions](decisions/0030-ethnonym-mentions.md),
+[0031 hydronym forms](decisions/0031-hydronym-forms.md) and
+[0032 revising a published essay](decisions/0032-revising-a-published-essay.md), with its
+[how-to](revising-an-essay.md). The commands in the how-to do not exist here; the change
+ledger it describes is still a good way to record a revision.
+
 The decisions cite others that were not brought across, such as 0010 and 0026.
 Read those in the
 [frozen repository](https://github.com/vladsimion/terra-chartarum-next/tree/f8cd274f0fff38d8b403306fad563a22d7000898/docs/adr).
@@ -86,9 +98,18 @@ here. These points were checked on 22 December 2026:
 | C7               | changed  | Does not arise. These strata are not marked up as headings here.                                                                                                                                                                                                                                                     |
 
 The register here is a copy from before the last revision work. The author's later
-approvals are in the frozen repository, on the branch `claude/tender-sagan-mx9adp`
-(commit `4c5b3e2`), in `docs/review/dacia-lapidarium-v2-changes.md`. Check that ledger
-before treating an item as undecided.
+approvals are in the [change ledger](reviews/trench-a-v2/change-ledger.md), copied from the
+frozen repository's unmerged branch `claude/tender-sagan-mx9adp` (commit `4c5b3e2`). Check
+that ledger before treating an item as undecided.
+
+**Approved there and not applied here:** rows C005 and C006 (A7, the Charta's sheet count,
+its Austrian survey and its coverage) and C007 to C009 (A10, WGS84, Stereo 70 and
+Sentinel-2). The author approved the wording on 17 December 2026 with the sources unread,
+so the essay keeps its older text until someone reads them (KAN-563). C013, the band for
+1916 to 1989, is in the essay.
+
+The [lead sheets](reviews/trench-a-v2/README.md) say, for each of A2 to A10, what to read and
+what would close the item.
 
 The remaining items have not been compared. The reviewers' factual claims are
 leads: change the essay only once someone has read the source.

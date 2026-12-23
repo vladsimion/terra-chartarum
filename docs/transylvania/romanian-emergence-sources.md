@@ -1,7 +1,7 @@
 # Sources on the emergence of the Romanians (KAN-557)
 
 What is recorded, what is missing, and what only the author can decide. The reading log
-behind it is in [the archive](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/transylvania/romanian-emergence/wp1-corpus.md).
+behind it is in [wp1-corpus.md](romanian-emergence/wp1-corpus.md).
 
 Three rules apply:
 

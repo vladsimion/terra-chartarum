@@ -2,7 +2,7 @@
 
 Transylvania programme, Phase 0 (KAN-540), ticket KAN-551 (TCX-75 in the archive). This sheet is for the reader who closes [`edition-register.md`](edition-register.md). It lists, for each of the five rows the programme cites, where the copy is, which pages to open, and which fields to confirm. The register's rule applies: a row is complete when **Copy consulted** is filled and nothing in it is _unconfirmed_ or †.
 
-**Scope.** These are the five rows the [Phase 0 gate](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/transylvania/phase-0-gate.md) names as the minimum: the four collation witnesses (ET1986, ERT1989, HT1994 and HT2001) and HT2018. Whether the gate needs the other five rows is still the author's decision. Those rows only place older citations.
+**Scope.** These are the five rows the [Phase 0 gate](phase-0-gate.md) names as the minimum: the four collation witnesses (ET1986, ERT1989, HT1994 and HT2001) and HT2018. Whether the gate needs the other five rows is still the author's decision. Those rows only place older citations.
 
 **Prepared 16 December 2026 by Claude (AI).** The copies were downloaded, and the page numbers below were found from each copy's contents page, its running heads and, for HT2001, the MEK page markers. The record pages for the four online copies (REAL-EOD, MEK and the Internet Archive) were checked on 23 December 2026 and still answer; the large PDFs were not downloaded again. Nobody has read the passages. A page marked "located" is where the reader starts, not a confirmed value.
 

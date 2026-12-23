@@ -210,20 +210,20 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
   so it had no geometry of its own. The
   [layer](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/content/layer/layer-000003.yaml), its
   [collection](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/content/collection/collection-000001.yaml)
-  with the corridors, the [specification](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/specs/012-printing-network/spec.md)
-  and ADRs [0021](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/adr/0021-place-roles.md) and
-  [0023](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/adr/0023-person-records.md) stay in the archive.
+  with the corridors and the [specification](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/specs/012-printing-network/spec.md)
+  stay in the archive. ADRs [0021](../handbook/decisions/0021-place-roles.md) and
+  [0023](../handbook/decisions/0023-person-records.md) are now in the handbook.
 - **The corridor layer's GeoJSON (KAN-596).** Its lines joined the
   stops as first ported. Two stops and two passes have changed since (KAN-599). The [original](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/data/layers/layer-000001.geojson)
   and its [layer record](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/content/layer/layer-000001.yaml)
   stay in the archive.
 - **"Dacia" as a moving name (KAN-560).** Merged into the Corpus Nominum Daciae
   instead: see [the Nomen Errans ledger](../dacia/nomen-errans-ledger.md#merged-from-the-archived-dacia-layer-kan-560).
-- **The research plans**, with the reading of each volume, stay in the archive:
-  [princely seats](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/stage-3/princely-seats.md),
-  [Vlach mentions](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/transylvania/romanian-emergence/wp4-vlach-mentions.md) and
-  [river names](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/transylvania/romanian-emergence/wp3-hydronym-forms.md).
-  So do the decisions behind the rules, ADRs
-  [0029](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/adr/0029-residence-intervals.md),
-  [0030](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/adr/0030-ethnonym-mentions.md) and
-  [0031](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/adr/0031-hydronym-forms.md).
+- **The research plans** were moved on 23 December 2026, with the reading of each volume:
+  [princely seats](princely-seats-plan.md),
+  [Vlach mentions](../transylvania/romanian-emergence/wp4-vlach-mentions.md) and
+  [river names](../transylvania/romanian-emergence/wp3-hydronym-forms.md). Where a plan and
+  the data disagree, the data wins. So were the decisions behind the rules, ADRs
+  [0029](../handbook/decisions/0029-residence-intervals.md),
+  [0030](../handbook/decisions/0030-ethnonym-mentions.md) and
+  [0031](../handbook/decisions/0031-hydronym-forms.md).
