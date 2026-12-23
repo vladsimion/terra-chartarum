@@ -4,7 +4,7 @@ What the project's early maps are, who holds them, and what is still missing bef
 can be used as witnesses for Wallachia and Moldavia. The dated reading log is in
 [the archive](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/stage-3/pre-1570-witnesses.md).
 
-**No map has yet been read for what it shows of the Romanian lands.** That needs a person
+**None of the ten records below has been read for what it shows of the Romanian lands.** Only the Ruscelli plate has, further down. The rest need a person
 looking at the image: the Danube mouths, Chilia and Cetatea Albă on the sea charts, Dacia
 on Ptolemy, the road stations on the Peutinger table, and the lower Danube on Fra Mauro.
 
@@ -37,33 +37,57 @@ read the institution's own catalogue.
   workshop's many atlases was meant. The essay's own manifest already names
   [item 98687206](https://www.loc.gov/item/98687206/).
 
+- **The Library of Congress portolan opens in the zoom viewer**, from the library's own
+  scan. The library says the collection is free to use and reuse.
+
+## What the holders allow
+
+- **BnF (`carta-pisana`, and its Ruscelli).** Gallica's terms, read on 16 December 2026:
+  non-commercial reuse is free with the line "Source gallica.bnf.fr / BnF". Commercial
+  reuse is paid.
+- **Marciana (`fra-mauro`, `trade-bianco-1436`).** Study copies carry a digital watermark,
+  and publishing an image needs an authorisation request.
+- **Austrian National Library, Florence, Lyon, Minnesota.** Not read.
+
+**The Carta Pisana has a zoomable scan that the record does not use yet:**
+`https://gallica.bnf.fr/iiif/ark:/12148/btv1b52503226n/f1/info.json`. Gallica answers a
+browser but refuses scripts, so try it in the site's viewer before adding it, and change the
+credit to Gallica's line.
+
 ## Leads, not facts
 
+- **The Carta Pisana may show the Danube mouths.** The BnF catalogue describes its coasts as
+  running "jusqu'aux bouches du Danube", with part of the Crimea. Start the reading there.
 - **Bianco's shelfmark** may be It. Z. 76 (=4783). A Commons gallery gives "Fondo Ant. It.
   Z.76", and the Marciana lists that number among its digitised manuscripts, without a
   title. Neither is a catalogue record of the atlas.
 - **Lyon Ms 179** is a portolan of four charts with no maker named. It does not match the
   1321 atlas, so it was not taken for it.
 
-## Ruscelli, _Tabula Europae IX_ (1561): the author chooses the copy
+## Ruscelli, _Tabula Europae IX_ (1561): the BnF copy
 
-The author decided on 25 November 2026 not to buy one, and to record a library's copy. It
-has no map record here yet, because the choice settles its holder and its image terms.
+The author decided on 25 November 2026 not to buy one, and to record a library's copy. On
+23 December 2026 they chose the BnF's, GE FF-9159 (1-3 RES), over the David Rumsey copy
+(list no. 11311.026) picked a week earlier. The BnF's terms are simpler: free for
+non-commercial use with its credit line, and no share-alike condition.
 
-| Copy                                                                                                  | Image terms                                                             |
-| ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| David Rumsey Map Collection, list no. 11311.026, 19 x 25 cm (the author's choice of 16 December 2026) | CC BY-NC-SA 3.0: credit, non-commercial, same licence on adaptations    |
-| BnF, GE FF-9159 (1-3 RES), [Gallica](https://gallica.bnf.fr/ark:/12148/btv1b550134351), view 405      | Free for non-commercial use with the line "Source gallica.bnf.fr / BnF" |
+The record is `ruscelli-tabula-ix-1561`, under _Terra Sigillata_ (`dacia`). The author supplied
+the plate from Gallica on 23 December 2026,
+[view 405](https://gallica.bnf.fr/ark:/12148/btv1b550134351/f405.item), and the site shows its
+own copy of that file, because Gallica refuses some requests.
 
-The BnF copy was found after that choice. It has the simpler terms, and its plate has been
-looked at by AI: Dacia lies between Pannonia, the Moesias and the Black Sea.
+**Reading confirmed by the author on 23 December 2026**, from a first reading by AI. The plate names Dacia, with
+Zarmizegethusa regia and Ulpianum among its towns; the Carpathians; and, on
+the coast, Tyras, the Danube's mouths with Peuce, and Istropolis.
+
+It has no size. The 19 x 25 cm in the archive is the Rumsey copy's.
 
 ## Also noted
 
 - **Mercator, _Walachia, Servia, Bulgaria, Romania_ (1589)**, in the national library at
   Skopje, [Library of Congress item 2021668532](https://www.loc.gov/item/2021668532/). It
-  is later than 1570 and a candidate for the Târgoviște essay. Nobody has checked whether
-  it names the town.
+  is later than 1570. It names Târgoviște as the voivode's seat, and is the main map of the
+  [Târgoviște essay](../editorial/targoviste-seat-press-and-frontier/brief.md).
 - **Ortelius, _Romaniae descriptio_** shows Thrace, not the Romanian lands.
 - **Italian state holdings.** Article 108 of the Italian heritage code lets a non-profit
   publish lawfully acquired images for study, if they cannot be reused for profit. Whether

@@ -242,7 +242,7 @@ jobs:
         run: python -m pytest scripts/crusades -q
       - name: Antarctic programme rule tests
         run: python -m pytest scripts/antarctica -q
-      - name: Danube lands rule tests (seats, Vlach mentions, river names)
+      - name: Danube lands rule tests (seats, Vlach mentions, river names, printing, corridors)
         run: python -m pytest scripts/danube-lands -q
       - name: Shared register and release-manifest rule tests
         run: python -m pytest scripts/lib -q
