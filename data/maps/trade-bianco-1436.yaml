@@ -11,6 +11,9 @@ coords: [12.34, 45.44]
 blurb: Andrea Bianco’s atlas binds portolan leaves, tables and cosmographic material into one Venetian working manuscript.
 cartographer: Andrea Bianco
 cartographerId: andrea-bianco
+custody: institutional
+repository: Biblioteca Nazionale Marciana, Venice
+sourceUrl: https://bibliotecanazionalemarciana.cultura.gov.it/patrimonio/patrimonio-librario/
 bibliography:
   - campbell-1987
   - lane-1973

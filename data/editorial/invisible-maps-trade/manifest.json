@@ -53,8 +53,8 @@
       "year": 1311,
       "holding": "Archivio di Stato di Firenze",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:1311_portolan_of_Pietro_Vesconte.jpg",
-      "rights": "Public domain",
-      "scanQuality": "588 × 490 reference image; suitable for contextual display, not hero use"
+      "rights": "Commons tags the file public domain, but the tag speaks for Vesconte, not for the unnamed maker of the drawing.",
+      "scanQuality": "588 × 490 modern line drawing after the chart, not a photograph of it; suitable for contextual display if labelled, not hero use"
     },
     {
       "id": "trade-vesconte-1321",
@@ -90,7 +90,7 @@
       "id": "fra-mauro",
       "title": "Fra Mauro world map",
       "maker": "Fra Mauro",
-      "year": 1459,
+      "year": 1450,
       "holding": "Biblioteca Nazionale Marciana",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:FraMauroDetailedMap.jpg",
       "rights": "Public-domain work and reproduction",

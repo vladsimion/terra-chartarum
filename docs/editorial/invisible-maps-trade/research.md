@@ -28,7 +28,7 @@
 
 The draft is anchored to broad, uncontroversial phases rather than disputed day-level
 events: the emergence of surviving portolans around 1300; Vesconte’s signed chart of
-1311; Andrea Bianco’s Venetian atlas of 1436; Fra Mauro’s world map of 1459; Roselli’s
+1311; Andrea Bianco’s Venetian atlas of 1436; Fra Mauro’s world map of c. 1450; Roselli’s
 chart of 1466; de’ Barbari’s Venice of 1500; and Agnese’s sixteenth-century atelier.
 Political examples are read from the published authority table and described as model
 rows, not as newly verified archival claims.
