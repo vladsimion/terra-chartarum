@@ -91,7 +91,12 @@ test.describe('Atlas to Handbook and back', () => {
 
     const back = page.locator('[data-open-atlas]');
     await expect(back).toHaveAttribute('href', /year=1350/);
-    await expect(back).toHaveAttribute('href', /layers=venetian/);
+    // The collection's layers, wherever they fall in the list. The default
+    // coastline joins it, and sorts first, once the map has finished loading.
+    await expect(back).toHaveAttribute(
+      'href',
+      /[?&]layers=(?:[^&]*%2C)?venetian-ports%2Cvenetian-routes(?:%2C|&|$)/,
+    );
   });
 
   test('a layer record is reachable without JavaScript', async ({ browser }) => {

@@ -9,9 +9,23 @@ essaySlug: invisible-maps-trade
 region: Mediterranean and Black Seas
 coords: [18, 37]
 blurb: An anonymous vellum chart turns the Mediterranean and Black Seas into a continuous field of named coasts and bearings.
+dimensions: 43 × 59 cm
+medium: Manuscript on vellum
+custody: institutional
+repository: Library of Congress, Geography and Map Division
+repositoryId: G5672.M4P5 13-- .P6
+sourceUrl: https://www.loc.gov/item/2003630429/
+provenance: Bought from Ludwig Rosenthal, Munich, in 1914.
 bibliography:
   - campbell-1987
   - harley-2001
+uncertainties:
+  - field: date
+    question: The Library of Congress dates the chart between 1320 and 1350. The year 1335 on this record is the midpoint, not a date anyone has established.
+    wouldResolve: A study of the chart's hand, place names and flags that narrows the range.
+  - field: attribution
+    question: The chart is unsigned. The Library of Congress says it was probably drawn in Genoa.
+    wouldResolve: Comparison with signed Genoese and Majorcan charts of the period.
 relatedMapIds:
   - carta-pisana
 images:

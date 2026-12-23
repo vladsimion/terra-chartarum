@@ -23,12 +23,12 @@ make the sea dense while inland territory remains almost silent.
 
 1. Anonymous Mediterranean and Black Sea portolan, c. 1320–50 - Library of Congress.
 2. Pietro Vesconte, eastern Mediterranean portolan, 1311 - Archivio di Stato di
-   Firenze.
+   Firenze. The image shown is a modern drawing after the chart.
 3. Pietro Vesconte, western Mediterranean atlas leaf, c. 1321 - Bibliothèque
    municipale de Lyon.
 4. Andrea Bianco, portolan atlas, 1436 - Biblioteca Nazionale Marciana.
 5. Petrus Roselli, Mediterranean portolan, 1466 - public-domain reproduction.
-6. Fra Mauro, world map, 1459 - Biblioteca Nazionale Marciana.
+6. Fra Mauro, world map, c. 1450 - Biblioteca Nazionale Marciana.
 7. Battista Agnese, portolan atlas, c. 1544 - Library of Congress.
 8. Jacopo de’ Barbari, _View of Venice_, 1500 - Minneapolis Institute of Art.
 

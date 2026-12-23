@@ -28,6 +28,10 @@ data/danube-lands/
 `npm run danube:validate` checks the tables, and runs inside `npm run build`.
 `npm run danube:test` tests the rules.
 
+`sources.csv` also holds the sources for the
+[Transylvania programme](../transylvania/romanian-emergence-sources.md) that no row cites
+yet. The early maps of the region are in [Maps before 1570](pre-1570-witnesses.md).
+
 ## Reading the tables
 
 - **Evidence points at rows.** `evidence.csv` has one line per charter, passage or

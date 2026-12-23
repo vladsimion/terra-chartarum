@@ -49,14 +49,16 @@ describe('the projection stays linear as the catalogue grows', () => {
   it('does not degrade superlinearly between 100 and 200 layers', () => {
     const time = (count: number) => {
       const { layers, collections } = build(count);
-      const started = performance.now();
-      projectCatalogue({
-        availableLayerIds: layers.map((l) => l.id),
-        releasedEssaySlugs: [],
-        layers,
-        collections,
-      });
-      return performance.now() - started;
+      const availableLayerIds = layers.map((l) => l.id);
+      // The fastest of several runs. One sub-millisecond run is mostly a
+      // measure of whatever garbage collection landed on it.
+      let fastest = Infinity;
+      for (let run = 0; run < 15; run += 1) {
+        const started = performance.now();
+        projectCatalogue({ availableLayerIds, releasedEssaySlugs: [], layers, collections });
+        fastest = Math.min(fastest, performance.now() - started);
+      }
+      return fastest;
     };
     // Warm the JIT so the first call does not pay for both.
     time(100);

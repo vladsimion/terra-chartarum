@@ -10,9 +10,20 @@ essaySlug: venice-sicily
 region: Mediterranean
 coords: [9.5, 41]
 blurb: The oldest surviving portolan - the sea as a web of bearings.
+dimensions: 48 × 103 cm
+medium: Manuscript chart
+custody: institutional
+repository: Bibliothèque nationale de France, Cartes et plans
+repositoryId: GE B-1118 (RES)
+sourceUrl: https://catalogue.bnf.fr/ark:/12148/cb406673515
+provenance: Bought for the Département des Cartes et Plans in 1839, after its discovery at Pisa.
 bibliography:
   - campbell-1987
   - harley-2001
+uncertainties:
+  - field: date
+    question: The BnF catalogue gives "ca 1270" in its imprint, and between about 1275 and 1300 in its dating note. The year 1290 on this record falls in the second range and is neither statement.
+    wouldResolve: The author's choice between the two, from the literature the catalogue note rests on.
 relatedEssaySlugs:
   - invisible-maps-trade
 images:
