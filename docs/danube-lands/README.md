@@ -1,12 +1,13 @@
-# Danube lands: princely seats, Vlach mentions and river names
+# Danube lands: princely seats, Vlach mentions, river names, printing and corridors
 
-Three research datasets that were built in `terra-chartarum-next` and moved here
+Five research datasets that were built in `terra-chartarum-next` and moved here
 when that repository was archived. They serve two programmes: Wallachia and
 Moldavia (KAN-541) and Transylvania (KAN-540).
 
-**Status: held research. No person has read any of the pages cited.** The rows were
-proposed by AI, mostly from machine-read (OCR) text. Some dates and the first summaries
-come from general knowledge, as the notes say. Every locator is `pending`. Nothing here is drawn on the
+**Status: held research. No cited page has been verified by a person.** Most rows were
+proposed by AI from machine-read (OCR) text. The printing rows cite sources whose pages
+are still to be found. The corridors cite no source at all. Some dates and the first
+summaries come from general knowledge, as the notes say. Every locator is `pending`. Nothing here is drawn on the
 Atlas, cited by an essay or shown to readers.
 
 | Dataset        | Ticket  | Rows                                     | What a row says                                               |
@@ -14,6 +15,8 @@ Atlas, cited by an essay or shown to readers.
 | Princely seats | KAN-554 | 89 intervals, 169 charters               | One prince is attested holding court at one seat over a span  |
 | Vlach mentions | KAN-558 | 14 mentions, 15 passages                 | One source places the Vlachs, or Romance speech, at one place |
 | River names    | KAN-559 | 11 forms, 8 derivations with 8 citations | One source writes a river's name in one form, at one date     |
+| Printing       | KAN-595 | 4 editions, 3 printers, 7 citations      | One edition was made at one place, by one printer             |
+| Corridors      | KAN-596 | 4 corridors                              | A route joined these places, in this order                    |
 
 ```text
 data/danube-lands/
@@ -21,6 +24,8 @@ data/danube-lands/
   vlach-mentions.csv        6th to 13th century
   hydronym-forms.csv        written forms of river names
   hydronym-derivations.csv  how scholars say each name reached Romanian
+  editions.csv  printers.csv  the printing network, 1508 to 1547
+  corridors.csv             schematic routes across the Carpathians
   evidence.csv              the charter, passage or study behind each row
   sources.csv  places.csv  princes.csv
 ```
@@ -36,16 +41,19 @@ yet. The early maps of the region are in [Maps before 1570](pre-1570-witnesses.m
 
 - **Evidence points at rows.** `evidence.csv` has one line per charter, passage or
   study, and `target_id` names the row it supports. River-name forms carry their own
-  source and locator instead.
+  source and locator instead. Evidence for an edition may leave `date` blank.
 - **Places already in the Corpus Nominum Daciae are referenced, not copied.** The
-  five main seats are in `data/dacia/places.csv`. `places.csv` here holds the rest.
+  five main seats, and six of the corridor stops, are in `data/dacia/places.csv`.
+  `places.csv` here holds the rest.
 - **Dates** are EDTF: a year, month or day, with `~` for approximate. Negative years
   are astronomical, so `-0439` is 440 BC.
 - **Confidence** uses the scale the rows were graded on (`secure`, `probable`,
   `possible`, `conjectural`, `unsupported`, `unknown`). Do not convert it to
   `high`, `medium` and `low`: the criteria differ.
+- **`geometry_confidence`** on a corridor is a different scale again (`high`, `medium`,
+  `low`). It rates the drawn line, not whether the route was used.
 - **`origin_id`** is the record's number in the archived repository. The `ri-`, `vm-`,
-  `hf-`, `hd-` and `evidence-` ids are unchanged. Never reuse or renumber an id.
+  `hf-`, `hd-`, `cor-` and `evidence-` ids are unchanged. Never reuse or renumber an id.
 - **`note`** keeps the archived record's reading notes word for word. They mention
   `TCX-` tickets, `ADR` decisions and "the plan" from that repository.
 
@@ -93,6 +101,33 @@ To record that you have read a page, set `locator_state` to `verified` and fill 
 - When the Corpus Nominum Daciae takes in rivers, give each form its
   `cnd_attestation_id`.
 
+### Printing network
+
+- `produced_at` is where a book was made, never where a copy is kept. A catalogue that
+  pins the 1508 Liturghier on a Bucharest library shows the second. Say which wherever a
+  place is drawn.
+- One place of production per edition. Earlier attributions belong in `note` with their
+  source, not on a map as rivals.
+- `stated` means the book itself says so. `attributed` means scholarship assigns it. The
+  1508 epilogue gives the date and the typographer but not the place, so Dealu is
+  attributed.
+- `secure` needs a page someone has read.
+- `survival` is a stated value. `none_known` means that no copy is known to exist, not
+  that no copy is recorded here.
+- A printer's movement is read from the dated editions. Never store or draw it as a path.
+- The claim that the 1508 paper is Venetian exists only as evidence (`evidence-000022`).
+  Nothing about it is drawn.
+
+### Corridors
+
+- A corridor says that a connection ran this way. It is not the course of a road: the
+  line only joins the places in `stops`, in order. Say so wherever it is drawn.
+- `stops` is the geometry. To move a line, correct the place.
+- `geometry_provenance` is always `generalized_editorial` and `geometry_confidence`
+  always `low`. A surveyed or traced course needs its own geometry, not a row here.
+- The span 1400 to 1700 is the archived layer's editorial envelope. No source dates it.
+- A source for a route goes in `evidence.csv`, with the corridor as `target_id`.
+
 ## Still to do
 
 **Before any of this is published**, someone has to read the cited pages and decide on
@@ -107,9 +142,35 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
 - **River names.** Find a form for the Someș, which has none. Add the other scholars'
   derivations: all eight so far come from Drăganu (1933). Decide whether the Maris,
   the Marisos and Jordanes's Aluta are contested identifications.
+- **Printing network.** Read the 1508 epilogue and Panaitescu's study, _Bibliografia
+  românească veche_ I for 1545 and 1547, and Demény and Demény on 1544. Then add what the archive never held: the reported copies of the 1508 edition,
+  Coresi's first editions, the printers' life dates, and a cited location for Dealu.
+  Copies need a table of their own, with a holder and a start date for each. An edition
+  marked `none_known` can then have no current copy.
+- **Copies of the 1508 edition: a count to settle.** [Negoiță](https://mapping.apjan.co/item/the-slavonic-leitourgikon-of-macarie-1508)
+  says 12 survive, five in Romania and seven abroad, but the holders named there add up to 13. In Romania: the Romanian Academy (3), the National Library (1) and the Archbishopric
+  of Sibiu (1). Abroad: Russian collections (5), Széchényi Library in Budapest (1), Hilandar
+  (1) and the National Library of Serbia (1). Check each holder's catalogue before
+  recording a copy.
+- **Two more books by Macarie.** Negoiță also gives the Octoechos (26 August 1510) and the
+  Gospels (25 June 1512), both printed at Târgoviște. Neither has a row yet.
+- **Corridors.** File evidence for each route, and for its dates. Confirm the ten stops
+  added to `places.csv`. Add the Prahova valley route, the other way from Brașov to
+  Târgoviște.
 
 ## Not moved here
 
+- **The printing network layer (KAN-595).** The archive built its map from the editions,
+  so it had no geometry of its own. The
+  [layer](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/content/layer/layer-000003.yaml), its
+  [collection](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/content/collection/collection-000001.yaml)
+  with the corridors, the [specification](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/specs/012-printing-network/spec.md)
+  and ADRs [0021](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/adr/0021-place-roles.md) and
+  [0023](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/adr/0023-person-records.md) stay in the archive.
+- **The corridor layer's GeoJSON (KAN-596).** Its lines are rebuilt exactly by joining
+  `stops`. The [original](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/data/layers/layer-000001.geojson)
+  and its [layer record](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/content/layer/layer-000001.yaml)
+  stay in the archive.
 - **"Dacia" as a moving name (KAN-560).** Merged into the Corpus Nominum Daciae
   instead: see [the Nomen Errans ledger](../dacia/nomen-errans-ledger.md#merged-from-the-archived-dacia-layer-kan-560).
 - **The research plans**, with the reading of each volume, stay in the archive:

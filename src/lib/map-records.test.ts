@@ -8,7 +8,7 @@ import { isReleased } from './release';
 describe('map records', () => {
   it('reads one record per file, named by its id', () => {
     const records = readMapRecords();
-    expect(records).toHaveLength(59);
+    expect(records).toHaveLength(60);
     for (const { file, record } of records) {
       expect(file).toBe(`${(record as { id: string }).id}.yaml`);
     }
@@ -16,7 +16,7 @@ describe('map records', () => {
 
   it('lists every map that is released and not withdrawn, and no other', () => {
     // Which maps those are is the editor's choice, changed from the console (KAN-578).
-    expect(ALL_MAPS).toHaveLength(59);
+    expect(ALL_MAPS).toHaveLength(60);
     const open = ALL_MAPS.filter((m) => isReleased(m.releaseAt) && !m.withdrawn);
     expect(CORPUS.map((m) => m.id)).toEqual(open.map((m) => m.id));
   });

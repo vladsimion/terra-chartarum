@@ -32,6 +32,11 @@ const { tileSource, image, src, alt, credit, license } = Astro.props;
     <img class="dzv-img" src={src} alt={alt} loading="lazy" decoding="async" />
     <div class="dzv-viewer" data-dzv-viewer aria-label={`High-resolution view of ${alt}`} hidden>
     </div>
+    <div class="dzv-controls" data-dzv-controls role="group" aria-label="Zoom" hidden>
+      <button type="button" data-dzv-zoom="in" aria-label="Zoom in">+</button>
+      <button type="button" data-dzv-zoom="out" aria-label="Zoom out">−</button>
+      <button type="button" data-dzv-zoom="reset">Reset</button>
+    </div>
     <button type="button" class="dzv-open" data-dzv-open>
       <span aria-hidden="true">⤢</span> Explore in high resolution
     </button>
@@ -60,10 +65,23 @@ const { tileSource, image, src, alt, credit, license } = Astro.props;
     const viewerEl = root.querySelector<HTMLElement>('[data-dzv-viewer]');
     const img = root.querySelector<HTMLImageElement>('.dzv-img');
     const openBtn = root.querySelector<HTMLButtonElement>('[data-dzv-open]');
-    if ((!tileSource && !image) || !viewerEl || !img || !openBtn) return;
+    const controls = root.querySelector<HTMLElement>('[data-dzv-controls]');
+    if ((!tileSource && !image) || !viewerEl || !img || !openBtn || !controls) return;
 
     let viewer: OpenSeadragonNS.Viewer | null = null;
     let launching = false;
+
+    // The viewer may never become an empty rectangle: put the static image back.
+    function restore() {
+      viewer?.destroy();
+      viewer = null;
+      viewerEl!.hidden = true;
+      controls!.hidden = true;
+      img!.hidden = false;
+      openBtn!.hidden = false;
+      openBtn!.disabled = false;
+      openBtn!.textContent = 'High-resolution viewer unavailable';
+    }
 
     async function launch() {
       if (viewer || launching) return;
@@ -78,26 +96,37 @@ const { tileSource, image, src, alt, credit, license } = Astro.props;
         viewer = OpenSeadragon({
           element: viewerEl!,
           tileSources: image ? { type: 'image', url: image } : tileSource!,
-          prefixUrl: '',
+          // OpenSeadragon's own buttons need icon files the site does not ship.
+          showNavigationControl: false,
           showNavigator: true,
           navigatorPosition: 'BOTTOM_RIGHT',
           gestureSettingsMouse: { clickToZoom: false },
           maxZoomPixelRatio: 2,
           animationTime: 0.6,
         });
+        // The library loaded but the scan did not: its host is down or refuses.
+        // Deferred, because OpenSeadragon is still using the viewer here.
+        viewer.addOnceHandler('open-failed', () => setTimeout(restore));
         // Swap the static fallback for the interactive canvas.
         img!.hidden = true;
         openBtn!.hidden = true;
+        controls!.hidden = false;
       } catch {
         // Leave the static image in place if the viewer can't load.
-        viewerEl!.hidden = true;
-        openBtn!.disabled = false;
-        openBtn!.textContent = 'High-resolution viewer unavailable';
+        restore();
       } finally {
         launching = false;
       }
     }
 
+    controls.addEventListener('click', (event) => {
+      const button = (event.target as HTMLElement).closest<HTMLElement>('[data-dzv-zoom]');
+      if (!button || !viewer) return;
+      const { viewport } = viewer;
+      if (button.dataset.dzvZoom === 'reset') viewport.goHome();
+      else viewport.zoomBy(button.dataset.dzvZoom === 'in' ? 1.5 : 1 / 1.5);
+      viewport.applyConstraints();
+    });
     openBtn.addEventListener('click', launch);
     img.addEventListener('click', launch);
   }
@@ -118,6 +147,12 @@ const { tileSource, image, src, alt, credit, license } = Astro.props;
     border-radius: var(--radius);
     overflow: hidden;
     background: var(--panel);
+    /* Keeps the button in reach when the static image does not load. */
+    min-height: 5rem;
+  }
+  /* The display rules below would otherwise win over the hidden attribute. */
+  .dzv-stage > [hidden] {
+    display: none;
   }
   .dzv-img {
     width: 100%;
@@ -146,6 +181,28 @@ const { tileSource, image, src, alt, credit, license } = Astro.props;
     padding: 0.45rem 0.8rem;
     cursor: pointer;
     backdrop-filter: blur(4px);
+  }
+  .dzv-controls {
+    position: absolute;
+    left: 0.75rem;
+    top: 0.75rem;
+    display: flex;
+    gap: 0.35rem;
+  }
+  .dzv-controls button {
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    padding: 0 0.6rem;
+    background: var(--canvas);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    color: var(--ink);
+    font-family: var(--font-mono);
+    cursor: pointer;
+  }
+  .dzv-controls button:hover {
+    border-color: var(--gold);
+    color: var(--gold);
   }
   .dzv-open:hover:not(:disabled) {
     border-color: var(--gold);

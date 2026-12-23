@@ -325,6 +325,39 @@
       }
     },
     {
+      "name": "dnl-printers",
+      "authority": "dnl",
+      "family": "dataset",
+      "idField": "printer_id",
+      "idPattern": "^prs-[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "source": {
+        "format": "csv",
+        "path": "data/danube-lands/printers.csv"
+      }
+    },
+    {
+      "name": "dnl-editions",
+      "authority": "dnl",
+      "family": "dataset",
+      "idField": "edition_id",
+      "idPattern": "^ed-[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "source": {
+        "format": "csv",
+        "path": "data/danube-lands/editions.csv"
+      }
+    },
+    {
+      "name": "dnl-corridors",
+      "authority": "dnl",
+      "family": "route",
+      "idField": "corridor_id",
+      "idPattern": "^cor-[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "source": {
+        "format": "csv",
+        "path": "data/danube-lands/corridors.csv"
+      }
+    },
+    {
       "name": "hse-places",
       "authority": "hse",
       "family": "place",
@@ -628,7 +661,13 @@
     {
       "from": "dnl-evidence",
       "field": "target_id",
-      "to": ["dnl-residence-intervals", "dnl-vlach-mentions", "dnl-hydronym-derivations"],
+      "to": [
+        "dnl-residence-intervals",
+        "dnl-vlach-mentions",
+        "dnl-hydronym-derivations",
+        "dnl-editions",
+        "dnl-corridors"
+      ],
       "required": true
     },
     {
@@ -672,6 +711,37 @@
       "field": "river_id",
       "to": ["dnl-places", "cnd-places"],
       "required": true
+    },
+    {
+      "from": "dnl-editions",
+      "field": "produced_at",
+      "to": ["dnl-places", "cnd-places"],
+      "required": true
+    },
+    {
+      "from": "dnl-editions",
+      "field": "produced_evidence",
+      "to": ["dnl-evidence"],
+      "required": true,
+      "split": "\\|"
+    },
+    {
+      "from": "dnl-editions",
+      "field": "printer_id",
+      "to": ["dnl-printers"]
+    },
+    {
+      "from": "dnl-editions",
+      "field": "printer_evidence",
+      "to": ["dnl-evidence"],
+      "split": "\\|"
+    },
+    {
+      "from": "dnl-corridors",
+      "field": "stops",
+      "to": ["dnl-places", "cnd-places"],
+      "required": true,
+      "split": "\\|"
     },
     {
       "from": "hse-place-phases",
