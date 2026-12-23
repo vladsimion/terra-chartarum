@@ -4,7 +4,7 @@ Five research datasets that were built in `terra-chartarum-next` and moved here
 when that repository was archived. They serve two programmes: Wallachia and
 Moldavia (KAN-541) and Transylvania (KAN-540).
 
-**Status: held research. A person has checked only 36 citations: 18 of the 19 in the
+**Status: held research. A person has checked only 36 citations: all 18 in the
 printing network and all 18 for the corridors.** Every other locator is `pending`. Most rows were proposed by AI from
 machine-read (OCR) text. Some dates and the first
 summaries come from general knowledge, as the notes say. Nothing here is drawn on the
@@ -15,7 +15,7 @@ Atlas, cited by an essay or shown to readers.
 | Princely seats | KAN-554 | 89 intervals, 169 charters               | One prince is attested holding court at one seat over a span  |
 | Vlach mentions | KAN-558 | 14 mentions, 15 passages                 | One source places the Vlachs, or Romance speech, at one place |
 | River names    | KAN-559 | 11 forms, 8 derivations with 8 citations | One source writes a river's name in one form, at one date     |
-| Printing       | KAN-595 | 6 editions, 4 printers, 19 citations     | One edition was made at one place, by one printer             |
+| Printing       | KAN-595 | 6 editions, 4 printers, 18 citations     | One edition was made at one place, by one printer             |
 | Corridors      | KAN-596 | 5 corridors, 18 citations                | A route joined these places, in this order                    |
 
 ```text
@@ -147,9 +147,10 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
 - **River names.** Find a form for the Someș, which has none. Add the other scholars'
   derivations: all eight so far come from Drăganu (1933). Decide whether the Maris,
   the Marisos and Jordanes's Aluta are contested identifications.
-- **Printing network (KAN-598).** 18 of the 19 citations are verified. The last cites
-  Demény and Demény (1986) on the 1544 catechism, which has not been reached; the two
-  documents behind the catechism are already verified from BRV I.
+- **Printing network (KAN-598).** All 18 citations are verified. The 1544 catechism rests
+  on the two documents printed in BRV I. Demény and Demény (1986) also discuss it, but the
+  book has not been reached, so it is no longer cited (`evidence-000021`, dropped by the
+  editor on 2026-12-23).
 - **Where Macarie printed.** The editor's decision (2026-12-23): the 1508 book stays at
   Dealu Monastery, the strongest consensus, and those of 1510 and 1512 at Târgoviște, as
   the catalogues list them. Wherever they are drawn, say that Macarie may have gone on
