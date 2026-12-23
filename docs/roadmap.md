@@ -221,6 +221,10 @@ mapire sheet.
 KAN-511 (the 1878 treaty omission) and KAN-512 (the reservoir flood-contour sheet).
 Both are library questions, not acquisition questions.
 
+KAN-511 has a drafted verdict (2026-12-23): the omission is true, but "forgotten" is not
+established, because the Treaty of San Stefano had named the island four months earlier. See
+[Was Ada Kaleh forgotten at Berlin in 1878?](editorial/ada-kaleh/berlin-1878-omission.md).
+
 Full proposal, corpus findings and verification ledger live in Confluence:
 [The Island Drawn Out of Existence - Ada Kaleh programme dossier](https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/21692418/The+Island+Drawn+Out+of+Existence+Ada+Kaleh+Essay+Declassified-Imagery+Programme).
 
