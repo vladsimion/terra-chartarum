@@ -187,6 +187,22 @@ test.describe('editorial content width', () => {
     expect(caption.width).toBeLessThan(detail.contentWidth);
   });
 
+  test('the Atlas map and its controls fit a phone screen', async ({ page }) => {
+    for (const width of [320, 375]) {
+      await page.setViewportSize({ width, height: 812 });
+      for (const path of ['/atlas/', '/essays/invisible-maps-trade/']) {
+        await page.goto(path);
+        // The longest title in the essay filter is what used to stretch the map.
+        const controls = await boxOf(page, '.atlasmap .controls');
+        expect(controls.right, `${path} controls at ${width}px`).toBeLessThanOrEqual(width);
+        const overflow = await page.evaluate(
+          () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+        );
+        expect(overflow, `${path} at ${width}px`).toBe(0);
+      }
+    }
+  });
+
   test('no surface overflows sideways at any common breakpoint', async ({ page }) => {
     for (const viewport of VIEWPORTS) {
       await page.setViewportSize(viewport);
