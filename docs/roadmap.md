@@ -91,9 +91,9 @@ Programme stream, carried by `targetRelease` and released when the gates close:
 | 2026-12-15 | Ada Kaleh                       | Earth   | KAN-511/512 library spikes; essay not yet written |
 | 2027-01-15 | Maps for a Crusade              | Road    | KAN-384; 14 of 16 sources untranscribed           |
 
-Only the first and last are recorded in frontmatter, because only those two essays
-exist as MDX. The middle two are named here so the stream is legible as a whole;
-they acquire a `targetRelease` when their file does.
+Only the first and last carry a `targetRelease`. HIATVS acquires one when its file does.
+Ada Kaleh has had a file since 2026-12-23, but only a scaffold, and its target above has
+passed; it needs a new date from the author before it carries one.
 
 **This stream slipped one slot on 2026-09-08.** Terra Incognita was intended for
 15 September and could not be made honest by then: none of its 108 records had
@@ -224,6 +224,12 @@ Both are library questions, not acquisition questions.
 KAN-511 has a drafted verdict (2026-12-23): the omission is true, but "forgotten" is not
 established, because the Treaty of San Stefano had named the island four months earlier. See
 [Was Ada Kaleh forgotten at Berlin in 1878?](editorial/ada-kaleh/berlin-1878-omission.md).
+
+KAN-512 has a drafted verdict too (2026-12-23): the 1:2,500 flood maps were not found, but the
+1963 convention that ordered the line to be marked on them is published, and gives its level.
+See [The line before the water](editorial/ada-kaleh/flood-contour.md). For the Corona frames and
+a free Habsburg sheet, see [corpus and rights](editorial/ada-kaleh/corpus-and-rights.md). The
+essay file and cover exist (KAN-514, KAN-515), with no argument drafted.
 
 Full proposal, corpus findings and verification ledger live in Confluence:
 [The Island Drawn Out of Existence - Ada Kaleh programme dossier](https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/21692418/The+Island+Drawn+Out+of+Existence+Ada+Kaleh+Essay+Declassified-Imagery+Programme).
