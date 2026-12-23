@@ -859,6 +859,32 @@ def test_carta_claim_requires_an_actor(dataset):
     refuses("actor is required")
 
 
+def test_census_row_must_add_up_as_printed(dataset):
+    def mutate(rows):
+        find(rows, "unit_id", "crc-kolozs")["romanian"] = "1"
+
+    edit(dataset, "carta_rubra_census", mutate)
+    refuses("parts_residual must be")
+
+
+def test_census_rows_must_reach_the_published_total(dataset):
+    def mutate(rows):
+        row = find(rows, "unit_id", "crc-kolozs")
+        row["population"] = str(int(row["population"]) + 100)
+        row["parts_residual"] = "100"
+
+    edit(dataset, "carta_rubra_census", mutate)
+    refuses("the source prints 5263282")
+
+
+def test_methods_may_not_copy_the_frontier(dataset):
+    path = dataset / "reference" / "carta-rubra-methods.json"
+    config = json.loads(path.read_text(encoding="utf-8"))
+    config["frontier"]["coordinates"] = [[21, 46], [22, 47]]
+    path.write_text(json.dumps(config), encoding="utf-8")
+    refuses("do not copy its geometry")
+
+
 def test_teaching_copy_cannot_become_a_borroczyn_production_source(dataset):
     def mutate(rows):
         find(rows, "source_id", "br-borroczyn-1852-uauim")[

@@ -30,6 +30,8 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / "scripts" / "lib"))
+sys.path.insert(0, str(REPO / "scripts" / "dacia"))
+import carta_rubra  # noqa: E402
 import release_manifest  # noqa: E402
 from release_manifest import canonical_json, sha256_bytes  # noqa: E402
 
@@ -1010,6 +1012,17 @@ def hiatus_timeline() -> dict:
     }
 
 
+def carta_rubra_methods() -> dict:
+    """Compile one census table under four mapping methods (KAN-355)."""
+    config = json.loads((REFERENCE / "carta-rubra-methods.json").read_text(encoding="utf-8"))
+    return {
+        "schemaVersion": SCHEMA_VERSION,
+        "generatedBy": "scripts/dacia/build.py",
+        "trench": "ccd-d",
+        **carta_rubra.package(config, _read_csv(REFERENCE / "carta-rubra-census-1910.csv")),
+    }
+
+
 def _read_csv(path: Path) -> list[dict[str, str]]:
     with path.open(encoding="utf-8", newline="") as handle:
         return [{k: (v or "").strip() for k, v in row.items()} for row in csv.DictReader(handle)]
@@ -1521,6 +1534,7 @@ def build_outputs() -> dict[Path, bytes]:
     )
     outputs[GENERATED_DIR / "trench-a.json"] = canonical_json(trench_a_bridge(tables))
     outputs[GENERATED_DIR / "hiatus-timeline.json"] = canonical_json(hiatus_timeline())
+    outputs[GENERATED_DIR / "carta-rubra-methods.json"] = canonical_json(carta_rubra_methods())
     outputs[GENERATED_DIR / "programme.json"] = canonical_json(programme_graph(tables))
     outputs[GENERATED_DIR / "nomen-errans.json"] = canonical_json(nomen_errans_slice(tables))
     outputs[GENERATED_DIR / "borroczyn.json"] = canonical_json(borroczyn_package())

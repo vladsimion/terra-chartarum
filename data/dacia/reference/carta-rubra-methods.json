@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "ticket": "KAN-355",
+  "reviewStatus": "candidate",
+  "source": {
+    "statisticalSourceId": "cr-stat-hungary-census-1910",
+    "table": "reference/carta-rubra-census-1910.csv",
+    "readFrom": "Károly R. Nyárády, Erdély népesedéstörténete, ed. Árpád E. Varga (Budapest: KSH Levéltár, 2003), tables 4, 38/I, 40 and 42",
+    "url": "https://mek.oszk.hu/04700/04757",
+    "territory": "The land assigned to Romania in 1920, in 22 units: the old counties, or the parts of them that lay on the Romanian side. The compiler drew the units after the event. No census office published them in 1910.",
+    "question": "The tables give mother tongue for 1910. Mother tongue is not the same as nationality.",
+    "publishedTotals": {
+      "population": 5263282,
+      "ruralPopulation": 4584859,
+      "urbanPopulation": 678423,
+      "romanian": 2829925,
+      "hungarian": 1664324,
+      "german": 515717,
+      "other": 253316,
+      "areaKm2": 102200
+    },
+    "knownDiscrepancies": [
+      "The county rows give 260 more German speakers and 260 fewer others than the summary table, and one Hungarian speaker fewer.",
+      "Printed parts and printed totals differ by one person in rural Maros-Torda and by eight in the towns of Alsó-Fehér. The printed figures are kept, and parts_residual records the gap."
+    ]
+  },
+  "frontier": {
+    "layerId": "dacia-treaty-frontiers",
+    "segmentId": "tf-seg-transylvania-1920",
+    "note": "Reference only. The geometry stays in the shared layer and is not copied here."
+  },
+  "methods": [
+    {
+      "id": "plurality_fill",
+      "label": "One colour per county",
+      "transformation": "The whole area of a unit takes the colour of its largest language group. All other groups vanish.",
+      "inkUnit": "km2",
+      "basis": "area",
+      "population": "all",
+      "hides": "Every minority, and how few people may live in a large county.",
+      "historicalUse": "The ordinary area map that Teleki wrote against in 1919: he said that nearly all earlier ethnographic maps disregarded density.",
+      "historicalSource": "Teleki 1919, explanatory text",
+      "claim": "None. This project made the display. An area map favours whoever lives in large, thinly settled counties."
+    },
+    {
+      "id": "proportional_fill",
+      "label": "Shares of each county",
+      "transformation": "The area of a unit is divided between the groups in proportion to their numbers.",
+      "inkUnit": "km2",
+      "basis": "area",
+      "population": "all",
+      "hides": "Where in the county each group lived, and the density of settlement.",
+      "historicalUse": "An analytical control. It keeps the weight of area and removes the winner-takes-all rule. It does not copy a named map.",
+      "historicalSource": "",
+      "claim": "None. This project made the display."
+    },
+    {
+      "id": "condensed_density",
+      "label": "Teleki's rule: 100 people to a square kilometre",
+      "transformation": "Each 100 inhabitants colour one square kilometre, which is one square millimetre at 1:1,000,000. The rest of the unit stays white. Townspeople use the same key.",
+      "inkUnit": "km2",
+      "basis": "people",
+      "population": "all",
+      "peoplePerKm2": 100,
+      "hides": "Nothing in the totals. It leaves the mapmaker to choose where the colour goes and which land stays white, and this package makes neither choice.",
+      "historicalUse": "Pál Teleki, Ethnographical map of Hungary based on the density of population (Budapest, 1919). Teleki applied it by county district. This package has only counties.",
+      "historicalSource": "Teleki 1919, explanatory text",
+      "claim": "Teleki presented the rule as a correction in favour of towns, which he called the 'higher civilised and leading element of the country'. Red was used for Hungarian. The ink shares cannot show the effect of colour or placement."
+    },
+    {
+      "id": "town_circles",
+      "label": "Circles for towns only",
+      "transformation": "Each town gets a circle with an area in proportion to its population, divided by language. The countryside is not drawn. Results are summed by county.",
+      "inkUnit": "people",
+      "basis": "people",
+      "population": "urban",
+      "hides": "Everyone outside the 40 towns: 87 people in every 100.",
+      "historicalUse": "John Kaba's map of Bessarabia (1919) used coloured circles for towns. It covers another province. Only the technique is borrowed.",
+      "historicalSource": "cr-map-kaba-1919",
+      "claim": "None. This project made the display, and Kaba did not map this territory."
+    }
+  ]
+}
