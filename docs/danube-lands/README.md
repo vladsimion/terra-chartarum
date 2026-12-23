@@ -15,7 +15,7 @@ Atlas, cited by an essay or shown to readers.
 | Princely seats | KAN-554 | 89 intervals, 169 charters               | One prince is attested holding court at one seat over a span  |
 | Vlach mentions | KAN-558 | 14 mentions, 15 passages                 | One source places the Vlachs, or Romance speech, at one place |
 | River names    | KAN-559 | 11 forms, 8 derivations with 8 citations | One source writes a river's name in one form, at one date     |
-| Printing       | KAN-595 | 6 editions, 4 printers, 14 citations     | One edition was made at one place, by one printer             |
+| Printing       | KAN-595 | 6 editions, 4 printers, 17 citations     | One edition was made at one place, by one printer             |
 | Corridors      | KAN-596 | 4 corridors                              | A route joined these places, in this order                    |
 
 ```text
@@ -147,9 +147,12 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
   `evidence.csv`: `consulted_url` opens each one. Two books have not been reached: the 1961
   facsimile of the 1508 Liturghier with Panaitescu's study, and Demény and Demény (1986)
   on the 1544 catechism.
-- **Where Macarie printed.** The 1508 book is placed at Dealu, those of 1510 and 1512 at
-  Târgoviște, because the sources word it so. Panaitescu's study should settle whether
-  one place serves all three.
+- **Where Macarie printed.** The editor's decision (2026-12-23): the 1508 book stays at
+  Dealu Monastery, the strongest consensus, and those of 1510 and 1512 at Târgoviște, as
+  the catalogues list them. Wherever they are drawn, say that Macarie may have gone on
+  working at the monastery, just outside the town: Erich and Vârgolici (2009, p. 149) place
+  all three there. No source read so far says that the press moved. Panaitescu's study is
+  still to be read on this.
 - **Copies of the 1508 edition.** The count is 12 if Moscow holds four copies, not five.
   [Negoiță](https://mapping.apjan.co/item/the-slavonic-leitourgikon-of-macarie-1508) says
   12 but names 13, with five in Russia.
