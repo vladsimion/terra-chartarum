@@ -14,9 +14,10 @@ map records until the modelling question (D3) is settled. It combines two lists 
 
 1. **Some maps do name vineyards, in one place.** Five of the sixteen print a "vineyards of Catania"
    label on the lower slopes of Etna: Cantelli (1682), Delisle (1717), Bellin (1764), Zatta (1782)
-   and Cassini (1790). Nine maps outside this list were checked near Etna, and none has it.
-2. **One map says it in a sentence, a few years earlier.** Lagniet's Paris sheet of about 1674 has no
-   label by Catania, but a text printed on the map says that Etna "is covered with vines and forests".
+   and Cassini (1790). Ten maps of the island outside this list were checked near Etna, and none has it.
+2. **Earlier maps mention the vineyards in sentences.** A manuscript map of Etna from 1635 notes that lava
+   near Trecastagni "devoured a very great quantity of trees, vineyards and crops". Lagniet's Paris sheet
+   of about 1674 says that Etna "is covered with vines and forests". Neither prints the label.
 3. **The label is probably a district name taken from a book.** Fazello wrote in 1558 that the
    many large villages south and west of Etna were together called _Catanensium vineae_. Cantelli
    names Fazello as his source on the map. No vine symbol was seen beside the label.
@@ -159,7 +160,7 @@ Sicily to Ceres and Bacchus for its fertility.
 vins, fruits, Grains", with wine named first. His map has no wine label near Etna.
 [Rumsey 12201.085](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~288823~90060355).
 
-## Nine more maps checked for the label
+## Ten more maps checked for the label
 
 Read near Etna only, on 23 December 2026. **None has it.** Dates are the catalogue's.
 
@@ -169,6 +170,7 @@ Read near Etna only, on 23 December 2026. **None has it.** Dates are the catalog
 | 1578 | De Jode, _Sicilia Insula_                                | [Rumsey 18031.031](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~381084~90147082) |
 | 1607 | Mercator-Hondius, _Atlas minor_                          | [Rumsey 11201.379](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~283407~90055819) |
 | 1682 | Du Val, _Sicile_                                         | [Rumsey 12503.522](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~316232~90085354) |
+| 1682 | De Wit, _Insula sive Regnum Siciliae_                    | [Rumsey 12220.038](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~290021~90061273) |
 | 1688 | Merian, _Sicilia Regnum_                                 | [Rumsey 16791.019](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~375556~90141883) |
 | 1705 | De Fer, _Isle et Royaume de Sicile_                      | [Rumsey 12201.084](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~288822~90060354) |
 | 1714 | Van der Aa, _L'Ile de Sicile_                            | [Rumsey 11691.089](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~297944~90069500) |
@@ -178,16 +180,56 @@ Read near Etna only, on 23 December 2026. **None has it.** Dates are the catalog
 Homann and Seutter show Sicily at a small scale. Seutter came out twelve years after Delisle and still
 leaves the label off, so Delisle's map did not replace the older model at once.
 
+## Italian maps between Magini and Cantelli
+
+Searched on 23 December 2026: Rumsey, the Internet Archive, Stanford's Ruderman collection, dealers,
+and Roma Tre's [Volcanoes Visual History](https://vvh.uniroma3.it/). **No Italian printed map of the whole island was found
+between 1620 and 1682.** That is a gap in what could be searched, not proof that none was made.
+What turned up instead were maps and views of Etna made after its eruptions.
+
+| Date | Map or view                                                                                                                                                                                        | What it says about vines                                                                 |
+| ---- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| 1635 | Anonymous, map in _Breve relatione del nuovo incendio di Mongibello_, manuscript, Rome, Biblioteca Nazionale Centrale, ms. Ges. 763. [Image](https://vvh.uniroma3.it/etna-1634-1635-anonimo-1635/) | **Vineyards named** in a Latin note beside the lava, below                               |
+| 1636 | Antoine Leal, drawing sent from Malta, Paris, BnF, ms. Dupuy 488. [Image](https://vvh.uniroma3.it/etna-1635-leal-1636/)                                                                            | Villages and trees named, no vines seen                                                  |
+| 1669 | Tedeschi Paternò, _Breve raguaglio_, Naples, eruption plate. [Image](https://vvh.uniroma3.it/etna-1669-tedeschi-paterno-1669/)                                                                     | Two walled plots planted in rows by the shore, with no name: vines or gardens            |
+| 1670 | Borelli, _Historia et meteorologia_, Reggio, plate by Francesco Donia. [Image](https://vvh.uniroma3.it/etna-1669-borelli-1670/)                                                                    | None on the plate. The book describes lava destroying the Jesuits' vineyard near Catania |
+
+The note on the 1635 map reads:
+
+> Latus montis quod septipartiti fluminis pars pertransiens, Pidaro versus et Trecastagni perrexit,
+> maximam arborum, vinearum, satorumque copiam depavit.
+
+"The side of the mountain where one part of the sevenfold river passed through, went on towards
+Pedara and Trecastagni, and devoured a very great quantity of trees, vineyards and crops." _Satorumque_ is
+the least certain word. The map is the oldest found so far that mentions vineyards. It records a loss,
+not a district name, but Trecastagni is one of the villages Fazello lists among the "vineyards of
+the Catanians".
+
+**A link to follow.** Francesco Donia of Messina engraved Borelli's plate and also Cantelli's map of
+1682, which he signs. The label may have come from someone who knew the place, and not only from
+Fazello's book. Nothing found yet shows this.
+
+Pietro Carrera's _Il Mongibello descritto_ (Catania, 1636), quoting an earlier report, says the eruption of
+1537 burned 182 vineyards: [Internet Archive](https://archive.org/details/bub_gb_pNrBoZl9fjUC), p. 125.
+The page number is read from machine text and needs checking.
+
+**The best unread source** is the manuscript atlas of Sicily by Francesco Negro and Carlo Maria
+Ventimiglia (1640), Madrid, Biblioteca Nacional, ms. 1. It has three maps besides the plans, and is
+[digitised](https://bdh.bne.es/bnesearch/detalle/bdh0000175807), but the site refused access from here.
+Nicola Aricò's edition (Messina, 1992) reproduces it. The standard list of printed maps is Valerio and
+Spagnolo, _Sicilia 1477-1861_.
+
 ## Rights
 
-| Source                          | Terms found on 23 December 2026                                                                                                                                               | Consequence                                                                                                  |
-| ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| David Rumsey                    | [CC BY-NC-SA 3.0](https://www.davidrumsey.com/about/copyright-and-permissions). Credit: "David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries" | **Cleared** for this essay by Vlad Simion on 23 December 2026: the site is non-commercial. Conditions below. |
-| Stanford, zb256fq5744           | Public domain mark                                                                                                                                                            | Clear                                                                                                        |
-| Boston, ww72bq207 and 7h14b487b | "No known copyright restrictions", "No known restrictions on use"                                                                                                             | Clear                                                                                                        |
-| Newberry, Novacco 2F 176        | [Any lawful purpose, no permission or fee](https://www.newberry.org/rights-and-reproductions). Credit: "From the Newberry Library"                                            | Clear                                                                                                        |
-| Princeton, h702q8743            | "No Known Copyright", but offered "on a non-commercial, open-access basis"                                                                                                    | Ask, or read the policy; confirm the label is on this edition                                                |
-| Dealer, La Sicilia in Rete      | No licence found                                                                                                                                                              | Research only. Do not reproduce.                                                                             |
+| Source                             | Terms found on 23 December 2026                                                                                                                                               | Consequence                                                                                                  |
+| ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| David Rumsey                       | [CC BY-NC-SA 3.0](https://www.davidrumsey.com/about/copyright-and-permissions). Credit: "David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries" | **Cleared** for this essay by Vlad Simion on 23 December 2026: the site is non-commercial. Conditions below. |
+| Stanford, zb256fq5744              | Public domain mark                                                                                                                                                            | Clear                                                                                                        |
+| Boston, ww72bq207 and 7h14b487b    | "No known copyright restrictions", "No known restrictions on use"                                                                                                             | Clear                                                                                                        |
+| Newberry, Novacco 2F 176           | [Any lawful purpose, no permission or fee](https://www.newberry.org/rights-and-reproductions). Credit: "From the Newberry Library"                                            | Clear                                                                                                        |
+| Princeton, h702q8743               | "No Known Copyright", but offered "on a non-commercial, open-access basis"                                                                                                    | Ask, or read the policy; confirm the label is on this edition                                                |
+| Roma Tre, Volcanoes Visual History | Not checked. The originals belong to the libraries named                                                                                                                      | Research only until cleared                                                                                  |
+| Dealer, La Sicilia in Rete         | No licence found                                                                                                                                                              | Research only. Do not reproduce.                                                                             |
 
 The maps themselves are out of copyright. The terms above concern the photographs.
 
@@ -212,7 +254,7 @@ Proposals only. The brief's claims are unchanged.
 
 - **C4** ("maps rarely mark viticulture"): narrow it. In this list, vineyards appear only as one
   district name near Catania, on five maps from 1682 to 1790, and in one
-  printed sentence of about 1674.
+  printed sentence of about 1674. A manuscript map of Etna from 1635 mentions them too.
 - **New claim:** the label comes from Fazello, through Cantelli. The link from Fazello to Cantelli
   is well supported. How it reached Delisle is not known.
 - **Sub-question 2:** turn it round, and ask why the survey dropped a name the atlases kept.
@@ -224,7 +266,7 @@ Proposals only. The brief's claims are unchanged.
 2. Find a library image of Schmettau, printed and manuscript. Arcanum publishes the manuscript under
    the shelfmark B VII a 470, which may be the Vienna war archive's; the site refused access from here.
 3. Read the other nine core maps in full.
-4. Look for Italian maps of 1620 to 1682 in Italian and Spanish libraries, where an earlier label is
-   most likely.
+4. Open the Madrid atlas of 1640 and look at Catania on its maps of the island. Then check
+   _Sicilia 1477-1861_ for Italian printed maps of 1620 to 1682.
 5. Have a person check the readings and the Latin.
 6. Check the list against the sheets in the collection.
