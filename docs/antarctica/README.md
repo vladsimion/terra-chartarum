@@ -14,7 +14,7 @@ geography apart: conjectured, reported, observed, reconciled and disproved.
 | ----------------------------------------------- | ------- | ---------------------------------------------------------- |
 | [Source and rights audit](source-audit.md)      | KAN-420 | The bibliography, the map-object register and the gaps     |
 | [Claim ledger](claim-ledger.md)                 | KAN-421 | Every high-risk proposition and the terminology behind it  |
-| [Coronelli, Act III](coronelli-act-iii.md)      | KAN-422 | The Coronelli package and why it is blocked                |
+| [Coronelli, Act III](coronelli-act-iii.md)      | KAN-422 | The Coronelli package and what it argues                   |
 | [Data dictionary](data-dictionary.md)           | KAN-423 | The schema, the frozen vocabularies and the pilot slice    |
 | [Discovery era](discovery-era.md)               | KAN-425 | The 1819-1843 sightings and the priority contests          |
 | [Ghost geographies](ghost-geographies.md)       | KAN-426 | Features that were reported, drawn, and later found absent |
@@ -45,8 +45,8 @@ southern calotte of the 1688 globe, the dependence on Debenham's
 Bellingshausen translation, the absence of any peer-reviewed cause for a named
 ghost feature, the Wilkes atlas plate and Termination Land's approximate
 position, Worsley's workbooks and the 19 January 1915 besetment date. Two
-remain in progress: the 2022 Endurance wreck position (now held from the
-treaty instrument, but not yet compared against a confirmed 1915 figure) and
+remain in progress: the uncertainty of the 1915 Endurance position (both
+coordinates are held and compared, but the chronometer paper is unread) and
 the Dumont d'Urville plates (located at Heidelberg, but not yet read
 caption-by-caption, and the technical Atlas hydrographique remains unlocated).
 
@@ -91,13 +91,12 @@ Not on engineering. Every gate in [release readiness](release-readiness.md) that
 a machine can close is green; the four that block need a person reading a source
 or an institution answering a letter.
 
-- **KAN-422** has established the Arctic plate and the two polar texts. Its
-  remaining gaps are the three unread _Atlante Veneto_ leaves, the globe and
-  wider atlas search, and Milanesi's workshop study; none is silently promoted
-  through KAN-432.
-- **KAN-424** and **KAN-429** are engineering-complete and verified under
-  `npm run test:e2e:held`. They remain open only because the pages they build
-  are held with the essay.
+- **KAN-422** is complete as a research package: the plates, the globe and all
+  seven pages of the polar essay have been read. The globe reading was made by AI
+  and has not been checked by a person, and that check belongs to KAN-432.
+- **KAN-429** is complete and verified under `npm run test:e2e:held`. Its
+  interactive is published with the essay.
+- **KAN-424** is engineering-complete, but Cook's tracks have not been reviewed.
 - **KAN-431** is drafted in full and held. Four claims now resolve to opened
   locators, but none is reviewed and most of the essay remains pending.
 - **KAN-432** has three gates blocked on review and one on rights.

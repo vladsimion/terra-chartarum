@@ -8,34 +8,39 @@ plus the Coronelli rows in `sources.csv` and `map-objects.csv`.
 
 ## The finding
 
-Coronelli's polar section in _Atlante Veneto_ Tomo I carries two engraved plates,
-`Terre Artiche` and `Polo Artiche`. Both are Arctic. No southern polar plate was
-cut.
+Coronelli kept the conjectured southern land and marked it as doubtful. Where he
+had no knowledge at all, he drew nothing and said so.
 
-The obvious reading is that he had little to say about the far south. That
-reading is wrong, and the text says so. The essay runs seven printed pages, pages
-70 to 76, and the last of them is entirely southern: Nuyts in 1627, Tasman's
-Terra di Diemens in 1642, New Zealand, Quiros's Terra Australe dello Spirito
-Santo of 1606, Carpentaria. The south is attended to at length.
+The evidence is the terrestrial globe of 1688 (Rumsey publication 10070), whose
+southern gores were examined for the first time on 23 December 2026:
 
-What that page mostly does is throw things out. Coronelli recounts the Sevarambi
-at length and then rules the story suspect, because no author is named and its
-circumstances are paradoxical. The Isle of Pines is `per favolosa pure viene
-tenuta`. Frisquemore was invented in 1650 by two St Malo captains and divided
-into twelve provinces on paper, with the account printed at Paris in 1662. The
-Terra de' Papagalli goes the same way. Then he generalises, and names the rest:
-the Strait of Anian, Frisland, Nova Albione, the Isle of St Borondon, Fonseca.
-His reason is a good one. After their supposed discoveries, nobody was ever able
-to find or see them again.
+- **A doubtful coast.** Between about 47 and 60 degrees south the gores carry a
+  broken, softly hatched coast, lettered `LA TERRA MAGELLANICA AUSTRALE, ò
+MERIDIONALE, et INCOGNITA`.
+- **A land called a fable on the globe itself.** On that coast stands the `Terra
+de Pappagalli, detta da Francesi Terre des Perroquets, creduta favolosa`.
+- **Islands left out, with a reason.** A note reports Hernando Galego's
+  continuous islands from New Guinea to the Strait of Magellan, says that later
+  voyages found no trace of them, and adds that approved geographers omit them or
+  name them only as fables.
+- **An empty cap.** South of 70 degrees there is no land. The rim text of the
+  polar calotte says that of the southern frigid zone `non n'habbiamo ancora
+alcuna cognitione`.
 
-So the missing plate is a judgement, not a gap in attention. A cosmographer
-cannot engrave a sheet of lands he has just finished calling fables. The north
-got two plates because Willoughby and Martens could be named, dated and placed at
-a latitude; the south got none because the claims that would have filled it were
-the ones Coronelli had rejected.
+The _Atlante Veneto_ essay argues the same way in words. It runs seven printed
+pages, pages 70 to 76. The southern part begins on page 75 and names Nuyts in
+1627, Tasman's Terra di Diemens in 1642, New Zealand, Quiros's Terra Australe
+dello Spirito Santo of 1606 and Carpentaria. Page 76 then rejects the Sevarambi,
+because no author is named and the circumstances are paradoxical; the Isle of
+Pines, `per favolosa pure viene tenuta`; Frisquemore; and the Terra de'
+Papagalli. His general reason is that after their supposed discoveries nobody was
+ever able to find or see such lands again.
 
-That inference, from `he called these lands fables` to `therefore he cut no
-plate`, is ours and not his. Milanesi is the control on it.
+Two parts of this are ours and not Coronelli's. That the broken, soft hatching
+means doubt is our reading of an engraver's convention, and he uses it also for
+the unsurveyed south-west coast of Tierra del Fuego. And the gores were read by AI
+from the scans; no person has checked that reading. The claim is held at medium
+confidence for both reasons.
 
 ## What is established
 
@@ -77,27 +82,37 @@ favolosa`, and gives the Arctic one paragraph ending in a Dutch claim to have
 passed below the 82nd degree. Note that the plate says 81 for Martens and the
 Epitome says 82 for the Dutch generally. They are different claims.
 
+**All seven leaves.** The essay has been read in full. The pages that were missing
+longest, 71, 72 and 74 to 75, turned out to be mostly northern
+(`ant-gap-atlante-polar-leaves`, closed).
+
+**The polar plates are the globe's caps.** `Polo Antarctico` (12186.050) and `Polo
+Artiche` (12186.104) match the south and north calottes of the 1688 globe in
+design, wording and line breaks, down to the phrase `in questo Globo`. They are
+reprints, so they repeat the globe's evidence and do not add to it. Both cover
+only 70 degrees to the pole.
+
+**Tierra del Fuego is updated, not inherited.** Ortelius's 1570 plate joins it to
+the southern continent. Coronelli draws it as islands, with the Strait of Le Maire
+(1616) and Brouwer's passage (1643).
+
 ## What is not established
 
-**Three of the seven leaves.** Pages 70, 73 and 76 have been read. Pages 71, 72
-and 74 to 75, Rumsey 12186.102, .103 and .106, have not
-(`ant-gap-atlante-polar-leaves`). The act's central argument currently rests on
-three pages of seven, and says so.
+**Where the southern coast came from.** Coronelli and Ortelius both place a
+Parrot-land on a conjectured southern coast. That does not show that one copied
+the other, since an intermediate map could explain it. The comparison with
+Mercator still waits on a copy of the 1569 map
+(`ant-gap-fine-mercator-ortelius-states`).
 
-**The rest of the Atlante Veneto.** Tomo I carries no southern polar plate; the
-other twelve volumes and the _Libro dei Globi_ have not been audited
-(`ant-gap-atlante-plates`).
+**The rest of the Atlante Veneto.** Rumsey holds only Tomo I. The other twelve
+volumes have not been audited and cannot be from here.
 
-**The globe.** No catalogued gore set has been opened and the southern calotte
-has not been examined (`ant-gap-coronelli-gores`). A sheet map can decline to cut
-a southern plate; a globe cannot leave a hole in the calotte, so what Coronelli
-engraved there under that constraint is the sharpest remaining test of this
-argument. Every lineage question against Mercator and Ortelius for the southern
-coast stays blocked here.
+**Milanesi.** Not consulted, by decision (`ant-gap-coronelli-milanesi`, closed).
+Act III therefore makes no claim about the workshop's commissions or about
+Coronelli's private beliefs.
 
-**Milanesi.** Still unconsulted, and now carrying the specific question of what
-Pepoli's patronage and the Frari workshop's practice mean for reading a
-commercial plate as an argument (`ant-gap-coronelli-milanesi`).
+**Rights.** The globe images are supplied by the State Library of New South Wales,
+whose terms have not been read. No Coronelli image may be reproduced yet.
 
 ## Corrections
 
@@ -108,23 +123,34 @@ Italiano_. No Coronelli map plate of that title exists; the title belongs to tex
 leaves. Replaced by `ant-obj-coronelli-terre-artiche` and
 `ant-obj-coronelli-polo-artiche`.
 
-An earlier version of this act held that the south was what Coronelli did not
-attend to. That was written before the text had been read, and it is withdrawn.
+Two earlier versions of the finding are withdrawn:
+
+1. **Coronelli did not attend to the south.** Written before the text had been
+   read. The essay treats the south at length.
+2. **He cut no southern polar plate, because he had called the southern lands
+   fables.** Wrong twice. The plate exists, and the globe draws a conjectured
+   southern coast. The mistake came from reading the empty polar cap as the whole
+   far south, when it covers only 70 to 90 degrees.
 
 ## The annotation plan
 
-Five steps. Three carry specified IIIF regions on
-`RUMSEY~8~1~303154~90060722` (full image 12365 x 7744): the plate entire, the
-central polar legend at `5000,2350,2350,1200`, and the dedication cartouche at
-`1620,650,1920,2160`.
+Five steps, all with specified IIIF regions:
 
-Two keep unresolved regions: the globe's southern calotte, blocked on the gore
-set, and printed page 76, the page that explains the missing plate, whose column
-coordinates have not been fixed.
+| Step | Shows                     | Rumsey image                 | Region                 |
+| ---- | ------------------------- | ---------------------------- | ---------------------- |
+| 1    | The Arctic plate          | `RUMSEY~8~1~303154~90060722` | `full`                 |
+| 2    | Its central legend        | `RUMSEY~8~1~303154~90060722` | `5000,2350,2350,1200`  |
+| 3    | Its dedication cartouche  | `RUMSEY~8~1~303154~90060722` | `1620,650,1920,2160`   |
+| 4    | The globe cap's rim text  | `RUMSEY~8~1~288604~90060290` | `3600,11000,2400,2100` |
+| 5    | The rejected lands, p. 76 | `RUMSEY~8~1~303160~90060728` | `3890,1190,2000,3830`  |
 
-The plate is imaged in the bound volume and the gutter falls through the pole, so
-the central legend sits on the fold. A DeepZoom target on the polar region has to
-account for that or specify a different copy.
+None is built, because no image is cleared for reproduction. A sixth step on the
+globe's southern coast would carry the finding best. The scan that joins the gores
+is `RUMSEY~8~1~288576~90060319`.
+
+The Arctic plate is imaged in the bound volume and the gutter falls through the
+pole, so the central legend sits on the fold. A DeepZoom target on the polar region
+has to account for that or specify a different copy.
 
 ## A finding that belongs to another act
 
@@ -141,5 +167,5 @@ of Parime, Norumberga and Hochelaga, were left out as a different dataset's
 subject. The argument for both decisions is in
 [the ghost geographies methodology](ghost-geographies.md).
 
-The rejection register is what makes the missing plate a judgement rather than an
-oversight, so Act III keeps the finding even though the rows live elsewhere.
+The list shows in words the method the globe shows in engraving, so Act III keeps
+the finding even though the rows live elsewhere.

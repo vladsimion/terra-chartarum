@@ -715,7 +715,7 @@
       "id": "ant-ftr-coronelli-southern-region",
       "kind": "feature",
       "laterStatus": "unresolved",
-      "notes": "A non-spatial evidence record. The examined plate is Arctic to the neatline, while the accompanying text treats the far south and rejects several claimed lands as fabulous. The record carries no geometry because this is evidence of textual treatment and graphic absence, not a mappable southern extent.",
+      "notes": "A non-spatial evidence record. The Terre Artiche plate is Arctic to the neatline, the Polo Antarctico plate shows no land, and the accompanying text treats the far south and rejects several claimed lands as fabulous. The 1688 globe does draw a conjectured southern coast, broken and softly hatched. The record carries no geometry because that coast has not been digitised and is a conjecture, not a mappable southern extent.",
       "reviewState": "normalized",
       "sourceId": "ant-src-coronelli-atlante-veneto",
       "sourceLocator": "Atlante Veneto, printed pp. 70 and 76; Rumsey 12186.101",

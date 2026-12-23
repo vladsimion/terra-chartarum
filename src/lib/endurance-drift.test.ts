@@ -74,11 +74,17 @@ describe('the eight steps', () => {
     expect(driftSteps().find((s) => s.id === 'caird')!.caption).toContain('Worsley');
   });
 
-  it('draws no comparison in the coda, because neither figure is held', () => {
+  it('states the separation in the coda without calling it an error', () => {
     const coda = driftSteps().find((s) => s.id === 'coordinate')!;
-    expect(coda.caption).toContain('no comparison is drawn');
-    // The one thing it may say without either coordinate.
-    expect(coda.caption).toContain('a coordinate is produced by');
+    // 1915: 68°39′30″ S, 52°26′30″ W. 2022: 68°44′21″ S, 52°19′47″ W (Measure 18).
+    const [lat1, lon1] = [68 + 39 / 60 + 30 / 3600, 52 + 26 / 60 + 30 / 3600];
+    const [lat2, lon2] = [68 + 44 / 60 + 21 / 3600, 52 + 19 / 60 + 47 / 3600];
+    const south = (lat2 - lat1) * 60;
+    const east = (lon1 - lon2) * 60 * Math.cos((((lat1 + lat2) / 2) * Math.PI) / 180);
+    const km = Math.round(Math.hypot(south, east) * 1.852);
+    expect(coda.caption).toContain(`about ${km} km south-south-east`);
+    expect(coda.caption).toContain('not a measured error');
+    expect(coda.caption).toContain('A coordinate is produced by');
     // And it must not turn into a second exploration narrative.
     expect(coda.caption.toLowerCase()).not.toContain('search');
     expect(coda.caption.length).toBeLessThan(500);

@@ -18,11 +18,12 @@
  * `underOwnPower` comes from the phase record and drives the styling, so the
  * distinction cannot be lost by a later edit to a stylesheet.
  *
- * The Coda is deliberately thin. The comparison between Worsley's reported
- * sinking position and the 2022 wreck location is not drawn, because this
- * project does not hold the second coordinate or either uncertainty from a
- * citable source. What it can say without them is the point of the whole essay:
- * a coordinate is a result, not a fact.
+ * The Coda is deliberately thin. It states how far Worsley's reported sinking
+ * position lies from the 2022 wreck location, because both coordinates are held
+ * from sources that have been read. It does not call that distance an error: the
+ * uncertainty of the 1915 position is in a paper this project has not read
+ * (ant-gap-endurance22-position). The point of the whole essay stands either
+ * way: a coordinate is a result, not a fact.
  */
 import {
   getAntarcticRecords,
@@ -186,7 +187,7 @@ export function driftSteps(): DriftStep[] {
       title: 'What a coordinate is',
       when: '1915, and 2022',
       caption:
-        'The wreck was found in 2022. This project does not yet hold that position, or the uncertainty around either it or the 1915 one, from a source it has read, so no comparison is drawn here. What the record already shows is the lesson: a coordinate is produced by instruments, observations, assumptions and calculation, and it carries all of their errors.',
+        'The wreck was found in 2022, about 10 km south-south-east of the position Worsley recorded. That is a distance, not a measured error: how far the 1915 figure could be trusted is worked out in a paper this project has not yet read. A coordinate is produced by instruments, observations, assumptions and calculation, and it carries all of their errors.',
       phaseIds: [],
       shows: [SUNK],
       subordinates: [],
