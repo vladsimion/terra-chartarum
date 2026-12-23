@@ -188,8 +188,9 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
 - **Printers' life dates.** None of the sources read gives any, for any of the four.
 - **Corridors (KAN-599).** Read the 18 citations, all still `pending`. Then:
   - **The Olt route.** No source read joins Râmnicu Vâlcea, Curtea de Argeș and
-    Târgoviște in one road. They may be two branches. Decide the stops, ideally from
-    Pakucs-Willcocks, _Sibiu–Hermannstadt_ (2007), which is not read yet.
+    Târgoviște in one road. They may be two branches. The editor has kept the stops
+    for now (2026-12-23). Check them against Pakucs-Willcocks, _Sibiu–Hermannstadt_
+    (2007), which is not read yet.
   - **The Oituz route.** The tolls at Bacău and Trotuș are in the acts. The pass is named
     only by Rădvan (2009), and Târgu Secuiesc by nobody read so far.
   - **The Prahova route** ends at Târgșor. No source read gives its stops.
