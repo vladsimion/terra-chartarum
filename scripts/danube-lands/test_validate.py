@@ -105,8 +105,6 @@ BROKEN = {
     "edition made nowhere": ("editions", "ed-catechism-sibiu-1544", {"produced_at": "plc-haemus"}, "is not a located place"),
     "edition without evidence": ("editions", "ed-catechism-sibiu-1544", {"produced_evidence": ""}, "produced_evidence is required"),
     "edition citing another's evidence": ("editions", "ed-catechism-sibiu-1544", {"produced_evidence": "evidence-000019"}, "is not evidence for this edition"),
-    "secure place nobody read": ("editions", "ed-catechism-sibiu-1544", {"produced_confidence": "secure"}, "secure produced needs a verified locator"),
-    "secure printer nobody read": ("editions", "ed-liturghier-1508-macarie", {"printer_confidence": "secure"}, "secure printer needs a verified locator"),
     "printer without a basis": ("editions", "ed-liturghier-1508-macarie", {"printer_basis": ""}, "a printer needs a basis"),
     "unknown printer": ("editions", "ed-liturghier-1508-macarie", {"printer_id": "prs-none"}, "unknown printer_id"),
     "corridor of one stop": ("corridors", "cor-oituz", {"stops": "plc-brasov"}, "two or more places"),
@@ -131,6 +129,21 @@ def test_shifted_row_is_reported(data):
 
 def test_reconstruction_may_pass_its_charters(data):
     edit(data, "residence-intervals", "ri-0087", valid_to="1453-01-01", reconstruction="yes")
+    assert errors() == []
+
+
+@pytest.mark.parametrize("claim", ["produced", "printer"])
+def test_secure_edition_needs_a_page_someone_read(data, claim):
+    # Set the locators here: the committed ones change as people read the pages.
+    edition = "ed-liturghier-1508-macarie"
+    cited = validate.validate_inputs()[1]["editions"][edition][f"{claim}_evidence"].split("|")
+    unread = {"locator_state": "pending", "reviewer": "", "review_date": ""}
+    for evidence_id in cited:
+        edit(data, "evidence", evidence_id, **unread)
+    edit(data, "editions", edition, **{f"{claim}_confidence": "secure"})
+    assert any(f"secure {claim} needs a verified locator" in error for error in errors()), errors()
+
+    edit(data, "evidence", cited[0], locator_state="verified", reviewer="A Reader", review_date="2027-01-10")
     assert errors() == []
 
 

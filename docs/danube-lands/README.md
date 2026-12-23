@@ -4,10 +4,10 @@ Five research datasets that were built in `terra-chartarum-next` and moved here
 when that repository was archived. They serve two programmes: Wallachia and
 Moldavia (KAN-541) and Transylvania (KAN-540).
 
-**Status: held research. No cited page has been verified by a person.** Most rows were
-proposed by AI from machine-read (OCR) text. The printing rows cite sources whose pages
-are still to be found. The corridors cite no source at all. Some dates and the first
-summaries come from general knowledge, as the notes say. Every locator is `pending`. Nothing here is drawn on the
+**Status: held research. A person has checked only seven citations, all in the printing
+network.** Every other locator is `pending`. Most rows were proposed by AI from
+machine-read (OCR) text. The corridors cite no source at all. Some dates and the first
+summaries come from general knowledge, as the notes say. Nothing here is drawn on the
 Atlas, cited by an essay or shown to readers.
 
 | Dataset        | Ticket  | Rows                                     | What a row says                                               |
@@ -143,10 +143,10 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
 - **River names.** Find a form for the Someș, which has none. Add the other scholars'
   derivations: all eight so far come from Drăganu (1933). Decide whether the Maris,
   the Marisos and Jordanes's Aluta are contested identifications.
-- **Printing network (KAN-598).** Someone has to check the pages listed in
-  `evidence.csv`: `consulted_url` opens each one. Two books have not been reached: the 1961
-  facsimile of the 1508 Liturghier with Panaitescu's study, and Demény and Demény (1986)
-  on the 1544 catechism.
+- **Printing network (KAN-598).** The seven citations to _Bibliografia românească veche_
+  I were checked on the page on 2026-12-23. The other ten are still to be read. Two of
+  their books have not been reached: the 1961 facsimile of the 1508 Liturghier with
+  Panaitescu's study, and Demény and Demény (1986) on the 1544 catechism.
 - **Where Macarie printed.** The editor's decision (2026-12-23): the 1508 book stays at
   Dealu Monastery, the strongest consensus, and those of 1510 and 1512 at Târgoviște, as
   the catalogues list them. Wherever they are drawn, say that Macarie may have gone on
