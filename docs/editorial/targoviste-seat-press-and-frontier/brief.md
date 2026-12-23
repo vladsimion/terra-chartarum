@@ -39,7 +39,7 @@ is held back until the seats can be compared.
 
 1. **Opening.** Mercator's label for the town, 1589.
 2. **Seat.** H1 against H2, and the alternation with Argeș and Bucharest.
-3. **Press.** Dealu 1508, Ljubavić 1545 and 1547, and Coresi's first work at Târgoviște.
+3. **Press.** Dealu 1508, Moisi 1545 with type of Ljubavić, Ljubavić 1547, and Coresi's first work at Târgoviște.
 4. **Frontier.** The Brașov corridor and the Danube road.
 5. **After the seat.** The history stops when Târgoviște stops being the seat, about 1714.
    The "old capital" of the 19th and 20th centuries is treated as reception.
