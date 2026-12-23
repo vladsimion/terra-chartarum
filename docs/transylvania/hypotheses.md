@@ -13,7 +13,7 @@ Transylvania programme, Phase 0 (KAN-540). Moved from `terra-chartarum-next` on 
 - The examples of expected evidence are **pointers for Phase 1, not findings**. None has been graded. Each must be sourced and graded before it counts for or against anything.
 - Silence is weak evidence: an absence weakens a hypothesis only when weighed against the expected survival of records for that place and period ([the framework](../handbook/framework.md), epistemic rules).
 
-**Tests.** Each "weakened by" line names the test or the source class that decides it. The five named tests are the programme's ("Quantitative methods"); two additions were accepted on 23 November 2026 (see [the review](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/transylvania/hypotheses-review.md)), and T-LX on 28 November 2026 (TCX-95):
+**Tests.** Each "weakened by" line names the test or the source class that decides it. The five named tests are the programme's ("Quantitative methods"); two additions were accepted on 23 November 2026 (see [the review](hypotheses-review.md)), and T-LX on 28 November 2026 (TCX-95):
 
 | Code     | Test                                                                                                                                                                                                         | Data                                      |
 | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------- |
@@ -252,7 +252,7 @@ Different authors and episodes fit different hypotheses, so the period cannot be
 
 ## Decisions (23 November 2026)
 
-The three questions once open here were answered by the author, who accepted every proposal in [the review](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/transylvania/hypotheses-review.md):
+The three questions once open here were answered by the author, who accepted every proposal in [the review](hypotheses-review.md):
 
 1. **Missing hypotheses:** H1.5, H2.4 and H4.4 were added, with the variants H1.3a and H3.3a. Q5 was unchanged.
 2. **Measurability:** every "weakened by" line now names its test or source class. The three that could not be measured were restated: H1.1 Romanian–Albanian, H1.2 dialect dating and H5.1. Two additions were made to the tests (above).

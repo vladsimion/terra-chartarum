@@ -11,4 +11,6 @@ year: 150
 essaySlug: speculum
 region: Alexandria
 coords: [29.92, 31.2]
+cartographer: Claudius Ptolemy
+cartographerId: ptolemy
 blurb: Coordinates for 8,000 places - cartography as a table of numbers.
