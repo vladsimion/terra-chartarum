@@ -20,6 +20,83 @@
       "rights": "No known copyright restrictions (Library of Congress, World Digital Library). Clear the reproduction before release.",
       "scanQuality": "IIIF image of 6968 x 5423 px; the label for Târgoviște is legible",
       "hero": true
+    },
+    {
+      "id": "blaeu-walachia-1665",
+      "title": "Walachia, Servia, Bulgaria, Romania",
+      "maker": "Joan Blaeu",
+      "year": 1665,
+      "holding": "David Rumsey Map Collection, list no. 10017.113",
+      "sourceUrl": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~279856~90053130",
+      "rights": "The map is out of copyright by age. The image is under CC BY-NC-SA 3.0 (David Rumsey Map Collection terms, read 23 December 2026). Clear the reproduction before release.",
+      "scanQuality": "IIIF image of 8970 x 6705 px; \"Targouisco vel Teruis sedes Vaiuode\" is legible, with a drawing of towers",
+      "hero": false
+    },
+    {
+      "id": "cantelli-moldavia-valachia-1686",
+      "title": "Descritione delli Principati della Moldavia, e Valachia",
+      "maker": "Giacomo Cantelli; Giovanni Giacomo de Rossi",
+      "year": 1686,
+      "holding": "David Rumsey Map Collection, list no. 11438.138",
+      "sourceUrl": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~290624~90067214",
+      "rights": "The map is out of copyright by age. The image is under CC BY-NC-SA 3.0 (David Rumsey Map Collection terms, read 23 December 2026). Clear the reproduction before release.",
+      "scanQuality": "IIIF image of 7638 x 6291 px; \"Targouisco als Taruis\" is legible, with a town sign and a flag",
+      "hero": false
+    },
+    {
+      "id": "homann-danubii-pars-infima-1716",
+      "title": "Danubii Fluminis Pars Infima",
+      "maker": "Johann Baptist Homann",
+      "year": 1716,
+      "holding": "David Rumsey Map Collection, list no. 12499.222",
+      "sourceUrl": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~306031~90076350",
+      "rights": "The map is out of copyright by age. The image is under CC BY-NC-SA 3.0 (David Rumsey Map Collection terms, read 23 December 2026). Clear the reproduction before release.",
+      "scanQuality": "IIIF image 11778 px wide; \"TERGOVISCO\" is legible, in capitals with the sign for a large town",
+      "hero": false
+    },
+    {
+      "id": "gigli-valachia-1718",
+      "title": "Indice topografico del Principato di Valachia",
+      "maker": "Marco Antonio Gigli, after Constantin Cantacuzino",
+      "year": 1718,
+      "holding": "Bibliothèque nationale de France, GE DD-2987 (5946 B)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cantacuzino_Wallachia.png",
+      "rights": "Public domain (Wikimedia Commons). Clear the reproduction before release.",
+      "scanQuality": "Commons image; \"TERGOVISTO\" and \"Dal\", for Dealu, are legible",
+      "hero": false
+    },
+    {
+      "id": "homann-heirs-wallachia-moldavia-1769",
+      "title": "Tabula Geographica continens Despotatus Wallachiae atque Moldaviae",
+      "maker": "Homann Heirs",
+      "year": 1769,
+      "holding": "David Rumsey Map Collection, list no. 9753.083",
+      "sourceUrl": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~281662~90054497",
+      "rights": "The map is out of copyright by age. The image is under CC BY-NC-SA 3.0 (David Rumsey Map Collection terms, read 23 December 2026). Clear the reproduction before release.",
+      "scanQuality": "IIIF image of 11324 x 8819 px; the town is drawn twice, as \"Tergovisto\" and \"Tergovisco\"",
+      "hero": false
+    },
+    {
+      "id": "zatta-moldavia-vallachia-1782",
+      "title": "Principati di Moldavia, e Vallachia",
+      "maker": "Antonio Zatta, after Rizzi Zannoni",
+      "year": 1782,
+      "holding": "David Rumsey Map Collection, list no. 11598.134",
+      "sourceUrl": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~295379~90066523",
+      "rights": "The map is out of copyright by age. The image is under CC BY-NC-SA 3.0 (David Rumsey Map Collection terms, read 23 December 2026). Clear the reproduction before release.",
+      "scanQuality": "IIIF image of 11319 x 8291 px; \"TERGOVISTO\" is legible, in small capitals with a star-shaped sign",
+      "hero": false
+    },
+    {
+      "id": "borghi-valachia-1817",
+      "title": "La Valachia divisa ne suoi distretti",
+      "maker": "Bartolomeo Borghi",
+      "year": 1817,
+      "holding": "David Rumsey Map Collection, list no. 14255.125",
+      "sourceUrl": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~339841~90108047",
+      "rights": "The map is out of copyright by age. The image is under CC BY-NC-SA 3.0 (David Rumsey Map Collection terms, read 23 December 2026). Clear the reproduction before release.",
+      "scanQuality": "IIIF image of 12168 x 9290 px; \"TERGOVISTO\" and \"BUCORESTY\" are legible, with the same lettering and sign",
+      "hero": false
     }
   ]
 }

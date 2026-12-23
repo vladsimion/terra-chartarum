@@ -556,6 +556,69 @@ Both rows are `probable`. The slice adds three archival Evidence records (`evide
 
 **What it shows for H2.** Slatina, on the Olt, is used by two princes in the 1530s and 1540s, on the road to Oltenia. Like Pitești and Gherghița, it reads as a stop rather than a rival to Târgoviște and Bucharest, though its scribes call it a seat. That is the reading for the essay to test, not its conclusion.
 
+## Later volumes found: XI, XXVII to XLII
+
+**Status: drafted by AI, 23 December 2026.** Nothing in this section is in the data tables, and
+no person has checked it.
+
+The Nicolae Iorga Institute of History publishes scans of DRH B on its
+[archive page](https://www.iini.ro/ro/arhiva-drh). Beyond the volumes already read, it has
+**XI (1593–1600)** and **XXVII to XLII (1639–1657)**. The gaps that remain are vols. IX and X
+(1581–1593), XII to XX (1601–1625) and XXVI (1637–1638). The printed volumes should be sought
+in a library. The link for vol. XXIX (1643–1644) has "XXXIX_2017" in its file name; the
+contents are vol. XXIX.
+
+**How the counts were made.** Each volume opens with a list of its documents, with date, place
+and issuer. A script counted the entries whose issuer is the prince. The text is OCR, so an entry
+whose place or issuer is garbled is missed, and entries with no place are left out. Treat the
+numbers as approximate.
+
+| Prince            | Years     | Târgoviște | Bucharest | Gherghița |
+| ----------------- | --------- | ---------- | --------- | --------- |
+| Mihai Viteazul    | 1593–1595 | 2          | 70        | 1         |
+| Mihai Viteazul    | 1596      | 9          | 3         | 23        |
+| Mihai Viteazul    | 1597–1599 | 73         | 3         | 0         |
+| Nicolae Pătrașcu  | 1599–1600 | 16         | 0         | 0         |
+| Simion Movilă     | 1600      | 2          | 0         | 0         |
+| Matei Basarab     | 1639      | 5          | 57        | 0         |
+| Matei Basarab     | 1640–1653 | 460        | 95        | 0         |
+| Matei Basarab     | 1654      | 2          | 0         | 0         |
+| Constantin Șerban | 1654      | 4          | 24        | 0         |
+
+**What it shows for H2.** Târgoviște was the main seat twice more after 1580, for about three
+years under Mihai Viteazul and for fourteen under Matei Basarab. The section on vol. XXV above says the court had
+sat at Bucharest for years. That stops being true in 1640.
+
+**Candidate intervals, not drawn.** The bounds come from the lists of documents. Only nos. 139
+and 340 were seen on the page.
+
+| Seat       | Prince           | First                       | Last                        |
+| ---------- | ---------------- | --------------------------- | --------------------------- |
+| Târgoviște | Mihai Viteazul   | XI 139, 1595-11-12 (a copy) | XI 340, 1599-08-29          |
+| Bucharest  | Mihai Viteazul   | XI 3, <1593>-10-02          | XI 339, 1599-08-28 (a copy) |
+| Gherghița  | Mihai Viteazul   | XI 137, 1595-09-15          | XI 205, 1596-09-23          |
+| Târgoviște | Nicolae Pătrașcu | XI 354, 1599-12-28          | XI 405, 1600-07-09          |
+| Târgoviște | Simion Movilă    | XI 423, 1600-12-05          | XI 425, 1600-12-16          |
+| Târgoviște | Matei Basarab    | XXVII 242, 1639-11-26       | XXXIX 79, 1654-04-01        |
+
+Nos. 339 and 340 of vol. XI put Mihai at Bucharest on 28 August 1599 and at Târgoviște on
+29 August, too far apart for a court to move in a day. No. 339 survives only in later translations. XXVII 143 (June
+1639, Târgoviște) has no day and stands alone in a run of Bucharest charters, so it is not used
+as a bound.
+
+**On the seat itself:**
+
+- **XXVIII 430** (Târgoviște, 20 April 1642, pp. 529–531) says the rule moved "from here, from
+  Târgoviște, to the seat at Bucharest" in the days of Alexandru, son of Radu. That is Alexandru
+  Coconul. XXIV 40 (1633) tells of the same move and names Alexandru Iliaș beside it. The two
+  need comparing.
+- **The steward of the seat.** Officials signed as _ispravnicul scaunului_ at Bucharest while
+  Matei was at Târgoviște: XXIX 270 (1643, p. 306), XXX 238 (1645, p. 287) and XXXII 47, 51 and
+  202 (1647, pp. 52, 56–57 and 219). Craiova had one too (XXX 282 and 327). None was found
+  for Târgoviște. This bears on H1, which is weakened by offices that worked without the prince.
+- **XXVII, introduction, p. X** traces Matei's movements in 1639 and 1640 between "the two
+  capitals".
+
 ## Tasks
 
 - [x] Grill (9 December 2026): ADR 0029, `GLOSSARY.md`.
@@ -602,7 +665,8 @@ Both rows are `probable`. The slice adds three archival Evidence records (`evide
 - [ ] You: decide on nos. 100, 159 and 251 (translations and copies) against the originals 101, 236 and 248, and on addendum C (doubtful, Târgoviște 1580).
 - [x] Slice 2 continued, DRH B vol. XXI (16 December 2026): the DRH B XXI entry and Source, one person, two archival Evidence records, interval `ri-0068`; all held, locators `pending`.
 - [ ] You: assign the DRH B XXI Source its `evidence_tier`; verify the two new locators (no. 5's Slavonic clause above all).
-- [ ] You: find a copy of DRH B vols. IX to XX (1581–1625), the gap in the upload.
+- [x] Copies found of DRH B vol. XI (1593–1600) and vols. XXVII to XLII (1639–1657), at the Iorga Institute (23 December 2026).
+- [ ] You: find DRH B vols. IX and X (1581–1593), XII to XX (1601–1625) and XXVI (1637–1638); decide whether the candidate intervals from vol. XI and from vol. XXVII onward are drawn.
 - [x] Slice 2 continued, DRH B vol. XXII (16 December 2026): the DRH B XXII entry and Source, one person, two archival Evidence records, interval `ri-0069`; all held, locators `pending`.
 - [ ] You: assign the DRH B XXII Source its `evidence_tier`; verify the two new locators (no. 369's Slavonic clause above all).
 - [x] Slice 2 continued, DRH B vol. XXIII (17 December 2026): the DRH B XXIII entry and Source, two people, six archival Evidence records, intervals `ri-0070` to `ri-0072`.

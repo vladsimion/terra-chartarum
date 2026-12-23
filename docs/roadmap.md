@@ -45,14 +45,14 @@ The freeze described above ended when this edition went live again (#208). The s
 essays it held now follow this calendar, which replaces their rows in the table
 further down. Each scheduled essay is published by the daily build on its day.
 
-| Date       | Essay                         | Room    | State                                               |
-| ---------- | ----------------------------- | ------- | --------------------------------------------------- |
-| 2027-01-05 | When Maps Create Countries    | Border  | scheduled                                           |
-| 2027-01-19 | Invisible Maps of Migration   | Road    | scheduled                                           |
-| 2027-02-02 | The Geography of Power        | City    | scheduled                                           |
-| 2027-02-16 | Palimpsest Landscapes         | Archive | scheduled                                           |
-| 2027-03-02 | Classification Is Cartography | Theatre | scheduled                                           |
-| 2027-03-16 | The Cartography of Empire     | Border  | target only; two claims to check in printed studies |
+| Date       | Essay                         | Room    | State     |
+| ---------- | ----------------------------- | ------- | --------- |
+| 2027-01-05 | When Maps Create Countries    | Border  | scheduled |
+| 2027-01-19 | Invisible Maps of Migration   | Road    | scheduled |
+| 2027-02-02 | The Geography of Power        | City    | scheduled |
+| 2027-02-16 | Palimpsest Landscapes         | Archive | scheduled |
+| 2027-03-02 | Classification Is Cartography | Theatre | scheduled |
+| 2027-03-16 | The Cartography of Empire     | Border  | scheduled |
 
 ### Calendar before the freeze
 

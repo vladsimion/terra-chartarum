@@ -140,8 +140,10 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
 [Adding a layer](../adding-a-layer.md).
 
 - **Princely seats.** Confirm the coordinates of Siret, Pitești, Gherghița, Târgșor and
-  Slatina. Decide the bounds flagged in the archived plan. Charters from 1581 to 1625
-  and after 1636 (DRH B vols. IX to XX and XXVI onward) were not available.
+  Slatina. Decide the bounds flagged in the archived plan. Copies of DRH B
+  vols. XI (1593 to 1600) and XXVII to XLII (1639 to 1657) were found on 23 December 2026:
+  decide whether to draw the candidate intervals in the [plan](princely-seats-plan.md). Vols.
+  IX, X, XII to XX and XXVI are still missing.
 - **Vlach mentions.** Choose an edition of Anonymus. Fill in `form` from the page. Give
   the towns coordinates from a cited source: no mention has a located place yet.
 - **River names.** Find a form for the Someș, which has none. Add the other scholars'
