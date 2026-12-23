@@ -64,18 +64,63 @@ credit to Gallica's line.
 - **Lyon Ms 179** is a portolan of four charts with no maker named. It does not match the
   1321 atlas, so it was not taken for it.
 
-## Ruscelli, _Tabula Europae IX_ (1561): the author chooses the copy
+## Ruscelli, _Tabula Europae IX_ (1561): the BnF copy
 
-The author decided on 25 November 2026 not to buy one, and to record a library's copy. It
-has no map record here yet, because the choice settles its holder and its image terms.
+The author decided on 25 November 2026 not to buy one, and to record a library's copy. On
+23 December 2026 they chose the BnF's, GE FF-9159 (1-3 RES), over the David Rumsey copy
+(list no. 11311.026) picked a week earlier. The BnF's terms are simpler: free for
+non-commercial use with its credit line, and no share-alike condition.
 
-| Copy                                                                                                  | Image terms                                                             |
-| ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| David Rumsey Map Collection, list no. 11311.026, 19 x 25 cm (the author's choice of 16 December 2026) | CC BY-NC-SA 3.0: credit, non-commercial, same licence on adaptations    |
-| BnF, GE FF-9159 (1-3 RES), [Gallica](https://gallica.bnf.fr/ark:/12148/btv1b550134351), view 405      | Free for non-commercial use with the line "Source gallica.bnf.fr / BnF" |
+**The record is written below but not in `data/maps/` yet.** It belongs with _Terra
+Sigillata_ (`dacia`), which is live, and the build refuses a held map under a live essay. So
+adding it publishes it. Before that, a person needs to:
 
-The BnF copy was found after that choice. It has the simpler terms, and its plate has been
-looked at by AI: Dacia lies between Pannonia, the Moesias and the Black Sea.
+- look at the plate, [view 405 on Gallica](https://gallica.bnf.fr/ark:/12148/btv1b550134351/f405.item).
+  Only AI has seen it. Dacia lies between Pannonia, the Moesias and the Black Sea; and
+- check that the image address opens in a browser. It follows Gallica's pattern, but Gallica
+  refuses scripts, so it is untested.
+
+Then save it as `data/maps/ruscelli-tabula-ix-1561.yaml` with a release date, and raise the
+two map counts in `src/lib/map-records.test.ts` by one.
+
+```yaml
+# Terra Sigillata (Dacia)
+
+id: ruscelli-tabula-ix-1561
+releaseAt: 'YYYY-MM-DD' # the day it goes live
+room: border
+secondaryRooms:
+  - map
+title: Ptolemy's ninth map of Europe, in Ruscelli's Geografia
+year: 1561
+essaySlug: dacia
+region: Venice
+coords: [12.34, 45.44]
+blurb: Ptolemy's Dacia, engraved in Venice for Ruscelli's Italian translation of the Geography.
+cartographer: Claudius Ptolemy, translated by Girolamo Ruscelli
+publisher: Vincenzo Valgrisi, Venice
+edition: La Geografia di Claudio Tolomeo alessandrino (Venice, Valgrisi, 1561)
+custody: institutional
+repository: Bibliothèque nationale de France, Cartes et plans
+repositoryId: GE FF-9159 (1-3 RES)
+sourceUrl: https://catalogue.bnf.fr/ark:/12148/cb41615099z
+uncertainties:
+  - field: attribution
+    question: Who drew and engraved the 1561 plates has not been read from a source.
+    wouldResolve: A bibliography of the Italian editions of Ptolemy that names the engravers.
+images:
+  - src: https://gallica.bnf.fr/iiif/ark:/12148/btv1b550134351/f405/full/1600,/0/native.jpg
+    alt: Engraved plate headed Europae Tabula IX, with Dacia between Pannonia, the Moesias and the Black Sea
+    credit: Source gallica.bnf.fr / Bibliothèque nationale de France
+    license: Public domain; free for non-commercial use with the credit line
+tags:
+  - Ptolemy
+  - Dacia
+  - Danube
+  - atlas
+```
+
+It has no size. The 19 x 25 cm in the archive is the Rumsey copy's.
 
 ## Also noted
 
