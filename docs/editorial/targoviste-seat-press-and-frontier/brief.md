@@ -13,7 +13,7 @@ is still open is in the front matter.
 
 **The stage is `concept` here, though the archive had it at Outline.** The question, thesis
 and structure are settled. This repository's `corpus` stage also needs eight maps with their
-sources and rights, and the essay has one.
+sources and rights. The manifest now lists eight, seven of them proposed by AI on 23 December 2026. Moving the stage is the author's decision.
 
 ## Question
 
@@ -93,20 +93,32 @@ Vlad Simion checked both.
 
 ## Still open
 
-- **Maps.** Seven more, for the `corpus` stage. Gigli 1718 is a candidate. So are the Padua
-  print of 1700, which has not been seen, and Specht's Austrian survey of 1790 to 1791.
+- **Maps.** Confirm or replace the seven proposed in the manifest: Blaeu 1665, Cantelli 1686,
+  Homann 1716, Gigli 1718, Homann Heirs 1769, Zatta 1782 and Borghi 1817. AI read the town's name on each image
+  except Gigli's, which Vlad Simion had checked. Blaeu still prints Mercator's _sedes Vaiuode_.
+  The six Rumsey images are CC BY-NC-SA 3.0, so decide whether the site's use fits, or clear
+  them. The Padua print of 1700, which has not been seen, and Specht's Austrian survey of 1790
+  to 1791 are other candidates.
   Neither Mercator nor Gigli has a map record in `data/maps/`: a record has to name an essay
   that already has a page.
 - **Charters.** The draft tests H1 on the residence intervals. The seat formula ("cetatea de
   scaun") is in 22 of the 47 cited charters from Târgoviște and 23 of the 55 from Bucharest,
-  which supports H1. Whether an office stayed in Târgoviște without the prince is not tested.
+  which supports H1. Newly found volumes add Mihai Viteazul (1593 to 1600) and Matei Basarab
+  (1639 to 1654), who both dated most of their later charters at Târgoviște: see the
+  [seats plan](../../danube-lands/princely-seats-plan.md).
+- **An office without the prince.** Partly answered. A steward of the seat worked at Bucharest
+  in the 1640s while Matei Basarab was at Târgoviște, and another at Craiova. None was found
+  for Târgoviște. The draft treats him as a deputy. Decide whether that weakens H1 more than
+  the draft allows.
 - **Dealu.** Its location is now in `data/danube-lands/places.csv`, from the historic
   monuments list (DB-II-a-A-17757). How do later maps spell it?
-- **After the court left.** Answered in the draft from Del Chiaro (1718, pp. 14, 120-121 and 174) and Sulzer (1781, vol. I, pp. 209-210), read by AI on page images. Both need a person's
+- **After the court left.** Answered in the draft from Del Chiaro (1718, pp. 14, 120-121 and 174) and Sulzer (1781, vol. I, pp. 209-210), read twice by AI on page images. Both need a person's
   check.
 - **Thesis.** The manifest calls the "old capital" largely a 19th- and 20th-century reading.
   Del Chiaro and Sulzer already call the town a former residence, so the draft says that only
-  the national ruin is later. Decide which wording stands.
+  the national ruin is later. Decide which wording stands. AI recommends the draft's: the page
+  images of both books bear it out, and a charter of 1642 already looks back on the seat's
+  move to Bucharest.
 - **Title.** Kept until the draft.
 
 The archived [essay record](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/content/essay/essay-000002.yaml)
