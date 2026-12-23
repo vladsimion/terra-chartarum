@@ -2,7 +2,7 @@
 # home of this programme's state; Confluence keeps the dossier narrative.
 code: taste-of-a-place
 title: 'The Taste of a Place'
-state: retired
+state: concept
 dossier: https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/37519365
 jira_epic: KAN-531
-note: 'Superseded at concept stage on 2026-11-28: the essay moved to terra-chartarum-next as a concept brief, copied back here on 2026-12-23 (docs/editorial/the-taste-of-a-place/brief.md). KAN-531 to KAN-539 are still open in KAN.'
+note: 'Restarted on 23 December 2026 by Vlad Simion, at concept stage, after being retired. The brief in docs/editorial/the-taste-of-a-place/ is canonical; the Confluence manuscript and register are retired as sources (its decision D5). Next stage: the map corpus and its rights.'

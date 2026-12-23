@@ -6,6 +6,11 @@ Moved from `terra-chartarum-next` on 23 December 2026. The decisions below were 
 by Vlad Simion on 5 December 2026. The
 [archived brief](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/essays/targoviste.md) has the full record.
 
+**A first draft exists** (23 December 2026):
+`src/content/essays/targoviste-seat-press-and-frontier.mdx`, held with no release date. It was
+written by AI from the records below and has not been edited by a person. Its own list of what
+is still open is in the front matter.
+
 **The stage is `concept` here, though the archive had it at Outline.** The question, thesis
 and structure are settled. This repository's `corpus` stage also needs eight maps with their
 sources and rights, and the essay has one.
@@ -65,8 +70,8 @@ monastery first.
 | Part     | Data                                                         | State                                                                            |
 | -------- | ------------------------------------------------------------ | -------------------------------------------------------------------------------- |
 | Seat     | 23 residence intervals at Târgoviște, 1421 to 1632 (KAN-554) | Held. The charters were proposed by AI and no page has been verified by a person |
-| Press    | Three of the four editions (KAN-595)                         | Held. Every locator is pending, and no Coresi edition is recorded                |
-| Frontier | Three of the four corridors (KAN-596)                        | Held. No corridor cites a source                                                 |
+| Press    | Six editions (KAN-595, KAN-598)                              | All 18 citations verified by Vlad Simion on 23 December 2026                     |
+| Frontier | Five corridors (KAN-596, KAN-599)                            | All 18 citations verified by Vlad Simion on 23 December 2026                     |
 
 They are described in [Danube lands](../../danube-lands/README.md). A timeline of the
 princely seats is the planned interactive moment. Verify the charters it would show before
@@ -92,10 +97,16 @@ Vlad Simion checked both.
   print of 1700, which has not been seen, and Specht's Austrian survey of 1790 to 1791.
   Neither Mercator nor Gigli has a map record in `data/maps/`: a record has to name an essay
   that already has a page.
-- **Charters.** Which ones in DRH B test H1 and H2?
-- **Dealu.** Where is it, from a cited source? How do later maps spell it?
-- **After the court left.** Do Del Chiaro (1718) and Sulzer (1781 to 1782) describe the
-  town's decline? Each needs a page reference.
+- **Charters.** The draft tests H1 on the residence intervals. The seat formula ("cetatea de
+  scaun") is in 22 of the 47 cited charters from Târgoviște and 23 of the 55 from Bucharest,
+  which supports H1. Whether an office stayed in Târgoviște without the prince is not tested.
+- **Dealu.** Its location is now in `data/danube-lands/places.csv`, from the historic
+  monuments list (DB-II-a-A-17757). How do later maps spell it?
+- **After the court left.** Answered in the draft from Del Chiaro (1718, pp. 14, 120-121 and 174) and Sulzer (1781, vol. I, pp. 209-210), read by AI on page images. Both need a person's
+  check.
+- **Thesis.** The manifest calls the "old capital" largely a 19th- and 20th-century reading.
+  Del Chiaro and Sulzer already call the town a former residence, so the draft says that only
+  the national ruin is later. Decide which wording stands.
 - **Title.** Kept until the draft.
 
 The archived [essay record](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/content/essay/essay-000002.yaml)
