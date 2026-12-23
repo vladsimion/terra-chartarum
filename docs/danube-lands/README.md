@@ -4,8 +4,8 @@ Five research datasets that were built in `terra-chartarum-next` and moved here
 when that repository was archived. They serve two programmes: Wallachia and
 Moldavia (KAN-541) and Transylvania (KAN-540).
 
-**Status: held research. A person has checked only 14 citations: seven in the printing
-network and seven for the corridors.** Every other locator is `pending`. Most rows were proposed by AI from
+**Status: held research. A person has checked only 17 citations: seven in the printing
+network and ten for the corridors.** Every other locator is `pending`. Most rows were proposed by AI from
 machine-read (OCR) text. Some dates and the first
 summaries come from general knowledge, as the notes say. Nothing here is drawn on the
 Atlas, cited by an essay or shown to readers.
@@ -186,9 +186,8 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
   [Drăgulescu](https://www.diacronia.ro/indexing/details/A26113/pdf) (2016). The epilogues have to be
   read before either gets a row. BRV I (1903) has neither under these dates.
 - **Printers' life dates.** None of the sources read gives any, for any of the four.
-- **Corridors (KAN-599).** Seven of the 18 citations are verified. Read the other
-  11, beginning with p. 4 of Bogdan (1905) and p. 634 of Costăchescu II (1932), which
-  the earliest dates rest on. Then:
+- **Corridors (KAN-599).** Ten of the 18 citations are verified. Read the other
+  eight. Then:
   - **The Olt route.** No source read joins Râmnicu Vâlcea, Curtea de Argeș and
     Târgoviște in one road. They may be two branches. The editor has kept the stops
     for now (2026-12-23). Check them against Pakucs-Willcocks, _Sibiu–Hermannstadt_
