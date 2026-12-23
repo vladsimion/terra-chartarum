@@ -4,9 +4,9 @@ Five research datasets that were built in `terra-chartarum-next` and moved here
 when that repository was archived. They serve two programmes: Wallachia and
 Moldavia (KAN-541) and Transylvania (KAN-540).
 
-**Status: held research. A person has checked only seven citations, all in the printing
-network.** Every other locator is `pending`. Most rows were proposed by AI from
-machine-read (OCR) text. The corridors cite no source at all. Some dates and the first
+**Status: held research. A person has checked only 25 citations: seven in the printing
+network and all 18 for the corridors.** Every other locator is `pending`. Most rows were proposed by AI from
+machine-read (OCR) text. Some dates and the first
 summaries come from general knowledge, as the notes say. Nothing here is drawn on the
 Atlas, cited by an essay or shown to readers.
 
@@ -16,7 +16,7 @@ Atlas, cited by an essay or shown to readers.
 | Vlach mentions | KAN-558 | 14 mentions, 15 passages                 | One source places the Vlachs, or Romance speech, at one place |
 | River names    | KAN-559 | 11 forms, 8 derivations with 8 citations | One source writes a river's name in one form, at one date     |
 | Printing       | KAN-595 | 6 editions, 4 printers, 17 citations     | One edition was made at one place, by one printer             |
-| Corridors      | KAN-596 | 4 corridors                              | A route joined these places, in this order                    |
+| Corridors      | KAN-596 | 5 corridors, 18 citations                | A route joined these places, in this order                    |
 
 ```text
 data/danube-lands/
@@ -126,7 +126,9 @@ To record that you have read a page, set `locator_state` to `verified` and fill 
 - `stops` is the geometry. To move a line, correct the place.
 - `geometry_provenance` is always `generalized_editorial` and `geometry_confidence`
   always `low`. A surveyed or traced course needs its own geometry, not a row here.
-- The span 1400 to 1700 is the archived layer's editorial envelope. No source dates it.
+- The span runs from the first to the last use found so far. It is not the life of the
+  route, which was probably longer both ways. The archived span, 1400 to 1700, had no
+  source.
 - A source for a route goes in `evidence.csv`, with the corridor as `target_id`.
 
 ## Still to do
@@ -184,9 +186,17 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
   [Drăgulescu](https://www.diacronia.ro/indexing/details/A26113/pdf) (2016). The epilogues have to be
   read before either gets a row. BRV I (1903) has neither under these dates.
 - **Printers' life dates.** None of the sources read gives any, for any of the four.
-- **Corridors.** File evidence for each route, and for its dates. Confirm the ten stops
-  added to `places.csv`. Add the Prahova valley route, the other way from Brașov to
-  Târgoviște.
+- **Corridors (KAN-599).** All 18 citations are verified. Still open:
+  - **The Olt route.** No source read joins Râmnicu Vâlcea, Curtea de Argeș and
+    Târgoviște in one road. They may be two branches. The editor has kept the stops
+    for now (2026-12-23). Check them against Pakucs-Willcocks, _Sibiu–Hermannstadt_
+    (2007), which is not read yet.
+  - **The Oituz route.** The tolls at Bacău and Trotuș are in the acts. The pass is named
+    only by Rădvan (2009), and Târgu Secuiesc by nobody read so far.
+  - **The Prahova route** ends at Târgșor. No source read gives its stops.
+  - **After 1508.** Nothing later has been read. Bogdan's volume stops there. The Brașov
+    customs registers, from 1503, are the place to look.
+  - **The stops' coordinates** now agree with GeoNames. A person has still to confirm them.
 
 ## Not moved here
 
@@ -197,8 +207,8 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
   with the corridors, the [specification](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/specs/012-printing-network/spec.md)
   and ADRs [0021](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/adr/0021-place-roles.md) and
   [0023](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/adr/0023-person-records.md) stay in the archive.
-- **The corridor layer's GeoJSON (KAN-596).** Its lines are rebuilt exactly by joining
-  `stops`. The [original](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/data/layers/layer-000001.geojson)
+- **The corridor layer's GeoJSON (KAN-596).** Its lines joined the
+  stops as first ported. Two stops and two passes have changed since (KAN-599). The [original](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/data/layers/layer-000001.geojson)
   and its [layer record](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/content/layer/layer-000001.yaml)
   stay in the archive.
 - **"Dacia" as a moving name (KAN-560).** Merged into the Corpus Nominum Daciae
