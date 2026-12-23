@@ -43,7 +43,7 @@ See the [witness audit](./hiatus-witness-audit.md) and
 rights boundaries.
 
 The next research tranche adds the filterable
-[Hiatus timeline](./hiatus-timeline.md), the
+[Hiatus timeline](./hiatus-timeline.md) and its [held essay](./hiatus-essay.md), the
 [Carta Rubra evidence package](./carta-rubra-evidence-package.md) with its
 [method comparison](./carta-rubra-methods.md), and the
 [bounded Borroczyn seam](./borroczyn-seam-source-package.md). Their tables and
