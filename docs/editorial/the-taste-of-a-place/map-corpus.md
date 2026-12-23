@@ -12,19 +12,22 @@ map records until the modelling question (D3) is settled. It combines two lists 
 
 ## What the maps show so far
 
-1. **Some maps do name vineyards, in one place.** Five of the fourteen print a "vineyards of Catania"
+1. **Some maps do name vineyards, in one place.** Five of the sixteen print a "vineyards of Catania"
    label on the lower slopes of Etna: Cantelli (1682), Delisle (1717), Bellin (1764), Zatta (1782)
-   and Cassini (1790). The first list dated the label from 1717; Cantelli takes it back to 1682.
-2. **The label is probably a district name taken from a book.** Fazello wrote in 1558 that the
+   and Cassini (1790). Nine maps outside this list were checked near Etna, and none has it.
+2. **One map says it in a sentence, a few years earlier.** Lagniet's Paris sheet of about 1674 has no
+   label by Catania, but a text printed on the map says that Etna "is covered with vines and forests".
+3. **The label is probably a district name taken from a book.** Fazello wrote in 1558 that the
    many large villages south and west of Etna were together called _Catanensium vineae_. Cantelli
    names Fazello as his source on the map. No vine symbol was seen beside the label.
-3. **The survey map does not have it.** The printed Schmettau map names the villages one by one,
+4. **The survey map does not have it.** The printed Schmettau map names the villages one by one,
    with no vineyard label. Neither does the Homann reduction of 1747. This is the reverse of
    what the brief's second sub-question expects.
-4. **Text and decoration speak where the map does not.** The 1607 Mercator-Hondius atlas praises
-   Sicilian wine at length beside a map that shows none. Coronelli hangs grapes on his title
-   cartouche, and Zatta puts barrels on a quay.
-5. **No map checked says anything about wine at Marsala or Vittoria.** Where they were checked, both
+5. **Text and decoration speak where the map does not.** The 1607 Mercator-Hondius atlas praises
+   Sicilian wine at length beside a map that shows none. De Fer (1705) lists wine first among the
+   island's products and leaves it off his map. Coronelli hangs grapes on his title cartouche, and
+   Zatta puts barrels on a quay.
+6. **No map checked says anything about wine at Marsala or Vittoria.** Where they were checked, both
    are towns like any other. This matters most for Vittoria, which one writer says was exporting
    wine by 1792: see the [source chronology](wine-source-chronology.md).
 
@@ -33,14 +36,16 @@ close to Delisle's, and Santini's 1779 edition credits Delisle by name. Who copi
 
 ## Core list
 
-Fourteen maps. The corpus stage needs eight, so the author can drop some.
+Sixteen maps. The corpus stage needs eight, so the author can drop some.
 
 | ID                     | Date    | Map                                                                       | Copy and link                                                                                                                                                                                          | Role in the argument                                         | Reuse                              |
 | ---------------------- | ------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------ | ---------------------------------- |
 | `taste-ortelius-1570`  | 1570    | Ortelius, _Insularum aliquot maris Mediterranei descriptio_, Sicily panel | [Rumsey 10000.085](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~275298~90048467)                                                                                                         | Start of the atlas tradition; after Gastaldi                 | Cleared: Rumsey, CC BY-NC-SA       |
+| `taste-cartaro-1585`   | 1585    | Cartaro, _Sicilia_, dated from Naples                                     | [Newberry, Novacco 2F 176](https://collections.newberry.org/archive/Sicilia-2KXJ8ZSA59ORD.html)                                                                                                        | Italian map a generation after Fazello, without the label    | Newberry open access               |
 | `taste-mercator-1607`  | 1607    | Mercator, _Siciliae Regnum_, Hondius edition, with its text               | [Rumsey 10501.428](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~324360~90093564); map also in [Stanford's 1639 Janssonius copy](https://purl.stanford.edu/zb256fq5744)                   | Text praises the wine, map omits it                          | Stanford copy: public domain mark  |
 | `taste-magini-1620`    | 1620    | Magini, _Regno di Sicilia_, in _Italia_, Bologna                          | [Rumsey 10688.083](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~331264~90099673)                                                                                                         | Italian maker, before Cantelli, without the label            | Cleared: Rumsey, CC BY-NC-SA       |
 | `taste-blaeu-1665`     | 1665    | Blaeu, _Sicilia Regnum_, in _Atlas Maior_, Amsterdam                      | [Rumsey 10017.561](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~282802~90054310)                                                                                                         | The Dutch atlas picture, little changed                      | Cleared: Rumsey, CC BY-NC-SA       |
+| `taste-lagniet-1674`   | c. 1674 | Lagniet, _Royaume de Sicile_, Paris                                       | [Rumsey 15185.012](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~344438~90112500)                                                                                                         | Vines on Etna in words on the map, before Cantelli           | Cleared: Rumsey, CC BY-NC-SA       |
 | `taste-cantelli-1682`  | 1682    | Cantelli, _Isola e Regno di Sicilia_, Rome, de Rossi                      | [Rumsey 11438.123](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~290609~90067227)                                                                                                         | Earliest vineyard label found; names Fazello as source       | Cleared: Rumsey, CC BY-NC-SA       |
 | `taste-deram-1690`     | c. 1690 | De Ram, _Regni Siciliae et insulae Maltae et Gozae_, Amsterdam            | [Boston Public Library, Leventhal](https://ark.digitalcommonwealth.org/ark:/50959/7h14b487b)                                                                                                           | Later than Cantelli, without the label                       | Boston copy: no known restrictions |
 | `taste-jaillot-1695`   | 1690s   | Jaillot, _La Sicile_, Paris                                               | [Rumsey 12044.126](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~288567~90060251)                                                                                                         | French map after Cantelli's date, without the label          | Cleared: Rumsey, CC BY-NC-SA       |
@@ -56,45 +61,51 @@ Fourteen maps. The corpus stage needs eight, so the author can drop some.
 
 "Etna" is the area between Catania, Paternò and Mascali. "West" is Trapani to Mazara.
 
-| Map            | Area read closely          | On the land                                                                                                                                                    | In text or decoration                                                                                                                                                                 | Proposed state                                                              |
-| -------------- | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
-| Ortelius 1570  | Etna; rest at reading size | Towns only                                                                                                                                                     | Text: the ancients held Sicily sacred to Ceres and Bacchus                                                                                                                            | `source_not_applicable`                                                     |
-| Mercator 1607  | Etna, West                 | Towns, rivers, trees; Marsala and Mascali named                                                                                                                | Text praises the wine (below)                                                                                                                                                         | `source_not_applicable`: the compiler knew about the wine, so not ignorance |
-| Magini 1620    | Etna                       | Trees and hills, no label seen                                                                                                                                 | Dedicated to the _giurati_ of Messina                                                                                                                                                 | `source_not_applicable`                                                     |
-| Blaeu 1665     | Etna                       | Trees and hills, no label seen                                                                                                                                 | -                                                                                                                                                                                     | `source_not_applicable`                                                     |
-| Cantelli 1682  | Whole island               | [_Vigne de Catanesi_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~290609~90067227/4300,2650,1500,900/1000,/0/default.jpg)                         | Horns of plenty with wheat and fruit                                                                                                                                                  | **present**, as a name                                                      |
-| De Ram c. 1690 | Etna                       | Trees and hills, no label seen                                                                                                                                 | Key covers settlements and buildings, not crops                                                                                                                                       | `source_not_applicable`                                                     |
-| Jaillot 1690s  | Etna                       | No label seen                                                                                                                                                  | Fruit garland; Ceres with wheat                                                                                                                                                       | `source_not_applicable`                                                     |
-| Coronelli      | Etna, at low resolution    | No label seen                                                                                                                                                  | Grapes, wheat and fruit on the title cartouche                                                                                                                                        | open, until a better image is read                                          |
-| Delisle 1717   | Whole island               | [_Regione Pedemontana ou Vignes de Catane_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~2891~300023/6400,2700,1500,1500/1000,/0/default.jpg)      | Legend has no vineyard sign                                                                                                                                                           | **present**, as a name                                                      |
-| Schmettau 1721 | Etna, West                 | No label seen; villages named singly. Woods or groves are drawn, some in the west unidentified                                                                 | -                                                                                                                                                                                     | open: the manuscript may differ                                             |
-| Homann 1747    | Etna                       | No label seen                                                                                                                                                  | Leafy garland, plant not identified                                                                                                                                                   | follows Schmettau                                                           |
-| Bellin 1764    | Etna                       | [_Vigne di Catania_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~233463~5509879/6400,2600,1300,900/1100,/0/default.jpg)                           | -                                                                                                                                                                                     | **present**, as a name                                                      |
-| Zatta 1782     | Etna, West                 | [_R. Pedemontana_ and _Vigne di Catania_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~295436~90066580/6500,3450,1500,1050/1100,/0/default.jpg)    | [Two barrels, a ship, cut wheat](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~295436~90066580/1650,4300,3200,2900/1100,/0/default.jpg); contents of the barrels not shown | **present**, as a name                                                      |
-| Cassini 1790   | Etna, West                 | [_Regione Pedemontana, o Vigne di Catania_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~325471~90119890/10200,4300,2500,1700/1100,/0/default.jpg) | Climbing plant with berries, probably ivy                                                                                                                                             | **present**, as a name                                                      |
+| Map             | Area read closely          | On the land                                                                                                                                                    | In text or decoration                                                                                                                                                                 | Proposed state                                                              |
+| --------------- | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| Ortelius 1570   | Etna; rest at reading size | Towns only                                                                                                                                                     | Text: the ancients held Sicily sacred to Ceres and Bacchus                                                                                                                            | `source_not_applicable`                                                     |
+| Cartaro 1585    | Whole island               | Scattered trees; no label seen                                                                                                                                 | Dedication only                                                                                                                                                                       | `source_not_applicable`                                                     |
+| Mercator 1607   | Whole island               | Towns, rivers, trees; Marsala and Mascali named                                                                                                                | Text praises the wine (below)                                                                                                                                                         | `source_not_applicable`: the compiler knew about the wine, so not ignorance |
+| Magini 1620     | Whole island               | Trees and hills, no label seen                                                                                                                                 | Dedicated to the _giurati_ of Messina                                                                                                                                                 | `source_not_applicable`                                                     |
+| Blaeu 1665      | Etna                       | Trees and hills, no label seen                                                                                                                                 | -                                                                                                                                                                                     | `source_not_applicable`                                                     |
+| Lagniet c. 1674 | Etna                       | Trees and hills, no label seen                                                                                                                                 | [Text on the map](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~344438~90112500/5900,2050,2600,1500/1300,/0/default.jpg): wine among the products, vines on Etna           | **present**, in a sentence                                                  |
+| Cantelli 1682   | Whole island               | [_Vigne de Catanesi_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~290609~90067227/4300,2650,1500,900/1000,/0/default.jpg)                         | Horns of plenty with wheat and fruit                                                                                                                                                  | **present**, as a name                                                      |
+| De Ram c. 1690  | Etna                       | Trees and hills, no label seen                                                                                                                                 | Key covers settlements and buildings, not crops                                                                                                                                       | `source_not_applicable`                                                     |
+| Jaillot 1690s   | Etna                       | No label seen                                                                                                                                                  | Fruit garland; Ceres with wheat                                                                                                                                                       | `source_not_applicable`                                                     |
+| Coronelli       | Etna, at low resolution    | No label seen                                                                                                                                                  | Grapes, wheat and fruit on the title cartouche                                                                                                                                        | open, until a better image is read                                          |
+| Delisle 1717    | Whole island               | [_Regione Pedemontana ou Vignes de Catane_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~2891~300023/6400,2700,1500,1500/1000,/0/default.jpg)      | Legend has no vineyard sign                                                                                                                                                           | **present**, as a name                                                      |
+| Schmettau 1721  | Etna, West                 | No label seen; villages named singly. Woods or groves are drawn, some in the west unidentified                                                                 | -                                                                                                                                                                                     | open: the manuscript may differ                                             |
+| Homann 1747     | Etna                       | No label seen                                                                                                                                                  | Leafy garland, plant not identified                                                                                                                                                   | follows Schmettau                                                           |
+| Bellin 1764     | Whole island               | [_Vigne di Catania_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~233463~5509879/6400,2600,1300,900/1100,/0/default.jpg)                           | -                                                                                                                                                                                     | **present**, as a name                                                      |
+| Zatta 1782      | Whole island               | [_R. Pedemontana_ and _Vigne di Catania_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~295436~90066580/6500,3450,1500,1050/1100,/0/default.jpg)    | [Two barrels, a ship, cut wheat](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~295436~90066580/1650,4300,3200,2900/1100,/0/default.jpg); contents of the barrels not shown | **present**, as a name                                                      |
+| Cassini 1790    | Etna, West                 | [_Regione Pedemontana, o Vigne di Catania_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~325471~90119890/10200,4300,2500,1700/1100,/0/default.jpg) | Climbing plant with berries, probably ivy                                                                                                                                             | **present**, as a name                                                      |
 
 Cantelli and Delisle do mark other resources, such as salt works, and Delisle marks mines and
 grain-loading ports (_carricatori_). So leaving out vineyards elsewhere was not a rule against
-showing produce. No other wine label was seen on either.
+showing produce.
+
+**Seven maps have been read across the whole island:** Cartaro, Mercator, Magini, Cantelli, Delisle,
+Bellin and Zatta. No wine name was seen on any of them outside the slope near Catania.
 
 **Marsala and Vittoria.** The first list found Marsala named on Mercator, Magini, Blaeu, de Ram,
 Delisle, Bellin, Zatta and Cassini. It found Vittoria on Delisle, Bellin, Zatta and Cassini, and
-not on Magini, Blaeu or de Ram. Mercator's south-east corner was not enlarged. The absence may only mean
+not on Magini, Blaeu or de Ram. Mercator does not have it either. The absence may only mean
 old plates: Vittoria's founding date has to be checked first.
 
 ## Proposed captions
 
-| Map            | Caption                                                                                          |
-| -------------- | ------------------------------------------------------------------------------------------------ |
-| Mercator 1607  | Mercator's Sicily, 1607. Trees stand on Etna's slopes. The text beside the map praises the wine. |
-| Magini 1620    | Magini's Sicily, 1620, dedicated to the _giurati_ of Messina. Its trees have no key.             |
-| Blaeu 1665     | Blaeu's Sicily, 1665. The slope above Catania still carries only trees.                          |
-| Cantelli 1682  | Cantelli's Sicily, Rome 1682. Beside Catania he writes _Vigne de Catanesi_.                      |
-| De Ram c. 1690 | De Ram's Sicily, about 1690. Its key explains towns and castles, not crops.                      |
-| Delisle 1717   | Delisle's Sicily, 1717. The foot of Etna is lettered _Vignes de Catane_.                         |
-| Bellin 1764    | Bellin's small map, 1764. It drops Delisle's three zones of Etna but keeps _Vigne di Catania_.   |
-| Zatta 1782     | Zatta's Sicily, Venice 1782. _Vigne di Catania_ runs along the edge of the province.             |
-| Cassini 1790   | Cassini's Sicily, Rome 1790. The label is there; Marsala and Vittoria are towns like any other.  |
+| Map             | Caption                                                                                                 |
+| --------------- | ------------------------------------------------------------------------------------------------------- |
+| Mercator 1607   | Mercator's Sicily, 1607. Trees stand on Etna's slopes. The text beside the map praises the wine.        |
+| Magini 1620     | Magini's Sicily, 1620, dedicated to the _giurati_ of Messina. Its trees have no key.                    |
+| Blaeu 1665      | Blaeu's Sicily, 1665. The slope above Catania still carries only trees.                                 |
+| Lagniet c. 1674 | Lagniet's Sicily, Paris, about 1674. The text on the map says Etna is "covered with vines and forests". |
+| Cantelli 1682   | Cantelli's Sicily, Rome 1682. Beside Catania he writes _Vigne de Catanesi_.                             |
+| De Ram c. 1690  | De Ram's Sicily, about 1690. Its key explains towns and castles, not crops.                             |
+| Delisle 1717    | Delisle's Sicily, 1717. The foot of Etna is lettered _Vignes de Catane_.                                |
+| Bellin 1764     | Bellin's small map, 1764. It drops Delisle's three zones of Etna but keeps _Vigne di Catania_.          |
+| Zatta 1782      | Zatta's Sicily, Venice 1782. _Vigne di Catania_ runs along the edge of the province.                    |
+| Cassini 1790    | Cassini's Sicily, Rome 1790. The label is there; Marsala and Vittoria are towns like any other.         |
 
 ## What the maps cannot show
 
@@ -117,6 +128,17 @@ _discoperta_. Read in Salvatore Cammisuli's edition (doctoral thesis, University
 [PDF](https://www.iris.unict.it/retrieve/fa67f59a-a77b-4302-8c54-b8b7160a1ca6/Tesi%20di%20dottorato%20-%20CAMMISULI%20SALVATORE%2020211130175853.pdf).
 Not checked against the 1558 printing.
 
+**Lagniet, _Royaume de Sicile_ (Paris, about 1674), text printed on the map**, on the island and then on Etna:
+
+> elle produit quantité de Bleds, de vins, de fruicts, de Miel, saffran, Canes de sucre, et du sel
+> mineral [...] elle est couuerte de vignes, et de forets, elle est pleine de bestes sauuages
+
+"It produces a quantity of wheat, wines, fruit, honey, saffron, sugar cane and mineral salt [...] it
+is covered with vines and forests, and full of wild beasts." The sheet has Lagniet's imprint and no
+date. A note says that in 1674 the Sicilians drove the Spanish out of Messina and put themselves
+under French protection, so it is from 1674 or soon after. The source of the text is not
+identified. [Rumsey 15185.012](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~344438~90112500).
+
 **Mercator-Hondius _Atlas_ (Amsterdam, 1607), text facing the map of Sicily:**
 
 > Hac aetate Vinis Siculis jure optimo praestantia debetur, quod cum Italis non impari certamine
@@ -126,11 +148,35 @@ Not checked against the 1558 printing.
 Italian on equal terms, please the palate as well, and age very well." The atlas title credits the
 new descriptions to Petrus Montanus.
 [Rumsey 10501.427](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~324359~90093558),
-lower half of the page. The source of the passage is not identified.
+lower half of the page. The source of the passage is not
+identified. The same wording is in the small [_Atlas minor_ of 1607](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~283406~90055818).
 
 **Ortelius, _Theatrum_ (1570), text to map 38:** quotes Vadianus that the ancients dedicated
 Sicily to Ceres and Bacchus for its fertility.
 [Rumsey 10000.084](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~275297~90048468).
+
+**De Fer, _Description de l'Isle et Royaume de Sicile_ (Paris, 1705):** the island "est tres fertile en
+vins, fruits, Grains", with wine named first. His map has no wine label near Etna.
+[Rumsey 12201.085](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~288823~90060355).
+
+## Nine more maps checked for the label
+
+Read near Etna only, on 23 December 2026. **None has it.** Dates are the catalogue's.
+
+| Date | Map                                                      | Copy                                                                                           |
+| ---- | -------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| 1572 | Münster, _Siciliae Insulae_, a small woodcut, read whole | [Rumsey 15058.108](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~342044~90110205) |
+| 1578 | De Jode, _Sicilia Insula_                                | [Rumsey 18031.031](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~381084~90147082) |
+| 1607 | Mercator-Hondius, _Atlas minor_                          | [Rumsey 11201.379](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~283407~90055819) |
+| 1682 | Du Val, _Sicile_                                         | [Rumsey 12503.522](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~316232~90085354) |
+| 1688 | Merian, _Sicilia Regnum_                                 | [Rumsey 16791.019](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~375556~90141883) |
+| 1705 | De Fer, _Isle et Royaume de Sicile_                      | [Rumsey 12201.084](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~288822~90060354) |
+| 1714 | Van der Aa, _L'Ile de Sicile_                            | [Rumsey 11691.089](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~297944~90069500) |
+| 1716 | Homann, _Regnorum Siciliae et Sardiniae_                 | [Rumsey 12499.090](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~305899~90076284) |
+| 1729 | Seutter, _Sicilia Regnum_                                | [Rumsey 12041.155](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~283619~90056115) |
+
+Homann and Seutter show Sicily at a small scale. Seutter came out twelve years after Delisle and still
+leaves the label off, so Delisle's map did not replace the older model at once.
 
 ## Rights
 
@@ -139,6 +185,7 @@ Sicily to Ceres and Bacchus for its fertility.
 | David Rumsey                    | [CC BY-NC-SA 3.0](https://www.davidrumsey.com/about/copyright-and-permissions). Credit: "David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries" | **Cleared** for this essay by Vlad Simion on 23 December 2026: the site is non-commercial. Conditions below. |
 | Stanford, zb256fq5744           | Public domain mark                                                                                                                                                            | Clear                                                                                                        |
 | Boston, ww72bq207 and 7h14b487b | "No known copyright restrictions", "No known restrictions on use"                                                                                                             | Clear                                                                                                        |
+| Newberry, Novacco 2F 176        | [Any lawful purpose, no permission or fee](https://www.newberry.org/rights-and-reproductions). Credit: "From the Newberry Library"                                            | Clear                                                                                                        |
 | Princeton, h702q8743            | "No Known Copyright", but offered "on a non-commercial, open-access basis"                                                                                                    | Ask, or read the policy; confirm the label is on this edition                                                |
 | Dealer, La Sicilia in Rete      | No licence found                                                                                                                                                              | Research only. Do not reproduce.                                                                             |
 
@@ -151,7 +198,6 @@ these images have to be cleared again or replaced.
 
 ## Reserve list
 
-- Cartaro, _Sicilia_ (1585), [Newberry, Novacco 2F 176](https://collections.newberry.org/archive/Sicilia-2KXJ8ZSA59ORD.html). Not read; the best addition for the 16th century.
 - Visscher, _Regnum Siciliae_ (1690), [Rumsey 11755.107](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~301281~90072240). No label seen at Etna.
 - Jaillot, _La Sicile_ (Amsterdam, Mortier, 1708), Rumsey 12178.164. No label and no Vittoria.
 - Santini after Delisle (1779), [Rumsey 12039.105](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~285847~90058363). Keeps _Vignes de Catane_.
@@ -165,7 +211,8 @@ could not be searched from the working environment.
 Proposals only. The brief's claims are unchanged.
 
 - **C4** ("maps rarely mark viticulture"): narrow it. In this list, vineyards appear only as one
-  district name near Catania, on five maps from 1682 to 1790.
+  district name near Catania, on five maps from 1682 to 1790, and in one
+  printed sentence of about 1674.
 - **New claim:** the label comes from Fazello, through Cantelli. The link from Fazello to Cantelli
   is well supported. How it reached Delisle is not known.
 - **Sub-question 2:** turn it round, and ask why the survey dropped a name the atlases kept.
@@ -176,7 +223,8 @@ Proposals only. The brief's claims are unchanged.
 1. Find a library image of Coronelli's sheet, with its date. Sellers give 1690, 1693 and 1696.
 2. Find a library image of Schmettau, printed and manuscript. Arcanum publishes the manuscript under
    the shelfmark B VII a 470, which may be the Vienna war archive's; the site refused access from here.
-3. Read every map in full, not only the areas above, and read Cartaro.
-4. Look for the label on more maps between 1558 and 1682. Magini (1620) and Blaeu (1665) do not have it.
+3. Read the other nine core maps in full.
+4. Look for Italian maps of 1620 to 1682 in Italian and Spanish libraries, where an earlier label is
+   most likely.
 5. Have a person check the readings and the Latin.
 6. Check the list against the sheets in the collection.

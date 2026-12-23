@@ -42,12 +42,12 @@ Read with [the map corpus](map-corpus.md):
 
 ## Claims, reworded for the ledger
 
-| #        | Now                                                       | Proposed                                                                                                                                |
-| -------- | --------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| C4       | Maps of Sicily 1570/1800 rarely mark viticulture          | In the fourteen maps examined, vineyards are named in one place, the slope above Catania, on five maps from 1682                        |
-| C5       | A Marsala export trade developed in the late 18th century | Vittoria was exporting wine to Malta by 1792, by Balsamo's estimate. Marsala: no claim until a source is read                           |
-| C6       | Sestini reported to the Georgofili in 1812                | Keep, and add his printed accounts of 1777 and 1789                                                                                     |
-| C9 (new) | -                                                         | The label probably goes back to Fazello (1558). Bellin, Zatta and Cassini probably follow De l'Isle, so they are not separate witnesses |
+| #        | Now                                                       | Proposed                                                                                                                                                                  |
+| -------- | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| C4       | Maps of Sicily 1570/1800 rarely mark viticulture          | In the sixteen maps listed, vineyards are named in one place, the slope above Catania, on five maps from 1682. A sixth, of about 1674, mentions vines on Etna in its text |
+| C5       | A Marsala export trade developed in the late 18th century | Vittoria was exporting wine to Malta by 1792, by Balsamo's estimate. Marsala: no claim until a source is read                                                             |
+| C6       | Sestini reported to the Georgofili in 1812                | Keep, and add his printed accounts of 1777 and 1789                                                                                                                       |
+| C9 (new) | -                                                         | The label probably goes back to Fazello (1558). Bellin, Zatta and Cassini probably follow De l'Isle, so they are not separate witnesses                                   |
 
 ## Venice (KAN-534)
 
