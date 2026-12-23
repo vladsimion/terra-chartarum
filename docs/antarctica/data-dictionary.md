@@ -61,9 +61,9 @@ crossing that was announced with the drift that happened. If the plan were filed
 as observation, that contrast would be between two things we drew ourselves.
 
 **A record with no geometry stays without geometry.** `not_spatial` is a real
-answer. Coronelli's Arctic plate and its accompanying text have now been read,
-but their evidence is a graphic absence and a textual judgement, not a mappable
-southern extent. The record therefore remains absent from the Atlas rather than
+answer. Coronelli's plates, his globe and the accompanying text have been read.
+The globe does draw a southern coast, but it is a conjecture marked as doubtful and
+has not been digitised. The record therefore remains absent from the Atlas rather than
 being given a placeholder point.
 
 **A ghost feature keeps its claim.** The validator requires a claimant, what was

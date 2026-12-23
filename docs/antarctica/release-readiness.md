@@ -162,14 +162,15 @@ and the checks that would have caught these were all skipping it.
 1. **Positions are recorded from the general literature.** Approximate, at `raw`,
    with pending locators. They are labelled as such in the data and in every
    layer record, and none may be cited.
-2. **The Coronelli act is written but not releasable.** The Arctic plate, the
-   _Epitome_ chapter and selected _Atlante Veneto_ pages have been read together.
-   Three of seven leaves, the globe, the other atlas volumes and Milanesi remain
-   open, so the explanation for the absent southern plate stays an explicitly
-   medium-confidence interpretation.
-3. **The Coda draws no comparison.** Neither the 1915 nor the 2022 coordinate is
-   held from a source this project has read, and secondary reporting conflates
-   them.
+2. **The Coronelli act rests on a reading no person has checked.** The plates, the
+   _Epitome_ chapter and all seven _Atlante Veneto_ pages have been read. The
+   southern gores of the 1688 globe, which carry the finding, were read by AI from
+   scans on 23 December 2026. That the soft hatching means doubt is this project's
+   interpretation, held at medium confidence.
+3. **The Coda states a distance without its uncertainty.** The 1915 and 2022
+   positions are both held and lie about 10 km apart. How reliable the 1915 figure
+   is depends on the chronometer paper, which has not been read, so the text does
+   not call the distance an error.
 4. **The besetment date is disputed** in the sources seen: 18 or 19 January 1915.
    The dataset records 19 January and logs the disagreement.
 5. **Safari has not been exercised on this host.** The current Playwright WebKit
@@ -179,11 +180,11 @@ and the checks that would have caught these were all skipping it.
 
 ## What would change the verdict
 
-In order of leverage: read Bergman and Stuart on the Endurance position and its
-chronometer companion - the two Journal of Navigation papers, still unread; the
+In order of leverage: read the two Journal of Navigation papers on the
+Endurance position and its chronometer, still unread; the
 two open-access Canterbury Museum papers, on the drift and on the boat journey,
-now are; write to RMG Images about the verified charts; read the
-remaining Coronelli leaves and Milanesi, then inspect a globe's southern calotte;
+now are; write to RMG Images about the verified charts; have a
+person check the reading of Coronelli's southern gores;
 open the Wilkes atlas at the Library of Congress and find the disputed sheet;
 consult Headland's chronology and check every date in the observations table
 against it.

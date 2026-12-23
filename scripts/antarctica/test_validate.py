@@ -249,16 +249,14 @@ def test_a_disproof_needs_the_source_that_disproved_it(dataset):
 def test_an_established_lineage_must_state_a_relationship(dataset):
     edit(dataset, "coronelli-lineage.csv",
          lambda rows: find(rows, "lineage_id", "ant-lin-southern-coast-ortelius")
-         .update({"status": "established"}))
+         .update({"status": "established", "relationship": "unestablished"}))
     refuses("must say what the relationship is")
 
 
 def test_an_annotation_cannot_be_built_on_an_unresolved_region(dataset):
-    # Step 04 is the globe's southern calotte, whose region stays unresolved
-    # while no gore set has been examined (ant-gap-coronelli-gores).
     edit(dataset, "coronelli-annotations.csv",
          lambda rows: find(rows, "annotation_id", "ant-ann-coronelli-04")
-         .update({"status": "built"}))
+         .update({"status": "built", "region_state": "unresolved"}))
     refuses("needs a specified region")
 
 

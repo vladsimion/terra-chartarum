@@ -128,10 +128,13 @@ southern feature and must not be read as an Antarctic phantom.
 
 ### How much of the essay has been read
 
-Three of the seven printed pages: 70, 73 and 76. Rumsey 12186.102, .103 and .106
-are unread and open as `ant-gap-atlante-polar-leaves`. Every Coronelli row is
-held at `low` confidence for that reason alone, independently of how firm the
-reading of page 76 is.
+All seven printed pages, since 27 August 2026. The southern part runs only from the
+middle of page 75 to page 76, so the verdicts rest on an argument read in full.
+Every Coronelli row is held at `medium` confidence, because he is a single
+seventeenth-century witness and no modern authority has been consulted.
+
+The Terra de' Papagalli also appears on his 1688 globe, labelled `creduta favolosa`,
+believed to be a fable.
 
 ## Reusing this elsewhere
 

@@ -24,21 +24,23 @@ cite something whatever its confidence.
 
 ## The claims that remain blocked
 
-Two propositions have no support at all and are recorded precisely so they
-cannot be made in passing:
+One proposition has no support at all and is recorded precisely so it cannot be
+made in passing:
 
 - **Whether particular ghost features were caused by mirage, refraction or ice.**
   Recording that a feature was later removed is safe. Saying why it was seen is a
   much stronger claim and no source is held for any instance of it.
-- **The distance between the 1915 reported position and the 2022 wreck.** Both
-  figures are unheld.
 
-The two Coronelli propositions are no longer unsupported. The plate, selected
-_Atlante Veneto_ pages and the _Epitome_ chapter have been read together, moving
-both claims to `source_checked` at medium confidence. They remain unreviewed:
-three polar leaves, the globe, the rest of the atlas and Milanesi's workshop
-study are still open, and the explanation for the missing southern plate is the
-essay's inference rather than Coronelli's statement.
+The distance between the 1915 reported position and the 2022 wreck is no longer in
+this list. Both figures are held, and they lie about 10 km apart. What is still
+unheld is the uncertainty of the 1915 figure, so the distance may not be called an
+error.
+
+The two Coronelli propositions are no longer unsupported. The plates, the 1688
+globe, the whole _Atlante Veneto_ polar essay and the _Epitome_ chapter have been
+read together, and both claims are `source_checked` at medium confidence. They
+remain unreviewed: the globe was read by AI and no person has checked it, and
+Milanesi's workshop study is not consulted.
 
 Two more are recorded as arguments the essay should resist. The claim that early
 modern cartographers _believed_ in a balancing continent is an attribution of

@@ -35,8 +35,8 @@ records have been read and marked `source_checked`, including the distinct
 polar texts in the _Atlante Veneto_ and _Epitome Cosmografica_. The records now
 support three findings that change the argument: the two Cook impressions carry
 different catalogue attributions; the 1910 chart revises the 1874 compilation;
-and Coronelli's Tomo I polar sequence is graphically Arctic while its text
-explicitly considers and rejects claimed southern lands.
+and Coronelli's 1688 globe draws a conjectured southern coast as doubtful, while his
+_Atlante Veneto_ text rejects several claimed southern lands.
 
 Everything else is unverified or partially verified. A rule enforces the obvious
 consequence: a source may not be marked verified while its locator is still
@@ -71,10 +71,10 @@ block. The four still live:
 2. **No table of dated positions exists for the drift year**
    (`ant-gap-drift-position-table`, open). The complete run is in Worsley's
    workbook, Canterbury Museum 2001.177.1, which this project has not seen.
-3. **The 1915 side of the wreck comparison is unread**
-   (`ant-gap-endurance22-position`, in progress). The 2022 position is held from
-   Measure 18; the chronometer-error paper that carries the 1915 position and its
-   uncertainty is not.
+3. **The uncertainty of the 1915 sinking position is unread**
+   (`ant-gap-endurance22-position`, in progress). Both positions are held, and lie
+   about 10 km apart. The chronometer-error paper has not been read, so that
+   distance cannot be called an error.
 4. **D'Urville's hydrographic atlas has not been located**
    (`ant-gap-durville-charts`, in progress). The plates identified so far are
    illustrated scenes, not the charts Act V needs.
