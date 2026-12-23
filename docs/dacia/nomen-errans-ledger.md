@@ -165,6 +165,19 @@ reviewed it on 2026-12-22 against page images of the book, pp. 137-138 and 157-1
 transcription (2001) has not been compared. No reviewed use is a `translatio` until the
 Anglo-Saxon row or the 1228 row is cleared.
 
+**A second transcription agrees (drafted by AI, 2026-12-23, KAN-593).** Konrad Miller, _Mappaemundi_ IV,
+_Die Herefordkarte_ (Stuttgart, 1896), pp. 16-17, read on page images, lists under the north of
+Europe "Dacia. Hec et Rusia", "Dani", "Noreya" and "Terminus Danorum et Saxonum". It lists no
+second Dacia in Scandinavia. That goes against the uncertain reading "dacia" on a photograph in
+[the A2 sheet](../handbook/reviews/trench-a-v2/a2-hereford.md). Westrem is still the
+transcription to check, and the numbers for the legends come from there.
+
+**The Anglo-Saxon map is now doubtful as the replacement.** Helen Appleton, "The northern world of the
+Anglo-Saxon mappa mundi" (_Anglo-Saxon England_, 2020; accepted manuscript, p. 22), says Denmark carries a
+different label, "neronor reori", and that "Gothia" lies east of Jutland, tied to Scythia. If
+"Dacia ubi et Gothia" stands there too, it is the old Dacia and not Denmark. The position of the words has not been
+read: the only image found was too small. `nmu-dacia-scandinavia` stays withheld.
+
 Sections below that count reviewed uses, edges and lines describe the ledger before this
 correction. Run `python3 scripts/dacia/review.py coverage` for the current state.
 
