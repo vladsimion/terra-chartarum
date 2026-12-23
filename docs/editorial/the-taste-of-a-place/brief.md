@@ -6,7 +6,9 @@
 > earlier framing. The next stage is the map corpus: a list of maps, each with its rights.
 >
 > **Research added on 23 December 2026, drafted by AI and awaiting review.** The [map corpus](map-corpus.md)
-> finds the vineyards of Catania named on maps from 1682, probably after Fazello's book of 1558. This
+> finds the vineyards of Catania named on maps from 1682, probably after Fazello's book of 1558,
+> vines on Etna in the text of a Paris sheet of about 1674, and vineyards lost to lava in a note on a
+> manuscript map of 1635. This
 > contradicts the expected silence in §2 and claim C4. It also corrects the title of the Coronelli
 > sheet to _Trinacria oggidì Sicilia_. The [source chronology](wine-source-chronology.md) finds
 > Vittoria exporting wine to Malta in 1792, so C5 cannot rest on Marsala alone. Both propose new
