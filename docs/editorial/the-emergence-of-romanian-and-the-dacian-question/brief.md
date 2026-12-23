@@ -26,7 +26,7 @@ Chosen by the author on 23 December 2026:
 
 **The second sentence is a hypothesis, not a finding.** Nothing has been graded, no person
 has verified the river and Vlach records, and the project has gathered no settlement
-evidence yet. The thesis depends on that evidence most.
+evidence yet (KAN-600). The thesis depends on that evidence most.
 
 It is tested against question Q1 of the
 [hypotheses register](../../transylvania/hypotheses.md). The essay keeps no hypotheses of
@@ -55,18 +55,22 @@ have used both.
    the name. Rome moved it south of the Danube while the land stayed put. Lazius's map in the
    1570 _Theatrum_, which that essay does not discuss, puts it on the Transylvania of his own
    day. The section ends on the turn: the name moved, so what about the people?
-2. **River names.** The recorded forms of the Mureș, Olt, Criș, Timiș and Someș, and how
+2. **Who stayed on the ground.** Dated settlements and cemeteries from 271 to about 1200, by
+   region and by distance from the Danube, allowing for how much of each area has been
+   excavated. A settlement shows that people lived there, not what language they spoke, so
+   finds that may bear on language are treated separately. The research is KAN-600.
+3. **River names.** The recorded forms of the Mureș, Olt, Criș, Timiș and Someș, and how
    each scholar says the name reached Romanian. All are cited and none is adopted.
-3. **Mentions of the Vlachs, 6th to 13th centuries.** Sources from both banks of the Danube,
+4. **Mentions of the Vlachs, 6th to 13th centuries.** Sources from both banks of the Danube,
    each with the date it reports and the date it was written. The silence from about 271 to
    1000 is treated here.
-4. **What the words can tell us.** How far scholars agree on which Romanian words are
+5. **What the words can tell us.** How far scholars agree on which Romanian words are
    Dacian. This is the one body of evidence that cannot be mapped.
-5. **How historians have used it.** Sulzer, Rösler, Xenopol, the Transylvanian School,
+6. **How historians have used it.** Sulzer, Rösler, Xenopol, the Transylvanian School,
    Köpeczi, Pop and Nägler, and Boia, each with a bias audit. It stops where the Köpeczi
    critique, a separate essay, begins.
 
-Section 4 has three possible versions. The data chooses, not the author:
+Section 5 has three possible versions. The data chooses, not the author:
 
 | Result                                        | What the section would say                                                    |
 | --------------------------------------------- | ----------------------------------------------------------------------------- |
@@ -81,10 +85,11 @@ details.
 
 - Write about arguments and kinds of evidence. Propose no etymology and settle no linguistic
   question.
-- Map only what is spatial: names, mentions, provinces, and the name "Dacia" over time.
+- Map only what is spatial: names, mentions, settlements, provinces, and the name "Dacia" over time.
 - Apply the same test to both traditions. The cautious middle position gets no advantage.
 - Keep presence, sovereignty and identity apart.
-- Do not argue from silence. That no migration is documented is not evidence.
+- Do not argue from silence. That no migration is documented is not evidence, and an
+  unexcavated area is not an empty one.
 - Every citation names its edition and page. For the histories of Transylvania, use the
   codes in the [edition register](../../transylvania/edition-register.md).
 - A number computed from the word register cites the released dataset. A statement about one
@@ -93,22 +98,22 @@ details.
 ## Room and tier
 
 - **Primary room:** The Border (proposed). **Secondary:** The Map (the moving name), The
-  Earth (the rivers).
+  Earth (the settlements and rivers).
 - **Tier:** research essay (proposed). The
   [tiers decision](../../handbook/decisions/0025-proportionate-editorial-tiers.md) requires
   it for a contested question of origin. It needs the author's confirmation.
 
 ## What it can draw on
 
-| Section       | Data                                                                            | State on 23 December 2026                                                                        |
-| ------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| 1. Dacia      | [Name uses](../../dacia/nomen-errans-ledger.md) (KAN-560)                       | In use. _Nomen Errans_ and _Terra Sigillata_ already tell much of this story                     |
-| Settlements   | None                                                                            | Not gathered, and no section or ticket yet. The thesis depends on it most                        |
-| 2. Rivers     | [11 forms, 8 derivations](../../danube-lands/README.md) (KAN-559)               | Held. No page has been verified by a person                                                      |
-| 3. Vlachs     | [14 mentions](../../danube-lands/README.md) (KAN-558)                           | Held. No page has been verified by a person                                                      |
-| 4. Words      | The word register and the Romanian-Albanian test (KAN-555, KAN-556)             | Still in the archive. Nothing has been coded                                                     |
-| 5. Historians | [Bias-audit sheets](../../transylvania/bias-audit/README.md) (KAN-552, KAN-561) | One sheet scored by the author, but not usable until its pair is. Four are drafts. None for Boia |
-| All           | [Sources](../../transylvania/romanian-emergence-sources.md) (KAN-557)           | 14 recorded, several editions still to choose                                                    |
+| Section        | Data                                                                            | State on 23 December 2026                                                                        |
+| -------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| 1. Dacia       | [Name uses](../../dacia/nomen-errans-ledger.md) (KAN-560)                       | In use. _Nomen Errans_ and _Terra Sigillata_ already tell much of this story                     |
+| 2. Settlements | None (KAN-600)                                                                  | Not started. The thesis depends on it most                                                       |
+| 3. Rivers      | [11 forms, 8 derivations](../../danube-lands/README.md) (KAN-559)               | Held. No page has been verified by a person                                                      |
+| 4. Vlachs      | [14 mentions](../../danube-lands/README.md) (KAN-558)                           | Held. No page has been verified by a person                                                      |
+| 5. Words       | The word register and the Romanian-Albanian test (KAN-555, KAN-556)             | Still in the archive. Nothing has been coded                                                     |
+| 6. Historians  | [Bias-audit sheets](../../transylvania/bias-audit/README.md) (KAN-552, KAN-561) | One sheet scored by the author, but not usable until its pair is. Four are drafts. None for Boia |
+| All            | [Sources](../../transylvania/romanian-emergence-sources.md) (KAN-557)           | 14 recorded, several editions still to choose                                                    |
 
 ## Maps
 
@@ -130,8 +135,8 @@ _Theatrum_. The archive found Lazius only in a copy licensed for non-commercial 
 
 ## For the author to decide
 
-- **Settlements.** The thesis rests on them first, but the structure has no section for them
-  and no ticket gathers the evidence. Where does it go, and who collects it?
+- **Settlement sources.** Which repertories to use, and the threshold for a gap, before any
+  grading (KAN-600).
 - **Room.** Is the primary room The Border or The Map?
 - **Tier.** Confirm that this is a research essay.
 - **Where it stops.** At the threshold of the Köpeczi critique, or with a first reading of
