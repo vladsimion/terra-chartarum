@@ -28,6 +28,7 @@ data/danube-lands/
   corridors.csv             schematic routes across the Carpathians
   evidence.csv              the charter, passage or study behind each row
   sources.csv  places.csv  princes.csv
+  settlement-records.csv    candidate sites, 271 to 1200, for the Transylvania programme
 ```
 
 `npm run danube:validate` checks the tables, and runs inside `npm run build`.
@@ -35,7 +36,8 @@ data/danube-lands/
 
 `sources.csv` also holds the sources for the
 [Transylvania programme](../transylvania/romanian-emergence-sources.md) that no row cites
-yet. The early maps of the region are in [Maps before 1570](pre-1570-witnesses.md).
+yet. `settlement-records.csv` (KAN-600) is
+explained in [Settlement sources](../transylvania/settlement-sources.md). The early maps of the region are in [Maps before 1570](pre-1570-witnesses.md).
 
 ## Reading the tables
 
