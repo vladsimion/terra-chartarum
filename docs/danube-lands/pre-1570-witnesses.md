@@ -4,7 +4,7 @@ What the project's early maps are, who holds them, and what is still missing bef
 can be used as witnesses for Wallachia and Moldavia. The dated reading log is in
 [the archive](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/stage-3/pre-1570-witnesses.md).
 
-**No map has yet been read for what it shows of the Romanian lands.** That needs a person
+**No person has yet read a map for what it shows of the Romanian lands.** That needs a person
 looking at the image: the Danube mouths, Chilia and Cetatea Albă on the sea charts, Dacia
 on Ptolemy, the road stations on the Peutinger table, and the lower Danube on Fra Mauro.
 
@@ -71,54 +71,14 @@ The author decided on 25 November 2026 not to buy one, and to record a library's
 (list no. 11311.026) picked a week earlier. The BnF's terms are simpler: free for
 non-commercial use with its credit line, and no share-alike condition.
 
-**The record is written below but not in `data/maps/` yet.** It belongs with _Terra
-Sigillata_ (`dacia`), which is live, and the build refuses a held map under a live essay. So
-adding it publishes it. Before that, a person needs to:
+The record is `ruscelli-tabula-ix-1561`, under _Terra Sigillata_ (`dacia`). The author supplied
+the plate from Gallica on 23 December 2026,
+[view 405](https://gallica.bnf.fr/ark:/12148/btv1b550134351/f405.item), and the site shows its
+own copy of that file, because Gallica refuses some requests.
 
-- look at the plate, [view 405 on Gallica](https://gallica.bnf.fr/ark:/12148/btv1b550134351/f405.item).
-  Only AI has seen it. Dacia lies between Pannonia, the Moesias and the Black Sea; and
-- check that the image address opens in a browser. It follows Gallica's pattern, but Gallica
-  refuses scripts, so it is untested.
-
-Then save it as `data/maps/ruscelli-tabula-ix-1561.yaml` with a release date, and raise the
-two map counts in `src/lib/map-records.test.ts` by one.
-
-```yaml
-# Terra Sigillata (Dacia)
-
-id: ruscelli-tabula-ix-1561
-releaseAt: 'YYYY-MM-DD' # the day it goes live
-room: border
-secondaryRooms:
-  - map
-title: Ptolemy's ninth map of Europe, in Ruscelli's Geografia
-year: 1561
-essaySlug: dacia
-region: Venice
-coords: [12.34, 45.44]
-blurb: Ptolemy's Dacia, engraved in Venice for Ruscelli's Italian translation of the Geography.
-cartographer: Claudius Ptolemy, translated by Girolamo Ruscelli
-publisher: Vincenzo Valgrisi, Venice
-edition: La Geografia di Claudio Tolomeo alessandrino (Venice, Valgrisi, 1561)
-custody: institutional
-repository: Bibliothèque nationale de France, Cartes et plans
-repositoryId: GE FF-9159 (1-3 RES)
-sourceUrl: https://catalogue.bnf.fr/ark:/12148/cb41615099z
-uncertainties:
-  - field: attribution
-    question: Who drew and engraved the 1561 plates has not been read from a source.
-    wouldResolve: A bibliography of the Italian editions of Ptolemy that names the engravers.
-images:
-  - src: https://gallica.bnf.fr/iiif/ark:/12148/btv1b550134351/f405/full/1600,/0/native.jpg
-    alt: Engraved plate headed Europae Tabula IX, with Dacia between Pannonia, the Moesias and the Black Sea
-    credit: Source gallica.bnf.fr / Bibliothèque nationale de France
-    license: Public domain; free for non-commercial use with the credit line
-tags:
-  - Ptolemy
-  - Dacia
-  - Danube
-  - atlas
-```
+**A first reading by AI, to be checked by a person.** The plate names Dacia, with
+Zarmizegethusa regia and Ulpianum among its towns; the Carpathians; and, on
+the coast, Tyras, the Danube's mouths with Peuce, and Istropolis.
 
 It has no size. The 19 x 25 cm in the archive is the Rumsey copy's.
 
