@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Târgoviște: Seat, Press and Frontier</title>
+  <desc id="desc">A towered town and a plain circle, the two signs an old map uses for towns, on either side of a dashed road.</desc>
+  <rect width="1200" height="630" fill="#0a0806"/>
+  <g fill="none" stroke="#b8654e" stroke-width="6" stroke-linejoin="round">
+    <path d="M250 340V230L280 180L310 230V340M310 340V260H360V340M360 340V170L395 105L430 170V340M430 340V260H480V340M480 340V230L510 180L540 230V340M225 340H565"/>
+    <circle cx="930" cy="320" r="26"/>
+  </g>
+  <path d="M600 335C690 290 790 370 885 325" fill="none" stroke="#e8dec5" stroke-width="4" stroke-dasharray="4 16" stroke-linecap="round" opacity=".6"/>
+  <text x="72" y="500" fill="#e8dec5" font-family="serif" font-size="54">Târgoviște: Seat, Press and Frontier</text>
+  <text x="76" y="548" fill="#b8654e" font-family="monospace" font-size="20" letter-spacing="5">THE SEAT OF THE VOIVODE</text>
+</svg>
