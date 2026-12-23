@@ -51,6 +51,18 @@ describe('registry integrity', () => {
     ]);
   });
 
+  it('finds an ID nested in a record, as GeoJSON features hold it (KAN-596)', () => {
+    const manifest = {
+      registries: [registry('routes', 'properties.id'), registry('evidence')],
+      relations: [{ from: 'evidence', field: 'target', to: ['routes'], required: true }],
+    };
+    const records = new Map<string, Record<string, unknown>[]>([
+      ['routes', [{ properties: { id: 'cor-a' } }]],
+      ['evidence', [{ id: 'e1', target: 'cor-a' }]],
+    ]);
+    expect(auditRegistryGraph(manifest, records).errors).toEqual([]);
+  });
+
   it('fails duplicate IDs and unresolved required foreign keys', () => {
     const manifest = {
       registries: [registry('parents'), registry('children')],

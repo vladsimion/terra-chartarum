@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rule tests for the Danube lands tables (KAN-554, KAN-558, KAN-559, KAN-596).
+"""Rule tests for the Danube lands tables (KAN-554, KAN-558, KAN-559, KAN-595, KAN-596).
 
 Each test breaks one rule in a private copy of the committed tables and asserts
 that the validator names it. Run with `npm run danube:test`.
@@ -101,6 +101,17 @@ BROKEN = {
     "contested form": ("hydronym-forms", "hf-0008", {"confidence": "probable"}, "a contested identification allows"),
     "secure form nobody read": ("hydronym-forms", "hf-0001", {"confidence": "secure"}, "secure needs a verified locator"),
     "derivation without a scholar": ("evidence", "evidence-000140", {"evidence_type": "archival"}, "citing the scholar"),
+    "book made twice": ("edition-places", "ep-0003", {"edition_id": "bibliography_entry-000053", "evidence": "evidence-000019"}, "one produced_at"),
+    "pin without a role": ("edition-places", "ep-0001", {"role": ""}, "role is required"),
+    "printer as a place role": ("edition-places", "ep-0001", {"role": "printer"}, "does not belong in this table"),
+    "copy without a holder": ("edition-places", "ep-0001", {"role": "held_at"}, "needs a holder"),
+    "copy of a lost book": ("edition-places", "ep-0004", {"role": "held_at", "holder": "A Library"}, "none can be held now"),
+    "holder of a workshop": ("edition-places", "ep-0001", {"holder": "A Library"}, "belong to held_at"),
+    "book made nowhere": ("edition-places", "ep-0001", {"place_id": "plc-haemus"}, "is not a located place"),
+    "evidence for another book": ("edition-places", "ep-0001", {"evidence": "evidence-000019"}, "must be filed against"),
+    "secure printer nobody read": ("edition-people", "eh-0001", {"confidence": "secure"}, "secure needs a verified locator"),
+    "unknown printer": ("edition-people", "eh-0001", {"printer_id": "prs-none"}, "unknown printer_id"),
+    "unknown edition": ("edition-people", "eh-0001", {"edition_id": "bibliography_entry-999999"}, "unknown edition_id"),
     "unexplained path": ("hydronym-derivations", "hd-0001", {"path": "other", "note": ""}, "path other needs a note"),
 }
 

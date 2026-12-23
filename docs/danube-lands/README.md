@@ -1,11 +1,11 @@
-# Danube lands: princely seats, Vlach mentions, river names and corridors
+# Danube lands: princely seats, Vlach mentions, river names, corridors and printed books
 
-Four research datasets that were built in `terra-chartarum-next` and moved here
+Five research datasets that were built in `terra-chartarum-next` and moved here
 when that repository was archived. They serve two programmes: Wallachia and
 Moldavia (KAN-541) and Transylvania (KAN-540).
 
-**Status: held research. No person has read any of the pages cited.** The rows were
-proposed by AI, mostly from machine-read (OCR) text. Some dates and the first summaries
+**Status: held research. No person has verified any of the pages cited.** Almost
+all rows were proposed by AI, mostly from machine-read (OCR) text. Some dates and the first summaries
 come from general knowledge, as the notes say. Every locator is `pending`. Nothing here is drawn on the
 Atlas, cited by an essay or shown to readers.
 
@@ -15,6 +15,7 @@ Atlas, cited by an essay or shown to readers.
 | Vlach mentions | KAN-558 | 14 mentions, 15 passages                 | One source places the Vlachs, or Romance speech, at one place |
 | River names    | KAN-559 | 11 forms, 8 derivations with 8 citations | One source writes a river's name in one form, at one date     |
 | Corridors      | KAN-596 | 4 lines                                  | A connection ran between these places, by this pass or plain  |
+| Printed books  | KAN-595 | 4 editions, 7 passages                   | One book was made at one place, and who printed it            |
 
 ```text
 data/danube-lands/
@@ -23,12 +24,15 @@ data/danube-lands/
   hydronym-forms.csv        written forms of river names
   corridors.geojson         routes across the Carpathians
   hydronym-derivations.csv  how scholars say each name reached Romanian
+  editions.csv  edition-places.csv  edition-people.csv  printers.csv
+                            printed books, 1508 to the 1560s
   evidence.csv              the charter, passage or study behind each row
   sources.csv  places.csv  princes.csv
 ```
 
 `npm run danube:validate` checks the tables, and runs inside `npm run build`.
-`npm run danube:test` tests the rules.
+`npm run danube:test` tests the rules. A new table also has to be listed in
+`data/contracts/registry-sources.json`, which `npm run registries:validate` reads.
 
 `sources.csv` also holds the sources for the
 [Transylvania programme](../transylvania/romanian-emergence-sources.md) that no row cites
@@ -47,9 +51,10 @@ yet. The early maps of the region are in [Maps before 1570](pre-1570-witnesses.m
   `possible`, `conjectural`, `unsupported`, `unknown`). Do not convert it to
   `high`, `medium` and `low`: the criteria differ.
 - **`origin_id`** is the record's number in the archived repository. The `ri-`, `vm-`,
-  `hf-`, `hd-` and `evidence-` ids are unchanged. Never reuse or renumber an id.
+  `hf-`, `hd-`, `cor-`, `evidence-` and `bibliography_entry-` ids are unchanged. Never reuse or renumber an id.
 - **`note`** keeps the archived record's reading notes word for word. They mention
-  `TCX-` tickets, `ADR` decisions and "the plan" from that repository.
+  `TCX-` tickets, `ADR` decisions and "the plan" from that repository. The printed
+  books are the exception: their notes were rewritten on the move.
 
 To record that you have read a page, set `locator_state` to `verified` and fill in
 `reviewer` and `review_date`. The validator refuses one without the other.
@@ -116,6 +121,11 @@ To record that you have read a page, set `locator_state` to `verified` and fill 
 | `cor-bran-rucar`        | Brașov, Bran, Rucăr, Câmpulung, Târgoviște                             |
 | `cor-oituz`             | Brașov, Târgu Secuiesc, the Oituz pass, Onești, Bacău                  |
 | `cor-targoviste-braila` | Târgoviște, Ploiești, Buzău, Brăila                                    |
+
+### Printed books
+
+The rules, the leads and what is still to do are in
+[The printing network](printing-network.md).
 
 ## Still to do
 

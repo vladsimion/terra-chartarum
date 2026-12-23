@@ -325,6 +325,62 @@
       }
     },
     {
+      "name": "dnl-printers",
+      "authority": "dnl",
+      "family": "dataset",
+      "idField": "printer_id",
+      "idPattern": "^prs-[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "source": {
+        "format": "csv",
+        "path": "data/danube-lands/printers.csv"
+      }
+    },
+    {
+      "name": "dnl-editions",
+      "authority": "dnl",
+      "family": "dataset",
+      "idField": "edition_id",
+      "idPattern": "^bibliography_entry-[0-9]{6}$",
+      "source": {
+        "format": "csv",
+        "path": "data/danube-lands/editions.csv"
+      }
+    },
+    {
+      "name": "dnl-edition-places",
+      "authority": "dnl",
+      "family": "dataset",
+      "idField": "link_id",
+      "idPattern": "^ep-[0-9]{4}$",
+      "source": {
+        "format": "csv",
+        "path": "data/danube-lands/edition-places.csv"
+      }
+    },
+    {
+      "name": "dnl-edition-people",
+      "authority": "dnl",
+      "family": "dataset",
+      "idField": "link_id",
+      "idPattern": "^eh-[0-9]{4}$",
+      "source": {
+        "format": "csv",
+        "path": "data/danube-lands/edition-people.csv"
+      }
+    },
+    {
+      "name": "dnl-corridors",
+      "authority": "dnl",
+      "family": "route",
+      "idField": "properties.id",
+      "idPattern": "^cor-[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "source": {
+        "format": "json-array",
+        "path": "data/danube-lands/corridors.geojson",
+        "property": "features"
+      }
+    },
+    {
       "name": "hse-places",
       "authority": "hse",
       "family": "place",
@@ -628,7 +684,13 @@
     {
       "from": "dnl-evidence",
       "field": "target_id",
-      "to": ["dnl-residence-intervals", "dnl-vlach-mentions", "dnl-hydronym-derivations"],
+      "to": [
+        "dnl-residence-intervals",
+        "dnl-vlach-mentions",
+        "dnl-hydronym-derivations",
+        "dnl-editions",
+        "dnl-corridors"
+      ],
       "required": true
     },
     {
@@ -671,6 +733,44 @@
       "from": "dnl-hydronym-derivations",
       "field": "river_id",
       "to": ["dnl-places", "cnd-places"],
+      "required": true
+    },
+    {
+      "from": "dnl-edition-places",
+      "field": "edition_id",
+      "to": ["dnl-editions"],
+      "required": true
+    },
+    {
+      "from": "dnl-edition-places",
+      "field": "place_id",
+      "to": ["dnl-places", "cnd-places"],
+      "required": true
+    },
+    {
+      "from": "dnl-edition-places",
+      "field": "evidence",
+      "to": ["dnl-evidence"],
+      "split": "\\|",
+      "required": true
+    },
+    {
+      "from": "dnl-edition-people",
+      "field": "edition_id",
+      "to": ["dnl-editions"],
+      "required": true
+    },
+    {
+      "from": "dnl-edition-people",
+      "field": "printer_id",
+      "to": ["dnl-printers"],
+      "required": true
+    },
+    {
+      "from": "dnl-edition-people",
+      "field": "evidence",
+      "to": ["dnl-evidence"],
+      "split": "\\|",
       "required": true
     },
     {
