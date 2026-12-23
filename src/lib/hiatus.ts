@@ -29,6 +29,14 @@ export interface HiatusState {
   witnessId: string;
   witnessTitle: string;
   witnessQuestion: string;
+  /** What the source set out to record. */
+  witnessCoverage: string;
+  /** What may have been lost, left out of a catalogue or never digitised. */
+  witnessSurvival: string;
+  witnessCitation: string;
+  witnessRepository: string;
+  witnessUrl: string;
+  witnessReviewStatus: string;
   sourceFamily: string;
   periodFrom: number;
   periodTo: number;
@@ -102,3 +110,64 @@ export function isArguable(state: HiatusState): boolean {
   if (!definition.requiresScopeReview) return true;
   return state.scopeReviewed && state.reviewStatus === 'reviewed';
 }
+
+/**
+ * How each absence class is drawn and named for a reader (KAN-350).
+ *
+ * `mark` is a pattern and a letter, never a colour alone. Only `solid` reads as
+ * a finding, and only `not_named` may use it: every other class must look like
+ * an open question, because that is what it is.
+ */
+export interface HiatusClassDisplay {
+  label: string;
+  plain: string;
+  letter: string;
+  mark: 'solid' | 'split' | 'stripes' | 'dots' | 'outline' | 'gap';
+}
+
+export const HIATUS_CLASS_DISPLAY: Record<string, HiatusClassDisplay> = {
+  not_named: {
+    label: 'Silent',
+    plain: 'Someone read it, it could have used the name, and it does not.',
+    letter: 'S',
+    mark: 'solid',
+  },
+  named_elsewhere: {
+    label: 'Named elsewhere',
+    plain: 'The name is missing here but stands in another part of the same source.',
+    letter: 'E',
+    mark: 'split',
+  },
+  not_asked: {
+    label: 'Wrong question',
+    plain: 'The source was made for another purpose and had no reason to use the name.',
+    letter: 'Q',
+    mark: 'stripes',
+  },
+  extra_muros: {
+    label: 'Outside its frame',
+    plain: 'The place or the period lies beyond what the source covers.',
+    letter: 'F',
+    mark: 'outline',
+  },
+  survival_unknown: {
+    label: 'Perhaps lost',
+    plain: 'Pages are missing, uncatalogued or not digitised, so nobody can say.',
+    letter: 'L',
+    mark: 'gap',
+  },
+  not_surveyed: {
+    label: 'Not read yet',
+    plain: 'This project has not looked. That says nothing about the source.',
+    letter: 'N',
+    mark: 'dots',
+  },
+};
+
+export const HIATUS_FAMILY_LABELS: Record<string, string> = {
+  charter: 'Charters',
+  chronicle: 'Chronicles',
+  papal_register: 'Papal registers',
+  notarial_commercial: 'Notary acts',
+  ottoman_fiscal: 'Ottoman tax registers',
+};

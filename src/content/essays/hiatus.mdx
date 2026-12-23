@@ -1,0 +1,124 @@
+---
+title: Hiatvs
+subtitle: What it takes to call a source silent
+summary: >-
+  It is easy to say that the name of Dacia was forgotten between Rome and the
+  Renaissance. Before that gap can prove anything, someone has to read the
+  sources that might fill it.
+cover: /images/rooms/archive-cover.webp
+status: native
+eras: [Medieval, Renaissance]
+regions: [Dacia, Transylvania, Danube]
+lenses: [Silence, Witness, Archive]
+yearFrom: 1100
+yearTo: 1619
+mapCount: 2
+readingMinutes: 5
+accent: '#b9c7d6'
+order: 27
+featured: false
+room: archive
+secondaryRooms: [map, border]
+sections:
+  - id: a-map-that-names-it
+    title: A map that names it
+    room: map
+    secondaryRooms: [archive]
+  - id: six-gaps
+    title: Six kinds of gap
+    room: archive
+  - id: wrong-question
+    title: The wrong question
+    room: archive
+    secondaryRooms: [border]
+  - id: what-would-count
+    title: What would count
+    room: archive
+publishedAt: '2026-12-23'
+updatedAt: '2026-12-23'
+# HELD (KAN-350). No source group in the timeline has been reviewed, so the
+# essay can describe the method and may not claim a silence. See
+# docs/dacia/hiatus-essay.md for what has to happen first.
+releaseAt: '2099-01-01'
+programme: corpus-chartarum-daciae
+metaScores:
+  measure: 0.2
+  witness: 0.95
+  use: 0.3
+  cosmos: 0.2
+  power: 0.45
+  silence: 1
+---
+
+import Section from '../../components/Section.astro';
+import HiatusTimeline from '../../components/islands/HiatusTimeline.astro';
+
+<p class="essay-kicker">
+  Draft · <strong>held until the sources in the timeline have been read</strong>
+</p>
+
+# Hiatvs
+
+## What it takes to call a source silent
+
+Rome gave up its province of Dacia north of the Danube in the 270s. In 1595 Abraham Ortelius put the
+name back there, three times over, on a map of the ancient world. It is tempting to call the
+centuries between them a silence, and then to explain it: the land was forgotten, or the
+people had gone, or they had stayed and nobody wrote it down.
+
+Each explanation needs the silence to be real. That nobody has pointed to the name does not show that
+it is missing.
+
+<Section id="a-map-that-names-it" title="A map that names it" rooms={['map', 'archive']}>
+
+The Hereford world map was drawn around 1300, in the middle of the supposed gap. North of the
+Danube it says _Dacia_, and adds _hec et Rusia_: this is also Russia. W. L. Bevan and
+H. W. Phillott, who described the map in 1873, supposed that the addition was there to avoid
+confusion with Denmark, which medieval Latin writers also called Dacia.
+
+One map does not fill thirteen centuries. It does end the simple version of the story, in which
+the name vanished from the region and came back with the Renaissance.
+
+</Section>
+
+<Section id="six-gaps" title="Six kinds of gap" rooms={['archive']}>
+
+A name can be missing for several reasons, and only one of them is silence. The timeline
+gives each reason its own pattern. It covers five groups of written sources in which the word might
+appear.
+
+<HiatusTimeline />
+
+Four of the five groups are marked _not read yet_. That describes this project and says nothing about
+the Middle Ages. The charters, the chronicles, the papal registers and the notary's acts are known
+and can be found. Nobody here has yet chosen a sample and read it with this question in mind.
+
+No bar is solid. Until one is, there is no silence to argue from.
+
+</Section>
+
+<Section id="wrong-question" title="The wrong question" rooms={['archive', 'border']}>
+
+The Ottoman tax registers are the fifth group, and they show a different problem. A tax register
+lists places that owe tax. It can hold thousands of village names and still have no reason to
+mention Dacia, a word that belonged to scholars. Its absence there would tell us what a tax register is
+for.
+
+The notary's acts may turn out to be the same. In 1360 the Genoese notary Antonio di Ponzò wrote contracts at Kilia, near the
+mouth of the Danube. Michel Balard published 123 of them. This project has not
+read them. Contracts of this kind name ports, goods and people. If _Dacia_ is not among them, the first thing to ask is whether anyone
+would use such a word when buying grain.
+
+</Section>
+
+<Section id="what-would-count" title="What would count" rooms={['archive']}>
+
+A real silence needs four things: a source that has survived, whose limits are known, that had
+reason to use the name, and that someone has read to the end. The chronicles look the most promising,
+because they set out to tell the history of the same lands.
+
+Even then the result would be small. It would say that one author, in one work, had a use for the word and left it out. It could not
+say who lived north of the Danube. That question belongs to
+[another essay](/essays/dacia/), and to other kinds of evidence.
+
+</Section>

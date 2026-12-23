@@ -1,0 +1,431 @@
+---
+/**
+ * Timeline of what has and has not been read for the word Dacia (KAN-350).
+ *
+ * The bars come from the Hiatus survey, the diamonds from reviewed name uses.
+ * Each kind of absence has its own pattern, letter and words. Only a reviewed
+ * `not_named` state is drawn solid, and today there is none. Every evidence
+ * panel is a native <details>, so the figure can be read without script.
+ */
+import {
+  getHiatusAbsenceClasses,
+  getHiatusSpan,
+  getHiatusStates,
+  HIATUS_CLASS_DISPLAY,
+  HIATUS_FAMILY_LABELS,
+  isArguable,
+} from '../../lib/hiatus';
+import { getNameCareers } from '../../lib/nomen-errans';
+
+const states = [...getHiatusStates()].sort((a, b) => a.periodFrom - b.periodFrom);
+const order = Object.keys(HIATUS_CLASS_DISPLAY);
+const classes = [...getHiatusAbsenceClasses()].sort(
+  (a, b) => order.indexOf(a.absenceClass) - order.indexOf(b.absenceClass),
+);
+const span = getHiatusSpan();
+const from = Math.floor(span.from / 100) * 100;
+const to = Math.ceil(span.to / 100) * 100;
+const at = (year: number) => ((year - from) / (to - from)) * 100;
+const centuries = Array.from({ length: (to - from) / 100 + 1 }, (_, i) => from + i * 100);
+const uses = getNameCareers().filter(
+  (use) => use.periodFrom !== null && use.periodFrom >= from && use.periodFrom <= to,
+);
+const years = (a: number, b: number) => (a === b ? String(a) : `${a}-${b}`);
+const words = (value: string) => value.replaceAll('_', ' ');
+const arguable = states.filter(isArguable).length;
+---
+
+<figure class="hiatus" data-hiatus>
+  <div class="filters" data-hiatus-filters hidden>
+    <fieldset>
+      <legend>Sources</legend>
+      {
+        states.map((state) => (
+          <label>
+            <input type="checkbox" name="family" value={state.sourceFamily} checked />
+            {HIATUS_FAMILY_LABELS[state.sourceFamily] ?? words(state.sourceFamily)}
+          </label>
+        ))
+      }
+    </fieldset>
+    <label class="kind">
+      Kind of gap
+      <select name="class">
+        <option value="">All kinds</option>
+        {
+          classes.map((entry) => (
+            <option value={entry.absenceClass}>
+              {HIATUS_CLASS_DISPLAY[entry.absenceClass].label}
+            </option>
+          ))
+        }
+      </select>
+    </label>
+  </div>
+
+  <div class="chart" aria-hidden="true">
+    <div class="axis">
+      {centuries.map((year) => <span style={`left:${at(year)}%`}>{year}</span>)}
+    </div>
+    <div class="row">
+      <span class="row-name">Dacia, read and confirmed</span>
+      <div class="track">
+        {uses.map((use) => <i class="use" style={`left:${at(use.periodFrom ?? from)}%`} />)}
+      </div>
+    </div>
+    {
+      states.map((state) => {
+        const display = HIATUS_CLASS_DISPLAY[state.absenceClass];
+        const width = Math.max(at(state.periodTo) - at(state.periodFrom), 1.2);
+        return (
+          <div class="row" data-family={state.sourceFamily} data-class={state.absenceClass}>
+            <span class="row-name">
+              {HIATUS_FAMILY_LABELS[state.sourceFamily] ?? words(state.sourceFamily)}
+            </span>
+            <div class="track">
+              <i
+                class={`bar mark-${display.mark}`}
+                style={`left:${at(state.periodFrom)}%;width:${width}%`}
+              >
+                <b>{display.letter}</b>
+              </i>
+            </div>
+          </div>
+        );
+      })
+    }
+  </div>
+
+  <p class="status" role="status" data-hiatus-status>
+    {states.length} source groups shown. {
+      arguable === 0
+        ? 'None of them can be called silent yet.'
+        : `${arguable} can be called silent.`
+    }
+  </p>
+
+  <div class="uses">
+    <h3>Where the word has been read</h3>
+    <ul>
+      {
+        uses.map((use) => (
+          <li>
+            <strong>{use.periodLabel}</strong>: {use.referentLabel}.{' '}
+            <span class="muted">{use.source?.title}. Reviewed.</span>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+
+  <div class="panels">
+    <h3>What stands behind each bar</h3>
+    {
+      states.map((state) => {
+        const display = HIATUS_CLASS_DISPLAY[state.absenceClass];
+        return (
+          <details
+            id={state.stateId}
+            data-family={state.sourceFamily}
+            data-class={state.absenceClass}
+          >
+            <summary>
+              <span class={`swatch mark-${display.mark}`} aria-hidden="true">
+                <b>{display.letter}</b>
+              </span>
+              <span>
+                {HIATUS_FAMILY_LABELS[state.sourceFamily] ?? words(state.sourceFamily)},{' '}
+                {years(state.periodFrom, state.periodTo)}: <strong>{display.label}</strong>
+              </span>
+            </summary>
+            <p>{state.note}</p>
+            <dl>
+              <dt>Question</dt>
+              <dd>{state.witnessQuestion}</dd>
+              <dt>Covers</dt>
+              <dd>{state.witnessCoverage}</dd>
+              <dt>May be lost</dt>
+              <dd>{state.witnessSurvival}</dd>
+              <dt>Where to look</dt>
+              <dd>{state.locator}</dd>
+              <dt>Source</dt>
+              <dd>
+                <a href={state.witnessUrl}>{state.witnessCitation}</a>. {state.witnessRepository}.
+              </dd>
+              <dt>Review</dt>
+              <dd>
+                {state.reviewStatus === 'reviewed'
+                  ? 'Reviewed.'
+                  : 'Candidate. Nobody has checked this entry against the source.'}
+              </dd>
+            </dl>
+          </details>
+        );
+      })
+    }
+  </div>
+
+  <div class="key">
+    <h3>Six kinds of gap</h3>
+    <ul>
+      {
+        classes.map((entry) => {
+          const display = HIATUS_CLASS_DISPLAY[entry.absenceClass];
+          const count = states.filter((s) => s.absenceClass === entry.absenceClass).length;
+          return (
+            <li>
+              <span class={`swatch mark-${display.mark}`} aria-hidden="true">
+                <b>{display.letter}</b>
+              </span>
+              <span>
+                <strong>{display.label}</strong> ({count}). {display.plain}
+              </span>
+            </li>
+          );
+        })
+      }
+    </ul>
+  </div>
+
+  <figcaption>
+    The word Dacia between {from} and {to}. Diamonds are places where it has been read and
+    confirmed. Bars are groups of sources that might use it. A bar shows the years a group covers,
+    and its pattern shows why the group cannot answer yet.
+  </figcaption>
+</figure>
+
+<script>
+  function initialise(root: HTMLElement) {
+    if (root.dataset.ready) return;
+    root.dataset.ready = 'true';
+    const filters = root.querySelector<HTMLElement>('[data-hiatus-filters]');
+    const status = root.querySelector<HTMLElement>('[data-hiatus-status]');
+    const kind = root.querySelector<HTMLSelectElement>('select[name="class"]');
+    if (!filters || !status || !kind) return;
+    const boxes = Array.from(root.querySelectorAll<HTMLInputElement>('input[name="family"]'));
+    const items = Array.from(root.querySelectorAll<HTMLElement>('[data-family]'));
+    const closing = status.textContent?.trim().replace(/^.*?shown\.\s*/s, '') ?? '';
+    filters.hidden = false;
+
+    filters.addEventListener('change', () => {
+      const families = new Set(boxes.filter((box) => box.checked).map((box) => box.value));
+      for (const item of items) {
+        item.hidden =
+          !families.has(item.dataset.family ?? '') ||
+          (kind.value !== '' && item.dataset.class !== kind.value);
+      }
+      const shown = items.filter((item) => item.matches('details') && !item.hidden).length;
+      const groups = shown === 1 ? 'source group' : 'source groups';
+      status.textContent =
+        shown > 0
+          ? `${shown} ${groups} shown. ${closing}`
+          : kind.value === 'not_named' && families.size === boxes.length
+            ? 'No source group is silent. None has been read closely enough to say so.'
+            : 'No source group matches this choice.';
+    });
+  }
+
+  const boot = () => document.querySelectorAll<HTMLElement>('[data-hiatus]').forEach(initialise);
+  boot();
+  document.addEventListener('astro:page-load', boot);
+</script>
+
+<style>
+  .hiatus {
+    margin: 2rem 0;
+    padding: clamp(0.9rem, 3vw, 1.5rem);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--panel);
+  }
+  [hidden] {
+    display: none !important;
+  }
+  .filters {
+    display: grid;
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;
+  }
+  fieldset {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  legend {
+    margin-bottom: 0.25rem;
+    color: var(--ink-muted);
+  }
+  .filters label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 2rem;
+  }
+  .filters input {
+    accent-color: var(--gold);
+  }
+  select {
+    min-height: 2.25rem;
+    padding: 0.3rem 0.5rem;
+    border: 1px solid var(--ink-muted);
+    border-radius: var(--radius);
+    background: var(--canvas);
+    color: var(--ink);
+    font: inherit;
+  }
+  :is(input, select, summary, a):focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+  }
+  .chart {
+    margin-inline: 1rem;
+    font-size: var(--step--1);
+  }
+  .axis {
+    position: relative;
+    height: 1.6rem;
+    color: var(--ink-muted);
+    font-family: var(--font-mono);
+    font-size: var(--step--2);
+  }
+  .axis span {
+    position: absolute;
+    transform: translateX(-50%);
+  }
+  .row {
+    margin-bottom: 0.6rem;
+  }
+  .row-name {
+    display: block;
+  }
+  .track {
+    position: relative;
+    height: 1.6rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .use {
+    position: absolute;
+    top: 0.35rem;
+    width: 0.8rem;
+    height: 0.8rem;
+    margin-left: -0.4rem;
+    background: var(--gold);
+    transform: rotate(45deg);
+  }
+  .bar {
+    position: absolute;
+    top: 0.2rem;
+    height: 1.2rem;
+    min-width: 1.2rem;
+  }
+  .bar,
+  .swatch {
+    display: inline-grid;
+    place-items: center;
+    border: 1px solid var(--ink-muted);
+    font-style: normal;
+  }
+  .swatch {
+    flex: none;
+    width: 2.25rem;
+    height: 1.35rem;
+  }
+  .bar b,
+  .swatch b {
+    padding: 0 0.25rem;
+    background: var(--panel);
+    color: var(--ink);
+    font-family: var(--font-mono);
+    font-size: var(--step--2);
+    line-height: 1.1;
+  }
+  .mark-solid {
+    background: var(--ink);
+  }
+  .mark-split {
+    background: linear-gradient(90deg, var(--ink-muted) 50%, transparent 50%);
+  }
+  .mark-stripes {
+    background: repeating-linear-gradient(135deg, var(--ink-muted) 0 2px, transparent 2px 7px);
+  }
+  .mark-dots {
+    border-style: dotted;
+    background: radial-gradient(var(--ink-muted) 1px, transparent 1.4px) 0 0 / 6px 6px;
+  }
+  .mark-outline {
+    border-width: 2px;
+  }
+  .mark-gap {
+    border-style: dashed;
+    border-inline: 0;
+  }
+  .status {
+    margin: 1rem 0;
+    min-height: 3.2em;
+  }
+  h3 {
+    margin: 1.25rem 0 0.5rem;
+    font-size: var(--step-0);
+  }
+  ul {
+    display: grid;
+    gap: 0.6rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .key li,
+  summary {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.7rem;
+  }
+  .muted,
+  dt,
+  figcaption {
+    color: var(--ink-muted);
+  }
+  details {
+    border-top: 1px solid var(--line);
+  }
+  summary {
+    padding: 0.65rem 0;
+    cursor: pointer;
+  }
+  summary::after {
+    content: '+';
+    margin-left: auto;
+    color: var(--gold);
+    font-family: var(--font-mono);
+  }
+  details[open] > summary::after {
+    content: '-';
+  }
+  dl {
+    display: grid;
+    grid-template-columns: 7rem 1fr;
+    gap: 0.4rem 0.9rem;
+    margin: 0 0 1rem;
+    font-size: var(--step--1);
+  }
+  dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+  figcaption {
+    margin-top: 1.25rem;
+    font-size: var(--step--1);
+  }
+  @media (max-width: 34rem) {
+    dl {
+      grid-template-columns: 1fr;
+      gap: 0.1rem;
+    }
+    dd {
+      margin-bottom: 0.5rem;
+    }
+  }
+</style>

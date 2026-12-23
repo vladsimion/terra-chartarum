@@ -58,7 +58,7 @@ it.
 
 ## Open review debt
 
-All six states are candidates. A named researcher still needs to select each
+All five states are candidates. A named researcher still needs to select each
 sample, inspect the witness or edition, verify its locator and scope, and then
 promote states individually. That work is registered as
 `vd-hiatus-witness-review`; until it is closed, KAN-349 has reached the

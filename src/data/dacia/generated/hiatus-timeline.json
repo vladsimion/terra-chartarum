@@ -69,9 +69,15 @@
       "scopeReviewed": false,
       "sourceFamily": "charter",
       "stateId": "hs-charters",
+      "witnessCitation": "Charter Database collection; calibration record DL-DF 12016, Acta Transsylvanica, 1428-10-08",
+      "witnessCoverage": "Royal, ecclesiastical, and private charters concerning the medieval Kingdom of Hungary and Transylvania; sampling must be defined by date, issuer, and repository series before any absence can be evaluated.",
       "witnessId": "hw-charters",
       "witnessQuestion": "When, where, and for which referents do documentary acts use Dacia or competing regional names?",
-      "witnessTitle": "Diplomatic Archives (DL-DF), Charter Database"
+      "witnessRepository": "National Archives of Hungary via Hungaricana",
+      "witnessReviewStatus": "candidate",
+      "witnessSurvival": "Survival and digitisation are uneven by issuer, archive, period, and series; the online catalogue is not a complete proxy for the surviving diplomatic corpus.",
+      "witnessTitle": "Diplomatic Archives (DL-DF), Charter Database",
+      "witnessUrl": "https://archives.hungaricana.hu/en/charters/132571/"
     },
     {
       "absenceClass": "not_surveyed",
@@ -85,9 +91,15 @@
       "scopeReviewed": false,
       "sourceFamily": "chronicle",
       "stateId": "hs-chronicles",
+      "witnessCitation": "Gesta Hungarorum, MEK 19808; Johannes de Thurocz, Chronica Hungarorum (1488), MEK 10633",
+      "witnessCoverage": "Latin narrative works with Romanian or Hungarian historical geography, beginning with Gesta Hungarorum and Thuróczy's Chronica Hungarorum; passages and recensions must be sampled explicitly.",
       "witnessId": "hw-chronicles",
       "witnessQuestion": "How do narrative histories name Roman Dacia, the Danubian region, and the medieval polities treated as its successors?",
-      "witnessTitle": "Gesta Hungarorum and Chronica Hungarorum"
+      "witnessRepository": "National Széchényi Library, Hungarian Electronic Library",
+      "witnessReviewStatus": "candidate",
+      "witnessSurvival": "Late copies, editorial normalisation, variant recensions, and OCR or transcription quality can obscure wording; a searchable edition is not identical to a surviving witness.",
+      "witnessTitle": "Gesta Hungarorum and Chronica Hungarorum",
+      "witnessUrl": "https://mek.oszk.hu/10600/10633/10633.htm"
     },
     {
       "absenceClass": "not_asked",
@@ -101,9 +113,15 @@
       "scopeReviewed": false,
       "sourceFamily": "ottoman_fiscal",
       "stateId": "hs-fiscal",
+      "witnessCitation": "Collection of Ottoman censuses; Tapu-Tahrir and related register descriptions, 1546-1619",
+      "witnessCoverage": "A bounded set of Ottoman tax registers for conquered Hungarian territories, with record-level place-name utility but no presumption that fiscal enumeration addresses the learned regional label Dacia.",
       "witnessId": "hw-fiscal",
       "witnessQuestion": "What settlement and administrative names occur in Ottoman fiscal surveys, and can this source type answer the macro-regional lexical question at all?",
-      "witnessTitle": "Ottoman tax registers (defters) in the Hungarian National Archives"
+      "witnessRepository": "National Archives of Hungary via Hungaricana",
+      "witnessReviewStatus": "candidate",
+      "witnessSurvival": "Only a subset is digitised; fiscal purpose, cataloguing level, language, and coverage vary. Surviving enumeration cannot be generalized beyond the register's stated fiscal scope.",
+      "witnessTitle": "Ottoman tax registers (defters) in the Hungarian National Archives",
+      "witnessUrl": "https://www.archivesportaleurope.net/blog/collection-of-ottoman-censuses-on-the-website-of-the-hungarian-national-archives/"
     },
     {
       "absenceClass": "not_surveyed",
@@ -117,9 +135,15 @@
       "scopeReviewed": false,
       "sourceFamily": "notarial_commercial",
       "stateId": "hs-notarial",
+      "witnessCitation": "Michel Balard, Genes et l'Outre-Mer II (1980), acts pp. 23-194, DOI 10.1515/9783112319680",
+      "witnessCoverage": "The 123 acts copied at Kilia by Antonio di Ponzo in 1360, used as a bounded calibration corpus for commercial naming rather than as a proxy for all Genoese notarial production.",
       "witnessId": "hw-notarial",
       "witnessQuestion": "Does a Black Sea commercial notarial corpus use Dacia, or instead port, polity, and route names, for its geographic frame?",
-      "witnessTitle": "Actes de Kilia du notaire Antonio di Ponzo, 1360"
+      "witnessRepository": "Archivio di Stato di Genova; edition distributed by De Gruyter Brill",
+      "witnessReviewStatus": "candidate",
+      "witnessSurvival": "The surviving corpus is edition-mediated and represents one notary, place, and year; archival unit and act-level survival must be checked before any absence claim.",
+      "witnessTitle": "Actes de Kilia du notaire Antonio di Ponzo, 1360",
+      "witnessUrl": "https://doi.org/10.1515/9783112319680"
     },
     {
       "absenceClass": "not_surveyed",
@@ -133,9 +157,15 @@
       "scopeReviewed": false,
       "sourceFamily": "papal_register",
       "stateId": "hs-papal-registers",
+      "witnessCitation": "DigiVatLib manuscripts catalogue; exact register and folio range pending source-level selection",
+      "witnessCoverage": "Papal register series relevant to the Kingdom of Hungary, Transylvania, Wallachia, and Moldavia; register and folio ranges remain to be selected before querying names.",
       "witnessId": "hw-papal-registers",
       "witnessQuestion": "Which curial administrative names are used for dioceses, rulers, and territories north of the Danube?",
-      "witnessTitle": "Registra Vaticana and related papal register series"
+      "witnessRepository": "Vatican Apostolic Library / Vatican Apostolic Archive",
+      "witnessReviewStatus": "candidate",
+      "witnessSurvival": "The series is vast, selectively digitised, and mediated by calendars and editions; non-survival, non-digitisation, and non-selection are distinct from textual silence.",
+      "witnessTitle": "Registra Vaticana and related papal register series",
+      "witnessUrl": "https://digi.vatlib.it/mss/?ling=en"
     }
   ],
   "trench": "ccd-b"
