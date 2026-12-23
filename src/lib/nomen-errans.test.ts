@@ -173,8 +173,8 @@ describe('the referent-migration map and flow gate', () => {
       }
     }
 
-    expect(getNameRelations()).toHaveLength(5);
-    expect(getWithheldRelations()).toHaveLength(12);
+    expect(getNameRelations()).toHaveLength(7);
+    expect(getWithheldRelations()).toHaveLength(10);
   });
 
   it('does not hardcode a second copy of the chronology into the component', async () => {

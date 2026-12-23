@@ -411,6 +411,40 @@
       "confidenceDefinition": "Supported, but through a chain the editor has not closed to the witness.",
       "confidenceLabel": "Medium",
       "evidenceAttestationId": null,
+      "evidenceNote": "Festus, Breviarium 8, says two Dacias were made by Aurelian in the regions of Moesia and Dardania. Mediterranea is the later name of the other.",
+      "from": "nmu-dacia-aureliana",
+      "id": "nue-dacia-aureliana-mediterranea",
+      "kind": "derivation",
+      "kindDefinition": "The later form derives from the earlier by transmission.",
+      "kindLabel": "Derivation",
+      "note": "Derivation of the name only; the date of the division is not settled. For an early one: an inscription under Carus and Carinus sets a boundary between two Dacias, though its wording is partly restored (Filow, Klio 12, 1912, quoted by Eadie, 1967, p. 162). Against: a law of 321 names one Dacia, and Brandis (RE IV,2, cols. 1975-1976, about 1900) has this province added later at an unknown date. Eadie finds the name Mediterranea in a law of 386.",
+      "reviewDate": "2026-12-23",
+      "reviewState": "reviewed",
+      "reviewer": "Vlad Simion",
+      "to": "nmu-dacia-mediterranea"
+    },
+    {
+      "confidence": "medium",
+      "confidenceDefinition": "Supported, but through a chain the editor has not closed to the witness.",
+      "confidenceLabel": "Medium",
+      "evidenceAttestationId": null,
+      "evidenceNote": "Festus, Breviarium 8, says two Dacias were made by Aurelian in the regions of Moesia and Dardania. Ripensis is the later name of one of them.",
+      "from": "nmu-dacia-aureliana",
+      "id": "nue-dacia-aureliana-ripensis",
+      "kind": "derivation",
+      "kindDefinition": "The later form derives from the earlier by transmission.",
+      "kindLabel": "Derivation",
+      "note": "Derivation of the name only. Festus wrote about 369-370 and names neither province; Eadie (1967, p. 162) finds Ripensis in a law of 364. Brandis (RE IV,2, cols. 1975-1976, about 1900) has Aurelian make this one province alone. Read in Eadie's edition, p. 52, on the page image.",
+      "reviewDate": "2026-12-23",
+      "reviewState": "reviewed",
+      "reviewer": "Vlad Simion",
+      "to": "nmu-dacia-ripensis"
+    },
+    {
+      "confidence": "medium",
+      "confidenceDefinition": "Supported, but through a chain the editor has not closed to the witness.",
+      "confidenceLabel": "Medium",
+      "evidenceAttestationId": null,
       "evidenceNote": "Ortelius letters three Dacias on his Parergon sheet of 1595, all north of the Danube. He revives ancient names on the ground of Trajan's province; he does not restore the province itself.",
       "from": "nmu-dacia-province",
       "id": "nue-dacia-province-antiquarian",
@@ -536,22 +570,6 @@
       "kindLabel": "Homonym only",
       "reviewState": "reviewed",
       "to": "nmu-dacia-reception"
-    },
-    {
-      "from": "nmu-dacia-aureliana",
-      "id": "nue-dacia-aureliana-mediterranea",
-      "kind": "derivation",
-      "kindLabel": "Derivation",
-      "reviewState": "normalized",
-      "to": "nmu-dacia-mediterranea"
-    },
-    {
-      "from": "nmu-dacia-aureliana",
-      "id": "nue-dacia-aureliana-ripensis",
-      "kind": "derivation",
-      "kindLabel": "Derivation",
-      "reviewState": "normalized",
-      "to": "nmu-dacia-ripensis"
     },
     {
       "from": "nmu-dacia-coin-legend",

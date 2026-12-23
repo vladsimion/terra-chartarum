@@ -338,7 +338,7 @@ def test_the_flow_never_draws_an_unreviewed_relationship():
     # `normalized`: the three KAN-349 Ortelius 1570 edges, the three merged
     # from the archived Dacia layer (KAN-560), the Scandinavian edge that
     # relied on the Hereford map, and the edge to the Hereford map's own Dacia.
-    assert len(slice_["relations"]) == 5
+    assert len(slice_["relations"]) == 7
     assert {relation["id"] for relation in slice_["withheldRelations"]} == {
         "nue-dacia-antiquarian-reception",
         "nue-dacia-scandinavia-church",
@@ -350,12 +350,10 @@ def test_the_flow_never_draws_an_unreviewed_relationship():
         "nue-dacia-province-transalpina-1570",
         "nue-dacia-province-sambucus-1570",
         "nue-dacia-province-ptolemy",
-        "nue-dacia-aureliana-ripensis",
-        "nue-dacia-aureliana-mediterranea",
     }
     # Every withheld edge needs a reason, and each reason has to be the only one
-    # for some edge. The edges to the two late provinces and to Hereford join visible
-    # nodes, so only their own review state keeps them off the figure.
+    # for some edge. The edge to Hereford joins visible nodes, so only its own
+    # review state keeps it off the figure.
     only_endpoint, only_review = set(), set()
     for relation in slice_["withheldRelations"]:
         hidden_endpoint = not {relation["from"], relation["to"]} <= public
@@ -371,11 +369,7 @@ def test_the_flow_never_draws_an_unreviewed_relationship():
         "nue-dacia-coin-scandinavia",
         "nue-dacia-diocese-scandinavia",
     }
-    assert only_review == {
-        "nue-dacia-aureliana-ripensis",
-        "nue-dacia-aureliana-mediterranea",
-        "nue-dacia-province-hereford",
-    }
+    assert only_review == {"nue-dacia-province-hereford"}
 
 
 def test_a_reviewed_relationship_reaches_the_flow_from_the_ledger():
