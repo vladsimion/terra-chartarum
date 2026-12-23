@@ -62,8 +62,8 @@ looked at by AI: Dacia lies between Pannonia, the Moesias and the Black Sea.
 
 - **Mercator, _Walachia, Servia, Bulgaria, Romania_ (1589)**, in the national library at
   Skopje, [Library of Congress item 2021668532](https://www.loc.gov/item/2021668532/). It
-  is later than 1570 and a candidate for the Târgoviște essay. Nobody has checked whether
-  it names the town.
+  is later than 1570. It names Târgoviște as the voivode's seat, and is the main map of the
+  [Târgoviște essay](../editorial/targoviste-seat-press-and-frontier/brief.md).
 - **Ortelius, _Romaniae descriptio_** shows Thrace, not the Romanian lands.
 - **Italian state holdings.** Article 108 of the Italian heritage code lets a non-profit
   publish lawfully acquired images for study, if they cannot be reused for profit. Whether

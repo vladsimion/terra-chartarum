@@ -1,0 +1,27 @@
+{
+  "slug": "targoviste-seat-press-and-frontier",
+  "title": "Târgoviște: seat, press and frontier",
+  "stage": "concept",
+  "room": "city",
+  "secondaryRooms": ["road", "archive"],
+  "programme": "wallachia-moldavia",
+  "thesis": "Târgoviște mattered as a princely seat and a frontier, not as a capital in the modern sense. Its press, its monasteries and its routes to Brașov and the Danube tied Wallachia to Transylvania and Moldavia, and its standing as \"the old capital\" is largely a 19th- and 20th-century reading.",
+  "whyThisSite": "Mercator's 1589 map calls the town the voivode's seat. The project's own records of princely seats, early printing and Carpathian corridors let a reader set that label against where the princes dated their charters, where the books were made and which routes met there.",
+  "concept": {
+    "source": "https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/essays/targoviste.md",
+    "logged": "2026-11-22"
+  },
+  "corpus": [
+    {
+      "id": "mercator-walachia-1589",
+      "title": "Walachia, Servia, Bulgaria, Romania",
+      "maker": "Gerard Mercator",
+      "year": 1589,
+      "holding": "National and University Library \"St Kliment Ohridski\", Skopje",
+      "sourceUrl": "https://www.loc.gov/item/2021668532/",
+      "rights": "No known copyright restrictions (Library of Congress, World Digital Library). Clear the reproduction before release.",
+      "scanQuality": "IIIF image of 6968 x 5423 px; the label for Târgoviște is legible",
+      "hero": true
+    }
+  ]
+}
