@@ -5,7 +5,7 @@
   "room": "border",
   "secondaryRooms": ["map", "earth"],
   "programme": "transylvania",
-  "thesis": "Working thesis, not yet the author's: the history of a language, the history of a population and the history of a territory are related but not interchangeable. The falsifiable thesis waits for the research and for the thresholds in the hypotheses register.",
+  "thesis": "The name Dacia travelled; that tells us nothing about whether its people did. Judged on settlements, river names and early mentions, the evidence for a population that stayed is stronger than the evidence for one that left.",
   "whyThisSite": "Maps, place-names and early mentions of the Vlachs have all been used to place the origin of Romanian in space. The project's own records of each let a reader see what a source locates, what it does not, and how each tradition has used it.",
   "concept": {
     "source": "https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/essays/romanian-emergence.md",

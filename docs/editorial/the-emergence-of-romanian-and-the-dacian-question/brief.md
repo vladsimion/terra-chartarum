@@ -20,17 +20,41 @@ Romanian in space, and what does the surviving evidence actually allow us to loc
 
 ## Thesis
 
-**None is written yet.** The [manifest](../../../data/editorial/the-emergence-of-romanian-and-the-dacian-question/manifest.json)
-has to hold one, so it carries a working line from the research plan, marked as such. The
-author's thesis must be falsifiable against question Q1 of the hypotheses register (H1.1 to
-H1.5, and H1.0, that the evidence cannot decide). The essay keeps no hypotheses of its own.
+Chosen by the author on 23 December 2026:
+
+> The name Dacia travelled; that tells us nothing about whether its people did. Judged on settlements, river names and early mentions, the evidence for a population that stayed is stronger than the evidence for one that left.
+
+**The second sentence is a hypothesis, not a finding.** Nothing has been graded, no person
+has verified the river and Vlach records, and the project has gathered no settlement
+evidence yet. The thesis depends on that evidence most.
+
+It is tested against question Q1 of the
+[hypotheses register](../../transylvania/hypotheses.md). The essay keeps no hypotheses of
+its own.
+
+- **What it argues against:** H1.2, that Romanian formed south of the Danube and its speakers
+  came north later.
+- **What it leaves open:** which account of staying is right. H1.1 (throughout Dacia), H1.3 (on both
+  banks), H1.4 (only in some regions) and H1.5 (as mobile herders) differ on where and how.
+- **What would weaken it:** a settlement gap after about 300 that remains once uneven
+  excavation is allowed for; the major river names reaching Romanian through Slavic or
+  Hungarian; or the earliest Romanian place-names in Transylvania clustering late.
+- **What would leave it undecided:** H1.0, that the evidence cannot tell the accounts apart.
+  The essay has to say so if that is the result.
+
+The thresholds in the register are fixed before any grading starts, so that the thesis
+cannot shape them.
 
 ## Structure (proposed)
 
 What the evidence shows comes first, then what the words can tell us, then how historians
 have used both.
 
-1. **"Dacia" as a moving name.** From Ptolemy to Lazius's map in the 1570 _Theatrum_.
+1. **The name that moved.** A short bridge to
+   [_Nomen Errans_](https://terra-chartarum.org/essays/nomen-errans/), which already follows
+   the name. Rome moved it south of the Danube while the land stayed put. Lazius's map in the
+   1570 _Theatrum_, which that essay does not discuss, puts it on the Transylvania of his own
+   day. The section ends on the turn: the name moved, so what about the people?
 2. **River names.** The recorded forms of the Mureș, Olt, Criș, Timiș and Someș, and how
    each scholar says the name reached Romanian. All are cited and none is adopted.
 3. **Mentions of the Vlachs, 6th to 13th centuries.** Sources from both banks of the Danube,
@@ -79,6 +103,7 @@ details.
 | Section       | Data                                                                            | State on 23 December 2026                                                                        |
 | ------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
 | 1. Dacia      | [Name uses](../../dacia/nomen-errans-ledger.md) (KAN-560)                       | In use. _Nomen Errans_ and _Terra Sigillata_ already tell much of this story                     |
+| Settlements   | None                                                                            | Not gathered, and no section or ticket yet. The thesis depends on it most                        |
 | 2. Rivers     | [11 forms, 8 derivations](../../danube-lands/README.md) (KAN-559)               | Held. No page has been verified by a person                                                      |
 | 3. Vlachs     | [14 mentions](../../danube-lands/README.md) (KAN-558)                           | Held. No page has been verified by a person                                                      |
 | 4. Words      | The word register and the Romanian-Albanian test (KAN-555, KAN-556)             | Still in the archive. Nothing has been coded                                                     |
@@ -105,12 +130,10 @@ _Theatrum_. The archive found Lazius only in a copy licensed for non-commercial 
 
 ## For the author to decide
 
-- **Overlap.** _Nomen Errans_, live since 26 August 2026, is already an essay about the moving
-  name, and the research for section 1 was merged into its data. Should section 1 become a
-  short bridge to it?
+- **Settlements.** The thesis rests on them first, but the structure has no section for them
+  and no ticket gathers the evidence. Where does it go, and who collects it?
 - **Room.** Is the primary room The Border or The Map?
 - **Tier.** Confirm that this is a research essay.
-- **Thesis.** To be written once the research and the thresholds are in place.
 - **Where it stops.** At the threshold of the Köpeczi critique, or with a first reading of
   Köpeczi's 1986 volume?
 - **Maps.** Which eight or more?
