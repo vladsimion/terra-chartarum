@@ -186,7 +186,8 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
   [Drăgulescu](https://www.diacronia.ro/indexing/details/A26113/pdf) (2016). The epilogues have to be
   read before either gets a row. BRV I (1903) has neither under these dates.
 - **Printers' life dates.** None of the sources read gives any, for any of the four.
-- **Corridors (KAN-599).** All 18 citations are verified. Still open:
+- **Corridors (KAN-599).** All 18 citations are verified, and the stops'
+  coordinates are confirmed. Still open:
   - **The Olt route.** No source read joins Râmnicu Vâlcea, Curtea de Argeș and
     Târgoviște in one road. They may be two branches. The editor has kept the stops
     for now (2026-12-23). Check them against Pakucs-Willcocks, _Sibiu–Hermannstadt_
@@ -196,7 +197,6 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
   - **The Prahova route** ends at Târgșor. No source read gives its stops.
   - **After 1508.** Nothing later has been read. Bogdan's volume stops there. The Brașov
     customs registers, from 1503, are the place to look.
-  - **The stops' coordinates** now agree with GeoNames. A person has still to confirm them.
 
 ## Not moved here
 
