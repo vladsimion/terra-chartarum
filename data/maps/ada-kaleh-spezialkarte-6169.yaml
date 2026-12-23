@@ -1,0 +1,28 @@
+# Ada Kaleh (KAN-513). Held with its essay.
+
+id: ada-kaleh-spezialkarte-6169
+releaseAt: '2099-01-01'
+room: earth
+secondaryRooms:
+  - border
+title: Orsova und Turnu-Severin, sheet 6169 of the Spezialkarte
+year: 1917
+essaySlug: ada-kaleh
+region: Danube
+coords: [22.4505, 44.7135]
+blurb: The Austro-Hungarian 1:75,000 sheet of the Iron Gates, with Ada Kaleh named and its streets drawn.
+cartographer: K.u.k. Militärgeographisches Institut
+publisher: K.u.k. Militärgeographisches Institut, Vienna
+edition: 4th edition, corrected to 1917 (as printed on the sheet)
+medium: Printed map, 1:75,000
+custody: institutional
+repository: Library of Congress, Geography and Map Division
+repositoryId: LCCN 2016431073, sheet 6169, edition 000
+sourceUrl: https://data.labs.loc.gov/austro-hungarian-maps/data/sheets_img/6169_000_img.tif
+rightsStatement: The Library of Congress is unaware of any copyright or other restrictions; free to use and reuse
+attribution: Library of Congress, Geography and Map Division
+tags:
+  - Danube
+  - Iron Gates
+  - Ada Kaleh
+  - military survey
