@@ -1,0 +1,81 @@
+# Fuerteventura: bibliography status (KAN-590)
+
+For the field note _Fuerteventura: From Sea to Land_ (KAN-582).
+
+**Status: drafted by AI, 23 December 2026.** "Read" means that an AI read the text. No
+locator has been checked by a person.
+
+## Read, free online
+
+| Work                                                                                                                                                                                             | What it gives the field note                                                                                                 |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------- |
+| Capel, Horacio. "Las islas Canarias en 1770, según un informe del ingeniero militar Francisco Gozar." [_Biblio 3W_ 291](https://www.ub.edu/geocrit/b3w-291.htm), 2 May 2001. Prints Gozar's text | Section "La isla de Fuerteventura": names _Planaria_ and _Erbania_, few springs, about 22 leagues long; Tostón hard to enter |
+| Capel, Horacio. Review of Tous Meliá's Riviere. [_Biblio 3W_ 71](https://www.ub.edu/geocrit/b3w-71.htm), 2 March 1998                                                                            | [The 1740s survey](riviere-survey.md)                                                                                        |
+| Quartapelle, _Revista de Historia Canaria_ 205 (2023) and 199 (2017)                                                                                                                             | [The Dulcert charts](dulcert-charts.md)                                                                                      |
+| Hamy, _La mappemonde d'Angelino Dulcert_ (1887)                                                                                                                                                  | The same                                                                                                                     |
+| Torriani, Coimbra Ms. 314                                                                                                                                                                        | [Torriani](torriani.md)                                                                                                      |
+
+## Found, free online, not read
+
+- Aznar Vallejo, Eduardo. "Identidad y alteridad en los procesos de expansión ultramarina: el
+  ejemplo de _Le Canarien_." _Cuadernos del CEMYR_ 10 (2002): 169-183.
+  [riull.ull.es](https://riull.ull.es/xmlui/handle/915/22263). The repository gives 169-184.
+- Rodríguez Wittmann, Kevin. "«Ciertas islas que por allí se encuentran». El contacto entre
+  europeos y nativos en las miniaturas de _Le Canarien_." _Revista de Historia Canaria_ 200
+  (2018): 285-299. [riull.ull.es](https://riull.ull.es/xmlui/handle/915/10066).
+- Gómez Pereyra-García, David. _Imágenes, silencios y construcciones._ Master's thesis,
+  Universidad de Cantabria, 2021.
+  [repositorio.unican.es](https://repositorio.unican.es/xmlui/handle/10902/22329).
+- Cerdeña Ruiz, Rosario. "El fondo Betancuria del Archivo Histórico Insular de Fuerteventura:
+  noticias históricas, organización e inventario." _Tebeto_ 2 (1989): 181-199. The page range needs
+  checking: an index gives p. 265.
+
+## Details found, copy still needed
+
+| Work                                                                                                                                                                                                           | Gap filled                                                                                                  |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| Tous Meliá, ed. _Descripción Geográfica de las Islas Canarias (1740-1743)_                                                                                                                                     | Madrid: Tabapress / Museo Militar de Canarias, 1997                                                         |
+| Tous Meliá. _Fuerteventura a través de la cartografía [1507-1899]_                                                                                                                                             | New to the list: 2018, 280 pp., 39 maps, index of place names. **The most useful book for this field note** |
+| Camarero Bullón, "La descripción geográfica…", _Estudios Geográficos_ 59, no. 231 (1998)                                                                                                                       | Pages 345-354                                                                                               |
+| Béthencourt Massieu, Antonio de, and Aurina Rodríguez. _Ataques ingleses contra Fuerteventura 1740_                                                                                                            | Authors named. Puerto del Rosario: Cabildo Insular, 1992, 219 pp., ISBN 84-87461-15-8. First edition 1965   |
+| Criado Hernández, Constantino. _La evolución del relieve de Fuerteventura_                                                                                                                                     | Puerto del Rosario: Cabildo Insular, 1991, 318 pp., ISBN 84-87461-17-4                                      |
+| Roldán Verdejo, ed. _Acuerdos del Cabildo de Fuerteventura_                                                                                                                                                    | See below                                                                                                   |
+| Cerdeña Ruiz and Morales Chacón. "El Archivo General Insular de Fuerteventura: génesis, evolución, estado actual y perspectivas de futuro." _I Encuentro de Archiveros de la Administración Local en Canarias_ | Las Palmas: Anroart, 2005, pp. 186-196. The concept's 2013/2014 article is another one, not found           |
+| Rumeu de Armas. "Estructura socioeconómica…"                                                                                                                                                                   | _Anuario de Estudios Atlánticos_ 27 (1981): 425-454. Already with the author                                |
+
+**The _Acuerdos_ are three volumes, not two,** all in Fontes Rerum Canariarum (La Laguna:
+Instituto de Estudios Canarios):
+
+| Years     | Published     | Series no. |
+| --------- | ------------- | ---------- |
+| 1605-1659 | 1970, 432 pp. | 17         |
+| 1660-1728 | 1967, 349 pp. | 15         |
+| 1729-1798 | 1966, 342 pp. | 14         |
+
+Cite the **revised edition**: Cabildo de Fuerteventura, 2008, three volumes covering
+1605-1834, ISBN 978-84-96017-50-4.
+
+## Still open
+
+- **Hernández-Rubio Cisneros:** the set is _Fuerteventura_, Cabildo Insular, 1983-1991, two
+  volumes. Volume II (ISBN 84-87461-14-X) is probably _Hasta la abolición de los señoríos_, and
+  1991 its year. Confirm on a copy.
+- **Rumeu de Armas, _Piraterías y ataques navales_:** published from 1947, five parts. The
+  volume and page for October 1740 are needed.
+- **El Museo Canario, _Canarias en los mapas_:** the exhibition ran from December 2020 to
+  February 2021. No printed catalogue found, so it may not exist.
+- **_Le Canarien_, 2003 and 2006 editions:** to obtain. Nothing free was found.
+- **Major (1872):** the Hakluyt series number.
+
+Two Canarian sites (`mdc.ulpgc.es` and `revistas.grancanaria.com`) and the Cantabria repository
+refuse automated downloads. They may open in a browser.
+
+## For the author
+
+1. On the island, look for the 2018 atlas, _Ataques ingleses_ and the 2008 _Acuerdos_.
+2. Download the four free texts above, starting with the thesis on Torriani.
+
+Most details in the third table come from the Museos de Tenerife
+[Fuerteventura reading list](https://www.museosdetenerife.org/cedocam-centro-de-documentacion-de-canarias-y-america/wp-content/uploads/sites/5/2023/02/Monografico_Fuerteventura.pdf)
+(2022) and Cerdeña Ruiz's
+[own bibliography](https://racba.es/wp-content/uploads/Academicos/cerdena_ruiz_rosario/Rosario_Cerdea_Ruiz-Bibliografia.pdf).
