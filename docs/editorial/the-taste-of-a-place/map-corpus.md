@@ -12,9 +12,11 @@ map records until the modelling question (D3) is settled. It combines two lists 
 
 ## What the maps show so far
 
-1. **Some maps do name vineyards, in one place.** Five of the sixteen print a "vineyards of Catania"
+1. **Only one place is lettered as a vineyard district.** Five of the sixteen print a "vineyards of Catania"
    label on the lower slopes of Etna: Cantelli (1682), Delisle (1717), Bellin (1764), Zatta (1782)
    and Cassini (1790). Ten maps of the island outside this list were checked near Etna, and none has it.
+   All sixteen have now been read across the whole island. The possible exceptions are tiny: farm
+   names near Modica, _Vinghiazzi_ on Schmettau and, less likely, _Vignuci_ on Schmettau and Homann. See [below](#vineyard-words-in-small-place-names).
 2. **Earlier maps mention the vineyards in sentences.** A manuscript map of Etna from 1635 notes that lava
    near Trecastagni "devoured a very great quantity of trees, vineyards and crops". Lagniet's Paris sheet
    of about 1674 says that Etna "is covered with vines and forests". Neither prints the label.
@@ -28,7 +30,7 @@ map records until the modelling question (D3) is settled. It combines two lists 
    Sicilian wine at length beside a map that shows none. De Fer (1705) lists wine first among the
    island's products and leaves it off his map. Coronelli hangs grapes on his title cartouche, and
    Zatta puts barrels on a quay.
-6. **No map checked says anything about wine at Marsala or Vittoria.** Where they were checked, both
+6. **No map says anything about wine at Marsala or Vittoria.** Where they appear, both
    are towns like any other. This matters most for Vittoria, which one writer says was exporting
    wine by 1792: see the [source chronology](wine-source-chronology.md).
 
@@ -60,37 +62,70 @@ Sixteen maps. The corpus stage needs eight, so the author can drop some.
 
 ## What each map says about wine
 
-"Etna" is the area between Catania, Paternò and Mascali. "West" is Trapani to Mazara.
+"Etna" is the area between Catania, Paternò and Mascali.
 
-| Map             | Area read closely          | On the land                                                                                                                                                    | In text or decoration                                                                                                                                                                 | Proposed state                                                              |
-| --------------- | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
-| Ortelius 1570   | Etna; rest at reading size | Towns only                                                                                                                                                     | Text: the ancients held Sicily sacred to Ceres and Bacchus                                                                                                                            | `source_not_applicable`                                                     |
-| Cartaro 1585    | Whole island               | Scattered trees; no label seen                                                                                                                                 | Dedication only                                                                                                                                                                       | `source_not_applicable`                                                     |
-| Mercator 1607   | Whole island               | Towns, rivers, trees; Marsala and Mascali named                                                                                                                | Text praises the wine (below)                                                                                                                                                         | `source_not_applicable`: the compiler knew about the wine, so not ignorance |
-| Magini 1620     | Whole island               | Trees and hills, no label seen                                                                                                                                 | Dedicated to the _giurati_ of Messina                                                                                                                                                 | `source_not_applicable`                                                     |
-| Blaeu 1665      | Etna                       | Trees and hills, no label seen                                                                                                                                 | -                                                                                                                                                                                     | `source_not_applicable`                                                     |
-| Lagniet c. 1674 | Etna                       | Trees and hills, no label seen                                                                                                                                 | [Text on the map](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~344438~90112500/5900,2050,2600,1500/1300,/0/default.jpg): wine among the products, vines on Etna           | **present**, in a sentence                                                  |
-| Cantelli 1682   | Whole island               | [_Vigne de Catanesi_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~290609~90067227/4300,2650,1500,900/1000,/0/default.jpg)                         | Horns of plenty with wheat and fruit                                                                                                                                                  | **present**, as a name                                                      |
-| De Ram c. 1690  | Etna                       | Trees and hills, no label seen                                                                                                                                 | Key covers settlements and buildings, not crops                                                                                                                                       | `source_not_applicable`                                                     |
-| Jaillot 1690s   | Etna                       | No label seen                                                                                                                                                  | Fruit garland; Ceres with wheat                                                                                                                                                       | `source_not_applicable`                                                     |
-| Coronelli       | Etna, at low resolution    | No label seen                                                                                                                                                  | Grapes, wheat and fruit on the title cartouche                                                                                                                                        | open, until a better image is read                                          |
-| Delisle 1717    | Whole island               | [_Regione Pedemontana ou Vignes de Catane_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~2891~300023/6400,2700,1500,1500/1000,/0/default.jpg)      | Legend has no vineyard sign                                                                                                                                                           | **present**, as a name                                                      |
-| Schmettau 1721  | Etna, West                 | No label seen; villages named singly. Woods or groves are drawn, some in the west unidentified                                                                 | -                                                                                                                                                                                     | open: the manuscript may differ                                             |
-| Homann 1747     | Etna                       | No label seen                                                                                                                                                  | Leafy garland, plant not identified                                                                                                                                                   | follows Schmettau                                                           |
-| Bellin 1764     | Whole island               | [_Vigne di Catania_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~233463~5509879/6400,2600,1300,900/1100,/0/default.jpg)                           | -                                                                                                                                                                                     | **present**, as a name                                                      |
-| Zatta 1782      | Whole island               | [_R. Pedemontana_ and _Vigne di Catania_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~295436~90066580/6500,3450,1500,1050/1100,/0/default.jpg)    | [Two barrels, a ship, cut wheat](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~295436~90066580/1650,4300,3200,2900/1100,/0/default.jpg); contents of the barrels not shown | **present**, as a name                                                      |
-| Cassini 1790    | Etna, West                 | [_Regione Pedemontana, o Vigne di Catania_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~325471~90119890/10200,4300,2500,1700/1100,/0/default.jpg) | Climbing plant with berries, probably ivy                                                                                                                                             | **present**, as a name                                                      |
+| Map             | Area read closely               | On the land                                                                                                                                                      | In text or decoration                                                                                                                                                                 | Proposed state                                                              |
+| --------------- | ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| Ortelius 1570   | Whole island                    | Towns, rivers and capes only                                                                                                                                     | Text: the ancients held Sicily sacred to Ceres and Bacchus                                                                                                                            | `source_not_applicable`                                                     |
+| Cartaro 1585    | Whole island                    | Scattered trees; no label seen                                                                                                                                   | Dedication only                                                                                                                                                                       | `source_not_applicable`                                                     |
+| Mercator 1607   | Whole island                    | Towns, rivers, trees; Marsala and Mascali named                                                                                                                  | Text praises the wine (below)                                                                                                                                                         | `source_not_applicable`: the compiler knew about the wine, so not ignorance |
+| Magini 1620     | Whole island                    | Trees and hills, no label seen                                                                                                                                   | Dedicated to the _giurati_ of Messina                                                                                                                                                 | `source_not_applicable`                                                     |
+| Blaeu 1665      | Whole island                    | Trees and hills, no label seen                                                                                                                                   | Figure of Sicily with wheat and pomegranates, no grapes                                                                                                                               | `source_not_applicable`                                                     |
+| Lagniet c. 1674 | Whole island                    | Trees and hills, no label seen                                                                                                                                   | [Text on the map](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~344438~90112500/5900,2050,2600,1500/1300,/0/default.jpg): wine among the products, vines on Etna           | **present**, in a sentence                                                  |
+| Cantelli 1682   | Whole island                    | [_Vigne de Catanesi_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~290609~90067227/4300,2650,1500,900/1000,/0/default.jpg)                           | Horns of plenty with wheat and fruit                                                                                                                                                  | **present**, as a name                                                      |
+| De Ram c. 1690  | Whole island                    | Trees and hills, no label seen                                                                                                                                   | Key covers settlements and buildings, not crops                                                                                                                                       | `source_not_applicable`                                                     |
+| Jaillot 1690s   | Whole island                    | No label seen                                                                                                                                                    | Fruit garland; Ceres with wheat                                                                                                                                                       | `source_not_applicable`                                                     |
+| Coronelli       | Whole island, at low resolution | No label seen. Salt works, salt mines, tunny and coral fishing are named                                                                                         | Grapes, wheat and fruit on the title cartouche                                                                                                                                        | open, until a better image is read                                          |
+| Delisle 1717    | Whole island                    | [_Regione Pedemontana ou Vignes de Catane_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~2891~300023/6400,2700,1500,1500/1000,/0/default.jpg)        | Legend has no vineyard sign                                                                                                                                                           | **present**, as a name                                                      |
+| Schmettau 1721  | Whole island                    | No label at Etna; villages named singly. _Vinghiazzi_ and _Vignuci_ near Modica (below). Woods or groves are drawn, with no key                                  | -                                                                                                                                                                                     | open: the manuscript may differ                                             |
+| Homann 1747     | Whole island                    | No label at Etna. [_Vignuci_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~290978~90067331/7344,6701,700,400/700,/0/default.jpg) near Modica (below) | Leafy garland, plant not identified                                                                                                                                                   | follows Schmettau                                                           |
+| Bellin 1764     | Whole island                    | [_Vigne di Catania_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~233463~5509879/6400,2600,1300,900/1100,/0/default.jpg)                             | -                                                                                                                                                                                     | **present**, as a name                                                      |
+| Zatta 1782      | Whole island                    | [_R. Pedemontana_ and _Vigne di Catania_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~295436~90066580/6500,3450,1500,1050/1100,/0/default.jpg)      | [Two barrels, a ship, cut wheat](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~295436~90066580/1650,4300,3200,2900/1100,/0/default.jpg); contents of the barrels not shown | **present**, as a name                                                      |
+| Cassini 1790    | Whole island                    | [_Regione Pedemontana, o Vigne di Catania_](https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~325471~90119890/10200,4300,2500,1700/1100,/0/default.jpg)   | Climbing plant with berries, probably ivy                                                                                                                                             | **present**, as a name                                                      |
 
-Cantelli and Delisle do mark other resources, such as salt works, and Delisle marks mines and
-grain-loading ports (_carricatori_). So leaving out vineyards elsewhere was not a rule against
+Cantelli, Coronelli and Delisle do mark other resources, such as salt works. Coronelli adds tunny
+and coral fishing, and Delisle mines and grain-loading ports (_carricatori_). So leaving out vineyards elsewhere was not a rule against
 showing produce.
 
-**Seven maps have been read across the whole island:** Cartaro, Mercator, Magini, Cantelli, Delisle,
-Bellin and Zatta. No wine name was seen on any of them outside the slope near Catania.
+**All sixteen maps have been read across the whole island.** Apart from the names in the next section,
+no word for wine or vineyards was seen on the land outside the slope near Catania, and no sign was
+identified as a vine. Two readings are weaker than the rest: Coronelli comes from a small dealer's
+photograph, and the Schmettau scan is good enough for names but is not a library's.
 
-**Marsala and Vittoria.** The first list found Marsala named on Mercator, Magini, Blaeu, de Ram,
-Delisle, Bellin, Zatta and Cassini. It found Vittoria on Delisle, Bellin, Zatta and Cassini, and
-not on Magini, Blaeu or de Ram. Mercator does not have it either. The absence may only mean
+### Vineyard words in small place names
+
+Schmettau and Homann print hundreds of farms and hamlets that the older maps leave out. A few of
+these names may come from _vigna_, vineyard.
+
+| Name                     | Where                                               | On which map      | How sure                                                                                                                                                                                                                                                                                                                                        |
+| ------------------------ | --------------------------------------------------- | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| _Vignuci_                | On the road from Modica to Spaccaforno (now Ispica) | Schmettau, Homann | Reading clear, meaning **doubtful**. An old house called [Vinciucci](https://www.paginebianche.it/scheda/modica/vinciucci_20155379) stands on the Modica-Ispica road today. If it is the same place, the maps may have misheard a name that has nothing to do with vines. Neighbours such as _Zanco_ and _Cannata_ also look like owners' names |
+| _Vinghiazzi_             | East of Scicli, beside _Quartarella_                | Schmettau only    | Reading clear, vineyard meaning **likely, not proved**. It would be a slip for _vignazzi_, "vineyards" in Sicilian. _Quartarella_ is still a district of Modica, but no _Vignazzi_ was found beside it                                                                                                                                          |
+| _Punta della Pergoletta_ | Coast by Augusta                                    | Homann only       | Weak. A _pergoletta_ is a small pergola, which need not carry vines. Schmettau has _Capo del Perugo_ or _Perago_ near the same spot                                                                                                                                                                                                             |
+
+None of these tells us what was growing there in 1721: a name can outlive a vineyard. The two near
+Modica matter because they are in or beside the county of Modica, the same corner of the island as Vittoria.
+
+**What the dictionaries say**, looked up on 23 December 2026:
+
+- Traina, _Nuovo vocabolario siciliano-italiano_ (1868), has _vignazzu_, "vineyard", and _vignazza_, a
+  pejorative of _vigna_: [Internet Archive](https://archive.org/details/bub_gb_g3hRYCA1qyYC).
+- Pasqualino, _Vocabolario siciliano etimologico_, vol. 5 (1795), explains _vignazza_ as "vigna trasandata,
+  vigna vecchia", a neglected or old vineyard: [Internet Archive](https://archive.org/details/bub_gb_tYxsoEJf5qEC).
+- Neither has _vignuci_ or _vignucci_. Their diminutive of _vigna_ is _vignicedda_.
+- _Vignazzi_ is a real Sicilian place name, for example at [Scopello](https://www.wikicasa.it/annuncio/15058983).
+  Modica itself has an old quarter called [Vignazza](https://www.quotidianodiragusa.it/2026/05/25/politica/modica-pd-vignazza-sicurezza-recupero-quartiere/).
+- **Not consulted:** Caracausi, _Dizionario onomastico della Sicilia_ (1993-1994), the standard work. No
+  readable copy was found online, and the Google Books search could not be used. The entries would be in volume 2, M-Z. A manuscript on the place names of
+  Scicli by Canon G. Pacetto is reported in the Biblioteca Comunale "La Rocca", Scicli.
+
+Schmettau also draws clusters of round signs, in loose rows near Menfi and Campobello and more finely
+north of Alcamo. The larger ones have the look of trees or groves. Homann turns some of them into
+scattered dots. Neither map explains the sign, so they should not be called vineyards.
+
+**Marsala and Vittoria.** Marsala is named on all sixteen maps, sometimes as _Marsella_ (Blaeu,
+Lagniet) or _Marsalla_ (Cassini). Vittoria is on Delisle, Schmettau, Homann, Bellin, Zatta and Cassini,
+all of 1717 or later, and was not seen on the earlier ones. The absence may only mean
 old plates: Vittoria's founding date has to be checked first.
 
 ## Proposed captions
@@ -111,7 +146,7 @@ old plates: Vittoria's founding date has to be checked first.
 ## What the maps cannot show
 
 - **A label is not a survey.** It does not show how much was planted, by whom, or whether wine was sold.
-- **The tree signs are not vines.** Delisle uses the same sign for the wooded zone, and his key does not list it.
+- **The tree signs cannot be read as vines.** Delisle uses the same sign for the wooded zone, and his key does not list it.
 - **Zatta's barrels are decoration.** Nothing says they hold wine.
 
 ## The texts behind the maps
@@ -254,10 +289,12 @@ Proposals only. The brief's claims are unchanged.
 
 - **C4** ("maps rarely mark viticulture"): narrow it. In this list, vineyards appear only as one
   district name near Catania, on five maps from 1682 to 1790, and in one
-  printed sentence of about 1674. A manuscript map of Etna from 1635 mentions them too.
+  printed sentence of about 1674. A manuscript map of Etna from 1635 mentions them too. A farm name
+  near Modica on Schmettau, _Vinghiazzi_, probably comes from vineyards too.
 - **New claim:** the label comes from Fazello, through Cantelli. The link from Fazello to Cantelli
   is well supported. How it reached Delisle is not known.
-- **Sub-question 2:** turn it round, and ask why the survey dropped a name the atlases kept.
+- **Sub-question 2:** turn it round, and ask why the survey dropped a name the atlases kept, while it
+  may record vineyards at the scale of a single farm.
 - **D3:** "named as a vineyard district" needs its own value, separate from "vineyards drawn".
 
 ## Still to do
@@ -265,7 +302,7 @@ Proposals only. The brief's claims are unchanged.
 1. Find a library image of Coronelli's sheet, with its date. Sellers give 1690, 1693 and 1696.
 2. Find a library image of Schmettau, printed and manuscript. Arcanum publishes the manuscript under
    the shelfmark B VII a 470, which may be the Vienna war archive's; the site refused access from here.
-3. Read the other nine core maps in full.
+3. Look up _Vignuci_, _Vinciucci_ and _Vinghiazzi_ in volume 2 of Caracausi, in a library.
 4. Open the Madrid atlas of 1640 and look at Catania on its maps of the island. Then check
    _Sicilia 1477-1861_ for Italian printed maps of 1620 to 1682.
 5. Have a person check the readings and the Latin.
