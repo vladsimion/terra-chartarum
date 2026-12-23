@@ -33,7 +33,7 @@ CND_PLACES = REPO / "data" / "dacia" / "places.csv"
 
 # file -> (id column, id pattern, columns that may never be blank)
 TABLES = {
-    "sources": ("source_id", r"src-[a-z0-9]+(?:-[a-z0-9]+)*", ("origin_id", "short_title", "title", "year")),
+    "sources": ("source_id", r"src-[a-z0-9]+(?:-[a-z0-9]+)*", ("short_title", "title", "year")),
     "places": ("place_id", r"plc-[a-z0-9]+(?:-[a-z0-9]+)*", ("reference_name", "names", "place_type", "location_status")),
     "princes": ("prince_id", r"prs-[a-z0-9]+(?:-[a-z0-9]+)*", ("reference_name", "names")),
     "printers": ("printer_id", r"prs-[a-z0-9]+(?:-[a-z0-9]+)*", ("reference_name", "names")),

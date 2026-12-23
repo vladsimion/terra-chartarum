@@ -15,7 +15,7 @@ Atlas, cited by an essay or shown to readers.
 | Princely seats | KAN-554 | 89 intervals, 169 charters               | One prince is attested holding court at one seat over a span  |
 | Vlach mentions | KAN-558 | 14 mentions, 15 passages                 | One source places the Vlachs, or Romance speech, at one place |
 | River names    | KAN-559 | 11 forms, 8 derivations with 8 citations | One source writes a river's name in one form, at one date     |
-| Printing       | KAN-595 | 4 editions, 3 printers, 7 citations      | One edition was made at one place, by one printer             |
+| Printing       | KAN-595 | 6 editions, 4 printers, 14 citations     | One edition was made at one place, by one printer             |
 | Corridors      | KAN-596 | 4 corridors                              | A route joined these places, in this order                    |
 
 ```text
@@ -52,7 +52,8 @@ yet. The early maps of the region are in [Maps before 1570](pre-1570-witnesses.m
   `high`, `medium` and `low`: the criteria differ.
 - **`geometry_confidence`** on a corridor is a different scale again (`high`, `medium`,
   `low`). It rates the drawn line, not whether the route was used.
-- **`origin_id`** is the record's number in the archived repository. The `ri-`, `vm-`,
+- **`origin_id`** is the record's number in the archived repository. It is blank for a
+  record added here since. The `ri-`, `vm-`,
   `hf-`, `hd-`, `cor-` and `evidence-` ids are unchanged. Never reuse or renumber an id.
 - **`note`** keeps the archived record's reading notes word for word. They mention
   `TCX-` tickets, `ADR` decisions and "the plan" from that repository.
@@ -142,18 +143,44 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
 - **River names.** Find a form for the Someș, which has none. Add the other scholars'
   derivations: all eight so far come from Drăganu (1933). Decide whether the Maris,
   the Marisos and Jordanes's Aluta are contested identifications.
-- **Printing network.** Read the 1508 epilogue and Panaitescu's study, _Bibliografia
-  românească veche_ I for 1545 and 1547, and Demény and Demény on 1544. Then add what the archive never held: the reported copies of the 1508 edition,
-  Coresi's first editions, the printers' life dates, and a cited location for Dealu.
-  Copies need a table of their own, with a holder and a start date for each. An edition
-  marked `none_known` can then have no current copy.
-- **Copies of the 1508 edition: a count to settle.** [Negoiță](https://mapping.apjan.co/item/the-slavonic-leitourgikon-of-macarie-1508)
-  says 12 survive, five in Romania and seven abroad, but the holders named there add up to 13. In Romania: the Romanian Academy (3), the National Library (1) and the Archbishopric
-  of Sibiu (1). Abroad: Russian collections (5), Széchényi Library in Budapest (1), Hilandar
-  (1) and the National Library of Serbia (1). Check each holder's catalogue before
-  recording a copy.
-- **Two more books by Macarie.** Negoiță also gives the Octoechos (26 August 1510) and the
-  Gospels (25 June 1512), both printed at Târgoviște. Neither has a row yet.
+- **Printing network (KAN-598).** Someone has to check the pages listed in
+  `evidence.csv`: `consulted_url` opens each one. Two books have not been reached: the 1961
+  facsimile of the 1508 Liturghier with Panaitescu's study, and Demény and Demény (1986)
+  on the 1544 catechism.
+- **Where Macarie printed.** The 1508 book is placed at Dealu, those of 1510 and 1512 at
+  Târgoviște, because the sources word it so. Panaitescu's study should settle whether
+  one place serves all three.
+- **Copies of the 1508 edition.** The count is 12 if Moscow holds four copies, not five.
+  [Negoiță](https://mapping.apjan.co/item/the-slavonic-leitourgikon-of-macarie-1508) says
+  12 but names 13, with five in Russia.
+  [Pavel](https://www.diacronia.ro/ro/indexing/details/B12/pdf/03) (2012, p. 32) counts 11
+  in public libraries, with two each at the State Library and the State Historical Museum
+  in Moscow. Hilandar, which Pavel leaves out, makes 12.
+
+  | Holder                                 | Copies | Described in                     |
+  | -------------------------------------- | ------ | -------------------------------- |
+  | Romanian Academy, Bucharest            | 3      | Erich and Vârgolici, pp. 153–154 |
+  | National Library of Romania, Bucharest | 1      | Erich and Vârgolici, p. 154      |
+  | Orthodox Metropolitan Library, Sibiu   | 1      | Erich and Vârgolici, p. 154      |
+  | State Library, Moscow                  | 2      | Pavel, p. 32 (count only)        |
+  | State Historical Museum, Moscow        | 2      | Pavel, p. 32 (count only)        |
+  | National Library of Serbia, Belgrade   | 1      | Pavel, p. 32 (count only)        |
+  | Széchényi Library, Budapest            | 1      | Pavel, p. 32 (count only)        |
+  | Hilandar Monastery, Mount Athos        | 1      | Negoiță (count only)             |
+
+  The [Bulgarian Patriarchate](https://bg-patriarshia.bg/news/515-g-ot-otpechatvaneto-na-sluzhebnika-na-yerom-makariy-1508)
+  also reports a copy at Ruse, which came from Hilandar in the 19th century. It may be a
+  13th, or the one counted at Hilandar. No holder's catalogue has been read, and only the
+  Sibiu copy has a start date (given on 8 November 1898, Old Style). So copies have no
+  table yet. When they do, each needs a holder and a start date, and an edition marked
+  `none_known` can have no current copy.
+
+- **Coresi's first editions.** They are the Octoih printed at Brașov with Oprea, 12 June
+  1556 to 14 January 1557, and the Triod-Penticostar printed at Târgoviște, from 8 July
+  1557 to 30 July 1558. The dates are from
+  [Drăgulescu](https://www.diacronia.ro/indexing/details/A26113/pdf) (2016). The epilogues have to be
+  read before either gets a row. BRV I (1903) has neither under these dates.
+- **Printers' life dates.** None of the sources read gives any, for any of the four.
 - **Corridors.** File evidence for each route, and for its dates. Confirm the ten stops
   added to `places.csv`. Add the Prahova valley route, the other way from Brașov to
   Târgoviște.
