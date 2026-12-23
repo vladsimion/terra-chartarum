@@ -11,6 +11,7 @@ published or cited by an essay.
 | [Essay on the emergence of Romanian](../editorial/the-emergence-of-romanian-and-the-dacian-question/brief.md) | KAN-562          | Concept: a brief with a thesis still to be tested, and no maps yet                       |
 | [Bias-audit sheets](bias-audit/README.md)                                                                     | KAN-561          | One sheet scored by the author; four drafted by AI and unscored; one has no text         |
 | [Sources on the Romanian emergence](romanian-emergence-sources.md)                                            | KAN-557          | 14 sources recorded with proposed tiers; several editions still to choose                |
+| [Settlement sources](settlement-sources.md)                                                                   | KAN-600          | Set chosen by the author; no records gathered                                            |
 | [Vlach mentions, river names](../danube-lands/README.md)                                                      | KAN-558, KAN-559 | Datasets moved earlier; no cited page has been read by a person                          |
 
 The sources themselves are rows in `data/danube-lands/sources.csv`.
