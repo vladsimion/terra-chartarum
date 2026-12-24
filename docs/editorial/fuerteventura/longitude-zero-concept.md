@@ -49,9 +49,8 @@ and follows it to a town 40 degrees away.
    p. 128) say the same. Stevenson adds that the map of 1538 already did it. This is the best link to the companion piece.
    The pictures are shown there by permission of the library, so ask it before using one here.
 3. **The meridian wanders.**
-   - **Ortelius, 1564:** among the Canaries. Perrin says the eastern part of Tenerife. The only image found, figure 1 in
-     [Inverso (2023)](https://oajournals.fupress.net/index.php/bsfm-jems/article/view/14390), is too small to name the island: it could also be Gran Canaria.
-     So the draft says only "among the Canaries".
+   - **Ortelius, 1564:** ✓ at Tenerife, as Perrin says. On [Basel's copy](https://doi.org/10.3931/e-rara-12846) (public domain, image 3) the graduated line, numbered 360 on the equator, meets the
+     eastern tip of the island lettered _Tanarifa_. Canaria and _Forteventura_ lie east of it. An earlier check on a small image had left Gran Canaria open.
    - **Mercator, 1569:** ✓ through the Cape Verde Islands, not the Azores as this page first said. His [legend](https://journals.lib.unb.ca/index.php/ihr/article/view/28409)
      (_Hydrographic Review_ IX, 2, 1932, pp. 20-21) says that a pilot from Dieppe found the compass true at Sal, Boa Vista and Maio. Others said the same
      of Terceira or Santa Maria in the Azores, and a few of Corvo. Perrin measured the line as drawn: it also crosses São Miguel and Santa Maria in the Azores, and
@@ -192,5 +191,4 @@ not been looked for.
 2. Choose the scene: the two Homann maps, as recommended, or the wider story of the meridian.
 3. Photograph the held sheet's margins with KAN-585, including the zero at El Hierro.
 4. Look for the zero in the text pages of the volume, and read more of Homann's regional sheets.
-5. Confirm the readings of the 1541 globe sheets and of Ortelius's map of 1570.
-6. Find a large image of Ortelius's map of 1564. The British Library has it at Maps C.2.a.6.
+5. Confirm the readings of the 1541 globe sheets and of Ortelius's maps of 1564 and 1570.
