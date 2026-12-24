@@ -18,7 +18,7 @@ inland places and about thirty coastal names. It is the best third map for the f
 | Holder      | Biblioteca Geral da Universidade de Coimbra, Ms. 314                                                                                      |
 | Record      | [am.uc.pt/item/46770](https://am.uc.pt/item/46770), with the whole work and six parts as PDFs                                             |
 | **Rights**  | **Open access, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)**: free to publish, commercially too, with credit                 |
-| Date        | Between about 1590 and 1594, by the library's record. Chapter XXVI points to about 1590 (concept page)                                    |
+| Date        | Between about 1590 and 1594, by the library's record. See [when he was there](#when-he-was-there)                                         |
 | Hand        | The library calls it autograph                                                                                                            |
 | Size        | 114 leaves, 235 x 414 mm, 66 drawings in watercolour                                                                                      |
 | Credit line | Leonardo Torriani, _Descrittione et historia del regno de l'isole Canarie_, Universidade de Coimbra, Biblioteca Geral, Ms. 314, CC BY 4.0 |
@@ -85,6 +85,34 @@ engineer needs, and the interior has three.
 That last passage is the field note's argument in one source: the interior is described
 because of who might land.
 
+## When he was there
+
+**Verdict: the manuscript does not date the visit.** AI read the text of ff. 24r to 29v again on 24 December 2026, with the preface and parts of the Lanzarote chapters, on
+the page images. The later chapters were not searched. The writing and the visit have to be dated separately.
+
+| What        | Date                | Evidence                                                                                                                                                                                                                                      |
+| ----------- | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| The writing | About 1590          | f. 28v ✓: fra Diego was made a saint by Sixtus V "da doi anni in qua", two years ago. That was in [July 1588](https://sandiegohistory.org/journal/1988/january/year1588/)                                                                     |
+| The visit   | Probably early 1591 | He went with the captain general, Luis de la Cueva, and the bishop. A letter from La Cueva to the king, 6 April 1591, records the visit to Lanzarote. Lobo Cabrera puts Fuerteventura in the same visit                                       |
+| The fire    | 1593                | f. 28v ✓ describes the town with its two churches, and f. 29r ✓ speaks of the danger "every year" from Moors, Turks and English. **Neither mentions a raid or a fire.** For Lanzarote he does tell of the raid and the burnt forts (f. 15r ✓) |
+
+- **So the view of Betancuria very probably shows the town before the fire of 1593.** This is an inference from his silence and from the two dates. Write "about 1590-1591".
+- **The two dates do not quite agree.** Two years after July 1588 is mid-1590, some months before the visit. "Two years" may be loose, or he may have
+  written part of the text before he went.
+- **He may have relied on Casola.** Cioranescu holds that the description of Fuerteventura and the advice on its fort come from work that Próspero Casola did for him
+  (1959 edition, p. 87, n. 1, as Lobo Cabrera gives it). So do not write that Torriani drew the town on the spot.
+- **One passage says otherwise.** Lobo Cabrera also writes that after the raid of 1593 the king told the captain general to visit the island with Torriani (p. 17).
+  On p. 30 he puts Torriani's reports on the island in the earlier visit, before the raid.
+- **People, f. 29r ✓:** 2,000 souls, of whom only 300 can fight.
+
+**Sources, read online by AI:**
+
+- Manuel Lobo Cabrera, "El ingeniero militar Próspero Casola y las islas de Lanzarote y Fuerteventura", pp. 17, 20, 24 and 29-30.
+  [Memoria de Lanzarote](https://bk.memoriadelanzarote.com/media/docs/items/01C_El_ingeniero_militar_Prospero_Casola.pdf). The volume it belongs to is still to be found.
+- Agustín Pallarés Padilla,
+  ["Leonardo Torriani y su relación con los castillos de Lanzarote"](http://agustinpallares.blogspot.com/2011/02/leonardo-torriani-y-su-relacion-con-los.html). He
+  takes the letter from Rumeu de Armas, _Piraterías y ataques navales_, without a page.
+
 ## Editions
 
 Fernando Gabriel Martín's
@@ -125,3 +153,5 @@ Torriani_, master's thesis, Universidad de Cantabria, 2021, supervised by Begoñ
    out. The concept page lists four Fuerteventura images without it.
 3. Check in Tous Meliá's atlas, p. 24, why the view of Betancuria may be by Casola.
 4. Have the place names on f. 24v checked.
+5. Find La Cueva's letter of 6 April 1591 in Rumeu de Armas, _Piraterías_, and see whether it names Fuerteventura.
+6. Read Cioranescu's note 1 on p. 87 of the 1959 edition, on Casola's share.
