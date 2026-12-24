@@ -4,7 +4,8 @@ A companion to the essay _Fuerteventura: From Sea to Land_ (KAN-582), as a separ
 written after it (decided in KAN-583).
 
 **Status: drafted by AI, 23 December 2026, and rewritten on 24 December around a new finding.** Map readings
-marked ✓ were made on the library's image. A person has to confirm them.
+marked ✓ were made on the library's image. A person has to confirm them. **The field note is now drafted**, held:
+`src/content/essays/counting-from-the-edge-of-the-world.mdx`. Where they differ, the note is newer.
 
 ## The idea
 
@@ -12,12 +13,17 @@ marked ✓ were made on the library's image. A person has to confirm them.
 in the Atlantic.** Ptolemy counted from the Fortunate Isles, because the known world ended
 there. The islands stayed at zero long after that reason had gone.
 
-**The scene: in one atlas of 1716, the same town has two longitudes, almost five degrees apart.** Homann's
-atlas puts Sibiu near 47°50' on its map of Transylvania and near 43° on its map of the Ottoman
+**The scene: two maps signed by Homann give the same town two longitudes, almost five degrees apart.** Sibiu is
+near 47°50' on his map of Transylvania and near 43° on his map of the Ottoman
 Empire. Neither sheet was seen to say what it counts from.
 
-**Question:** what did a longitude tell a reader, if the map did not say where it began and the next map in the
-same book disagreed?
+**A caution about the date.** Both sheets are in one volume that the library dates to 1716. Its
+[own note](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~306007~90076374) says that the volume was made up for a customer, that an owner added many maps later, and that most are
+undated. So do not write "one atlas of 1716". Homann signs the map of Transylvania as Imperial Geographer, a title of 1715. The Ottoman map lacks
+the title and may be older.
+
+**Question:** what did a longitude tell a reader, if the map did not say where it began and another map by the
+same publisher disagreed?
 
 **Possible conclusion, to test and not to assume:** a longitude in a printed margin was often a copied number
 before it was a measured one. The Canaries gave everyone the same starting point in name. They did not
@@ -55,16 +61,19 @@ From the conventional Ferro, Sibiu should be at about 41°50'.
 
 | Sheet                                                                                                                          | Sibiu ✓     | Off by |
 | ------------------------------------------------------------------------------------------------------------------------------ | ----------- | ------ |
-| [_Principatus Transilvaniae_, atlas of 1716](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~306007~90076374)       | Near 47°50' | +6°    |
-| [_Imperium Turcicum_, the same atlas](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~306011~90076370) ("Zeben")    | Near 43°    | +1°    |
+| [_Principatus Transilvaniae_, undated](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~306007~90076374)             | Near 47°50' | +6°    |
+| [_Imperium Turcicum_, undated](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~306011~90076370) ("Zeben")           | Near 43°    | +1°    |
 | [Hase, _Europa_, Homann heirs, 1743](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~281593~90054614)               | Near 41°40' | 0      |
 | [_Wallachiae atque Moldaviae_, Homann heirs, 1769](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~281662~90054497) | Near 41°40' | 0      |
 
 Hase's sheet draws and letters a _Meridianus Primus_ in the open Atlantic ✓. No island is named beside it.
 
+A third Homann sheet, [_Danubii Fluminis Pars Media_](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~306028~90076353), undated, has Sibiu near 48°20' ✓, and Vienna near 39°10', about five degrees too high.
+His map of Lower Austria has Vienna near 37°10' ✓. So his regional sheets do not share one count either.
+
 **This corrects the first version of the concept.** That version said that Sibiu moved six degrees between 1716 and 1769, as measured
-longitudes replaced old ones. The better number was already in the atlas of 1716. So the change was not a
-simple before and after: old and new counts were sold side by side.
+longitudes replaced old ones. The better number was already on a map signed by Homann himself, who died in 1724. So the change was not a
+simple before and after.
 
 ### Why the two sheets disagree
 
@@ -90,7 +99,7 @@ town out by the same amount.
 | Alexandria          | 55°         | 47½°             | +7½°       |
 
 **The error grows towards the south-east, so on this sheet the degrees are stretched.** Its zero looks close to Ferro. This is the old Mediterranean, too long from
-west to east, still in print in 1716. Allow a degree either way: the meridians were joined by straight lines between the upper and lower margins.
+west to east, still in print in the early 18th century. Allow a degree either way: the meridians were joined by straight lines between the upper and lower margins.
 
 ## Which of the corpus sheets count from the Canaries
 
@@ -107,7 +116,7 @@ last one. Where Sibiu could be placed, it is a useful test: from Ferro it should
 | [Mercator, _Walachia, Servia, Bulgaria, Romania_, 1607 printing](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~324369~90093574) | 44 to 57                    | Unclear: Mercator had moved his zero to the Azores                                                                          |
 | [Mercator, _Transylvania_, 1623 printing](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~329016~90128490)                        | 46 to 50; Sibiu near 47°50' | Unclear, for the same reason                                                                                                |
 | [Sanson, _Principauté de Transilvanie_](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~281101~90053939)                          | 44 to 50; Sibiu near 47°50' | Probably: Sanson's own Canaries map starts at Ferro. Drawn from Lazius, Sambucus and Mercator, so the numbers may be theirs |
-| [Homann, _Principatus Transilvaniae_, 1716](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~306007~90076374)                      | 45 to 49; Sibiu near 47°50' | Not from a measured Ferro: about 6° too high                                                                                |
+| [Homann, _Principatus Transilvaniae_, undated](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~306007~90076374)                   | 45 to 49; Sibiu near 47°50' | Not from a measured Ferro: about 6° too high                                                                                |
 | [Homann heirs, _Wallachiae atque Moldaviae_, 1769](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~281662~90054497)               | 40 to 50; Sibiu near 41°40' | **Yes**, by the numbers                                                                                                     |
 | [Zatta, _Moldavia e Vallachia_, 1782](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~295379~90066523)                            | 40 to 50                    | **Yes**, by the numbers                                                                                                     |
 | [Schraembl, _Walachei, Moldau und Bessarabien_](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~303969~90074356)                  | About 40 to 50, faint       | Probably                                                                                                                    |
@@ -129,8 +138,8 @@ At most three, by the field-note rule. **Recommended:**
    [Sanson's _Isles Canaries_ of 1656](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~294892~90065890),
    starts its longitudes at the western edge of the _Isle de Fer_ ✓. The held sheet is a
    re-engraving and has to be read for itself.
-2. **Homann, _Principatus Transilvaniae_,** atlas of 1716.
-3. **Homann, _Imperium Turcicum_,** the same atlas.
+2. **Homann, _Principatus Transilvaniae_,** undated, 1715 or later.
+3. **Homann, _Imperium Turcicum_,** undated, 1724 or earlier if the signature can be trusted.
 
 **Left out:** Ruscelli 1561, already on the site and good for a link; and Tomás López, _Carta reducida de las islas de
 Canaria_, 1780. The [IGN record](https://www.ign.es/web/catalogo-cartoteca/resources/pdfcards/card024185.pdf)
@@ -164,7 +173,7 @@ not been looked for.
 ## For the author
 
 1. **Confirm the four Sibiu readings first.** The note depends on them.
-2. Choose the scene: the atlas of 1716, as recommended, or the wider story of the meridian.
+2. Choose the scene: the two Homann maps, as recommended, or the wider story of the meridian.
 3. Photograph the held sheet's margins with KAN-585, including the zero at El Hierro.
-4. Before writing: look for the zero in the text pages of the 1716 atlas, and read two or three more of its regional sheets.
+4. Look for the zero in the text pages of the volume, and read more of Homann's regional sheets.
 5. Read Perrin's sources for 1541 and 1634. Both steps rest on Perrin alone.

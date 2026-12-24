@@ -1,0 +1,46 @@
+{
+  "slug": "counting-from-the-edge-of-the-world",
+  "title": "Counting from the Edge of the World",
+  "stage": "concept",
+  "thesis": "A longitude in the margin of an early printed map was often a copied number before it was a measured one. The Canaries gave mapmakers a shared place to start in name. They did not give them a shared count.",
+  "whyThisSite": "It joins the site's Atlantic piece to its Romanian maps through one line, and reads the margin of a map as evidence.",
+  "concept": {
+    "source": "https://vladsimion.atlassian.net/browse/KAN-592",
+    "logged": "2026-12-23"
+  },
+  "corpus": [
+    {
+      "id": "longitude-sanson-canaries-1656",
+      "title": "Isles Canaries",
+      "maker": "Nicolas Sanson",
+      "year": 1656,
+      "holding": "David Rumsey Map Collection",
+      "sourceUrl": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~294892~90065890",
+      "rights": "CC BY-NC-SA 3.0 by the collection's general terms; credited on the page",
+      "scanQuality": "IIIF image of 7974 x 5320 px; the margin is legible. To be replaced by the author's own sheet",
+      "hero": false
+    },
+    {
+      "id": "longitude-homann-transylvania",
+      "title": "Principatus Transilvaniae",
+      "maker": "Johann Baptist Homann",
+      "year": 1716,
+      "holding": "David Rumsey Map Collection",
+      "sourceUrl": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~306007~90076374",
+      "rights": "CC BY-NC-SA 3.0 by the collection's general terms; credited on the page",
+      "scanQuality": "IIIF image of 11876 x 9119 px; minutes legible in the margin. Undated; 1716 is the library estimate",
+      "hero": true
+    },
+    {
+      "id": "longitude-homann-ottoman-empire",
+      "title": "Imperium Turcicum in Europa, Asia et Africa",
+      "maker": "Johann Baptist Homann",
+      "year": 1716,
+      "holding": "David Rumsey Map Collection",
+      "sourceUrl": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~306011~90076370",
+      "rights": "CC BY-NC-SA 3.0 by the collection's general terms; credited on the page",
+      "scanQuality": "IIIF image of 11747 x 9119 px; degrees legible in the margin. Undated; 1716 is the library estimate",
+      "hero": false
+    }
+  ]
+}
