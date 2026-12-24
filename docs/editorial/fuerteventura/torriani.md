@@ -92,6 +92,7 @@ the page images. The later chapters were not searched. The writing and the visit
 
 | What        | Date                | Evidence                                                                                                                                                                                                                                      |
 | ----------- | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| The order   | 20 May 1587         | Philip II named him inspector of all the fortresses, on the royal and the lordship islands (Rumeu de Armas, _Piraterías_ I, p. 621). Fuerteventura was a lordship island                                                                      |
 | The writing | About 1590          | f. 28v ✓: fra Diego was made a saint by Sixtus V "da doi anni in qua", two years ago. That was in [July 1588](https://sandiegohistory.org/journal/1988/january/year1588/)                                                                     |
 | The visit   | Probably early 1591 | He went with the captain general, Luis de la Cueva, and the bishop. A letter from La Cueva to the king, 6 April 1591, records the visit to Lanzarote. Lobo Cabrera puts Fuerteventura in the same visit                                       |
 | The fire    | 1593                | f. 28v ✓ describes the town with its two churches, and f. 29r ✓ speaks of the danger "every year" from Moors, Turks and English. **Neither mentions a raid or a fire.** For Lanzarote he does tell of the raid and the burnt forts (f. 15r ✓) |
@@ -105,8 +106,10 @@ the page images. The later chapters were not searched. The writing and the visit
   On p. 30 he puts Torriani's reports on the island in the earlier visit, before the raid.
 - **People, f. 29r ✓:** 2,000 souls, of whom only 300 can fight.
 
-**Sources, read online by AI:**
+**Sources, read by AI:**
 
+- Antonio Rumeu de Armas, _Piraterías y ataques navales contra las Islas Canarias_ I (Madrid, 1947), pp. 620-622, on the page images of the author's copy. The
+  rest was searched, not read. Torriani's first stay, on La Palma, began in August 1584 and lasted almost two years (p. 620).
 - Manuel Lobo Cabrera, "El ingeniero militar Próspero Casola y las islas de Lanzarote y Fuerteventura", pp. 17, 20, 24 and 29-30.
   [Memoria de Lanzarote](https://bk.memoriadelanzarote.com/media/docs/items/01C_El_ingeniero_militar_Prospero_Casola.pdf). The volume it belongs to is still to be found.
 - Agustín Pallarés Padilla,
@@ -153,5 +156,6 @@ Torriani_, master's thesis, Universidad de Cantabria, 2021, supervised by Begoñ
    out. The concept page lists four Fuerteventura images without it.
 3. Check in Tous Meliá's atlas, p. 24, why the view of Betancuria may be by Casola.
 4. Have the place names on f. 24v checked.
-5. Find La Cueva's letter of 6 April 1591 in Rumeu de Armas, _Piraterías_, and see whether it names Fuerteventura.
+5. Find La Cueva's letter of 6 April 1591 in Rumeu de Armas, _Piraterías_, **volume II**, and see whether it names Fuerteventura. Volume I ends at 1589 and does not
+   have it. Start near pp. 359-360 of volume II, where a bibliography found online says he dates Torriani's book.
 6. Read Cioranescu's note 1 on p. 87 of the 1959 edition, on Casola's share.

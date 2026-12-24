@@ -51,8 +51,10 @@ Cite the **revised edition**: Cabildo de Fuerteventura, 2008, three volumes cove
 - **Hernández-Rubio Cisneros:** the set is _Fuerteventura_, Cabildo Insular, 1983-1991, two
   volumes. Volume II (ISBN 84-87461-14-X) is probably _Hasta la abolición de los señoríos_, and
   1991 its year. Confirm on a copy.
-- **Rumeu de Armas, _Piraterías y ataques navales_:** published from 1947, five parts. The
-  volume and page for October 1740 are needed.
+- **Rumeu de Armas, _Piraterías y ataques navales_:** published from 1947, five parts. **Volume I (1947) is with the author.** It ends at 1589. Volume II is needed for
+  [Torriani's visit](torriani.md#when-he-was-there), and the volume and page for October 1740.
+- **Casola's _Discurso sobre la fortificación de Fuerteventura_, 8 October 1595:** Simancas, _Mar y Tierra_, leg. 448, printed in _El Museo Canario_ 5 (1882): 338-342
+  (Rumeu de Armas I, p. 174). Not read. It describes the island soon after the raid of 1593.
 - **El Museo Canario, _Canarias en los mapas_:** the exhibition ran from December 2020 to
   February 2021. No printed catalogue found, so it may not exist.
 - **_Le Canarien_, 2003 and 2006 editions:** to obtain. Nothing free was found.
