@@ -1,10 +1,10 @@
 # Longitude zero in the Canaries: a concept (KAN-592)
 
-A companion to _Fuerteventura: From Sea to Land_ (KAN-582), as a separate field note. When to
-write it is decided in KAN-583.
+A companion to the essay _Fuerteventura: From Sea to Land_ (KAN-582), as a separate field note, to be
+written after it (decided in KAN-583).
 
-**Status: drafted by AI, 23 December 2026.** Map readings marked ✓ were made on the
-library's image. A person has to confirm them.
+**Status: drafted by AI, 23 December 2026, and rewritten on 24 December around a new finding.** Map readings
+marked ✓ were made on the library's image. A person has to confirm them.
 
 ## The idea
 
@@ -12,10 +12,26 @@ library's image. A person has to confirm them.
 in the Atlantic.** Ptolemy counted from the Fortunate Isles, because the known world ended
 there. The islands stayed at zero long after that reason had gone.
 
-**Question:** why did maps of Dacia, Transylvania and Wallachia count from the Canaries, and
-what changed when the islands were measured rather than assumed?
+**The scene: in one atlas of 1716, the same town has two longitudes, almost five degrees apart.** Homann's
+atlas puts Sibiu near 47°50' on its map of Transylvania and near 43° on its map of the Ottoman
+Empire. Neither sheet was seen to say what it counts from.
+
+**Question:** what did a longitude tell a reader, if the map did not say where it began and the next map in the
+same book disagreed?
+
+**Possible conclusion, to test and not to assume:** a longitude in a printed margin was often a copied number
+before it was a measured one. The Canaries gave everyone the same starting point in name. They did not
+give everyone the same count.
 
 **Working title:** _Counting from the Edge of the World_.
+
+## Why it belongs here
+
+It joins the site's Atlantic piece to its Romanian maps through one shared line. The Fuerteventura essay ends
+with Tomás López in 1779, unsure where the island lies and taking "un medio prudente". This note starts from that doubt
+and follows it to a town 40 degrees away.
+
+**Room:** Map. **Tier:** field note, so at most 2,500 words and three maps.
 
 ## The story in five steps
 
@@ -32,6 +48,49 @@ what changed when the islands were measured rather than assumed?
 5. **The island becomes a convention.** After Feuillée's voyage of 1724, Ferro is set at exactly 20° west of
    Paris. The real island is about 20°30' west. Zero is now a line in the sea that keeps the
    island's name. Austrian maps used it into the 20th century.
+
+## The finding: Sibiu on Homann's maps
+
+From the conventional Ferro, Sibiu should be at about 41°50'.
+
+| Sheet                                                                                                                          | Sibiu ✓     | Off by |
+| ------------------------------------------------------------------------------------------------------------------------------ | ----------- | ------ |
+| [_Principatus Transilvaniae_, atlas of 1716](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~306007~90076374)       | Near 47°50' | +6°    |
+| [_Imperium Turcicum_, the same atlas](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~306011~90076370) ("Zeben")    | Near 43°    | +1°    |
+| [Hase, _Europa_, Homann heirs, 1743](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~281593~90054614)               | Near 41°40' | 0      |
+| [_Wallachiae atque Moldaviae_, Homann heirs, 1769](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~281662~90054497) | Near 41°40' | 0      |
+
+Hase's sheet draws and letters a _Meridianus Primus_ in the open Atlantic ✓. No island is named beside it.
+
+**This corrects the first version of the concept.** That version said that Sibiu moved six degrees between 1716 and 1769, as measured
+longitudes replaced old ones. The better number was already in the atlas of 1716. So the change was not a
+simple before and after: old and new counts were sold side by side.
+
+### Why the two sheets disagree
+
+| Explanation                                 | For it                                                                                                                                    | What would weaken it                                     |
+| ------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
+| The Transylvania sheet copies an old number | Mercator (1623 printing) and Sanson have the same 47°50'                                                                                  | A stated source for the sheet with a different longitude |
+| The two sheets count from different zeros   | 47°50' would fit a zero some six degrees west of Ferro, nearer the Azores or the Cape Verde Islands. Mercator had moved his to the Azores | Other regional sheets in the atlas that agree with Ferro |
+
+Both can be true: Homann may have copied a number that began with another zero. Sanson's own map of the Canaries starts at Ferro, which
+makes his 47°50' look copied too.
+
+### A check on stretched degrees
+
+The Ottoman sheet can show whether its error comes from a shifted zero or from degrees that are too small. A shifted zero would put every
+town out by the same amount.
+
+| Town on the sheet ✓ | Reads about | From Ferro today | Difference |
+| ------------------- | ----------- | ---------------- | ---------- |
+| Wrocław (Breslau)   | 34°         | 34½°             | -1°        |
+| Otranto             | 37½°        | 36°              | +1°        |
+| Sibiu               | 43°         | 42°              | +1°        |
+| Istanbul            | 51°         | 46½°             | +4½°       |
+| Alexandria          | 55°         | 47½°             | +7½°       |
+
+**The error grows towards the south-east, so on this sheet the degrees are stretched.** Its zero looks close to Ferro. This is the old Mediterranean, too long from
+west to east, still in print in 1716. Allow a degree either way: the meridians were joined by straight lines between the upper and lower margins.
 
 ## Which of the corpus sheets count from the Canaries
 
@@ -55,13 +114,6 @@ last one. Where Sibiu could be placed, it is a useful test: from Ferro it should
 | [Raffelsperger, _Siebenbürgen_, 1841](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~297853~90069447)                            | 40 to 44; Sibiu near 42°    | **Yes**, by the numbers                                                                                                     |
 | Spezialkarte 6169, _Orsova und Turnu-Severin_, 1917 (record `ada-kaleh-spezialkarte-6169`)                                                   | 40, "östlich v. Ferro"      | **Yes, and it says so**                                                                                                     |
 
-**The finding: Sibiu moves six degrees west between 1716 and 1769, on two maps from the same
-firm.** Before that, Mercator, Sanson and Homann all put it near 47°50', so the figure seems to
-have been copied for over a century. Then it falls to about 42°, close to the true distance from
-Ferro. The town did not move. The likely reason is that measured longitudes replaced the
-stretched ones inherited from Ptolemy, but a different zero could also explain part of it.
-That is the scene to build the field note on.
-
 The Sibiu figures were measured against the upper margin of the image, so allow a quarter of a
 degree either way.
 
@@ -69,38 +121,34 @@ degree either way.
 Josephine survey, the 1835 Russian map and Szathmári 1864. Most have no usable image in the
 project. Bartos-Elekes has published on Szathmári's map and its datum: start there.
 
-## The maps it could use
+## The maps to use
 
-At most three, by the field-note rule:
+At most three, by the field-note rule. **Recommended:**
 
-1. **Ruscelli 1561.** Already on the site, credited to the BnF.
-2. **The held Halma sheet after Sanson.** The author's own, so no rights to clear. Its model,
+1. **The held sheet after Sanson, printed in 1705.** It opens the note. Its model,
    [Sanson's _Isles Canaries_ of 1656](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~294892~90065890),
    starts its longitudes at the western edge of the _Isle de Fer_ ✓. The held sheet is a
    re-engraving and has to be read for itself.
-3. **Tomás López, _Carta reducida de las islas de Canaria_, 1780.** The
-   [IGN record](https://www.ign.es/web/catalogo-cartoteca/resources/pdfcards/card024185.pdf)
-   (32-G-9) says it draws the meridians of both El Hierro and the peak of Tenerife. It counts
-   from them on the lower margin, and from London, Paris and Madrid on the upper. One sheet
-   shows the whole argument over zero. Its image terms are not checked.
+2. **Homann, _Principatus Transilvaniae_,** atlas of 1716.
+3. **Homann, _Imperium Turcicum_,** the same atlas.
 
-The two Homann sheets would need a fourth place, or could replace López. Rumsey's
-images have their own terms, to be read first.
+**Left out:** Ruscelli 1561, already on the site and good for a link; and Tomás López, _Carta reducida de las islas de
+Canaria_, 1780. The [IGN record](https://www.ign.es/web/catalogo-cartoteca/resources/pdfcards/card024185.pdf)
+(32-G-9) says it draws the meridians of both El Hierro and the peak of Tenerife. Taking in López, or the maps of 1743 and 1769 as more
+than a passing mention, would make this an essay.
 
-## A gift for the companion piece
-
-Sanson's 1656 map writes **_Baltarhays_ and _Richeroque_** on Fuerteventura ✓. Those are the
-two strongholds in [_Le Canarien_](le-canarien-versions.md), abandoned long before. It also
-draws a bar across the island's narrow part, where the chronicle has its wall. So the printed map
-seems to take its interior from the chronicle, printed in Paris in 1630, and not from a
-survey. If the held sheet repeats these names, that is the strongest thing it can show.
+**Rights:** Rumsey's images are CC BY-NC-SA by its general terms. A public-domain scan of the two Homann sheets would be better, and has
+not been looked for.
 
 ## Limits
 
 - It is a history of a convention, not of who owned the islands.
-- It makes no measurement of map error. That would need a register, and a larger format.
+- **It must not become a study of map error.** The town readings illustrate one scene. A register of them, or a claim about accuracy across
+  the corpus, would make this a research essay. The author should confirm that the two tables above stay on the right side of that line.
+- It does not say who measured Sibiu, or when. That has not been researched.
 - Torriani's Fuerteventura, at 4°8' to 5°23' ([f. 24r](torriani.md)), can be quoted: he was
   counting from the western Canaries in about 1590.
+- What Sanson draws inside Fuerteventura belongs to the essay. See [Sanson's sources](sanson-sources.md).
 
 ## Sources
 
@@ -115,7 +163,8 @@ survey. If the held sheet repeats these names, that is the strongest thing it ca
 
 ## For the author
 
-1. In KAN-583, decide when to write it. **Recommended: after the Fuerteventura note.** They share
-   the held sheet, and this one can then link back.
-2. Photograph the held sheet's margins with KAN-585, including the zero at El Hierro.
-3. Confirm Sibiu on the Mercator, Sanson and two Homann sheets. The finding depends on it.
+1. **Confirm the four Sibiu readings first.** The note depends on them.
+2. Choose the scene: the atlas of 1716, as recommended, or the wider story of the meridian.
+3. Photograph the held sheet's margins with KAN-585, including the zero at El Hierro.
+4. Before writing: look for the zero in the text pages of the 1716 atlas, and read two or three more of its regional sheets.
+5. Read Perrin's sources for 1541 and 1634. Both steps rest on Perrin alone.
