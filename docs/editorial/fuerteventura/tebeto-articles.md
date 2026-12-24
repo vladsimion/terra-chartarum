@@ -43,7 +43,7 @@ Lobo describes the ports on p. 44. Deed numbers are from his index, so the count
 | _Coralejos cala_   | _Corralejo_                    | A wine contract from Gran Canaria shut it to the cargo, and El Roque too. The wine had to enter by Peña Horadada (p. 49)                             |
 | _Puer. de cabras_  | _Río de Cabras_                | Wheat for Gran Canaria, 1580 (p. 35). **That the two are one place is likely, not shown**                                                            |
 | _Taraalejo_        | _Tarajalejo_                   | Goats and sheep for Gran Canaria, early 16th century (p. 45)                                                                                         |
-| None               | _La Herradura_                 | Five deeds. Not on our reading of the map                                                                                                            |
+| _Herradura_        | _La Herradura_                 | Five deeds. On the map it is a cove beside _Peña oradada_                                                                                            |
 
 **What moved through them:** grain, livestock, hides, cheese and orchil went out. Wine, cloth and enslaved people came in, most of the enslaved from Madeira and
 Cape Verde (pp. 44-49). The ships took the island's goods to Tenerife, Gran Canaria, La Palma, Madeira and Cádiz.

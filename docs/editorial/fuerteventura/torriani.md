@@ -51,12 +51,14 @@ Fuerteventura is in the part named `21-41v` (20.7 MB).
   _Montaña roxa_, _Puer. de cabras cala_, _Caletta de fustas_, _Barranco dela torre_,
   _Pozzo negri cala_, _la cueva_, _Gran valle_, _Vel…_ (unclear) _entallada_, _Hineguinama_,
   _Taraalejo_, _la pared_, _Pesquerias_, _el morro_, _casa dela senora_.
+- **Coast, second reading, 24 December 2026:** the first list left out _Roque del mosquito_, _Roque del moro_, _Islote_, _Herradura_, _Roque de mascona_, _Puerto de lajas cala_, _Tegurame_,
+  _Puer. del agujero_, _Plaias_ and _Esquinço_. At least three more names are still unclear.
 - **At _la pared_ ("the wall")** a double dotted line crosses the narrow neck of the island.
   _Le Canarien_ describes a wall across the island
   ([the two versions](le-canarien-versions.md)). That this line is that wall is likely, but
   it is an inference.
 
-**Compared with 1772:** [Ruiz Cermeño's list](ruiz-1772.md#his-harbours-and-torrianis) has 16 harbours, eight of them on this map by name.
+**Compared with 1772:** [Ruiz Cermeño's list](ruiz-1772.md#his-harbours-and-torrianis) has 16 harbours, ten of them on this map by name.
 
 This suits the field note's question well. The coast is crowded with names a sailor or an
 engineer needs, and the interior has three.
