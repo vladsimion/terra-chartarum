@@ -48,6 +48,20 @@ Checks made:
 
 **Not checked:** the census volume itself. It is on Hungaricana, which refused an automated request.
 
+## The figure
+
+`src/components/islands/CartaRubraMethods.astro` draws the result as five bars: the people, then the ink under each rule. It opens the rule,
+what it hides, its use and its claim, and it has the numbers as tables. It draws no map.
+
+**It is not public.** It says "Candidate data" at the top, and its one page is `/previews/carta-rubra/`, which exists only in the private
+preview or with `SHOW_UNRELEASED=1 npm run dev`. `npm run indexing:validate` fails if that page reaches the public build. No essay
+uses the figure yet.
+
+Before it can be used:
+
+- [ ] A person checks the table against the census volume.
+- [ ] The author chooses the essay it belongs to.
+
 ## Rules for any display
 
 - Nothing may be drawn inside a county as if it were a location. The smallest unit is the county.

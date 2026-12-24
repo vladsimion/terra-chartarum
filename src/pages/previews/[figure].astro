@@ -1,0 +1,32 @@
+---
+/**
+ * Figures that are built but not cleared to be shown, for the author to look at.
+ *
+ * There is no path here unless SHOW_UNRELEASED=1, the same gate as held essays, so
+ * the public build has no such page. `indexing:validate` checks that.
+ */
+import PortalLayout from '../../layouts/PortalLayout.astro';
+import CartaRubraMethods from '../../components/islands/CartaRubraMethods.astro';
+import { showUnreleased } from '../../lib/release';
+
+export function getStaticPaths() {
+  return showUnreleased() ? [{ params: { figure: 'carta-rubra' } }] : [];
+}
+---
+
+<PortalLayout
+  title="Preview: Carta Rubra"
+  description="A held figure, for the author to review."
+  noindex
+>
+  <div class="shell preview-page">
+    <h1>Carta Rubra: held figure</h1>
+    <CartaRubraMethods />
+  </div>
+</PortalLayout>
+
+<style>
+  .preview-page {
+    padding-block: clamp(2rem, 5vw, 4rem);
+  }
+</style>
