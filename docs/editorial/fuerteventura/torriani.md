@@ -9,7 +9,7 @@ of the manuscript. The place names need checking by someone who reads the hand.
 
 **The manuscript is online, free to reuse, and has a map of the whole island that the
 concept page does not list.** It is on f. 24v: coastline, relief, Betancuria, two other
-inland places and about thirty coastal names. It is the best third map for the field note.
+inland places and 37 coastal names. It is the best third map for the field note.
 
 ## The manuscript
 
@@ -164,7 +164,7 @@ Torriani_, master's thesis, Universidad de Cantabria, 2021, supervised by Begoñ
 
 ## For the author
 
-1. Decide in KAN-583 whether f. 24v becomes the third map.
+1. Done on 24 December 2026 (KAN-583): f. 24v is the third map. It is shown beside López's map of 1779 ([figure log](figures.md)).
 2. Check in the 1959 PDF whether the map on f. 24v is reproduced, and which captions are left
    out. The concept page lists four Fuerteventura images without it.
 3. Check in Tous Meliá's atlas, p. 24, why the view of Betancuria may be by Casola. Casola's own words are now read in full.

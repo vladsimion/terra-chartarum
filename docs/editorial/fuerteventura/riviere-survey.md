@@ -68,10 +68,10 @@ Until this is checked, write "attributed to Claudio de Lisle and Manuel Hernánd
 **Tomás López's printed map of 1779 is the nearest thing to the sheet that is open to all.** His note on the map says that for this island "se tuvieron presentes los Mapas Topograficos levantados por el Ingeniero en
 Gefe D. Antonio de Riviere, en compañia de otros Ingenieros subalternos": he had before him the maps surveyed by Riviere and the engineers under him. He lists other sources too, so it is not a pure copy.
 
-- [Bern, Ryhiner Collection](https://ryhiner.ub.unibe.ch/en/world/location/2896): the sharpest copy, 6,916 pixels wide. Its terms of use have not been checked.
+- [Bern, Ryhiner Collection](https://ryhiner.ub.unibe.ch/en/world/location/2896): the sharpest copy, 6,916 pixels wide. It has the Public Domain Mark ([record](https://doi.org/10.3931/e-rara-132288)).
 - [CSIC, Biblioteca Tomás Navarro Tomás, Madrid](https://simurg.csic.es/view/1136509): offered under CC BY-NC-SA 4.0. 38.5 x 45.5 cm.
 - AI read the coast and compared it with [Ruiz's harbours of 1772](ruiz-1772.md#his-harbours-and-the-1740s-survey). It has roads, villages, ravines and hills too, which have not been listed.
-- It could stand in for the 1740s sheet as a picture, if the caption says what it is.
+- **Decided by Vlad Simion, 24 December 2026:** it stands in for the 1740s sheet in the essay, side by side with Torriani's map. The caption must say what it is. See the [figure log](figures.md).
 
 ## The edition and its reviews
 
@@ -101,4 +101,3 @@ Gefe D. Antonio de Riviere, en compañia de otros Ingenieros subalternos": he ha
 2. Ask the Centro Geográfico del Ejército for its reproduction terms. None were found.
 3. In the 2018 atlas, see how Tous Meliá divides the work between De Lisle and Hernández, and whether he knows Bonito's letter.
 4. At the Archivo General Insular, ask for the 2018 atlas. It was presented there.
-5. Decide whether López's map of 1779 should be shown in place of the 1740s sheet, and check the Bern library's terms.

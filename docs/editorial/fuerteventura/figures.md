@@ -1,0 +1,41 @@
+# Fuerteventura: figure log (KAN-582)
+
+**Status: drafted by AI, 24 December 2026.** A person should check the readings and the numbered places against the source images.
+
+**Decision by Vlad Simion, 24 December 2026:** the essay shows Torriani's map and López's map of 1779 side by side. López stands in for the
+[1740s survey sheet](riviere-survey.md), which is still unseen. Torriani stays the third map, as decided on KAN-583.
+
+| #   | File in `docs/editorial/fuerteventura/figures/` | What it shows                                                                 | Its role in the argument                         |
+| --- | ----------------------------------------------- | ----------------------------------------------------------------------------- | ------------------------------------------------ |
+| 1   | `torriani-lopez-as-drawn.jpg`                   | Both maps as they stand on the page                                           | An empty interior, then a full one               |
+| 2   | `torriani-lopez-north-up.jpg`                   | Both with north at the top and at the same length. Twelve shared names marked | The names on the coast last for almost 200 years |
+
+## The two maps
+
+| Map                                                                       | Date               | Holder and number                                                                       | Rights                                                                                     |
+| ------------------------------------------------------------------------- | ------------------ | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| Torriani, _Descrittione et historia del regno de l'isole Canarie_, f. 24v | About 1590 to 1594 | [Coimbra, Biblioteca Geral, Ms. 314](https://am.uc.pt/item/46770)                       | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Credit, and say what was changed |
+| Tomás López, _Mapa de la Isla de Fuerteventura_                           | Madrid, 1779       | [Universitätsbibliothek Bern, MUE Ryh 7612 : 30](https://doi.org/10.3931/e-rara-132288) | [Public Domain Mark](https://creativecommons.org/publicdomain/mark/1.0/)                   |
+
+Bern asks, as a courtesy, for the maker, the holder and the permanent link in the credit, and for the address of the page that uses the image.
+
+## Draft captions
+
+1. Fuerteventura on two maps. Leonardo Torriani, about 1590 to 1594, names 37 places on the coast and three inland. Tomás López, 1779, working partly from the military survey of the 1740s,
+   adds villages, roads and ravines.
+2. The same coast with north at the top. Torriani's leaf is turned 28 degrees and the two islands are drawn to the same length. The numbers mark twelve names that are on both maps.
+
+**Do not write that figure 1 or 2 shows the 1740s survey.** López used it with other sources.
+
+## Draft alt text
+
+1. Two maps of Fuerteventura side by side. On the left, a brown ink drawing of a long island lying across the page, crowded with names along the coast. On the right, a printed map of the island running from
+   lower left to upper right, with hills, roads and villages inland.
+2. The same two maps, both with north at the top. Twelve red numbers follow the coast in the same order on each.
+
+## When the essay is built
+
+- The pictures are kept here, not in `public/`, because the essay does not exist yet. Files in `public/` are published at once.
+- **On a phone the names are too small.** Set the two maps as separate images that stack, with the title, key and credits as real text on the page.
+- What was done to the images: Torriani's leaf was turned and scaled for figure 2. López's scan was cut to the sheet, without the library's colour bar. The numbers were added. Nothing was retouched.
+- The numbers sit on the coast at each name. They were placed by eye.
