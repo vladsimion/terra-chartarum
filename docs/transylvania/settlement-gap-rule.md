@@ -106,11 +106,34 @@ A repeat that has too few sites to run is reported as not run. It does not count
 
 ### Leads for the missing lists
 
-Searched on 24 December 2026. **None of these books or articles has been opened**, so none is a chosen source yet.
+Searched on 24 December 2026. None of the works in this table has been opened, so
+none is a chosen source yet. The Transylvanian list was found and read the same day; see below.
 
 | Gap                   | Lead                                                                                                                            | What is known                                                                                                                                                                                                                                                                                       |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | North-west, 271-450   | R. Gindele, _Die Entwicklung der kaiserzeitlichen Siedlungen im Barbaricum im nordwestlichen Gebiet Rumäniens_ (Satu Mare 2010) | Stanciu ([2019](https://ephemerisnapocensis.arheologie-istoriaartei-cluj.ro/Articles/Articles%202019/01_EN_2019.pdf), p. 15, n. 25) cites it for excavations in 77 settlements. They are of the 2nd to 4th centuries, so only the phases after 271 count, and the 5th century needs another source. |
 | North-west, 650-1100  | C. Cosma, _Vestul şi nord-vestul României în secolele VIII-X d. H._ (Cluj-Napoca 2002)                                          | Listed in the author's [CV](https://acad-cj.ro/acte/scosaar/conducatori/Cosma_C%C4%83lin_CV.pdf). By its title it leaves out the later 7th and the 11th centuries. Whether it has a site list is not known.                                                                                         |
-| Transylvania, 450-650 | Rustoiu, "Habitatul în Transilvania în a doua jumătate a secolului al V-lea şi prima jumătate a secolului al VI-lea"            | [Online](https://arheologie.ulbsibiu.ro/publicatii/bibliotheca/relatii%20interetnice%20in%20transilvania/4%20rustoiu/articol1.htm), but the site was down. By its title it stops about 550.                                                                                                         |
 | Transylvania, 450-650 | C. Cosma, "Aşezări şi tipuri de locuinţe în spaţiul Transilvaniei intracarpatice în secolele V-VI d. Ch."                       | Listed in the same CV. No copy online was found.                                                                                                                                                                                                                                                    |
+
+### Found: a settlement list for Transylvania, 455 to 567
+
+G. T. Rustoiu, "Habitatul în Transilvania în a doua jumătate a secolului al V-lea şi prima jumătate a secolului al
+VI-lea", in Z. K. Pinter, I. M. Ţiplic and M. E. Ţiplic (eds), _Relaţii interetnice în Transilvania (secolele VI-XIII)_
+(Bucharest 2005), pp. 39-84. The author of this project supplied the volume; AI read the chapter on 24 December 2026.
+**Proposed as the source for this period, not yet accepted.**
+
+- **What it lists:** 111 settlements (pp. 52-64), with the place, how each was found, what was found, and references. The
+  running text says 114 on p. 43 and 111 in the English abstract. Cemeteries and stray grave goods are left out on purpose.
+- **Excavated:** 31, by the abstract, against 49 found on the surface. The remaining 31 are not explained there; many
+  entries give no method.
+- **Area:** the former Roman province inside the Carpathians, not all of modern Transylvania (p. 40).
+- **Dates:** 455 to 567, the years of the Gepid kingdom (p. 40). **567 to 650 is still not covered.**
+- **Its filter is strict.** Sites dated only broadly, such as "4th to 6th century" or "5th to 7th century", are left out
+  (p. 40). Under condition 2, the same filter must be applied to Horedt and to Gáll and others.
+- **Surface finds lean on one county.** Many entries are in Bistriţa-Năsăud, mostly fieldwalked by one archaeologist, C. Gaiu.
+  This is why only excavated sites are counted.
+
+**In the same volume, for the north-west after 650:** D. Băcueţ-Crişan, "Depresiunea Silvaniei în secolele VII-XI", pp.
+85-109. It counts 88 sites from the later 7th to the 11th century, most known from surface finds only. It covers one basin in
+Sălaj county, and its list (pp. 100-101) gives names without dates or methods. It cannot serve as the source for the region. It
+calls Cosma 2002 a doctoral study of the north-west.
