@@ -167,3 +167,5 @@ full, the limits for 455 to 567 are:
 **What this means.** With 31 sites in 455 to 567, the rule gives "no gap" whenever the total is 278 or fewer. The likely
 answer for those years can therefore be guessed already, before the filters and repeats. The rule for those years is not a blind test, and the
 essay must say so. Nothing has been counted for 271 to 450.
+
+**The author confirmed the rule again on 24 December 2026,** after reading this correction. The rule is unchanged.
