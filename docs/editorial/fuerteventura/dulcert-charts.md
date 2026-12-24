@@ -49,6 +49,24 @@ the same hand or workshop".
 Do not build on it. Trapero reads it as "great fortune". Quartapelle reads it as "bad luck",
 from Dante and Petrarch. The concept already leaves derivations out (D4).
 
+## The name before the conquest
+
+Luis Maffiotte (1899) makes one point that still helps. Some writers held that the island was called Fuerteventura because it was hard to conquer. **That cannot be right: the name is on
+charts and in a book from before the conquest** (p. 263). He gives:
+
+| Source                    | Name, as he prints it                                          |
+| ------------------------- | -------------------------------------------------------------- |
+| Dulcert, 1339             | _forte ventura_                                                |
+| _Libro del conosçimiento_ | _forte ventura_, in all three manuscripts he compares (p. 259) |
+| Pizzigano, 1367           | _La Forte Ventura_, _forte vennira_                            |
+| Catalan Atlas, 1375       | _fort uentuva_                                                 |
+
+He lists four forms for three maps, so which form belongs to Pizzigano is not certain. Check the charts before quoting any of them.
+
+**The _Libro del conosçimiento_** is an anonymous Spanish travel book of the 14th century. The manuscript he prints names 26 islands and says that only three had people: Canaria, Lanzarote and
+Fuerteventura (pp. 230-231). He does not trust this. He doubts that the friar made the journey, and suspects that the copies were changed (pp. 296-298). **Use it for the name, not as evidence of
+who lived there.** His article is of 1899. Later work on the book was not searched.
+
 ## Hamy, 1887
 
 Read in machine-read text ([scan](https://tpsalomonreinach.mom.fr/files/original/81a05c2d561312a68fe71b31db03215ea87ebe7b.pdf)).
@@ -79,10 +97,11 @@ been read.** As a comparison it shows how much was learned in 36 years.
   [riull.ull.es](https://riull.ull.es/xmlui/handle/915/6143). Names, pp. 17-21.
 - Campbell, Tony. [Portolan chart attributions](http://www.maphistory.info/PortolanAttributions.html),
   entry 10.
+- Maffiotte, Luis. "Nombres de las Canarias en el siglo XIV." _El Museo Canario_ 6 (1899): 226-231, 258-264, 290-298. Read by AI on the author's scan.
 - Hamy, Ernest-Théodore. _La mappemonde d'Angelino Dulcert, de Majorque (1339)._ Paris, 1887.
 
 ## For the author
 
 1. Open the 1339 chart on Gallica and confirm the name and outline.
 2. Confirm the shelfmark: sources give B 696, and Gallica's current form was not checked.
-3. Look at the island on the Catalan Atlas.
+3. Look at the island on the Catalan Atlas, and read how it spells the name.

@@ -2,8 +2,8 @@
 
 For the field note _Fuerteventura: From Sea to Land_ (KAN-582).
 
-**Status: drafted by AI, 24 December 2026. The report itself has not been read.** It was printed in _El Museo Canario_ 5 (1882): 338-342, and no copy was found online
-that AI could open. Everything here is what two historians say it says. Their quotations are marked as quotations.
+**Status: drafted by AI, 24 December 2026. The report itself has not been read.** The reference is _El Museo Canario_ 5 (1882): 338-342, but those pages are
+[hard to find](#where-the-printed-text-is). Everything here is what two historians say the report says. Their quotations are marked as quotations.
 
 - **RA:** Antonio Rumeu de Armas, _Piraterías y ataques navales_, on scans of the author's copy: volume III, part 1, pp. 111-112, unless another is given.
 - **LC:** Manuel Lobo Cabrera, "El ingeniero militar Próspero Casola y las islas de Lanzarote y Fuerteventura", pp. 29-37.
@@ -68,8 +68,20 @@ He toured the island with its lord, Gonzalo de Saavedra the younger, local men a
 He still speaks of the town "and its two churches" as something an enemy could burn, two years after the fire (LC, p. 32, in LC's words). So a text that mentions two churches
 is not, by that alone, from before 1593.
 
+## Where the printed text is
+
+AI checked the author's scans of volumes V (1882) and VI (1899) of _El Museo Canario_.
+
+- **Volume V lacks the pages.** The scan goes from p. 320 to the index on p. 353. The index lists the report: "Discurso sobre la fortificación de la isla de
+  Fuerteventura en Canarias, de 8 de Octubre de 1595, por Próspero Casola encargado de las dichas obras, 338".
+- **The issue was never published in 1882.** The last one in the scan is no. 57, of 22 July. In 1899 the editor wrote of the originals for "el número que no llegó á
+  publicarse" (VI, p. 3), and a contributor still had proofs of his column for the issue of 7 August 1882 (VI, p. 29).
+- **Volume VI does not print it.** It opens with a new no. 58, of 7 January 1899, which carries work left over from 1882. Casola is not there, nor in that volume's index.
+- **Our inference:** pp. 321-352 survive only as proofs or unissued sheets. Rumeu de Armas saw a copy, since he cites pp. 338-342. Another library's volume V may well lack them too.
+
 ## For the author
 
-1. Get _El Museo Canario_ 5 (1882): 338-342. Check the sentence about the model, and what comes before and after it.
-2. Two other printed sources that LC cites (p. 30, n. 54): Pinto de la Rosa, _Apuntes_, pp. 132-133, and Tous Meliá, _Visita_, pp. 117-118.
+1. **Try the other two printed sources first.** LC cites them for the same report (p. 30, n. 54): Pinto de la Rosa, _Apuntes_, pp. 132-133, and Tous Meliá, _Visita_, pp. 117-118.
+   Check the sentence about the model, and what comes before and after it.
+2. Ask the library of El Museo Canario in Las Palmas for pp. 338-342 of volume V, from the proofs of August 1882. The manuscript is at Simancas, _Mar y Tierra_, leg. 448.
 3. Ask the archive of the Casa Condal de la Vega Grande whether Casola's plans of the island and the caves survive.
