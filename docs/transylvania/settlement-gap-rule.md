@@ -28,7 +28,7 @@ A region is graded only if all three hold. Otherwise its answer is "cannot tell"
 | Transylvania | Horedt, not read; Lăzărescu for the upper Someș only | Rustoiu, 455 to 567 only | Gáll and others, from 600 |
 | North-west   | **None chosen**                                      | Stanciu, to about 625    | **None chosen**           |
 
-The annex of Gáll and others covers the nine Transylvanian counties and none of the north-west. Once Horedt has been read, 271-450 can be compared with 650-1100 in Transylvania. The period most in dispute, 450 to 650, has a list for 455 to 567 only; how to count it is the open question at the end.
+The annex of Gáll and others covers the nine Transylvanian counties and none of the north-west. Once Horedt has been read, 271-450 can be compared with 650-1100 in Transylvania. The period most in dispute, 450 to 650, has a list for 455 to 567 only, and is counted by [the addition at the end](#addition-a-period-that-is-only-partly-covered).
 
 ## What is counted
 
@@ -42,7 +42,7 @@ The annex of Gáll and others covers the nine Transylvanian counties and none of
 
 ## The calculation
 
-Take the number of settlements in the tested period, `x`, and in all the periods compared, `n`. With `L` the
+Years are counted only where a source covers them (see [the addition](#addition-a-period-that-is-only-partly-covered)). Take the number of settlements in the tested period, `x`, and in all the periods compared, `n`. With `L` the
 length of the tested period and `R` the total length of the others, a rate exactly half that of the others would put
 a share `p = 0.5L / (0.5L + R)` of the sites in the tested period.
 
@@ -136,14 +136,24 @@ VI-lea", in Z. K. Pinter, I. M. Ţiplic and M. E. Ţiplic (eds), _Relaţii inter
 Sălaj county, and its list (pp. 100-101) gives names without dates or methods. It cannot serve as the source for the region. It
 calls Cosma 2002 a doctoral study of the north-west.
 
-## Open question: a period that is only partly covered
+## Addition: a period that is only partly covered
 
-**Raised by AI on 24 December 2026, after Rustoiu was accepted. Waiting for the author.** The approved rule does not say what
-to do when a source covers part of a period. Rustoiu covers 112 of the 200 years from 450 to 650. Dividing those sites by 200
-years would make settlement look thinner than it was.
+**Approved by Vlad Simion on 24 December 2026.** Raised by AI the same day, after Rustoiu was accepted, because the rule did not
+say what to do when a source covers part of a period.
 
-**Proposed addition:** rates use only the years that a source covers. The tested stretch is then named by those years (455 to
-567, not 450 to 650), and the answer says nothing about the rest. If the author prefers condition 1 read strictly, the answer for
-450 to 650 stays "cannot tell" until 567 to 650 has a list.
+**Rates use only the years that a source covers.** `L` and `R` in the calculation are covered years. The tested stretch is named
+by those years, and the answer says nothing about the rest. Condition 1 is then met for the covered years only.
 
-This question came up after the number of excavated sites in Rustoiu (31) was known. No other period has been counted.
+Rustoiu covers 112 of the 200 years from 450 to 650. Dividing by 200 would make settlement look thinner than it was. The result
+will be given for 455 to 567, and 567 to 650 stays "cannot tell" until it has a list. If the other two periods are covered in
+full, the limits for 455 to 567 are:
+
+| Sites in all | Gap if          | No gap if  |
+| ------------ | --------------- | ---------- |
+| 30           | cannot be shown | 6 or more  |
+| 40           | 0               | 7 or more  |
+| 60           | 1 or fewer      | 10 or more |
+| 80           | 2 or fewer      | 12 or more |
+| 100          | 3 or fewer      | 14 or more |
+
+This was decided after the number of excavated sites in Rustoiu (31) was known. No other period had been counted.
