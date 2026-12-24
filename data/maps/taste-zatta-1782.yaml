@@ -1,0 +1,37 @@
+# The Taste of a Place (KAN-537). Held with its essay.
+
+id: taste-zatta-1782
+releaseAt: '2099-01-01'
+room: map
+secondaryRooms:
+  - earth
+title: "L'Isola di Sicilia divisa nelle sue valli"
+year: 1782
+essaySlug: the-taste-of-a-place
+region: Sicily
+coords: [14.2, 37.55]
+blurb: 'Keeps the vineyard label at Etna and sets two unmarked barrels on the shore of its title scene.'
+cartographer: 'Antonio Zatta'
+publisher: 'Antonio Zatta, Venice'
+edition: '1782'
+medium: Engraved map
+custody: institutional
+repository: 'David Rumsey Map Collection'
+repositoryId: '11598.191'
+sourceUrl: https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~295436~90066580
+rightsStatement: 'CC BY-NC-SA 3.0'
+attribution: 'David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries'
+images:
+  - src: /images/the-taste-of-a-place/zatta-barrels.jpg
+    alt: "The title scene of Zatta's map: a stone tablet, a ship at anchor, cut wheat, and two barrels with nothing written on them."
+    credit: 'David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries; detail'
+    license: 'CC BY-NC-SA 3.0'
+    iiif: https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~295436~90066580/info.json
+uncertainties:
+  - field: attribution
+    question: 'Nothing says what the barrels in the title scene hold.'
+    wouldResolve: "A description of the plate by Zatta's workshop."
+tags:
+  - Sicily
+  - wine
+  - vineyards

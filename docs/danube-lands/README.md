@@ -139,12 +139,14 @@ To record that you have read a page, set `locator_state` to `verified` and fill 
 release. Then the layer needs an asset, a registration and a Handbook record: see
 [Adding a layer](../adding-a-layer.md).
 
-- **Princely seats.** Confirm the coordinates of Siret, Pitești, Gherghița, Târgșor and
-  Slatina. Decide the bounds flagged in the archived plan. Copies of DRH B
+- **Princely seats.** The five points (Siret, Pitești, Gherghița, Târgșor and Slatina) are
+  confirmed. Decide the bounds flagged in the archived plan. Copies of DRH B
   vols. XI (1593 to 1600) and XXVII to XLII (1639 to 1657) were found on 23 December 2026:
-  decide whether to draw the candidate intervals in the [plan](princely-seats-plan.md). Vols.
+  the author approved the six candidate intervals in the [plan](princely-seats-plan.md) on 24
+  December 2026, each to be added once its first and last charters are read on the page. Vols.
   IX, X, XII to XX and XXVI are still missing.
-- **Vlach mentions.** Choose an edition of Anonymus. Fill in `form` from the page. Give
+- **Vlach mentions.** The edition of Anonymus is chosen: Endlicher (1849) for
+  the Latin and Rady (2009) for the English. Add its rows once the author has confirmed the passages. Fill in `form` from the page. Give
   the towns coordinates from a cited source: no mention has a located place yet.
 - **River names.** Find a form for the Someș, which has none. Add the other scholars'
   derivations: all eight so far come from Drăganu (1933). Decide whether the Maris,

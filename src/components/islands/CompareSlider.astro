@@ -76,7 +76,8 @@ const clamped = Math.max(0, Math.min(100, start));
       fromClientX(e.clientX);
     });
     stage.addEventListener('pointermove', onMove);
-    window.addEventListener('pointerup', () => (dragging = false));
+    for (const end of ['pointerup', 'pointercancel'])
+      window.addEventListener(end, () => (dragging = false));
 
     handle.addEventListener('keydown', (e) => {
       const now = Number(handle.getAttribute('aria-valuenow')) || 0;
@@ -120,7 +121,8 @@ const clamped = Math.max(0, Math.min(100, start));
     border: 1px solid var(--line);
     border-radius: var(--radius);
     background: var(--panel);
-    touch-action: none;
+    /* A vertical swipe scrolls the page; only a sideways one moves the handle. */
+    touch-action: pan-y;
     user-select: none;
   }
   .cmp-layer {

@@ -264,6 +264,7 @@ TABLES = {
     "treaty_frontier_sources": f"{REFERENCE}/treaty-frontier-sources.csv",
     "carta_rubra_sources": f"{REFERENCE}/carta-rubra-sources.csv",
     "carta_rubra_claims": f"{REFERENCE}/carta-rubra-claims.csv",
+    "carta_rubra_census": f"{REFERENCE}/carta-rubra-census-1910.csv",
     "nomen_errans_witnesses": f"{REFERENCE}/nomen-errans-witnesses.csv",
     "nomen_errans_atlas_states": f"{REFERENCE}/nomen-errans-atlas-states.csv",
     "acquisition_dossiers": f"{REFERENCE}/acquisition-dossiers.csv",
@@ -293,6 +294,7 @@ V1_QA_AUDIT = f"{REFERENCE}/cnd-v1-qa.json"
 PILOT_MANIFEST = f"{PILOT}/pilot-manifest.json"
 SOURCE_LEDGER_MANIFEST = f"{REFERENCE}/source-ledger-manifest.json"
 RESEARCH_PACKAGE_MANIFEST = f"{REFERENCE}/research-package-manifest.json"
+CARTA_RUBRA_METHODS = f"{REFERENCE}/carta-rubra-methods.json"
 BORROCZYN_GEOREFERENCING = f"{REFERENCE}/borroczyn-georeferencing.json"
 
 
@@ -1929,6 +1931,90 @@ def validate_carta_rubra_package(errors: list[str]) -> None:
             errors.append(f"{label}: high-importance claims require a locator and review status")
 
 
+def validate_carta_rubra_methods(errors: list[str]) -> None:
+    """KAN-355: one table for every method, and no claim finer than the table."""
+    path = DATA / CARTA_RUBRA_METHODS
+    if not path.exists():
+        errors.append(f"missing Carta Rubra methods: {path.relative_to(DATA)}")
+        return
+    config = json.loads(path.read_text(encoding="utf-8"))
+    label = "carta-rubra-methods"
+    rows = _read("carta_rubra_census", errors)
+    parts = ("romanian", "hungarian", "german", "other")
+    seen: dict[str, dict[str, dict[str, str]]] = {}
+    for row in rows:
+        name = f"carta-rubra-census-1910[{row['unit_id']}/{row['settlement_class']}]"
+        if not row["unit_id"].startswith("crc-") or not SLUG.match(row["unit_id"]):
+            errors.append(f"{name}: unit_id must be a crc- slug")
+        if row["settlement_class"] not in {"rural", "urban"}:
+            errors.append(f"{name}: settlement_class must be rural or urban")
+        if row["frontier_split"] not in {"yes", "no"}:
+            errors.append(f"{name}: frontier_split must be yes or no")
+        if not row["locator"]:
+            errors.append(f"{name}: locator is required")
+        numbers = ("area_km2", "population", *parts)
+        if any(not row[key].isdigit() for key in numbers):
+            errors.append(f"{name}: areas and people must be whole numbers, as printed")
+            continue
+        residual = int(row["population"]) - sum(int(row[key]) for key in parts)
+        if str(residual) != row["parts_residual"]:
+            errors.append(f"{name}: parts_residual must be {residual}")
+        by_class = seen.setdefault(row["unit_id"], {})
+        if row["settlement_class"] in by_class:
+            errors.append(f"{name}: duplicate row")
+        by_class[row["settlement_class"]] = row
+    for unit_id, by_class in seen.items():
+        if set(by_class) != {"rural", "urban"}:
+            errors.append(f"carta-rubra-census-1910[{unit_id}]: needs a rural and an urban row")
+        elif by_class["rural"]["area_km2"] != by_class["urban"]["area_km2"]:
+            errors.append(f"carta-rubra-census-1910[{unit_id}]: the two rows disagree on area")
+
+    source = config.get("source", {})
+    stat_ids = {
+        row["source_id"] for row in _read("carta_rubra_sources", errors)
+        if row["source_type"] == "statistical_table"
+    }
+    if source.get("statisticalSourceId") not in stat_ids:
+        errors.append(f"{label}: statisticalSourceId must resolve to a statistical_table")
+    if source.get("table") != TABLES["carta_rubra_census"]:
+        errors.append(f"{label}: every method must read the one census table")
+    whole = [row for row in rows if row["population"].isdigit() and row["area_km2"].isdigit()]
+    published = source.get("publishedTotals", {})
+    sums = {
+        "population": sum(int(r["population"]) for r in whole),
+        "ruralPopulation": sum(
+            int(r["population"]) for r in whole if r["settlement_class"] == "rural"),
+        "urbanPopulation": sum(
+            int(r["population"]) for r in whole if r["settlement_class"] == "urban"),
+        "areaKm2": sum(int(r["area_km2"]) for r in whole if r["settlement_class"] == "rural"),
+    }
+    for key, value in sums.items():
+        if published.get(key) != value:
+            errors.append(f"{label}: rows give {key} {value}, the source prints {published.get(key)}")
+
+    frontier = config.get("frontier", {})
+    segments = {row["segment_id"] for row in _read("treaty_frontier", errors)}
+    if frontier.get("segmentId") not in segments:
+        errors.append(f"{label}: frontier segmentId does not resolve")
+    if {"geometry", "coordinates"} & set(frontier):
+        errors.append(f"{label}: refer to the shared frontier layer; do not copy its geometry")
+
+    methods = config.get("methods", [])
+    if len({method.get("id") for method in methods}) != len(methods) or len(methods) < 2:
+        errors.append(f"{label}: at least two distinct methods are required")
+    for method in methods:
+        name = f"{label}[{method.get('id')}]"
+        for field in ("label", "transformation", "hides", "historicalUse", "claim"):
+            if not method.get(field):
+                errors.append(f"{name}: {field} is required")
+        if method.get("basis") not in {"area", "people"}:
+            errors.append(f"{name}: basis must be area or people")
+        if method.get("population") not in {"all", "urban"}:
+            errors.append(f"{name}: population must be all or urban")
+    if config.get("reviewStatus") not in SOURCE_LEDGER_REVIEW_STATES:
+        errors.append(f"{label}: reviewStatus is not recognised")
+
+
 def validate_borroczyn_package(errors: list[str]) -> None:
     """KAN-357: a bounded seam and typed sources, without city-wide claims."""
     rows = _read("borroczyn_seam_sources", errors)
@@ -3140,6 +3226,7 @@ def validate_inputs() -> list[str]:
     validate_hiatus_timeline(errors)
     validate_treaty_frontier_sources(errors)
     validate_carta_rubra_package(errors)
+    validate_carta_rubra_methods(errors)
     validate_borroczyn_package(errors)
     validate_borroczyn_georeferencing(errors)
     name_use_states = {

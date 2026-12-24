@@ -1,0 +1,37 @@
+# The Taste of a Place (KAN-537). Held with its essay.
+
+id: taste-cantelli-1682
+releaseAt: '2099-01-01'
+room: map
+secondaryRooms:
+  - earth
+title: 'Isola e Regno di Sicilia'
+year: 1682
+essaySlug: the-taste-of-a-place
+region: Sicily
+coords: [14.2, 37.55]
+blurb: 'The earliest map in the group to letter a vineyard district: Vigne de Catanesi, beside Catania.'
+cartographer: 'Giacomo Cantelli'
+publisher: 'Giovanni Giacomo de Rossi, Rome'
+edition: '1682'
+medium: Engraved map
+custody: institutional
+repository: 'David Rumsey Map Collection'
+repositoryId: '11438.123'
+sourceUrl: https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~290609~90067227
+rightsStatement: 'CC BY-NC-SA 3.0'
+attribution: 'David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries'
+images:
+  - src: /images/the-taste-of-a-place/cantelli-vigne.jpg
+    alt: "Cantelli's map around Etna, with the words Vigne de Catanesi rising from the coast beside Catania."
+    credit: 'David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries; detail'
+    license: 'CC BY-NC-SA 3.0'
+    iiif: https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~290609~90067227/info.json
+uncertainties:
+  - field: attribution
+    question: 'Cantelli names Fazello among his authorities, and the label probably comes from him. The engraver Francesco Donia, of Messina, is another possible route.'
+    wouldResolve: 'A document on how the plate was compiled.'
+tags:
+  - Sicily
+  - wine
+  - vineyards

@@ -1,0 +1,37 @@
+# The Taste of a Place (KAN-537). Held with its essay.
+
+id: taste-delisle-1717
+releaseAt: '2099-01-01'
+room: map
+secondaryRooms:
+  - earth
+title: "Carte de l'Isle et Royaume de Sicile"
+year: 1717
+essaySlug: the-taste-of-a-place
+region: Sicily
+coords: [14.2, 37.55]
+blurb: 'Divides Etna into three belts and letters the lowest Regione Pedemontana ou Vignes de Catane. An inset shows Malta.'
+cartographer: 'Guillaume Delisle'
+publisher: 'Guillaume Delisle, Paris'
+edition: '1717'
+medium: Engraved map
+custody: institutional
+repository: 'David Rumsey Map Collection'
+repositoryId: '4764.061'
+sourceUrl: https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~2891~300023
+rightsStatement: 'CC BY-NC-SA 3.0'
+attribution: 'David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries'
+images:
+  - src: /images/the-taste-of-a-place/delisle-vignes.jpg
+    alt: "Delisle's map of Etna, with Regione Pedemontana ou Vignes de Catane lettered in an arc along the foot of the mountain."
+    credit: 'David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries; detail'
+    license: 'CC BY-NC-SA 3.0'
+    iiif: https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~2891~300023/info.json
+uncertainties:
+  - field: attribution
+    question: 'How the vineyard label reached Delisle is not known.'
+    wouldResolve: "Delisle's working papers, or an intermediate map with the same wording."
+tags:
+  - Sicily
+  - wine
+  - vineyards

@@ -7,42 +7,37 @@ Three rules apply:
 
 - A bibliographic fact comes from a catalogue record or a title page, never from memory.
 - A page reference stays `pending` until a person has read the page.
-- The tiers (A to G, [framework](../handbook/framework.md)) were proposed by AI on 16
-  December 2026. They are proposals until the author confirms them. A tier G source needs
+- The tiers are A to G ([framework](../handbook/framework.md)). A tier G source needs
   a bias audit before a research essay cites it.
 
 ## Recorded in `sources.csv`
 
-| Source                                           | Edition                          | Tier | Still open                                                                   |
-| ------------------------------------------------ | -------------------------------- | ---- | ---------------------------------------------------------------------------- |
-| Theophylact Simocatta                            | de Boor, 1887                    | D    | Tier D or E: he wrote about forty years after 587                            |
-| Theophanes                                       | de Boor, 1883-1885               | E    | Follows Theophylact, so the two count as one witness for 587                 |
-| Kekaumenos, _Strategikon_                        | Wassiliewsky and Jernstedt, 1896 | D    | His account of the Vlachs' origin (ch. 187, p. 74) weighs as E               |
-| Skylitzes, in Cedrenus                           | Bekker, 1839                     | E    | Whether to cite a modern critical edition instead                            |
-| Kinnamos                                         | Meineke, 1836                    | D    | The same                                                                     |
-| Niketas Choniates                                | Bekker, 1835                     | D    | The same                                                                     |
-| Anna Komnene, _Alexiad_                          | Reifferscheid, 1884              | D    | The same; and tier D or E, about fifty years after the events                |
-| Sulzer, _Geschichte_                             | Vienna, 1781-1782, 3 vols        | G    | [Audit](bias-audit/wp6-sulzer-1781-ii-1.md) unscored                         |
-| Roesler, _Romänische Studien_                    | Leipzig, 1871                    | G    | [Audit](bias-audit/wp6-roesler-1871-iii.md) unscored                         |
-| Xenopol, _Teoria lui Rösler_                     | Iași, 1884                       | G    | The [audit](bias-audit/wp6-xenopol-1885-ii.md) is of the 1885 French edition |
-| Du Nay, _The Origins of the Rumanians_           | Toronto, 1996                    | G    | Confirm that this edition is the one meant                                   |
-| Boia, _History and Myth_                         | Budapest, 2001                   | G    | Audit                                                                        |
-| Madgearu, _The Romanians in the Anonymous Gesta_ | Cluj-Napoca, 2005                | G    | Confirm that this is the work meant; audit                                   |
-| Maiden et al., _Romanian Morphology_             | Oxford, 2021                     | G    | Full author list, from the title page                                        |
+| Source                                           | Edition                          | Tier | Still open                                                                 |
+| ------------------------------------------------ | -------------------------------- | ---- | -------------------------------------------------------------------------- |
+| Theophylact Simocatta                            | de Boor, 1887                    | E    | He wrote about forty years after 587                                       |
+| Theophanes                                       | de Boor, 1883-1885               | E    | Follows Theophylact, so the two count as one witness for 587               |
+| Kekaumenos, _Strategikon_                        | Wassiliewsky and Jernstedt, 1896 | D    | His account of the Vlachs' origin (ch. 187, p. 74) weighs as E             |
+| Skylitzes, in Cedrenus                           | Bekker, 1839                     | E    | Whether to cite a modern critical edition instead                          |
+| Kinnamos                                         | Meineke, 1836                    | D    | The same                                                                   |
+| Niketas Choniates                                | Bekker, 1835                     | D    | The same                                                                   |
+| Anna Komnene, _Alexiad_                          | Reifferscheid, 1884              | D    | The same                                                                   |
+| Sulzer, _Geschichte_                             | Vienna, 1781-1782, 3 vols        | G    | [Audit](bias-audit/wp6-sulzer-1781-ii-1.md) unscored                       |
+| Roesler, _Romänische Studien_                    | Leipzig, 1871                    | G    | [Audit](bias-audit/wp6-roesler-1871-iii.md) unscored                       |
+| Xenopol, _Teoria lui Rösler_                     | Iași, 1884                       | G    | The audit is of the 1885 French edition, below                             |
+| Du Nay, _The Origins of the Rumanians_           | Toronto, 1996                    | G    | Audit                                                                      |
+| Boia, _History and Myth_                         | Budapest, 2001                   | G    | Audit                                                                      |
+| Madgearu, _The Romanians in the Anonymous Gesta_ | Cluj-Napoca, 2005                | G    | Audit                                                                      |
+| Maiden et al., _Romanian Morphology_             | Oxford, 2021                     | G    | Full author list, from the title page                                      |
+| Xenopol, _Une énigme historique_                 | Paris, 1885                      | G    | [Audit](bias-audit/wp6-xenopol-1885-ii.md) of this edition, unscored       |
+| Anonymus, _Gesta Hungarorum_, Latin              | Endlicher, 1849                  | E    | The author has to confirm the passages on the Vlachs. Cite by page         |
+| Anonymus, English                                | Rady, 2009                       | E    | Cite by chapter                                                            |
+| Rosetti, _Istoria limbii române_                 | București, 1978, revised         | G    | Tier proposed by AI. Two BnF records for 1978 differ: check the title page |
+| Sala, _From Latin to Romanian_                   | Mississippi, 2005                | G    | Tier proposed by AI                                                        |
 
 Drăganu (1933) and _DRH_ B are recorded too, for the river names and princely seats.
 
-## The author chooses the edition
-
-- **Anonymus, _Gesta Hungarorum_.** The BnF holds five: Florianus (1883), Juhász (1932),
-  Silagi with Veszprémy (1991), Popa-Lisseanu with a Romanian translation (2010), and Rady
-  and Veszprémy with an English one (2010). The Vlach mentions dataset waits for this.
-- **Rosetti, _Istoria limbii române_.** The first edition (1938-1946), the revised one
-  (1978), or the French translation (2002).
-- **Sala, _De la latină la română_.** The original from a copy, or the French (1999) or
-  English (2005) translation.
-- **Xenopol.** Whether to record the French _Une énigme historique_ (Paris, 1885) as a
-  source of its own, since that is the edition audited.
+The author chose these editions and confirmed the first fourteen tiers on 24 December 2026, moving
+Theophylact from D to E. Anna Komnene stays at D. Du Nay (1996) and Madgearu (2005) are the works meant.
 
 ## Not recorded yet
 

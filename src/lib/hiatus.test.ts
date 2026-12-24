@@ -5,6 +5,8 @@ import {
   getHiatusSourceFamilies,
   getHiatusSpan,
   getHiatusStates,
+  HIATUS_CLASS_DISPLAY,
+  HIATUS_FAMILY_LABELS,
   isArguable,
 } from './hiatus';
 
@@ -96,6 +98,29 @@ describe('Hiatus absence timeline (KAN-349)', () => {
         reviewStatus: 'reviewed',
       };
       expect(isArguable(cleared)).toBe(false);
+    }
+  });
+});
+
+describe('Hiatus timeline display (KAN-350)', () => {
+  it('draws every class differently and keeps the solid bar for a silence', () => {
+    const display = getHiatusAbsenceClasses().map(
+      (entry) => HIATUS_CLASS_DISPLAY[entry.absenceClass],
+    );
+    expect(display.every(Boolean)).toBe(true);
+    for (const key of ['label', 'letter', 'mark'] as const) {
+      expect(new Set(display.map((entry) => entry[key])).size).toBe(display.length);
+    }
+    const solid = Object.entries(HIATUS_CLASS_DISPLAY).filter(([, d]) => d.mark === 'solid');
+    expect(solid.map(([name]) => name)).toEqual(['not_named']);
+  });
+
+  it('gives every bar a name and a source to open', () => {
+    for (const state of getHiatusStates()) {
+      expect(HIATUS_FAMILY_LABELS[state.sourceFamily]).toBeTruthy();
+      expect(state.witnessUrl).toMatch(/^https:/);
+      expect(state.witnessCitation).not.toBe('');
+      expect(state.witnessSurvival).not.toBe('');
     }
   });
 });

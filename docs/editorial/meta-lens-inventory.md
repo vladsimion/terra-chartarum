@@ -29,7 +29,9 @@ and the reviewed inventory before the unit suite passes.
 | Invisible Maps of Migration   | Movement; Archive; Border; Uncertainty; Diaspora                             |
 | Palimpsest Landscapes         | Landscape; Archaeology; Survey; Memory; Reconstruction                       |
 | Classification Is Cartography | Classification; Catalogue; Taxonomy; Search; Uncertainty                     |
-| Ada Kaleh (scaffold, KAN-514) | Omission; Survey; Contour; Displacement; Evidence; Silence                   |
+| Ada Kaleh                     | Omission; Survey; Contour; Displacement; Evidence; Silence                   |
+| The Taste of a Place          | Commodity; Edition; Survey; Witness; Silence                                 |
+| Hiatvs                        | Silence; Witness; Archive                                                    |
 | Starter example               | Measure; Witness; Use; Cosmos; Power; Silence                                |
 
 ## Repeated concepts

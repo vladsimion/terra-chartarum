@@ -8,8 +8,8 @@ ccd-a,release,partial,KAN-27,e2e/dacia-axe.spec.ts,"In production with accessibi
 ccd-b,research,pending,KAN-348,,
 ccd-b,rights,pending,KAN-348,,
 ccd-b,data,pending,KAN-349,,
-ccd-b,interaction,pending,KAN-350,,
-ccd-b,editorial,pending,KAN-350,,
+ccd-b,interaction,partial,KAN-350,src/components/islands/HiatusTimeline.astro,The timeline works on candidate states; it cannot pass before the states are reviewed.
+ccd-b,editorial,partial,KAN-350,docs/dacia/hiatus-essay.md,A held draft exists; the author has not read or approved it.
 ccd-b,release,pending,KAN-350,,
 ccd-c,research,passed,KAN-344,data/dacia/name-uses.csv,"Ten source-located uses span ancient, late-antique, medieval, early-modern and modern settings. Seven carry Vlad Simion's recorded human review and cover every fate class the released essay displays; three normalized rows remain withheld."
 ccd-c,rights,passed,KAN-344,data/dacia/reference/nomen-errans-witnesses.csv,"The 1974 official-gazette scan is the sole production witness and is source-checked as PD-RO-exempt/no known restrictions. Five uncleared candidates remain research-only and are not reproduced."

@@ -14,6 +14,28 @@ yet the reviewed bibliography the ticket asks for.
 3. **Marsala is still unsourced.** The Woodhouse story of 1773 was found only in popular accounts, and
    they disagree on how much was shipped. It should not be written until a scholarly source is read.
 
+## Added on 23 December 2026: the buyers' side
+
+John Debono, ["The Wine Trade of Malta in the Eighteenth Century"](https://www.um.edu.mt/library/oar/handle/123456789/39457), _Melita Historica_ 9, no. 1 (1984): 74-92, works from the
+archives in Valletta. It changes the picture more than any source above. Read in machine-read text; a person should check the pages.
+
+| Date        | What it says                                                                                       | Page  |
+| ----------- | -------------------------------------------------------------------------------------------------- | ----- |
+| 7 Dec 1697  | Syracuse, Augusta and Vittoria normally supplied the wine drunk in Malta                           | 74    |
+| 1708        | Vittoria wine 13 tarì 10 grani a _salma_, Syracuse wine 22 tarì                                    | 77    |
+| 19 Oct 1723 | Merchants authorised to send four men to "Donna Vittoria" to buy for all                           | 77-78 |
+| 7 Nov 1758  | A partnership formed to buy at "Scogletti"                                                         | 84    |
+| -           | Sicilian ports that sent wine: Augusta, Scoglietti, Mascari and Syracuse                           | 86    |
+| 1788        | One boat hired to carry 30 _botti_ from Vittoria                                                   | 77    |
+| 1753-1801   | Least yearly import, worked out from the wine tax: 38,033 _barili_ in 1753-57, 83,333 in 1793-1801 | 91    |
+
+- Vittoria's export trade is documented from 1697, a century before Balsamo's estimate. Balsamo no longer stands alone.
+- **Scoglitti is answered in part.** Wine was bought there in 1758, and it is among the ports in the toll bills. That does not prove that all of Vittoria's wine left from it.
+- The import figures are for all wine, not only Sicilian. Do not use them for Vittoria.
+- **Cassini's map of 1790 letters _li Scoglietti_** on the sea by that coast, close to the spelling in the bills.
+- **Vittoria was settled in 1607**: Sobaler Seco, [_Investigaciones Históricas_ (2021)](https://doi.org/10.24197/ihemc.0.2021.119-152), pp. 140-141, note 52. Earlier plates could not show it.
+- Balsamo (pp. 114-115) also calls Vittoria's the best table wine in Sicily and names _frappato_ among its vines.
+
 ## Chronology
 
 | Date of evidence  | Source                                                                                                                 | What it says                                                                                                | Where                | Safe wording                                                                   | Confidence           |
@@ -42,12 +64,12 @@ Read with [the map corpus](map-corpus.md):
 
 ## Claims, reworded for the ledger
 
-| #        | Now                                                       | Proposed                                                                                                                                                                                                                                                                                                                                                             |
-| -------- | --------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| C4       | Maps of Sicily 1570/1800 rarely mark viticulture          | In the sixteen maps listed, all read in full, only one vineyard district is named, the slope above Catania, on five maps from 1682. A sixth, of about 1674, mentions vines on Etna in its text, and a manuscript map of Etna from 1635 records vineyards lost to lava. A farm name near Modica on the Schmettau map, _Vinghiazzi_, probably comes from vineyards too |
-| C5       | A Marsala export trade developed in the late 18th century | Vittoria was exporting wine to Malta by 1792, by Balsamo's estimate. Marsala: no claim until a source is read                                                                                                                                                                                                                                                        |
-| C6       | Sestini reported to the Georgofili in 1812                | Keep, and add his printed accounts of 1777 and 1789                                                                                                                                                                                                                                                                                                                  |
-| C9 (new) | -                                                         | The label probably goes back to Fazello (1558). Bellin, Zatta and Cassini probably follow De l'Isle, so they are not separate witnesses                                                                                                                                                                                                                              |
+| #        | Now                                                       | Proposed                                                                                                                                                                                                                                                                                                                                                                           |
+| -------- | --------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| C4       | Maps of Sicily 1570/1800 rarely mark viticulture          | In the seventeen maps listed, sixteen of them read in full, only one vineyard district is named, the slope above Catania, on five maps from 1682. A sixth, of about 1674, mentions vines on Etna in its text, and a manuscript map of Etna from 1635 records vineyards lost to lava. A farm name near Modica on the Schmettau map, _Vinghiazzi_, probably comes from vineyards too |
+| C5       | A Marsala export trade developed in the late 18th century | Vittoria was exporting wine to Malta by 1792, by Balsamo's estimate. Marsala: no claim until a source is read                                                                                                                                                                                                                                                                      |
+| C6       | Sestini reported to the Georgofili in 1812                | Keep, and add his printed accounts of 1777 and 1789                                                                                                                                                                                                                                                                                                                                |
+| C9 (new) | -                                                         | The label probably goes back to Fazello (1558). Bellin, Zatta and Cassini probably follow De l'Isle, so they are not separate witnesses                                                                                                                                                                                                                                            |
 
 ## Venice (KAN-534)
 
@@ -62,7 +84,7 @@ trade between 1570 and 1800. A light search found none. That is not proof that t
 ## Open questions
 
 1. What scholarly source dates and measures the first Marsala shipments? Start with Nesto and Di Savino, ch. 2.
-2. Do customs records for Scoglitti or Malta confirm Balsamo's 12,000 casks?
-3. Did the harbour at Scoglitti handle Vittoria's wine by 1792? Balsamo's passage does not name it.
+2. Do customs records for Scoglitti or Malta confirm Balsamo's 12,000 casks? Debono confirms the trade, not the figure.
+3. How much of Vittoria's wine left through Scoglitti?
 4. What does Sestini say of Vittoria and Mascali in the 1991 edition, and when did he see them?
 5. Does Iachello, _Il vino e il mare_ (1991), have export figures for Mascali before 1800?

@@ -113,6 +113,8 @@ At the editor's request, Claude proposed an `evidence_tier` for the fifteen Sour
 | F, maps and images        | Honterus (`src-honterus-chorographia`)                                                                                                                                                | a map of its own day, as WP2 tiered the other maps                                              |
 | G, modern scholarship     | Rösler (`source-000010`), Sulzer (`source-000011`), Maiden (`source-000015`), Du Nay (`source-000016`), Boia (`source-000017`), Madgearu (`source-000018`), Xenopol (`source-000019`) | scholarship, including the eighteenth- and nineteenth-century works WP6 reads as historiography |
 
+**Confirmed by Vlad Simion on 24 December 2026, with one change: Theophylact is E, not D.** The table and the notes below record the proposal.
+
 **Judgement calls for the editor.**
 
 - **Theophylact and Anna, D or E.** Theophylact wrote some forty years after 587, and Anna some fifty years after the 1080s and 1090s. Both are proposed as D because each wrote within living memory and from witnesses. E is the alternative.

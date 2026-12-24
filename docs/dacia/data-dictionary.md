@@ -455,6 +455,11 @@ statistical table. `reference/carta-rubra-claims.csv` keeps actor, institution,
 descriptive claim, intended territorial argument, support status, locator, and
 review status in separate fields.
 
+`reference/carta-rubra-census-1910.csv` (KAN-355) has a rural and an urban row for each of 22 units. Numbers are as
+printed, and `parts_residual` is the printed total minus the printed parts. `reference/carta-rubra-methods.json` holds the
+four mapping rules. `generated/carta-rubra-methods.json` is every rule applied to every unit, with no geometry. See
+[one census, four maps](./carta-rubra-methods.md).
+
 `reference/borroczyn-seam-sources.csv` separates a `borroczyn_witness`,
 `later_reference`, `modern_reference`, and contextual sources. A production
 role requires both a production-wide rights status and sufficient resolution.

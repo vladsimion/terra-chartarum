@@ -1,0 +1,37 @@
+# The Taste of a Place (KAN-537). Held with its essay.
+
+id: taste-lagniet-1674
+releaseAt: '2099-01-01'
+room: map
+secondaryRooms:
+  - earth
+title: 'Royaume de Sicile'
+year: 1674
+essaySlug: the-taste-of-a-place
+region: Sicily
+coords: [14.2, 37.55]
+blurb: 'A Paris sheet with a printed text that lists wine among the products of Sicily and says Etna is covered with vines.'
+cartographer: 'Jacques Lagniet'
+publisher: 'Jacques Lagniet, Paris'
+edition: 'Undated; about 1674'
+medium: Engraved map
+custody: institutional
+repository: 'David Rumsey Map Collection'
+repositoryId: '15185.012'
+sourceUrl: https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~344438~90112500
+rightsStatement: 'CC BY-NC-SA 3.0'
+attribution: 'David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries'
+images:
+  - src: /images/the-taste-of-a-place/lagniet-text.jpg
+    alt: 'Engraved French text under the map, listing vins among the products of Sicily and saying that Etna is couverte de vignes et de forets.'
+    credit: 'David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries; detail'
+    license: 'CC BY-NC-SA 3.0'
+    iiif: https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~344438~90112500/info.json
+uncertainties:
+  - field: date
+    question: 'The sheet is undated. A note on it says that the Sicilians drove the Spanish out of Messina in 1674, so it is of that year or soon after.'
+    wouldResolve: "A dated copy, or a catalogue of Lagniet's maps."
+tags:
+  - Sicily
+  - wine
+  - vineyards
