@@ -6,15 +6,35 @@ source image. All figures are details and none is retouched. The library's image
 | #   | File in `public/images/targoviste-seat-press-and-frontier/` | Map record                     | Date | Catalogue no.           | Region of the source image | Rights                          | Its role in the argument               |
 | --- | ----------------------------------------------------------- | ------------------------------ | ---- | ----------------------- | -------------------------- | ------------------------------- | -------------------------------------- |
 | 1   | `mercator-wallachia`                                        | `targoviste-mercator-1589`     | 1589 | LoC 2021668532          | 2250,1350,2100,1400        | No known copyright restrictions | The label the essay starts from        |
-| 2   | `gigli-wallachia`                                           | `targoviste-gigli-1718`        | 1718 | BnF GE DD-2987 (5946 B) | 2000,500,1290,860          | Public domain                   | The title gone, the size kept          |
+| 2   | `gigli-wallachia`                                           | `targoviste-gigli-1718`        | 1718 | BnF GE DD-2987 (5946 B) | 2000,500,1290,860          | Public domain                   | Târgoviște beside Bucharest            |
 | 3   | `homann-two-towns`                                          | `targoviste-homann-heirs-1769` | 1769 | Rumsey 9753.083         | 3000,5700,2100,1400        | CC BY-NC-SA 3.0                 | One town drawn twice                   |
 | 4   | `blaeu-wallachia`                                           | `targoviste-blaeu-1665`        | 1665 | Rumsey 10017.113        | 3300,1650,2100,1400        | CC BY-NC-SA 3.0                 | The label still printed after 76 years |
 
 ## To check on Gigli's sheet
 
-The key, at the lower left, gives a cross with two bars to "Archiepiscopato e Residenza del Principe": the archbishop's see and the residence of the
-prince. Bucharest's sign seems to have that cross on top. Târgoviște's does not. If so, the map of 1718 moves Mercator's title from one town to
-the other, which is the essay's argument in one image. AI read this and the essay does not claim it. A person should look at the sheet first.
+**Corrected on 24 December 2026.** An earlier version of this note said that Bucharest has the cross of the prince's residence and Târgoviște does not. That was wrong.
+
+The key, at the lower left, has these signs:
+
+- a cross with more than two bars: "Archiepiscopato e Residenza del Principe", the archbishop's see and the residence of the prince
+- a cross with two bars: "Episcopati", bishops' sees
+- a small building with a ring on top: "Ville grosse", large towns or villages
+
+Enlarged, the sheet shows this:
+
+| Place      | Drawing                               | On top                     |
+| ---------- | ------------------------------------- | -------------------------- |
+| Bucharest  | The largest, a palace behind walls    | A cross with several bars  |
+| Târgoviște | A town with two towers, behind a wall | A cross with several bars  |
+| Buzău      | A town with towers                    | A cross with several bars  |
+| Pitești    | A smaller town                        | A plain cross              |
+| Colești    | The small building of the key         | The ring of "Ville grosse" |
+
+- **Târgoviște does not have the "Ville grosse" sign of the key,** by this reading. The essay says that it has the sign for a large town, from a reading
+  Vlad Simion checked on 6 December 2026. The two readings disagree, so the essay's sentence is unchanged until he decides.
+- **The bars cannot be counted on this scan.** Buzău was a bishop's see, and its cross looks like the other two. So the cross does not prove that
+  Târgoviște is marked as a residence of the prince.
+- **If a sharper image shows the first cross on both towns,** Gigli marks two seats in 1718. That would change "Size had outlasted the title".
 
 ## Rights
 
