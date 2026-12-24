@@ -176,12 +176,31 @@ const PLATES = [
       widths: [640, 1120],
     }),
   ),
-  ...['torriani-island', 'torriani-interior', 'lopez-island', 'lopez-interior'].map((name) => ({
+  ...[
+    'torriani-island',
+    'torriani-interior',
+    'betancuria-valley',
+    'lopez-island',
+    'lopez-interior',
+  ].map((name) => ({
     essay: 'fuerteventura-from-sea-to-land',
     file: `${name}.jpg`,
     fallback: 'jpeg',
     widths: [640, 1120],
   })),
+  // The two maps side by side with their key; phones get the stacked version.
+  {
+    essay: 'fuerteventura-from-sea-to-land',
+    file: 'torriani-lopez-north-up.jpg',
+    fallback: 'jpeg',
+    widths: [1120, 2200],
+  },
+  {
+    essay: 'fuerteventura-from-sea-to-land',
+    file: 'torriani-lopez-stacked.jpg',
+    fallback: 'jpeg',
+    widths: [640, 1120],
+  },
 ];
 
 /**

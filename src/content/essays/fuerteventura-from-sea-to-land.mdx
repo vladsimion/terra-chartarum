@@ -3,8 +3,8 @@ title: 'Fuerteventura: From Sea to Land'
 subtitle: Who needed to know the inside of an island
 summary: >-
   In the 1590s an engineer's map crowded the coast of Fuerteventura with names and
-  put only three inland. Four maps, and the reports around them, follow how outsiders
-  came to know the island, and show that a later map could know less.
+  put only three inland. Maps and reports from 1339 to 1779 show how outsiders came
+  to know the island, and how a printed map could mistake an old war for the present.
 cover: /covers/fuerteventura-from-sea-to-land.svg
 status: native
 eras: [Medieval, Renaissance, Early Modern]
@@ -12,8 +12,8 @@ regions: [Canary Islands, Atlantic]
 lenses: [Survey, Witness, Silence, Power]
 yearFrom: 1339
 yearTo: 1849
-mapCount: 4
-readingMinutes: 11
+mapCount: 5
+readingMinutes: 20
 accent: '#c08a5a'
 order: 28
 featured: false
@@ -32,21 +32,39 @@ sections:
     title: An engineer's coast
     room: map
     secondaryRooms: [archive]
+  - id: the-fort-in-the-picture
+    title: The fort in the picture
+    room: archive
+    secondaryRooms: [map]
   - id: the-printed-map-looks-back
     title: The printed map looks back
     room: map
     secondaryRooms: [archive]
-  - id: defended-from-the-middle
-    title: Defended from the middle
+  - id: one-wall-on-three-maps
+    title: One wall on three maps
+    room: map
+    secondaryRooms: [earth]
+  - id: a-fight-inland
+    title: A fight inland
+    room: archive
+    secondaryRooms: [earth]
+  - id: the-same-coast-a-fuller-middle
+    title: The same coast, a fuller middle
+    room: map
+    secondaryRooms: [earth]
+  - id: counting-the-middle
+    title: Counting the middle
     room: earth
-    secondaryRooms: [map]
+    secondaryRooms: [archive]
   - id: what-stayed-outside
     title: What stayed outside
     room: archive
     secondaryRooms: [map]
 publishedAt: '2026-12-24'
 updatedAt: '2026-12-24'
-# Draft (KAN-591), written by AI. Held until the author has reviewed it, the two
+# Draft (KAN-591), written by AI. The author raised it from a field note to a full
+# essay on 24 December 2026; its key claims are in docs/editorial/fuerteventura/essay-brief.md.
+# Held until the author has reviewed it, the two
 # marked pictures are in place and a person has checked the readings:
 # docs/editorial/fuerteventura/.
 releaseAt: '2099-01-01'
@@ -61,7 +79,8 @@ metaScores:
 thesis: >-
   Between 1339 and 1849 outsiders recorded Fuerteventura according to what they needed
   from it: a landfall, water, harbours, a defensible centre. What they learned did not
-  simply add up. A map printed in 1656 knew less than a manuscript of the 1590s.
+  simply add up. It travelled only where a book, a survey or an office carried it, and a
+  map printed in 1656 knew less than a manuscript of the 1590s.
 notes:
   - claim: 'The chart dated Majorca, August 1339 names the island la forte ventura and draws nothing inland'
     source: 'Alberto Quartapelle, El redescubrimiento de las Islas Canarias en el anno domini 1339, Revista de Historia Canaria 199 (2017)'
@@ -119,10 +138,39 @@ notes:
     locator: 'image region 4900,2700,1300,850'
     url: https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~294892~90065890
     confidence: probable
-  - claim: 'Those names reached Sanson from the chronicle printed in Paris in 1630'
-    source: 'Inference from the names, the bar and the dates; no copying has been traced'
-    locator: "compare the map with the chronicle's chapters on the two strongholds"
+  - claim: 'The chronicle printed in Paris in 1630 names Baltarhays and Richerocque together, and says the islanders destroyed Richerocque'
+    source: 'Pierre Bontier and Jean Le Verrier, Histoire de la premiere descouverte et conqueste des Canaries, edited by Pierre Bergeron (Paris, 1630)'
+    locator: 'p. 138 of the Histoire; p. 261 of the Traicté bound with it'
+    url: https://archive.org/details/histoiredelaprem00bont
+    confidence: probable
+  - claim: 'Sanson took the two strongholds and the bar from that book, directly or through another map, and his harbour names from somewhere else'
+    source: 'Inference from the names, the spelling, the bar and the dates; no copying has been traced'
+    locator: "p. 138 of the book against the map; Pozo Negro, Tarafalo and Lanegala were not found in a search of the book's machine-read text"
     confidence: possible
+  - claim: "Blaeu's map names the coast of the island, draws nothing inland and does not name Betancuria"
+    source: 'Joan Blaeu, Insulae Canariae, in an atlas of 1665, David Rumsey Map Collection'
+    locator: 'image region 4450,4600,1250,750'
+    url: https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~282845~90054352
+    confidence: probable
+  - claim: 'Remains of a wall stand at La Pared; the wall that Abreu Galindo puts between two kingdoms has left none that are known'
+    source: 'José Carlos Cabrera Pérez, Organización política de los aborígenes de Fuerteventura, Tebeto 2 (1989)'
+    locator: 'pp. 214-215 and 219-222'
+    url: https://dialnet.unirioja.es/servlet/articulo?codigo=2235517
+    confidence: probable
+  - claim: 'The wall in the chronicle was not a border between the kingdoms'
+    source: 'Eduardo Aznar Vallejo, Identidad y alteridad en los procesos de expansión ultramarina, Cuadernos del CEMYR 10 (2002)'
+    locator: 'p. 176; his view, which the essay reports and does not adopt'
+    url: https://riull.ull.es/xmlui/handle/915/22263
+    confidence: possible
+  - claim: 'Casola wrote in 1595 that Torriani had taken away a model of the valley of Betancuria made by his own hand'
+    source: 'Próspero Casola, report of 8 October 1595, in José María Pinto de la Rosa, Apuntes para la historia de las antiguas fortificaciones de Canarias (1996)'
+    locator: 'pp. 132-133'
+    confidence: probable
+  - claim: 'Casola went over the interior and listed hills, springs, caves and old houses'
+    source: 'Manuel Lobo Cabrera, El ingeniero militar Próspero Casola y las islas de Lanzarote y Fuerteventura'
+    locator: 'pp. 31-36'
+    url: https://bk.memoriadelanzarote.com/media/docs/items/01C_El_ingeniero_militar_Prospero_Casola.pdf
+    confidence: probable
   - claim: 'English privateers landed twice in the autumn of 1740, marched on Tuineje and were beaten, before the island had any fort'
     source: 'Antonio Rumeu de Armas, Piraterías y ataques navales contra las Islas Canarias, volume III'
     locator: 'part 1, pp. 245-248; part 2, pp. 606-607'
@@ -149,15 +197,20 @@ notes:
 stillOpen:
   - 'No person has yet checked the map readings, transcriptions or translations. They were made by AI from online scans and photographs of printed pages.'
   - 'Picture to come: the chart of 1339, Bibliothèque nationale de France. The library refuses automated downloads, and its terms allow only non-commercial reuse without a fee.'
-  - "Picture to come: the author's own sheet after Sanson, printed in 1705. It has not been photographed or read. The section describes Sanson's map of 1656 instead."
+  - "Picture to come: the author's own sheet after Sanson, printed in 1705. It has not been photographed or read. The section describes Sanson's map of 1656 instead, and has to change if the later sheet differs."
+  - 'Whether any map before 1656 already carried the names of the two strongholds. If one did, Sanson may have copied it and not the book.'
+  - 'Whether Torriani drew the view of Betancuria from his own visit, or from the model that Casola made.'
   - 'Fieldwork: nothing here has been seen on the island, and there are no photographs.'
   - "The survey sheet of the 1740s has not been seen. López's map is not a pure copy of it."
   - 'The two versions of the chronicle were read in editions of 1874 and 1896, not in the modern critical edition.'
   - 'The date of the second attack of 1740 is disputed.'
 changelog:
+  - version: v2
+    on: '2026-12-24'
+    note: Raised from a field note to a full essay by the author. Added the view of Betancuria, the wall, the comparison of the coasts, Blaeu's map, and the book of 1630 as a likely source for Sanson.
   - version: v1
     on: '2026-12-24'
-    note: First full draft, written by AI from the research notes of KAN-582. Awaiting the author's review.
+    note: First full draft, written by AI from the research notes of KAN-582.
 ---
 
 import Section from '../../components/Section.astro';
@@ -189,10 +242,12 @@ Fuerteventura, with north towards the upper right. Leonardo Torriani, _Descritti
 
 People lived in the space between. Notaries were selling land there in the same years. So the empty middle needs explaining, and "nobody knew" will not do.
 
-This essay follows four maps and the reports around them, from a chart of 1339 to a printed map of 1779, with a last copy in 1849. The maps were all made by or for outsiders. It asks how Fuerteventura turned from an
+This essay reads four maps closely, from a chart of 1339 to a printed map of 1779, with the reports that
+surround them. All four were made by or for outsiders. It asks how Fuerteventura turned from an
 island seen from the sea into a country known from the inside, who needed that knowledge, and why.
-The answer is less tidy than a coast slowly filling in. Each maker recorded what a user needed. When
-the user changed, some of the knowledge was lost.
+
+It would be tidy if the coast came first and the middle slowly filled. That is not what the maps show. Each maker
+recorded what a user needed, and what one maker knew did not always reach the next.
 
 <Section id="a-name-before-an-island" title="A name before an island" rooms={['map', 'archive']}>
 
@@ -218,7 +273,7 @@ place before anyone tried to take it.
 
 <Section id="what-the-conquerors-needed" title="What the conquerors needed" rooms={['archive', 'earth']}>
 
-The first people to describe the inside in any detail came to stay. In 1402 a French expedition led by
+Two generations later, people came who meant to stay, and they had to look inland. In 1402 a French expedition led by
 Jean de Béthencourt and Gadifer de La Salle reached the islands. Its chronicle, _Le Canarien_,
 survives in two versions, one favouring each leader. They share an ancestor, so their agreement is
 not two witnesses. Their differences show what each side wanted remembered.
@@ -237,7 +292,12 @@ version mentions no king of Fuerteventura in the text that survives, and no vill
 description. It has lost a leaf and stops before the war was over. That makes the kings one party's
 story. They may have existed. The other version cannot confirm them.
 
-Neither version is a map. Much later, though, this account seems to have found its way onto one.
+The strongholds are where the two versions can be tested against each other. Both agree that
+Béthencourt began one called Richeroque, on a slope above a spring, a league from the sea. Both agree
+that Gadifer began a tower of his own. The Béthencourt version calls it Baltarhays. That is an admission
+against its own side, and worth more than its praise. They disagree on when the tower was begun.
+
+Neither version is a map. Two centuries later, though, those two names would turn up on one.
 
 </Section>
 
@@ -273,19 +333,54 @@ The notaries knew more. Their deeds sell land, houses and water at Tetir, La Mat
 Agua de Bueyes and Río de Palmas, and use roads as boundaries. None of this is on the map. The silence
 here is a choice of subject: a farmer's island was available, and the engineer drew a defender's.
 
-His text shows the same eye. On a later leaf he measures Betancuria by its distance from the places
-where an enemy could land: two leagues from Peña Horadada, four from Pozo Negro, seven from Corralejo,
-by a level road. He proposed a fort above the town. It was not built. In August 1593 raiders landed,
-marched inland and burned the town's main buildings. The raiding went both ways: the island's lord had
-led expeditions of his own to the African coast.
+</Section>
+
+<Section id="the-fort-in-the-picture" title="The fort in the picture" rooms={['archive', 'map']}>
+
+Four leaves later the same manuscript goes inland. It gives the town a whole page, in colour, and the largest building on
+the page was never there.
+
+<Plate
+  essay="fuerteventura-from-sea-to-land"
+  name="betancuria-valley"
+  width={1870}
+  height={1180}
+  alt="A coloured bird's-eye view of a valley. Red-roofed houses stand along both sides of a winding stream bed. On the plain above, much larger than any house, is a square fort with four pointed bastions. One panel holds handwriting, another the plan of the fort, and an oval gives the title El Valle de S. Maria de Betancor."
+>
+  <Fragment slot="caption">
+
+The valley of Betancuria with a proposed fort. Leonardo Torriani, perhaps after a model by Próspero Casola, f. 28r, about 1590 to 1592. [Universidade de Coimbra, Biblioteca Geral](https://am.uc.pt/item/46770), Ms. 314, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); cropped.
+
+  </Fragment>
+</Plate>
+
+The fort on the plain is a proposal. Its plan is set out in the lower corner with a scale in feet. The writing in the other corner gives the argument for it, in distances: the town lies two
+leagues from Peña Horadada, four from Pozo Negro and seven from Corralejo, where large ships can lie, and an
+enemy could march from any of them by a level road. The fort would shelter a thousand people.
+
+So the interior is drawn because of who might land. The town is seen from above, as a problem in lines of approach, and its
+houses are there to be protected or lost.
+
+The page may owe less to Torriani than it seems. In October 1595 the engineer Próspero Casola argued for a fort on the same
+plain. The houses stood in a valley, he wrote, as in the model that Torriani had taken, "echo por mi mano": made by my
+hand. A model of what kind he does not say. It proves that Casola had shaped the valley before Torriani left with it, and not that he
+drew this view.
+
+By then the danger was no longer a forecast. In August 1593 raiders had landed, marched inland and burned the town's main
+buildings. The raiding went both ways: the island's lord had led expeditions of his own to the African coast, and Casola's
+report asks for those to stop, because the men were away when the galleys came.
+
+Casola also did what the map does not. He went over the inside of the island with its lord, local men and masons, and listed
+what he found: hills that could be held, springs, caves that could hide two or three hundred people, and
+the dry-stone houses of the earlier islanders. That is a survey of the interior in 1595, and it is made of
+words. He is known to have drawn plans as well. None has been found. The fort was not built either.
 
 </Section>
 
 <Section id="the-printed-map-looks-back" title="The printed map looks back" rooms={['map', 'archive']}>
 
-One might expect the next map to start where Torriani stopped. His book, though, stayed in manuscript.
-In 1656 the French royal geographer Nicolas Sanson published a map of the Canaries, and its
-Fuerteventura is a stranger place.
+Reports like these went to officials, and Torriani's book stayed in manuscript. Buyers of printed maps got something else.
+In 1656 the French royal geographer Nicolas Sanson published a map of the Canaries, and its Fuerteventura is a stranger place.
 
 The island has the wrong shape, with a long arm pointing west. Few harbours are named. Inside are
 hills, palms and small towers, and two of the towers are lettered _Baltarhays_ and _Ricquerocque_. A
@@ -295,31 +390,84 @@ for two centuries, is not named.
 > **Picture to come.** The author's own sheet after Sanson, printed in 1705, once it has been
 > photographed. Until then, see [Sanson's map of 1656](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~294892~90065890) in the David Rumsey Map Collection.
 
-The two names are the strongholds of _Le Canarien_. Béthencourt had begun Richeroque and Gadifer the
-tower at Baltarhays, some 250 years earlier. The bar stands where the chronicle has its wall. The
-palms suit it as well. The chronicle had been printed in Paris in 1630, and the likeliest explanation is that
-Sanson, working in France, took the inside of the island from that book. That is an inference. He names no
-source on the map.
+The two names are the strongholds of _Le Canarien_, begun some 250 years earlier. The chronicle had been
+printed for the first time in Paris in 1630, in the Béthencourt version. On page 138 of that book
+_Baltarhays_ and _Richerocque_ stand a few lines apart. The next lines say that the islanders broke down Richerocque and destroyed it. The
+chronicle has it rebuilt soon after. The map draws a tower, and gives no hint that the news is old.
 
-If it is right, a reader in 1656 who bought the newest map was looking at the war of 1402 to 1405, set down
-as if it were the present. For harbours that reader was worse served than Torriani's king had been sixty
-years before. Knowledge of the island had grown, and the public map had not grown with it, because
-the better map lay in a manuscript and the older story was in print.
+How did the names get from the page to the plate? There are two explanations worth keeping.
+
+**Sanson, or someone working for him, read the book.** It was in French, it was printed in his own city, and it was the obvious thing to
+consult. The bar and the palms fit it too. This would be weakened by any map with the two names that is older than the book.
+
+**He copied a map that has not been found.** Mapmakers did this constantly. In that case the book or
+the manuscript behind it still supplied the names, one step further back. This would be weakened by a search of earlier maps that
+turned up nothing. Nobody has made that search for this essay.
+
+Either way the book cannot be the only source. _Pozo Negro_ and _Tarafalo_, which is probably Tarajalejo, are harbours. They
+did not turn up in a search of its text, so somebody else's coast has been joined to the chronicle's interior.
+
+Nor was every printed map like this one. In Joan Blaeu's atlas the same island has a better outline and a row of coastal
+names that Torriani would have recognised, among them _Toston_, _Casa de la Señora_ and the anchorage
+at _Colete de fustes_. Its [interior](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~282845~90054352) is blank green, and it does not name Betancuria either.
+
+Put side by side, the two printed maps offered a choice. Blaeu gave the coast and left the middle empty. Sanson
+filled the middle, with a war that had ended in 1405, set down as if it were the present. A reader would have had good reason to think that the
+fuller map was the better informed.
 
 </Section>
 
-<Section id="defended-from-the-middle" title="Defended from the middle" rooms={['earth', 'map']}>
+<Section id="one-wall-on-three-maps" title="One wall on three maps" rooms={['map', 'earth']}>
+
+The bar on Sanson's map deserves a closer look, because the same feature left a trace on two of the others.
+
+In the chronicle the wall is a fact of defence, large and made of stone. The Gadifer version puts it at the narrows, from sea to sea. The
+Béthencourt version does the same in one chapter, and in another has it towards the middle of the country.
+
+On Torriani's map a double dotted line crosses the neck of the island, and the coast beside it is lettered _la pared_, the
+wall. On Sanson's it is the bar. On López's map of 1779 no wall is drawn. What is left is a harbour with
+the name _Puerto de la Pared_.
+
+It would be easy to treat these as three sightings. They are not equal. Torriani's line may record something that people on the island showed or told him. Sanson's
+probably comes from print. López has a place name, which can outlast the thing it names by centuries.
+
+There was a wall there. Its remains have been described at La Pared, about a metre and a half high, with old houses against it. What it was for
+is another matter. The familiar story, that a wall divided the island between two kings, comes from Abreu Galindo, who wrote almost two centuries
+after the conquest. The Béthencourt version has two kings and a wall and does not connect them, and a modern
+editor of the chronicle thinks that the wall was not a border. Abreu's own wall seems to lie further north, near
+Betancuria, where no remains are known.
+
+The maps cannot settle this. They show how a wall lasts on paper: as a structure, then as a line, and at last as
+a word.
+
+</Section>
+
+<Section id="a-fight-inland" title="A fight inland" rooms={['archive', 'earth']}>
 
 In the autumn of 1740 the inside of the island decided a fight. Twice, English privateers landed on
 the south-east coast and marched on Tuineje. Twice, islanders met them inland and beat them, the first
 time advancing behind a line of camels. The island had no fort at all. The story is told here from
 the winning side's accounts.
 
+It is the distance argument of Torriani and Casola, played out. Raiders could choose their beach. They then
+had to walk, through country that the other side knew and they did not.
+
 It is tempting to say that the attacks produced the map that followed. They did not, or not alone. A
-military survey of all the Canaries had been ordered in 1738. The engineers thought to have drawn
+military survey of all the Canaries had been ordered in 1738, two years before. The engineers thought to have drawn
 Fuerteventura, Claudio de Lisle and Manuel Hernández, arrived in 1741, during the war with Britain. Two
-coastal towers were planned from that year. Their sheet of the island has not been seen for this
-essay. What can be seen is a printed map made partly from the survey, by Tomás López in Madrid in 1779.
+coastal towers were planned from that year. So the attacks may have shaped what was done on this island, inside a
+project that already existed.
+
+The engineers' sheet has not been seen for this essay. It is thought to be in a military map library in Madrid. What can be seen is a
+printed map made partly from the survey.
+
+</Section>
+
+<Section id="the-same-coast-a-fuller-middle" title="The same coast, a fuller middle" rooms={['map', 'earth']}>
+
+Tomás López published it in Madrid in 1779. He never claims to have surveyed anything. A note on the sheet
+lists what he had in front of him: the maps of the military survey, a general plan of 1742, another map
+of 1762, an undated manuscript he thought very good, and information from a friar and an official.
 
 <Plate
   essay="fuerteventura-from-sea-to-land"
@@ -335,9 +483,31 @@ The same island, with north at the top. Tomás López, _Mapa de la Isla de Fuert
   </Fragment>
 </Plate>
 
-The coast is still there, and many of its names are Torriani's. The change is behind it. Roads leave the
-harbours and meet at villages. Ravines run back from the shore. Tetir, Tiscamanita, Agua de Bueyes and Río de
-Palmas, which the notaries had been writing down in the sixteenth century, are on this map.
+The coast is still there. The next picture sets it beside Torriani's, with north at the top of both.
+
+<Plate
+  essay="fuerteventura-from-sea-to-land"
+  name="torriani-lopez-north-up"
+  width={2600}
+  height={1485}
+  widths={[1120, 2200]}
+  narrow={{ name: 'torriani-lopez-stacked', width: 1240, height: 2202 }}
+  alt="Torriani's drawing and López's printed map of Fuerteventura, both with north at the top and the island at the same length. Twelve red numbers mark names on both coasts, and they follow in the same order."
+>
+  <Fragment slot="caption">
+
+The same names on both coasts. West: 1 Amanay, 2 Peña Horadada and Puerto de la Peña, 3 Tostón. North and east: 4 Corralejo, 5 Lajas, 6 Cabras, 7 Tegurame, 8 Caleta de Fustes, 9 Pozo Negro. South: 10 Las Playas, 11 Giniginámar, 12 Tarajalejo. Torriani, [Universidade de Coimbra, Biblioteca Geral](https://am.uc.pt/item/46770), Ms. 314, f. 24v, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), turned 28 degrees. López, [Universitätsbibliothek Bern](https://doi.org/10.3931/e-rara-132288), MUE Ryh 7612 : 30, public domain. Numbers added. [Open the picture at full size](/images/fuerteventura-from-sea-to-land/torriani-lopez-north-up.jpg).
+
+  </Fragment>
+</Plate>
+
+Twelve of the names on both maps are marked, and they come in the same order. This is a way of reading the two sheets
+together, and not a measurement. The spellings differ, the positions are approximate, and there are other shared names.
+It is enough to show that the names a ship needed lasted almost two hundred years, whether or not López ever knew
+of Torriani's leaf.
+
+The change is behind the coast. Roads leave the harbours and meet at villages. Ravines run back from the shore. Tetir,
+Tiscamanita, Agua de Bueyes and Río de Palmas, which the notaries had been writing down in the sixteenth century, are on this map.
 
 <Plate
   essay="fuerteventura-from-sea-to-land"
@@ -353,16 +523,35 @@ Betancuria in its ring of hills, joined by road to the villages. López, 1779, d
   </Fragment>
 </Plate>
 
-Seven years before this map, another engineer had put the military reason into words. Joseph Ruiz Cermeño went round
+The key tells a reader what kind of knowledge this is. It has separate signs for a town, a village, two sizes of hamlet, a parish,
+a friary and a port. Someone had to ask, at each place, which it was. That question cannot be answered from a ship.
+
+</Section>
+
+<Section id="counting-the-middle" title="Counting the middle" rooms={['earth', 'archive']}>
+
+Seven years before López's map, another engineer had put the military reason into words. Joseph Ruiz Cermeño went round
 the island harbour by harbour in 1772 and described sixteen of them by their water and shelter. Then
 he advised against building more towers there. Such towers "de nada sirven, ni pueden ser
-defendidas", he wrote: they are of no use and cannot be defended. He wanted "un recinto en el centro de la Ysla", an
-enclosure in the centre of the island, where those who could not fight would be safe while the armed
-men moved freely.
+defendidas", he wrote: they are of no use and cannot be defended. The beaches of the south were too long, and too empty of people to watch them.
 
-Torriani had also wanted his fort inland. The difference is what now surrounds the idea. Ruiz's report
-lists 41 inhabited places with their households, the grain sown, the animals, and the springs, most
-of them brackish. To defend the middle, somebody had to count it.
+He wanted "un recinto en el centro de la Ysla", an
+enclosure in the centre of the island, where those who could not fight would be safe while the armed
+men moved freely. An invader, he thought, would soon have to leave for want of food.
+
+This is Torriani's idea and Casola's, and nothing shows that Ruiz had read either. The
+difference is what now surrounds it. Torriani has a report from the island's leading men, with 60,000 goats and sheep and 4,000
+camels in round numbers. Ruiz has a table. It lists 41 inhabited places with their households, the grain
+sown, the animals by kind, and the springs, most of them brackish. To defend the middle, somebody
+had to count it.
+
+The count had other uses. Engineers in the 1590s and in 1772 both looked to the same purse to pay for the work, the fifth
+that the island's lord took on goods that left it. Knowing the inside of the island meant knowing what it could be
+charged.
+
+It also recorded a disaster. Ruiz found 4,408 people. By the priests' and the governor's reports there had been about
+11,000 four years earlier, in the first of the bad years. He does not say how many had died and how many had left. López's map, seven years on, has
+the villages and says nothing about how many houses stood empty.
 
 </Section>
 
@@ -371,30 +560,35 @@ of them brackish. To defend the middle, somebody had to count it.
 Each of these maps leaves something out, and the reasons differ.
 
 **Not needed, and probably not known.** The chart of 1339 has no interior. Its users wanted a
-landfall.
+landfall, and there is no sign that its maker had anything more to give them.
 
 **Known to others, and not the map's subject.** Torriani's villages are missing, although the notaries
 of the same years wrote about them.
 
-**Not in the source.** Sanson's Betancuria seems to be missing because the conquerors' chronicle does
-not use that name.
+**Not in the source.** Sanson's Betancuria is probably missing because the conquerors' chronicle does
+not use that name. The silence belongs to the book before it belongs to the map.
 
 **Hard to say.** López leaves a wide plain in the south and most of Jandía without villages. Ruiz calls the
 coast from Tarajalejo to Jandía empty, so the paper may be telling the truth.
 
-One absence runs through all four. The islanders of 1402 had their own knowledge of the wells, the
+A fifth kind would be a silence that somebody chose, to hide a weakness or deny a claim. Nothing
+found here shows one. It is worth saying, because maps made for defence are where one would look first.
+
+One absence runs through all of them. The islanders of 1402 had their own knowledge of the wells, the
 pastures and the wall, and their own account of the men who landed. It reaches us only through
-interpreters and the people who conquered them. Even the later count of 1772 is an outsider's. It
-found 4,408 people. By the priests' and the governor's reports there had been about 11,000 four years earlier, in the
-first of the bad years. López's map, seven years on, has the villages and says nothing about how many
-houses stood empty.
+interpreters and the people who conquered them. When a European map shows no villages in
+the interior, the Béthencourt chronicle is there to say that they existed. Nothing plays that
+part for what the islanders themselves would have drawn or said.
 
 So the inside of the island became known in pieces, as outsiders needed it: a landfall, then water and
-pasture, then harbours, then a centre to defend. The pieces did not always reach the next maker. That
-took a survey on the ground and a printer willing to use it. The same survey was reduced once more, by Francisco
-Coello, in 1849.
+pasture, then harbours, then a centre to defend. The needs came in that order. The knowledge did not follow it on
+to the printed page. Casola's hills and caves stayed in an archive. The notaries' villages stayed in their
+deeds. The conquerors' two towers were printed and engraved. What a map of Fuerteventura could show depended
+less on what was known than on what had been written down in a form that a mapmaker could reach. The survey of the
+1740s changed that, once López used it, and it was reduced once more by Francisco Coello in 1849.
 
-Go back to Torriani's leaf, with its names standing in the sea, and set López's beside it. The middle is full now. Yet López ends his note with an admission about the oldest question of all, the pilot's. His authorities disagreed on
+Go back to Torriani's leaf, with its names standing in the sea, and set López's beside it. The middle is full now. Yet
+López ends his note with an admission about the oldest question of all, the pilot's. His authorities disagreed on
 where the island lay, so he took "un medio prudente", a prudent mean. It would stay there, he wrote,
 until somebody made an astronomical observation on the island and fixed it "en su verdadera
 situacion", in its true position. By 1779 a stranger could follow the road from Betancuria to La Antigua on paper. Where Fuerteventura

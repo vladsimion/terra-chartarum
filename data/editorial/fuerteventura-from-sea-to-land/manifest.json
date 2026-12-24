@@ -2,8 +2,8 @@
   "slug": "fuerteventura-from-sea-to-land",
   "title": "Fuerteventura: From Sea to Land",
   "stage": "concept",
-  "thesis": "Between 1339 and 1849 outsiders recorded Fuerteventura according to what they needed from it: a landfall, water, harbours, a defensible centre. What they learned did not simply add up. A map printed in 1656 knew less than a manuscript of the 1590s.",
-  "whyThisSite": "Four maps of one island, read beside the reports of the people who needed them, show that cartographic knowledge can go backwards. It is a second worked example of telling kinds of cartographic silence apart.",
+  "thesis": "Between 1339 and 1849 outsiders recorded Fuerteventura according to what they needed from it: a landfall, water, harbours, a defensible centre. What they learned did not simply add up. It travelled only where a book, a survey or an office carried it, and a map printed in 1656 knew less than a manuscript of the 1590s.",
+  "whyThisSite": "Five maps of one island, read beside the reports of the people who needed them, show that cartographic knowledge can go backwards. It is a second worked example of telling kinds of cartographic silence apart.",
   "concept": {
     "source": "https://vladsimion.atlassian.net/browse/KAN-582",
     "logged": "2026-12-23"
@@ -40,6 +40,17 @@
       "sourceUrl": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~294892~90065890",
       "rights": "CC BY-NC-SA 3.0 by the collection's general terms. Discussed and not reproduced; the author's own later sheet is to take its place.",
       "scanQuality": "IIIF image of 7974 x 5320 px; the names on the island are legible",
+      "hero": false
+    },
+    {
+      "id": "fuerteventura-blaeu-1665",
+      "title": "Insulae Canariae alias Fortunatae dictae",
+      "maker": "Joan Blaeu",
+      "year": 1665,
+      "holding": "David Rumsey Map Collection",
+      "sourceUrl": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~282845~90054352",
+      "rights": "CC BY-NC-SA 3.0 by the collection's general terms. Discussed and not reproduced.",
+      "scanQuality": "IIIF image of 8916 x 6705 px; the names on the island are legible. 1665 is the date of this atlas, not of the plate",
       "hero": false
     },
     {

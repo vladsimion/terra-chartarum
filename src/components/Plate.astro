@@ -20,11 +20,31 @@ interface Props {
   width: number;
   height: number;
   sizes?: string;
+  /** The display rungs, if they are not the usual 640 and 1120. */
+  widths?: number[];
+  /** Another drawing of the same figure for narrow screens, with rungs of 640 and 1120. */
+  narrow?: { name: string; width: number; height: number };
 }
 
-const { essay, name, alt, width, height, sizes = '(min-width: 1200px) 1106px, 92vw' } = Astro.props;
+const {
+  essay,
+  name,
+  alt,
+  width,
+  height,
+  sizes = '(min-width: 1200px) 1106px, 92vw',
+  widths = [640, 1120],
+  narrow,
+} = Astro.props;
 const base = `/images/${essay}/display/${name}`;
-const srcset = (ext: string) => `${base}-640.${ext} 640w, ${base}-1120.${ext} 1120w`;
+const srcset = (ext: string) => widths.map((w) => `${base}-${w}.${ext} ${w}w`).join(', ');
+const narrowBase = narrow && `/images/${essay}/display/${narrow.name}`;
+const narrowSources = narrow
+  ? [
+      { ext: 'avif', type: 'image/avif' },
+      { ext: 'jpg', type: 'image/jpeg' },
+    ]
+  : [];
 const framed = Astro.slots.has('caption');
 const Wrapper = framed ? 'figure' : Fragment;
 const wrapperProps = framed ? { class: 'plate' } : {};
@@ -32,6 +52,18 @@ const wrapperProps = framed ? { class: 'plate' } : {};
 
 <Wrapper {...wrapperProps}>
   <picture>
+    {
+      narrowSources.map(({ ext, type }) => (
+        <source
+          media="(max-width: 767px)"
+          type={type}
+          srcset={`${narrowBase}-640.${ext} 640w, ${narrowBase}-1120.${ext} 1120w`}
+          sizes="92vw"
+          width={narrow?.width}
+          height={narrow?.height}
+        />
+      ))
+    }
     <source type="image/avif" srcset={srcset('avif')} sizes={sizes} />
     <img
       src={`${base}-1120.jpg`}
