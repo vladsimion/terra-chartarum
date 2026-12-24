@@ -91,7 +91,8 @@ and birds.
 - B gives neither king an indigenous name.
 - _Maxorata_ and _Jandía_ are in neither text. They come from later writers, by way of the
   editors' notes (Gr. 12 and 152). The concept uses them for the two kingdoms (§7.1), so
-  that needs a source of its own.
+  that needs a source of its own. Abreu Galindo has the wall as a border and the names Ayose and Guize:
+  see [the two kingdoms and the wall](two-kingdoms-and-wall.md).
 
 ## The strongholds
 

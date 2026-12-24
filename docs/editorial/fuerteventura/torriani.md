@@ -86,16 +86,33 @@ second-hand. Use Coimbra's scans.** The 1999 edition uses better colour copies.
 
 - The library dates one Portuguese edition: José Manuel Azevedo e Silva, Lisbon, 1999, with
   the Italian text.
-- Gómez Pereyra-García, David. _Imágenes, silencios y construcciones._ Master's thesis,
-  Universidad de Cantabria, June 2021, supervised by Begoña Alonso Ruiz.
-  [Record and PDF](https://repositorio.unican.es/xmlui/handle/10902/22329). **Not read:** the
-  repository blocks automated downloads. By its summary, the drawings are reconstructions
-  that flatter the civic community, rather than plain views.
+
+## The thesis on his images
+
+David Gómez Pereyra-García, _Imágenes, silencios y construcciones: la Descripción e Historia del Reino de las Islas Canarias de Leonardo
+Torriani_, master's thesis, Universidad de Cantabria, 2021, supervised by Begoña Alonso Ruiz.
+[Record](https://repositorio.unican.es/xmlui/handle/10902/22329). AI read its contents, its summary and every passage on Fuerteventura on 24 December
+2026, not the whole text.
+
+| Page | On Fuerteventura                                                                                                                                    |
+| ---- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 34   | The fort for Betancuria follows the treatises of Martini and Cataneo: a regular plan with four bastions                                             |
+| 79   | He lists the map of the island as no. 15 and the profile as no. 18, among 28 maps and profiles. **He does not discuss the map**                     |
+| 81   | The profile from Gran Canaria: a boat with people, a burning ship and one under sail show the dangers of the crossing                               |
+| 116  | In the view of Betancuria the church and the convent are drawn too large for the town                                                               |
+| 116  | **Who made that view is unknown:** Torriani, or his pupil Próspero Casola. He cites Tous Meliá's atlas, p. 24                                       |
+| 117  | Towns under a lord, such as Betancuria, are drawn with less care than royal towns, such as La Laguna. He explains this by the interest of the crown |
+
+- **For the field note:** the view of Betancuria is an argument, not a plain record. The large church and the fort above the town say what mattered.
+- **The fort was a proposal.** On p. 116 he writes of the wall that dominates the town as if it stood there. In the manuscript it belongs to the project (f. 28r-29r), so
+  the caption must say "proposed".
+- **The author of the view is open.** The library calls the manuscript autograph, and this thesis does not settle it. Look at p. 24 of the atlas.
+- The comparison with royal towns is his reading of the drawings. Torriani does not say it.
 
 ## For the author
 
 1. Decide in KAN-583 whether f. 24v becomes the third map.
 2. Check in the 1959 PDF whether the map on f. 24v is reproduced, and which captions are left
    out. The concept page lists four Fuerteventura images without it.
-3. Read the thesis before writing about what the drawings leave out.
+3. Check in Tous Meliá's atlas, p. 24, why the view of Betancuria may be by Casola.
 4. Have the place names on f. 24v checked.
