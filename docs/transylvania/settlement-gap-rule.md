@@ -1,8 +1,7 @@
 # Test T-SD: when does a thin record count as a gap? (KAN-600)
 
 **Status: approved by Vlad Simion on 24 December 2026.** Drafted by AI the same day. It completes rule 4 of
-[the four rules](settlement-sources.md#the-four-rules-for-t-sd). No site had been counted by period when it was
-approved, so the rule was fixed without knowing the result. **It does not change after counting starts.**
+[the four rules](settlement-sources.md#the-four-rules-for-t-sd). No period had been graded when it was approved, but one rough count had been seen: see [what was known beforehand](#what-was-known-beforehand). **It does not change after counting starts.**
 
 ## The rule in short
 
@@ -156,4 +155,15 @@ full, the limits for 455 to 567 are:
 | 80           | 2 or fewer      | 12 or more |
 | 100          | 3 or fewer      | 14 or more |
 
-This was decided after the number of excavated sites in Rustoiu (31) was known. No other period had been counted.
+## What was known beforehand
+
+**Correction, 24 December 2026.** Earlier versions of this page said that no site had been counted by period. That was wrong.
+
+- **Before the rule was drafted,** AI ran a rough script over Annex 1 of Gáll and others, to see how precisely its sites are
+  dated. It also returned a count: about 87 excavated settlements, 7th to 11th century. The script left many entries
+  unclassified, so the true figure is probably higher. The author was not told before approving the rule.
+- **Before the addition on covered years,** the figure of 31 excavated sites in Rustoiu was known to both.
+
+**What this means.** With 31 sites in 455 to 567, the rule gives "no gap" whenever the total is 278 or fewer. The likely
+answer for those years can therefore be guessed already, before the filters and repeats. The rule for those years is not a blind test, and the
+essay must say so. Nothing has been counted for 271 to 450.
