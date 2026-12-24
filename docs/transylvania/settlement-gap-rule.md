@@ -102,5 +102,15 @@ A repeat that has too few sites to run is reported as not run. It does not count
 ## Decided, and still open
 
 - **Decided:** a gap means less than half the rate, and a region needs at least 30 sites.
-- **Open:** the missing settlement lists, for Transylvania in 450-650 and for the north-west in 271-450 and 650-1100. Where
-  none is found, the answer is "cannot tell", and the essay says so.
+- **Open:** the missing settlement lists. Where none is found, the answer is "cannot tell", and the essay says so.
+
+### Leads for the missing lists
+
+Searched on 24 December 2026. **None of these books or articles has been opened**, so none is a chosen source yet.
+
+| Gap                   | Lead                                                                                                                            | What is known                                                                                                                                                                                                                                                                                       |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| North-west, 271-450   | R. Gindele, _Die Entwicklung der kaiserzeitlichen Siedlungen im Barbaricum im nordwestlichen Gebiet Rumäniens_ (Satu Mare 2010) | Stanciu ([2019](https://ephemerisnapocensis.arheologie-istoriaartei-cluj.ro/Articles/Articles%202019/01_EN_2019.pdf), p. 15, n. 25) cites it for excavations in 77 settlements. They are of the 2nd to 4th centuries, so only the phases after 271 count, and the 5th century needs another source. |
+| North-west, 650-1100  | C. Cosma, _Vestul şi nord-vestul României în secolele VIII-X d. H._ (Cluj-Napoca 2002)                                          | Listed in the author's [CV](https://acad-cj.ro/acte/scosaar/conducatori/Cosma_C%C4%83lin_CV.pdf). By its title it leaves out the later 7th and the 11th centuries. Whether it has a site list is not known.                                                                                         |
+| Transylvania, 450-650 | Rustoiu, "Habitatul în Transilvania în a doua jumătate a secolului al V-lea şi prima jumătate a secolului al VI-lea"            | [Online](https://arheologie.ulbsibiu.ro/publicatii/bibliotheca/relatii%20interetnice%20in%20transilvania/4%20rustoiu/articol1.htm), but the site was down. By its title it stops about 550.                                                                                                         |
+| Transylvania, 450-650 | C. Cosma, "Aşezări şi tipuri de locuinţe în spaţiul Transilvaniei intracarpatice în secolele V-VI d. Ch."                       | Listed in the same CV. No copy online was found.                                                                                                                                                                                                                                                    |
