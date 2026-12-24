@@ -53,7 +53,7 @@ and follows it to a town 40 degrees away.
 4. **1634: a king fixes it.** ✓ The [order of 1 July](https://archive.org/details/recueilgnral16fran) is printed in Isambert, vol. XVI, no. 251, pp. 409-411.
    It places the first meridian "en l'Isle-de-Fer" and has longitudes counted eastwards from it. The aim was law at sea, not science: French ships
    were not to attack Spanish or Portuguese ones east of that line and north of the Tropic, but could beyond it. **Perrin is wrong on one point:** he says
-   open war with Spain had been declared the May before. That was in May 1635, a year after. The order marks where peace ended.
+   open war with Spain had been declared the May before. A French herald declared it in Brussels on 19 May 1635, and the king's own declaration followed on 6 June, almost a year after the order (Lesaffer, pp. 91-93; Isambert, vol. XVI, no. 249, p. 408). The order marks where peace ended.
 5. **The island becomes a convention.** After Feuillée's voyage of 1724, Ferro is set at exactly 20° west of
    Paris. The real island is about 20°30' west. Zero is now a line in the sea that keeps the
    island's name. Austrian maps used it into the 20th century.
@@ -164,6 +164,9 @@ not been looked for.
 
 ## Sources
 
+- Lesaffer, Randall. "Defensive Warfare, Prevention and Hegemony: The Justifications for the Franco-Spanish War of 1635 (Part I)."
+  _Journal of the History of International Law_ 8 (2006): 91-123.
+  [Tilburg University, PDF](https://repository.tilburguniversity.edu/server/api/core/bitstreams/306fe091-be50-47fd-98fc-766b830188c7/content). Read for the dates only.
 - Perrin, W. G. "The Prime Meridian."
   [_International Hydrographic Review_](https://journals.lib.unb.ca/index.php/ihr/article/view/27922),
   enlarged from _The Mariner's Mirror_, April 1927. Read. The decree is cited there from _La Grande
