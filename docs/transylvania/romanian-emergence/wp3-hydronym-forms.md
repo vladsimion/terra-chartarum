@@ -96,6 +96,45 @@ Every river now has at least one derivation, all from one scholar: Nicolae Drăg
 - **Not recorded: the scholars Drăganu argues against.** Drăganu reports that Melich derives all five Romanian names through Hungarian, and the Hungarian forms of the Criș, Mureș and Someș from a Bulgar-Turkic one. Drăganu reports that the usual view (Weigand, Densusianu, Pușcariu, Kisch) has the Olt through Slavic. These are claims of other scholars, quoted by Drăganu, so they are leads, not Evidence. Each becomes a row with its own Evidence once the scholar's work is read. Melich's book and Kniezsa's _Erdély víznevei_ are in the Hungarian Academy's REAL-EOD repository, which refused this session behind a bot challenge.
 - **Tibiskos.** Drăganu (p. 244) lists Ptolemy's Τίβισκος among the old forms of the Timiș without discussing the identification. That is not a reading of `hf-0008`, so it is not recorded.
 
+## Slice 4 (24 December 2026): chancery forms and two more scholars
+
+Written in this repository (KAN-559), so it uses the CSV files in `data/danube-lands/`. AI read every passage in a machine-read text. No person has
+checked a page, so every locator is `pending` and every row is `possible`.
+
+**Forms**, all from Latin charters in Wenzel's _Árpádkori új okmánytár_:
+
+| Row       | River | Form     | Date | Volume and page | How the charter survives                    |
+| --------- | ----- | -------- | ---- | --------------- | ------------------------------------------- |
+| `hf-0012` | Someș | Zomus    | 1231 | XI, p. 232      | In a copy of 1397                           |
+| `hf-0013` | Someș | Zomus    | 1236 | XI, p. 286      | The original, at Dej                        |
+| `hf-0014` | Mureș | Moris    | 1231 | XI, p. 220      | Through a confirmation of the same year     |
+| `hf-0015` | Mureș | Morisium | 1231 | XI, p. 220      | The same charter                            |
+| `hf-0016` | Mureș | Morus    | 1295 | V, p. 131       | Reprinted by Wenzel from an earlier edition |
+| `hf-0017` | Criș  | Crisium  | 1234 | VI, p. 548      | In a confirmation of 1243                   |
+
+- `hf-0013` is the best witness for the Someș: it is the only one of the six printed from the original.
+- **None for the Olt or the Timiș.** Kniezsa dates Hungarian _Alt_ from 1211 and _Olt_ from 1233, but no charter with either was read.
+- _Zamus_ (1297) and an ancient _Samum_ (CIL III 7633, of 239) are cited by Kniezsa, p. 31. They are leads: neither edition could be opened.
+
+**Derivations:**
+
+| Row       | River | Path            | Scholar                | Evidence          |
+| --------- | ----- | --------------- | ---------------------- | ----------------- |
+| `hd-0009` | Someș | `via_hungarian` | Kniezsa 1942, p. 32    | `evidence-000263` |
+| `hd-0010` | Mureș | `via_hungarian` | Kniezsa 1942, p. 44    | `evidence-000264` |
+| `hd-0011` | Timiș | `via_hungarian` | Kniezsa 1942, p. 57    | `evidence-000265` |
+| `hd-0012` | Mureș | `direct`        | Paliga 1999, pp. 67-68 | `evidence-000266` |
+| `hd-0013` | Someș | `direct`        | Paliga 1999, pp. 69-70 | `evidence-000267` |
+| `hd-0014` | Olt   | `direct`        | Paliga 1999, pp. 69-70 | `evidence-000268` |
+
+- **The two disagree on one point of sound.** Kniezsa holds that an inherited _a_ stays _a_ in Romanian, so _Mureș_ and _Someș_ need an intermediary.
+  Paliga holds that the change happened before Romanian, in Thracian, so they do not. Neither row settles this.
+- **Kniezsa has no row for the Criș or the Olt.** He rejects an inherited Romanian name for both (pp. 39-40 and 51-52), but does not
+  say by which path Romanian got it.
+- **Leads, not evidence:** Paliga reports that Ivănescu (1980, pp. 72-73) has _Mureș_ direct and _Someș_ through Slavic, and that
+  Kiss (1980) has all the pre-Roman names through Slavic or Hungarian.
+- Kniezsa is no longer behind the bot check: [an open text](https://adatbank.ro/html/alcim_pdf8457.pdf) keeps his page numbers.
+
 ## Still to do
 
 **For the author**
@@ -112,8 +151,8 @@ Every river now has at least one derivation, all from one scholar: Nicolae Drăg
 - [ ] Add the other toponymy studies to the registry (Melich, _A honfoglaláskori Magyarország_; Kniezsa, _Erdély víznevei_; Kiss, _Földrajzi nevek etimológiai szótára_; Schramm, _Eroberer und Eingesessene_; Iordan; Poghirc), then record each derivation they give as an `hd-` row or as further Evidence on an existing row. Drăganu 1933 is done (slice 3). Melich and Kniezsa are in REAL-EOD, which needs a person's browser.
 - [ ] Record the readings of Ptolemy's Tibiskos (`hf-0008`), each as Evidence citing its scholars.
 - [x] Add Herodotus IV.48 (Μάρις) and Strabo VII.3.13 (Μάρισος) from editions whose Greek OCR reads cleanly (slice 2).
-- [ ] Add a form of the Someș. _Samus_ was not found in a classical text; the first medieval form waits for the Anonymus edition (below).
-- [ ] Add the medieval Hungarian-chancery forms (for example _Morisius_, _Zomus_, _Crisius_, _Temes_) and the first Romanian-language forms, from editions the author chooses. Anonymus waits for the author's choice of edition (WP1).
+- [x] Add a form of the Someș (slice 4). _Samus_ was not found in a classical text.
+- [ ] Add the medieval Hungarian-chancery forms still missing (Olt and Timiș; slice 4 has the others) and the first Romanian-language forms, from editions the author chooses. Anonymus waits for the author's choice of edition (WP1).
 
 **Later**
 
