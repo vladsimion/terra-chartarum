@@ -2,7 +2,7 @@
 
 For the field note _Fuerteventura: From Sea to Land_ (KAN-582).
 
-**Status: drafted by AI, 23 December 2026.** "Read" means that an AI read the text. No
+**Status: drafted by AI, 23 December 2026, updated 24 December.** "Read" means that an AI read the text. No
 locator has been checked by a person.
 
 ## Read, free online
@@ -19,10 +19,7 @@ locator has been checked by a person.
 | Cabrera Pérez, José Carlos. "Organización política de los aborígenes de Fuerteventura." _Tebeto_ 2 (1989): 211-222. [Dialnet](https://dialnet.unirioja.es/servlet/articulo?codigo=2235517)                                                                                                         | [The two kingdoms and the wall](two-kingdoms-and-wall.md)                                                                                                              |
 | Gómez Pereyra-García, David. _Imágenes, silencios y construcciones._ Master's thesis, Universidad de Cantabria, 2021. [repositorio.unican.es](https://repositorio.unican.es/xmlui/handle/10902/22329). Read in part: the passages on Fuerteventura                                                 | [Notes](torriani.md#the-thesis-on-his-images)                                                                                                                          |
 | Torriani, Coimbra Ms. 314                                                                                                                                                                                                                                                                          | [Torriani](torriani.md)                                                                                                                                                |
-
-## Found, free online, not read
-
-Four articles from the index of _Tebeto_: see the [list](betancuria-archive.md#leads-from-the-index-of-tebeto). Dialnet has a page for each author.
+| Lobo Cabrera (1990), Díaz Hernández (1988), Criado Hernández (1990), and Cáceres Lorenzo and Salas Pascual (1993), all in _Tebeto_. Lobo Cabrera read in part: the introduction, with a search of the deeds                                                                                        | [Notes, with full details](tebeto-articles.md)                                                                                                                         |
 
 ## Details found, copy still needed
 
@@ -67,7 +64,7 @@ refuse automated downloads. They may open in a browser.
 ## For the author
 
 1. On the island, look for the 2018 atlas, _Ataques ingleses_ and the 2008 _Acuerdos_.
-2. Choose from the four _Tebeto_ articles still unread.
+2. Read the pages of Lobo Cabrera named in the [_Tebeto_ notes](tebeto-articles.md#for-the-author).
 
 Most details in the third table come from the Museos de Tenerife
 [Fuerteventura reading list](https://www.museosdetenerife.org/cedocam-centro-de-documentacion-de-canarias-y-america/wp-content/uploads/sites/5/2023/02/Monografico_Fuerteventura.pdf)

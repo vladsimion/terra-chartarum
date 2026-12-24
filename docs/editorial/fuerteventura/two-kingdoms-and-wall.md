@@ -19,6 +19,9 @@ José Carlos Cabrera Pérez, "Organización política de los aborígenes de Fuer
    Barranco de La Torre as far as Peña Horadada (p. 220). Torriani's map on f. 24v has both places on the coast: _Barranco dela torre_ and _Peña
    oradada_. **This could be drawn on his map.** That link to the map is ours, not the article's.
 
+5. **The two districts are older than that minute.** Deeds of March 1585 already collect the tithe by the _bandas_ of Ayose and Guise, and one of 1604 lists
+   Jandía beside them ([Lobo Cabrera](tebeto-articles.md#what-they-change)).
+
 ## What each source says
 
 | Source                       | Rulers                                                         | Wall                                                                                                                                                    | Page in the article |
