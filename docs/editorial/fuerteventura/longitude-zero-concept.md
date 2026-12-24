@@ -43,10 +43,11 @@ and follows it to a town 40 degrees away.
 
 1. **Ptolemy, about 150.** He puts zero at the Fortunate Isles, without knowing where they
    are. His degrees are too small, so his longitudes run high.
-2. **1541: zero runs through Fuerteventura.** ✓ in part. Perrin and, before him, Stevenson
-   ([_Terrestrial and Celestial Globes_](https://www.gutenberg.org/files/39866/39866-h/39866-h.htm), 1921, p. 128) both say so. Stevenson says the map of 1538 already did it.
-   The University of Lausanne [shows its own globe](https://www2.unil.ch/mercator/en/new-prime-meridian/index.html): the line meets the island's eastern end, but a modern red line covers the original.
-   This is the best link to the companion piece.
+2. **1541: zero runs through Fuerteventura.** ✓ Seen on the [printed globe sheets](https://www2.unil.ch/mercator/en/printing-plates/index.html)
+   of the Royal Library of Belgium, shown by the University of Lausanne. The edge between sheets 1 and 2 is numbered 360 on the equator. It cuts the island near its eastern end: most of the outline is on
+   sheet 1, the tip on sheet 2. Perrin and, before him, Stevenson ([_Terrestrial and Celestial Globes_](https://www.gutenberg.org/files/39866/39866-h/39866-h.htm), 1921,
+   p. 128) say the same. Stevenson adds that the map of 1538 already did it. This is the best link to the companion piece.
+   The pictures are shown there by permission of the library, so ask it before using one here.
 3. **The meridian wanders.** Ortelius draws it through Tenerife in 1564 and further west in 1570.
    Mercator moves it to the Azores in 1569, where he thinks the compass points
    true. Blaeu brings it back to the peak of Tenerife in 1622.
@@ -182,4 +183,4 @@ not been looked for.
 2. Choose the scene: the two Homann maps, as recommended, or the wider story of the meridian.
 3. Photograph the held sheet's margins with KAN-585, including the zero at El Hierro.
 4. Look for the zero in the text pages of the volume, and read more of Homann's regional sheets.
-5. For 1541, read a clean image of the globe gores: no picture yet shows the original line at Fuerteventura uncovered.
+5. Confirm the reading of the 1541 globe sheets.
