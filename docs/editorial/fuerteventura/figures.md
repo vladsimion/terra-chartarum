@@ -35,7 +35,7 @@ Bern asks, as a courtesy, for the maker, the holder and the permanent link in th
 
 ## When the essay is built
 
-- The pictures are kept here, not in `public/`, because the essay does not exist yet. Files in `public/` are published at once.
+- **Done, 24 December 2026.** The essay uses separate crops in `public/images/fuerteventura-from-sea-to-land/`. Figure 2 is used whole on wide screens, as the author asked. Phones get a stacked version of the same two maps, with larger numbers and the key as text.
 - **On a phone the names are too small.** Set the two maps as separate images that stack, with the title, key and credits as real text on the page.
 - What was done to the images: Torriani's leaf was turned and scaled for figure 2. López's scan was cut to the sheet, without the library's colour bar. The numbers were added. Nothing was retouched.
 - The numbers sit on the coast at each name. They were placed by eye.
