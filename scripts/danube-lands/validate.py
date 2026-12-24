@@ -10,6 +10,7 @@ rules its build enforced on them, and one gathered since:
   editions              where early printed books were made, and by whom
   corridors             schematic routes, each an ordered list of places
   settlement-records    candidate sites copied from the national archaeological record
+  settlement-catalogue  sites copied from a printed catalogue, one row per site and phase
 
 `docs/danube-lands/README.md` explains the model. The rules exist so that a row
 can never say more than the evidence filed against it.
@@ -46,6 +47,7 @@ TABLES = {
     "editions": ("edition_id", r"ed-[a-z0-9]+(?:-[a-z0-9]+)*", ("title", "language", "date", "survival", "produced_at", "produced_basis", "produced_confidence", "produced_evidence")),
     "corridors": ("corridor_id", r"cor-[a-z0-9]+(?:-[a-z0-9]+)*", ("name", "stops", "valid_from", "valid_to", "geometry_provenance", "geometry_confidence", "review_status", "citation")),
     "settlement-records": ("record_id", r"ran-\d+\.\d+", ("source_id", "title", "county", "region", "site_kind", "periods_source", "filed_275_620", "link", "read_on", "review_status")),
+    "settlement-catalogue": ("record_id", r"[a-z]{3}-[a-z0-9]+", ("source_id", "locality", "county", "region", "method", "date_basis", "page", "read_on", "review_status")),
 }
 
 # The scale these rows were graded on. It is not the shared high/medium/low, and
@@ -77,6 +79,12 @@ VOCABULARIES = {
     # The archived layer's own scale for how far to trust the drawn line.
     "geometry_confidence": {"high", "medium", "low"},
     "review_status": {"candidate", "reviewed"},
+    # How a site is known. `not_stated` covers wording that does not say.
+    "method": {"excavation", "fieldwalking", "chance", "not_stated"},
+    "method_basis": {"stated", "inferred"},
+    # `catalogue`: the years the whole catalogue covers. `entry`: the site's own
+    # wording. `none`: the entry itself casts doubt on the date.
+    "date_basis": {"catalogue", "entry", "none"},
 }
 
 # The part of EDTF these tables use: a year, month or day, optionally approximate.
@@ -341,6 +349,26 @@ def check_settlement_records(errors: list[str], rows: dict[str, Row], sources: d
             errors.append(f"{label}: nothing in the row places it between 271 and 1200")
 
 
+def check_settlement_catalogue(errors: list[str], rows: dict[str, Row], sources: dict[str, Row]) -> None:
+    for row_id, row in rows.items():
+        label = f"settlement-catalogue[{row_id}]"
+        if row["source_id"] not in sources:
+            errors.append(f"{label}: unknown source_id '{row['source_id']}'")
+        if (row["method"] == "not_stated") == bool(row["method_basis"]):
+            errors.append(f"{label}: method_basis goes with a known method, and only then")
+        if (row["date_basis"] == "catalogue") == bool(row["dating_wording"]):
+            errors.append(f"{label}: dating_wording goes with a date the entry itself gives, and only then")
+        if (row["date_basis"] == "none") == bool(row["valid_from"]):
+            errors.append(f"{label}: valid_from is blank only when date_basis is none")
+        if row["valid_to"] and not row["valid_from"]:
+            errors.append(f"{label}: valid_to needs valid_from")
+        elif row["valid_to"] and span(row["valid_from"])[0] > span(row["valid_to"])[1]:
+            errors.append(f"{label}: valid_to is before valid_from")
+        # Only a person can move a row past candidate.
+        if len({row["review_status"] == "reviewed", bool(row["checked_by"]), bool(row["checked_on"])}) > 1:
+            errors.append(f"{label}: a reviewed row names who checked it and when, and only then")
+
+
 def validate_inputs() -> tuple[list[str], dict[str, dict[str, Row]]]:
     errors: list[str] = []
     tables = load(errors)
@@ -381,6 +409,7 @@ def validate_inputs() -> tuple[list[str], dict[str, dict[str, Row]]]:
     check_editions(errors, tables["editions"], tables["printers"], places, by_target)
     check_corridors(errors, tables["corridors"], places)
     check_settlement_records(errors, tables["settlement-records"], tables["sources"])
+    check_settlement_catalogue(errors, tables["settlement-catalogue"], tables["sources"])
     return errors, tables
 
 

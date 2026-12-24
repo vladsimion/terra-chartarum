@@ -369,6 +369,17 @@
       }
     },
     {
+      "name": "dnl-settlement-catalogue",
+      "authority": "dnl",
+      "family": "dataset",
+      "idField": "record_id",
+      "idPattern": "^[a-z]{3}-[a-z0-9]+$",
+      "source": {
+        "format": "csv",
+        "path": "data/danube-lands/settlement-catalogue.csv"
+      }
+    },
+    {
       "name": "hse-places",
       "authority": "hse",
       "family": "place",
@@ -756,6 +767,12 @@
     },
     {
       "from": "dnl-settlement-records",
+      "field": "source_id",
+      "to": ["dnl-sources"],
+      "required": true
+    },
+    {
+      "from": "dnl-settlement-catalogue",
       "field": "source_id",
       "to": ["dnl-sources"],
       "required": true

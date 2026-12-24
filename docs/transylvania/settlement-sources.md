@@ -11,7 +11,7 @@ far each source was read.
 **The author chose the proposed set on 23 December 2026:** RAN as the frame, Lăzărescu and
 Horedt for 271 to about 450, Stanciu and Dobos for about 450 to 650, and Gáll and others for
 the 7th to 11th centuries. **The author settled the four rules at the end on 24 December 2026.** The six are rows in
-`data/danube-lands/sources.csv`. Five carry a proposed tier (G); RAN has none yet.
+`data/danube-lands/sources.csv`. Five carry a proposed tier (G); RAN has none yet. **On 24 December 2026 the author added Rustoiu** for Transylvania, 455 to 567, also with a proposed tier (G).
 
 ## What the search found
 
@@ -43,13 +43,14 @@ The authors call RAN "regrettably, incomplete, with several mistakes and lacunas
 
 ## To fill the gaps
 
-| Source                                                                                                                                             | Covers                                                                        | Terms                                                                          | Read                                                            |
-| -------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------ | --------------------------------------------------------------- |
-| Stanciu, [_Locuirea teritoriului nord-vestic al României_](https://zenon.dainst.org/Record/001325991), Cluj-Napoca, 2011                           | North-west, mid-5th to early 7th century                                      | Print                                                                          | Catalogue record                                                |
-| Dobos, doctoral thesis on row-grave cemeteries, Budapest (ELTE), 2018                                                                              | Transylvania, Partium and Banat, late 5th to mid-7th century. Cemeteries only | [Free at ELTE](https://edit.elte.hu/xmlui/handle/10831/33372), three PDF files | Record only. The thesis can be downloaded and has not been read |
-| Demian, [doctoral thesis](https://teze.doctorat.ubbcluj.ro/doctorat/teza/fisier/319), Cluj, 2012                                                   | Banat, 275-380. Coins, with a repertory of archaeological finds               | Only the abstract is online                                                    | Contents of the abstract                                        |
-| Toropu, _Romanitatea tîrzie și străromânii în Dacia Traiană sud-carpatică_, Craiova, 1976                                                          | Oltenia, late Roman period                                                    | Print                                                                          | Search text                                                     |
-| Rădulescu, [doctoral thesis](https://doctorat.ubbcluj.ro/sustinerea_publica/rezumate/2011/istorie/RADULESCU_GABRIELA_HORTENZIA_EN.pdf), Cluj, 2011 | North-east Transylvania, 7th to 12th centuries                                | Only the summary is online                                                     | Parts of the summary. A lead for the gap after 1100             |
+| Source                                                                                                                                             | Covers                                                                                           | Terms                                                                          | Read                                                                                                       |
+| -------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------- |
+| Stanciu, [_Locuirea teritoriului nord-vestic al României_](https://zenon.dainst.org/Record/001325991), Cluj-Napoca, 2011                           | North-west, mid-5th to early 7th century                                                         | Print                                                                          | Catalogue record                                                                                           |
+| Dobos, doctoral thesis on row-grave cemeteries, Budapest (ELTE), 2018                                                                              | Transylvania, Partium and Banat, late 5th to mid-7th century. Cemeteries only                    | [Free at ELTE](https://edit.elte.hu/xmlui/handle/10831/33372), three PDF files | Record only. The thesis can be downloaded and has not been read                                            |
+| Rustoiu, "Habitatul în Transilvania", in _Relaţii interetnice în Transilvania_, Bucharest, 2005, pp. 39-84. **Accepted on 24 December 2026**       | Transylvania within the former Roman province, 455 to 567. 111 settlements, 31 of them excavated | Printed book; PDF supplied by the author                                       | Chapter read by AI ([details](settlement-gap-rule.md#found-a-settlement-list-for-transylvania-455-to-567)) |
+| Demian, [doctoral thesis](https://teze.doctorat.ubbcluj.ro/doctorat/teza/fisier/319), Cluj, 2012                                                   | Banat, 275-380. Coins, with a repertory of archaeological finds                                  | Only the abstract is online                                                    | Contents of the abstract                                                                                   |
+| Toropu, _Romanitatea tîrzie și străromânii în Dacia Traiană sud-carpatică_, Craiova, 1976                                                          | Oltenia, late Roman period                                                                       | Print                                                                          | Search text                                                                                                |
+| Rădulescu, [doctoral thesis](https://doctorat.ubbcluj.ro/sustinerea_publica/rezumate/2011/istorie/RADULESCU_GABRIELA_HORTENZIA_EN.pdf), Cluj, 2011 | North-east Transylvania, 7th to 12th centuries                                                   | Only the summary is online                                                     | Parts of the summary. A lead for the gap after 1100                                                        |
 
 **County repertories.** Catalogue records or citations were found for Cluj (Crișan and
 others, 1992), Alba (1995), Mureș (Lazăr, 1995), Covasna (1998), Harghita (2000), Sibiu (Luca
@@ -180,6 +181,33 @@ count can be by century or by phase.
 What a source says about the language or origin of the inhabitants goes in a separate note,
 with the name of the scholar who argues it. It is never a field of the site.
 
+## The Rustoiu table
+
+`data/danube-lands/settlement-catalogue.csv` holds the catalogue in Rustoiu 2005, pp. 52-64: 113 rows, one per entry. AI copied it
+on 24 December 2026. **Every row is a candidate until a person checks it against the book** and fills in `checked_by` and `checked_on`.
+
+- **113 rows, not 111.** Cernat and Poian are in the catalogue without a number. That may be part of why p. 43 says 114.
+- **How each site is known** (`method`) sits beside the author's own words (`method_wording`):
+
+  | Method       | Rows |
+  | ------------ | ---- |
+  | Excavation   | 37   |
+  | Fieldwalking | 61   |
+  | Chance find  | 3    |
+  | Not stated   | 12   |
+
+- **These counts differ from the author's abstract,** which gives 31 excavated and 49 found on the surface. He does not say how he
+  counted. Three of the 37 are inferred from the description, not stated (`method_basis`), and two are the unnumbered sites. Test
+  trenches count as excavation.
+- **Dates.** An entry with no date of its own carries the years of the whole catalogue, 455 to 567 (`date_basis` = `catalogue`).
+  Only eight entries say something about their own date, and their words are kept in `dating_wording`.
+- **Four of the excavated sites fit 455 to 567 badly** by their own wording: Cernat and Poian (from the second half of the 6th
+  century), Țaga (4th to 5th century) and Hărman (no dwelling securely dated to the early 6th century; no years given).
+- **Coordinates and RAN codes** are not in the book, so the table has neither.
+- **Terms.** The volume is marked "All rights reserved" (p. 2) and was distributed free. No permission to reuse the catalogue has been
+  asked for. The table holds facts and short quotations, credited to Rustoiu. The author decided on 24 December 2026 to keep it in
+  the public repository. It is not offered as open data.
+
 ## The four rules for T-SD
 
 Decided by Vlad Simion on 24 December 2026 (KAN-600), before any grading.
@@ -193,6 +221,7 @@ Decided by Vlad Simion on 24 December 2026 (KAN-600), before any grading.
    because H1.1 is weakened by a gap after about 300.
 4. **The threshold for a gap, and the correction for excavation**, are drafted by AI and approved by
    the author before any count. The draft compares excavated sites only with excavated sites, and
-   sets a minimum number of sites. **Not drafted yet.**
+   sets a minimum number of sites. **Approved on
+   24 December 2026:** [the gap rule](settlement-gap-rule.md).
 
 A settlement shows that people lived there, not what language they spoke.
