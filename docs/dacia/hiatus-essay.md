@@ -13,6 +13,11 @@ It claims no silence, because no source group has been reviewed.
 Only two uses of the word stand on the timeline. A person has reviewed both in the name-use ledger: Hereford, about 1300, and Ortelius, 1595.
 The three labels of 1570 are left out until they are reviewed.
 
+The section "Maps that name it" was reworded on 24 December 2026, with the author's approval. It now says that many
+medieval maps carry the name and that their makers had it from books. Source: Dan Dana and Măriuca Radu, "Transilvania pe
+harta de la Hereford (sec. XIII)?", _Studii și Materiale de Istorie Medie_ XX, 2002, pp. 256-257 and 260-262, read by
+the author. The maps are not on the timeline: none has a reviewed row in the ledger except Hereford.
+
 ## How a gap is drawn
 
 | Class              | Shown as          | Mark             |
