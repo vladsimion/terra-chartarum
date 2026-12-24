@@ -178,6 +178,13 @@ different label, "neronor reori", and that "Gothia" lies east of Jutland, tied t
 "Dacia ubi et Gothia" stands there too, it is the old Dacia and not Denmark. The position of the words has not been
 read: the only image found was too small. `nmu-dacia-scandinavia` stays withheld.
 
+**A second reason to doubt it (notes drafted by AI, pages read by Vlad Simion, 2026-12-24, KAN-593).** Dan Dana and Măriuca Radu,
+"Transilvania pe harta de la Hereford (sec. XIII)?", _Studii și Materiale de Istorie Medie_ XX, 2002, pp. 256-257, trace
+"Dacia ubi et Gothia" to Orosius and list this map ("Cottoniana") among those that show the old Dacia. They treat the
+Dacia that means Denmark separately, as a usage of narrative and diplomatic sources, and say that on maps it generally
+comes later, with its height in the Renaissance (p. 257, n. 21). They do not say where the words stand on the leaf.
+For the withheld row, a written source may therefore serve better than a map. No row was changed.
+
 Sections below that count reviewed uses, edges and lines describe the ledger before this
 correction. Run `python3 scripts/dacia/review.py coverage` for the current state.
 

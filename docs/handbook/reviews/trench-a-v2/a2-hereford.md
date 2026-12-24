@@ -43,6 +43,27 @@ Miller's transcription of 1896 (_Mappaemundi_ IV, pp. 16-17) has one Dacia, "Hec
 and none in Scandinavia. It counts against the northern reading below. Details are in
 [the name ledger](../../../dacia/nomen-errans-ledger.md). Westrem has still not been read.
 
+## Added 24 December 2026 (KAN-593; notes drafted by AI, pages read by the author)
+
+Two articles, supplied by the author. Vlad Simion confirmed on 24 December 2026 having read Nacu p. 88 and
+Dana and Radu pp. 253-262. Neither article cites Westrem.
+
+- **Andrei Nacu**, "Primele reprezentări cartografice ale Transilvaniei (1325/1330-1520)", _Transilvania_ 10/2016,
+  pp. 88-96. This is the article the reviewer cites.
+  - He reads _Dacia hec et / rusia_ between _fluvius Tize_ and _Alanus fluvius_ (pp. 88-89, fig. 1).
+  - He follows Dana and Radu in rejecting Popescu-Spineni's _Dacia - hec 7 oppidum_ (1938): the "7" is the sign for _et_.
+- **Dan Dana and Măriuca Radu**, "Transilvania pe harta de la Hereford (sec. XIII)?", _Studii și Materiale de Istorie
+  Medie_ XX, 2002, pp. 253-265.
+  - They read _Dacia - hec et rusia_, "Dacia - this is also Russia", all in red. _Oppidum_ is singular, in black,
+    and belongs to the town drawn beside it (p. 260, fig. 2).
+  - The closest parallel is _Datcia et Russia_ on the "Henry of Mainz" map (pp. 260-261, fig. 3).
+  - They explain the pairing with Russia as the period's confusion about the region (p. 261). Bevan and Phillott
+    supposed that it was there to avoid confusion with Denmark.
+  - In their view the name comes from Orosius and Isidore and "betrays nothing of a contemporary reality" (p. 262).
+
+Neither article reports a Dacia in Scandinavia, and neither says that there is none. The short red name in the north
+is still open, and so is Westrem.
+
 ## What a photograph shows (17 December 2026; a lead, not a reading)
 
 **Copy looked at.**
