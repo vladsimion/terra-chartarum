@@ -9,7 +9,7 @@ of the manuscript. The place names need checking by someone who reads the hand.
 
 **The manuscript is online, free to reuse, and has a map of the whole island that the
 concept page does not list.** It is on f. 24v: coastline, relief, Betancuria, two other
-inland places and about thirty coastal names. It is the best third map for the field note.
+inland places and 37 coastal names. It is the best third map for the field note.
 
 ## The manuscript
 
@@ -51,10 +51,14 @@ Fuerteventura is in the part named `21-41v` (20.7 MB).
   _Montaña roxa_, _Puer. de cabras cala_, _Caletta de fustas_, _Barranco dela torre_,
   _Pozzo negri cala_, _la cueva_, _Gran valle_, _Vel…_ (unclear) _entallada_, _Hineguinama_,
   _Taraalejo_, _la pared_, _Pesquerias_, _el morro_, _casa dela senora_.
+- **Coast, second reading, 24 December 2026:** the first list left out _Roque del mosquito_, _Roque del moro_, _Islote_, _Herradura_, _Roque de mascona_, _Puerto de lajas cala_, _Tegurame_,
+  _Puer. del agujero_, _Plaias_ and _Esquinço_. At least three more names are still unclear.
 - **At _la pared_ ("the wall")** a double dotted line crosses the narrow neck of the island.
   _Le Canarien_ describes a wall across the island
   ([the two versions](le-canarien-versions.md)). That this line is that wall is likely, but
   it is an inference.
+
+**Compared with 1772:** [Ruiz Cermeño's list](ruiz-1772.md#his-harbours-and-torrianis) has 16 harbours, ten of them on this map by name.
 
 This suits the field note's question well. The coast is crowded with names a sailor or an
 engineer needs, and the interior has three.
@@ -104,7 +108,7 @@ the page images. On the later leaves only ff. 39-40v and 42-51 were read. The wr
 - **Rumeu de Armas dates the view "about 1590"** (II, part 2, plate XXIII).
 - **The passage on fra Diego may be older than the visit.** Two years after July 1588 is mid-1590, some months before early 1591. Rumeu de Armas says he put his
   earlier reports into the book almost unchanged (p. 359), so parts of it can have different dates.
-- **He relied on Casola, at least in part.** Casola wrote in 1595 that Torriani took away a model of the valley "hecho por mi mano", made by my hand
+- **He relied on Casola, at least in part.** Casola wrote in 1595 that Torriani took away a model of the valley "echo por mi mano", made by my hand
   ([Casola's reports](casola-1595.md#who-made-the-view-of-betancuria)). Cioranescu holds that the description of Fuerteventura and the advice on its fort come from work that Próspero Casola did for him
   (1959 edition, p. 87, n. 1, as Lobo Cabrera gives it). Rumeu de Armas says most of his
   material came from others (p. 360). So do not write that Torriani drew the town on the spot.
@@ -143,14 +147,14 @@ Torriani_, master's thesis, Universidad de Cantabria, 2021, supervised by Begoñ
 [Record](https://repositorio.unican.es/xmlui/handle/10902/22329). AI read its contents, its summary and every passage on Fuerteventura on 24 December
 2026, not the whole text.
 
-| Page | On Fuerteventura                                                                                                                                    |
-| ---- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 34   | The fort for Betancuria follows the treatises of Martini and Cataneo: a regular plan with four bastions                                             |
-| 79   | He lists the map of the island as no. 15 and the profile as no. 18, among 28 maps and profiles. **He does not discuss the map**                     |
-| 81   | The profile from Gran Canaria: a boat with people, a burning ship and one under sail show the dangers of the crossing                               |
-| 116  | In the view of Betancuria the church and the convent are drawn too large for the town                                                               |
-| 116  | **Who made that view is unknown:** Torriani, or his pupil Próspero Casola. He cites Tous Meliá's atlas, p. 24                                       |
-| 117  | Towns under a lord, such as Betancuria, are drawn with less care than royal towns, such as La Laguna. He explains this by the interest of the crown |
+| Page | On Fuerteventura                                                                                                                                                                    |
+| ---- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 34   | The fort for Betancuria follows the treatises of Martini and Cataneo: a regular plan with four bastions                                                                             |
+| 79   | He lists the map of the island as no. 15 and the profile as no. 18, among 28 maps and profiles. **He does not discuss the map**                                                     |
+| 81   | The profile from Gran Canaria: a boat with people, a burning ship and one under sail show the dangers of the crossing                                                               |
+| 116  | In the view of Betancuria the church and the convent are drawn too large for the town                                                                                               |
+| 116  | **Who made that view is unknown:** Torriani, or his pupil Próspero Casola. He cites Tous Meliá's atlas, p. 24. See [Casola's words](casola-1595.md#who-made-the-view-of-betancuria) |
+| 117  | Towns under a lord, such as Betancuria, are drawn with less care than royal towns, such as La Laguna. He explains this by the interest of the crown                                 |
 
 - **For the field note:** the view of Betancuria is an argument, not a plain record. The large church and the fort above the town say what mattered.
 - **The fort was a proposal.** On p. 116 he writes of the wall that dominates the town as if it stood there. In the manuscript it belongs to the project (f. 28r-29r), so
@@ -160,10 +164,10 @@ Torriani_, master's thesis, Universidad de Cantabria, 2021, supervised by Begoñ
 
 ## For the author
 
-1. Decide in KAN-583 whether f. 24v becomes the third map.
+1. Done on 24 December 2026 (KAN-583): f. 24v is the third map. It is shown beside López's map of 1779 ([figure log](figures.md)).
 2. Check in the 1959 PDF whether the map on f. 24v is reproduced, and which captions are left
    out. The concept page lists four Fuerteventura images without it.
-3. Check in Tous Meliá's atlas, p. 24, why the view of Betancuria may be by Casola, and whether he uses Casola's own words of 1595.
+3. Check in Tous Meliá's atlas, p. 24, why the view of Betancuria may be by Casola. Casola's own words are now read in full.
 4. Have the place names on f. 24v checked.
 5. To know whether Torriani was there in 1591, someone must see La Cueva's letter itself: Simancas, _Mar y Tierra_, leg. 345.
 6. Read Cioranescu's note 1 on p. 87 of the 1959 edition, on Casola's share.

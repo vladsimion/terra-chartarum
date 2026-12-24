@@ -43,7 +43,7 @@ Lobo describes the ports on p. 44. Deed numbers are from his index, so the count
 | _Coralejos cala_   | _Corralejo_                    | A wine contract from Gran Canaria shut it to the cargo, and El Roque too. The wine had to enter by Peña Horadada (p. 49)                             |
 | _Puer. de cabras_  | _Río de Cabras_                | Wheat for Gran Canaria, 1580 (p. 35). **That the two are one place is likely, not shown**                                                            |
 | _Taraalejo_        | _Tarajalejo_                   | Goats and sheep for Gran Canaria, early 16th century (p. 45)                                                                                         |
-| None               | _La Herradura_                 | Five deeds. Not on our reading of the map                                                                                                            |
+| _Herradura_        | _La Herradura_                 | Five deeds. On the map it is a cove beside _Peña oradada_                                                                                            |
 
 **What moved through them:** grain, livestock, hides, cheese and orchil went out. Wine, cloth and enslaved people came in, most of the enslaved from Madeira and
 Cape Verde (pp. 44-49). The ships took the island's goods to Tenerife, Gran Canaria, La Palma, Madeira and Cádiz.
@@ -58,13 +58,14 @@ Cape Verde (pp. 44-49). The ships took the island's goods to Tenerife, Gran Cana
 - **1629:** about 500 households "in many hamlets", with only some 100 in the Villa (Díaz, p. 22, from the bishop's synod).
 - **1682-1685:** harvests failed. Some 600 people left for Gran Canaria, and about 140 drowned off Jandía coming home (Díaz, pp. 23-24).
 
-| Year            | Count                               | Source, as Díaz gives it (pp. 16-20)                                            |
-| --------------- | ----------------------------------- | ------------------------------------------------------------------------------- |
-| 1567            | 280 households                      | The Inquisition                                                                 |
-| 1585            | 219 households                      | The bishops' return to the crown                                                |
-| About 1590-1592 | 2,000 people, of whom 300 can fight | Torriani, f. 29r, read on the leaf. Díaz has "no more than 2,000" and under 300 |
-| 1629            | 500 households                      | Bishop Cámara y Murga's synod                                                   |
-| 1676-1688       | Between 2,123 and 4,064 people      | A study by Sánchez Herrero                                                      |
+| Year            | Count                               | Source, as Díaz gives it (pp. 16-20)                                                                                         |
+| --------------- | ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| 1567            | 280 households                      | The Inquisition                                                                                                              |
+| 1585            | 219 households                      | The bishops' return to the crown                                                                                             |
+| About 1590-1592 | 2,000 people, of whom 300 can fight | Torriani, f. 29r, read on the leaf. Díaz has "no more than 2,000" and under 300                                              |
+| 1629            | 500 households                      | Bishop Cámara y Murga's synod                                                                                                |
+| 1676-1688       | Between 2,123 and 4,064 people      | A study by Sánchez Herrero                                                                                                   |
+| 1772            | 4,408 people in 1,056 families      | Joseph Ruiz Cermeño, printed by Pinto de la Rosa, pp. 133-134: [details](ruiz-1772.md#a-hungry-island). About 11,000 in 1768 |
 
 He turns households into people at 4.5 each.
 
