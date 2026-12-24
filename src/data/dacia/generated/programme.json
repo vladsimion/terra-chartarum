@@ -69,13 +69,13 @@
         },
         {
           "gate": "interaction",
-          "note": "",
-          "status": "pending"
+          "note": "The timeline works on candidate states; it cannot pass before the states are reviewed.",
+          "status": "partial"
         },
         {
           "gate": "editorial",
-          "note": "",
-          "status": "pending"
+          "note": "A held draft exists; the author has not read or approved it.",
+          "status": "partial"
         },
         {
           "gate": "release",

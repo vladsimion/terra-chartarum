@@ -348,11 +348,11 @@
     },
     "public/geo/dacia-roman-network.geojson": {
       "bytes": 11757,
-      "sha256": "32b114b6942c16db841969e5e224dbec10dc67c5787bc784aad5278fc9a49616"
+      "sha256": "f05e0f3eeaafef7fccdb1d01e392f2584444a0a2c588dfb332e75d538b04d5ff"
     },
     "public/geo/dacia-roman-sites.geojson": {
       "bytes": 14358,
-      "sha256": "f40a3ec3f723f00be16d6f7c1fb51cb312fb39fd02c7d01ea2794c9c8a7f4cff"
+      "sha256": "de2693c61c3504e753509587afa285310f40df23d8ee808567279f9110316fd1"
     },
     "public/geo/dacia-treaty-frontiers.geojson": {
       "bytes": 14361,
@@ -379,8 +379,8 @@
       "sha256": "799ade5c0402d65a52030c0a50d061d69b9f5f6243e29bd214f5cfd8da226523"
     },
     "src/data/dacia/generated/programme.json": {
-      "bytes": 12403,
-      "sha256": "8da42e8257f720711f77b05225b8b868254a3fe868b2c1cc441fb0bd3fa961f1"
+      "bytes": 12549,
+      "sha256": "e364d777c3f78be07c955f5e772917d68aa2aa25cdd5181fda8e4d1f917e1800"
     },
     "src/data/dacia/generated/trench-a.json": {
       "bytes": 11529,
