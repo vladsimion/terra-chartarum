@@ -66,21 +66,14 @@
      arrives - the layout shift essays/[slug].astro used to guard with its own
      44rem cap.
 
-     --prose-max stays the narrow measure, for the supporting text that sits
-     beside something else rather than carrying the page: footer copy, dataset
-     citations, captions, the labels inside an explorer. Nothing the two issues
-     put in scope uses it any more; the deliberate narrow exceptions do.
+     --prose-max stays the narrow measure, for the few texts that sit beside
+     something else rather than carrying the page, such as the footer copy.
 
      A full-width line is a long one - about 150 characters at body size on a
      desktop, above the range WCAG 1.4.8 describes as comfortable. That is the
      tradeoff the issues asked for, and it is retuned here in one place: give
      --content-max a min() with a measure to pull every surface back at once. */
   --prose-max: 68ch;
-  /* The running text of an essay, about 80 characters a line. Essays are read
-     at length, so their paragraphs step back from the full width #127 gave
-     them; the essay container, its maps and its charts keep --content-max.
-     In rem, not ch, so the fallback face cannot shift the column. */
-  --essay-text-max: 35rem;
   --content-max: var(--shell-max);
   --radius: 4px;
 
