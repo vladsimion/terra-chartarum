@@ -2,14 +2,15 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
 // Held drafts: Ada Kaleh (KAN-517), The Taste of a Place (KAN-537), Hiatvs (KAN-350),
-// Târgoviște (KAN-601). Their routes 404 in an ordinary build, so they are checked here, in the build made with
+// Târgoviște (KAN-601), Fuerteventura (KAN-591). Their routes 404 in an ordinary build, so they are checked here, in the build made with
 // SHOW_UNRELEASED=1. This proves the pages work, not that they should ship.
 const ADA = '/essays/ada-kaleh/';
 const TASTE = '/essays/the-taste-of-a-place/';
 const HIATUS = '/essays/hiatus/';
 const TARGOVISTE = '/essays/targoviste-seat-press-and-frontier/';
+const FUERTEVENTURA = '/essays/fuerteventura-from-sea-to-land/';
 
-for (const route of [ADA, TASTE, HIATUS, TARGOVISTE]) {
+for (const route of [ADA, TASTE, HIATUS, TARGOVISTE, FUERTEVENTURA]) {
   test(`${route} has no serious accessibility violation and does not scroll sideways`, async ({
     page,
   }) => {

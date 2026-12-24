@@ -1,0 +1,34 @@
+# Fuerteventura: From Sea to Land (KAN-591). Held with its essay.
+
+id: fuerteventura-torriani-1590s
+releaseAt: '2099-01-01'
+room: map
+secondaryRooms:
+  - archive
+title: "Fuerteventura, in Descrittione et historia del regno de l'isole Canarie"
+year: 1592
+essaySlug: fuerteventura-from-sea-to-land
+region: Canary Islands
+coords: [-14.0, 28.4]
+blurb: 'An engineer names 37 places on the coast of the island and three inland.'
+cartographer: 'Leonardo Torriani'
+medium: Ink and wash drawing in a manuscript
+custody: institutional
+repository: 'Universidade de Coimbra, Biblioteca Geral'
+repositoryId: 'Ms. 314, f. 24v'
+sourceUrl: https://am.uc.pt/item/46770
+rightsStatement: 'CC BY 4.0'
+attribution: 'Universidade de Coimbra, Biblioteca Geral, Ms. 314'
+images:
+  - src: /images/fuerteventura-from-sea-to-land/torriani-island.jpg
+    alt: "Torriani's drawing of Fuerteventura, with names crowded along the coast and three inland."
+    credit: 'Universidade de Coimbra, Biblioteca Geral, Ms. 314, f. 24v; cropped'
+    license: 'CC BY 4.0'
+uncertainties:
+  - field: date
+    question: 'The library dates the manuscript to about 1590 to 1594. 1592 is used here because the text itself points to 1590 to 1592. The date of the drawing is not known.'
+    wouldResolve: 'A dated document on the drawing, or a study of the leaves.'
+tags:
+  - Canary Islands
+  - fortification
+  - harbours
