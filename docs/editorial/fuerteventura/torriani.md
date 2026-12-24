@@ -67,8 +67,13 @@ engineer needs, and the interior has three.
 - **f. 24r:** the island is 85 miles long, from the point of Mascona to that of Handia. Its
   longitude runs from 4°8' to 5°23', and its latitude from 28° to 28°55'. It has little water
   and few trees, except a valley of wild palms. By a report from its leading men it has
-  60,000 goats and sheep, 4,000 camels and 4,000 donkeys. Criado Hernández gives
-  [other figures](tebeto-articles.md#where-they-disagree-with-our-readings), so check the leaf.
+  60,000 goats and sheep together, 4,000 camels, 4,000 donkeys, 1,500 cows and 150 brood
+  mares, besides countless horses.
+- **The livestock line, read again on 24 December 2026:** "60000 capre, e pecore insieme, 4000 Camelli, 4000 asini, 1500 vacche, et 150
+  cavalle da razza". After both figures of 4,000 the word _miglia_, "thousands", is struck out. He then says that the island has more than
+  70,000 head of wild livestock. His own figures come to 69,650. They are what the island's leading men told him, not a count.
+- **Orchil, f. 24r:** 8,000 _pesi_ are gathered and shipped to Spain, Italy and France. This fits
+  [the deeds](tebeto-articles.md#torrianis-coast-and-the-deeds).
 - **Those longitudes count from the Canaries themselves.** Fuerteventura lies about four
   degrees east of El Hierro. This links to the
   [meridian field note](longitude-zero-concept.md).

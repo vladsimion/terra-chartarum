@@ -88,10 +88,10 @@ He turns households into people at 4.5 each.
 
 ## Where they disagree with our readings
 
-| Point                  | In the article                                                                                       | In our notes                                                                                                         |
-| ---------------------- | ---------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| Livestock in Torriani  | Criado, p. 250: 60,000 goats, 4,150 sheep, 1,500 horses and donkeys, 4,000 cattle, camels left blank | [f. 24r](torriani.md): 60,000 goats and sheep, 4,000 camels, 4,000 donkeys. **Check the leaf before using a figure** |
-| Palms in _Le Canarien_ | Criado, p. 251: about 9,000, and "only 900" elsewhere                                                | [800 in G, 900 in B](le-canarien-versions.md). Do not use 9,000                                                      |
+| Point                  | In the article                                                                                       | In our notes                                                                                                                                                                                                                                                                                        |
+| ---------------------- | ---------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Livestock in Torriani  | Criado, p. 250: 60,000 goats, 4,150 sheep, 1,500 horses and donkeys, 4,000 cattle, camels left blank | **Settled on the leaf.** [f. 24r](torriani.md#what-he-says-) has 60,000 goats and sheep together, 4,000 camels, 4,000 donkeys, 1,500 cows and 150 mares. Criado's figures seem to be these, one column too far left: 4,150 is the donkeys and mares, 1,500 the cows, 4,000 the camels. Use the leaf |
+| Palms in _Le Canarien_ | Criado, p. 251: about 9,000, and "only 900" elsewhere                                                | [800 in B, 900 in G](le-canarien-versions.md). Do not use 9,000                                                                                                                                                                                                                                     |
 
 ## Slips in the articles
 
@@ -112,5 +112,4 @@ He turns households into people at 4.5 each.
 ## For the author
 
 1. Read Lobo, pp. 43-50, and deeds 25, 26, 75, 283, 358 and 359.
-2. Check the livestock on f. 24r of the manuscript.
-3. Check the date of Torriani's visit before writing that his view shows the town before the fire. Díaz says 1591 (p. 20). Our notes have about 1590.
+2. Check the date of Torriani's visit before writing that his view shows the town before the fire. Díaz says 1591 (p. 20). Our notes have about 1590.
