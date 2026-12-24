@@ -21,16 +21,14 @@ A region is graded only if all three hold. Otherwise its answer is "cannot tell"
 3. **Enough sites.** At least 30 excavated and dated settlements in the region, over all the periods
    compared, and at least 10 of them outside the period being tested.
 
-**The chosen sources do not meet condition 1 yet:**
+**The chosen sources do not meet condition 1 yet** (table updated on 24 December 2026, when Rustoiu was accepted):
 
-| Region       | 271-450                                              | 450-650                    | 650-1100                  |
-| ------------ | ---------------------------------------------------- | -------------------------- | ------------------------- |
-| Transylvania | Horedt, not read; Lăzărescu for the upper Someș only | **Dobos: cemeteries only** | Gáll and others, from 600 |
-| North-west   | **None chosen**                                      | Stanciu, to about 625      | **None chosen**           |
+| Region       | 271-450                                              | 450-650                  | 650-1100                  |
+| ------------ | ---------------------------------------------------- | ------------------------ | ------------------------- |
+| Transylvania | Horedt, not read; Lăzărescu for the upper Someș only | Rustoiu, 455 to 567 only | Gáll and others, from 600 |
+| North-west   | **None chosen**                                      | Stanciu, to about 625    | **None chosen**           |
 
-The annex of Gáll and others covers the nine Transylvanian counties and none of the north-west. As things
-stand, the most that can be tested is 271-450 against 650-1100 in Transylvania, once Horedt has been read. The period
-most in dispute, 450 to 650, needs a list of settlements for Transylvania.
+The annex of Gáll and others covers the nine Transylvanian counties and none of the north-west. Once Horedt has been read, 271-450 can be compared with 650-1100 in Transylvania. The period most in dispute, 450 to 650, has a list for 455 to 567 only; how to count it is the open question at the end.
 
 ## What is counted
 
@@ -120,7 +118,7 @@ none is a chosen source yet. The Transylvanian list was found and read the same 
 G. T. Rustoiu, "Habitatul în Transilvania în a doua jumătate a secolului al V-lea şi prima jumătate a secolului al
 VI-lea", in Z. K. Pinter, I. M. Ţiplic and M. E. Ţiplic (eds), _Relaţii interetnice în Transilvania (secolele VI-XIII)_
 (Bucharest 2005), pp. 39-84. The author of this project supplied the volume; AI read the chapter on 24 December 2026.
-**Proposed as the source for this period, not yet accepted.**
+**Accepted by Vlad Simion on 24 December 2026 as the source for 455 to 567.** The years 567 to 650 stay marked as not covered.
 
 - **What it lists:** 111 settlements (pp. 52-64), with the place, how each was found, what was found, and references. The
   running text says 114 on p. 43 and 111 in the English abstract. Cemeteries and stray grave goods are left out on purpose.
@@ -137,3 +135,15 @@ VI-lea", in Z. K. Pinter, I. M. Ţiplic and M. E. Ţiplic (eds), _Relaţii inter
 85-109. It counts 88 sites from the later 7th to the 11th century, most known from surface finds only. It covers one basin in
 Sălaj county, and its list (pp. 100-101) gives names without dates or methods. It cannot serve as the source for the region. It
 calls Cosma 2002 a doctoral study of the north-west.
+
+## Open question: a period that is only partly covered
+
+**Raised by AI on 24 December 2026, after Rustoiu was accepted. Waiting for the author.** The approved rule does not say what
+to do when a source covers part of a period. Rustoiu covers 112 of the 200 years from 450 to 650. Dividing those sites by 200
+years would make settlement look thinner than it was.
+
+**Proposed addition:** rates use only the years that a source covers. The tested stretch is then named by those years (455 to
+567, not 450 to 650), and the answer says nothing about the rest. If the author prefers condition 1 read strictly, the answer for
+450 to 650 stays "cannot tell" until 567 to 650 has a list.
+
+This question came up after the number of excavated sites in Rustoiu (31) was known. No other period has been counted.
