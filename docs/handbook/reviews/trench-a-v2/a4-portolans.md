@@ -56,6 +56,25 @@ Register A4 · verdict partial · v2 · task T033 · after A2–A3. **No new sto
 
 **Where this leaves A4.** No witness is confirmed yet, so nothing can be added to the lens text. The register's partial verdict stands as a plan, not a finding. Of the three A items started today, this one needs the author's own access most: a browser on Gallica will settle the BnF two quickly.
 
+## Added 24 December 2026 (KAN-563; read by AI, to be confirmed)
+
+Andrei Nacu, "Primele reprezentări cartografice ale Transilvaniei (1325/1330-1520)", _Transilvania_ 10/2016, pp. 88-96,
+read from the PDF. The figures are small reproductions of details, not the charts themselves.
+
+| Chart               | What Nacu reports                                                                                                                           | Where        | In the figure                                     |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | ------------------------------------------------- |
+| Dalorto, 1325/30    | One castle; _Hec est regio septem castra siue ergiuul_                                                                                      | p. 89, n. 11 | Legible (fig. 2)                                  |
+| Dulcert, 1339       | Seven castles; _regio septem castra_; _hec est pars transsilvana, quae a theotonicis dicitur septem castra ungari vero vocant ipsam ergiul_ | p. 89        | Legible (fig. 3)                                  |
+| Pizigani, 1367      | One castle; _regio septra castra_, with a distorted copy of the 1339 text                                                                   | p. 89        | Legible, from Jomard's facsimile of 1849 (fig. 4) |
+| Catalan Atlas, 1375 | Seven towns; the legend is too damaged to read                                                                                              | p. 90        | Drawing only (fig. 5)                             |
+
+- Dana and Radu ([A2](a2-hereford.md)) give the same 1339 text (p. 254).
+- They also list Viladestes 1413, a "Cresques" chart of 1416, Vallseca 1439 and the Estense map of 1450. These are leads only:
+  the note cites Popescu-Spineni, whose Hereford reading the same article rejects.
+- None of the legends quoted uses the word _Dacia_.
+
+By the rule below, the charts still have to be confirmed on an original or a full facsimile.
+
 ## What closes the item
 
 - Each witness confirmed on an original or facsimile, with its legend and position, becomes an Evidence record.
