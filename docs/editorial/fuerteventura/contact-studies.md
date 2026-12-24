@@ -62,4 +62,4 @@ a view of the island. Before showing it, ask the library in Rouen for its terms.
 
 - [ ] Look up G 27 and G 42, and confirm that they are about Lanzarote.
 - [ ] Check the page references in the table on the PDF.
-- [ ] Read the two texts still missing: see the [bibliography](bibliography.md).
+- [ ] Read the thesis on Torriani, the one text still missing: see the [bibliography](bibliography.md).
