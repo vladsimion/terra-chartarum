@@ -22,7 +22,7 @@ map ([Torriani](torriani.md)) and mention the survey in the text.
 | Where is it?                       | The set's maps and plans are in the map library of the Servicio Geográfico del Ejército, Madrid, now the Centro Geográfico del Ejército | [Page on the edition](https://amigos25julio.com/descripcin-geogrfica-de-las-islas-canarias-por-don-antonio-riviere-1740-43/)                         |
 | Which shelfmark?                   | Probably **Ar.G bis-T.4-C.2-48**, "Mapa de la Isla de Fuerteventura". Not confirmed                                                     | Search result for the [Biblioteca Virtual de Defensa](https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/catalogo_imagenes/grupo.do?path=316261) |
 | Is it the Cabildo's "1742-43" map? | Probably: the date fits De Lisle's. Not confirmed                                                                                       | Inference                                                                                                                                            |
-| Who used it later?                 | Tomás López reduced it in 1780, and Coello in 1849                                                                                      | Tous Meliá                                                                                                                                           |
+| Who used it later?                 | Tomás López reduced it in 1780, and Coello in 1849. The Fuerteventura map by López that we have seen is dated 1779                      | Tous Meliá                                                                                                                                           |
 
 The shelfmark is probable because a 1:72,000 map of El Hierro that names Riviere is in the
 same drawer (Ar.G bis-T.4-C.4-143). The library's site blocks automated reading, so its
@@ -63,6 +63,16 @@ in Simancas, _Secretaría de Guerra_, leg. 1289). Tous Meliá gives the Fuerteve
 
 Until this is checked, write "attributed to Claudio de Lisle and Manuel Hernández".
 
+## The copy that can be seen
+
+**Tomás López's printed map of 1779 is the nearest thing to the sheet that is open to all.** His note on the map says that for this island "se tuvieron presentes los Mapas Topograficos levantados por el Ingeniero en
+Gefe D. Antonio de Riviere, en compañia de otros Ingenieros subalternos": he had before him the maps surveyed by Riviere and the engineers under him. He lists other sources too, so it is not a pure copy.
+
+- [Bern, Ryhiner Collection](https://ryhiner.ub.unibe.ch/en/world/location/2896): the sharpest copy, 6,916 pixels wide. Its terms of use have not been checked.
+- [CSIC, Biblioteca Tomás Navarro Tomás, Madrid](https://simurg.csic.es/view/1136509): offered under CC BY-NC-SA 4.0. 38.5 x 45.5 cm.
+- AI read the coast and compared it with [Ruiz's harbours of 1772](ruiz-1772.md#his-harbours-and-the-1740s-survey). It has roads, villages, ravines and hills too, which have not been listed.
+- It could stand in for the 1740s sheet as a picture, if the caption says what it is.
+
 ## The edition and its reviews
 
 - Tous Meliá, Juan, ed. _Descripción Geográfica de las Islas Canarias (1740-1743) de Dn.
@@ -91,3 +101,4 @@ Until this is checked, write "attributed to Claudio de Lisle and Manuel Hernánd
 2. Ask the Centro Geográfico del Ejército for its reproduction terms. None were found.
 3. In the 2018 atlas, see how Tous Meliá divides the work between De Lisle and Hernández, and whether he knows Bonito's letter.
 4. At the Archivo General Insular, ask for the 2018 atlas. It was presented there.
+5. Decide whether López's map of 1779 should be shown in place of the 1740s sheet, and check the Bern library's terms.
