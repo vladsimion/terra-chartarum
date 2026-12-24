@@ -52,7 +52,7 @@ Cite the **revised edition**: Cabildo de Fuerteventura, 2008, three volumes cove
   volumes. Volume II (ISBN 84-87461-14-X) is probably _Hasta la abolición de los señoríos_, and
   1991 its year. Confirm on a copy.
 - **Rumeu de Armas, _Piraterías y ataques navales_:** published from 1947, three volumes in five parts, **all with the author.** For the raid of 1593 see II, part 2,
-  pp. 636-639. **For October 1740 see III, part 1, pp. 245-248.** He cites Pedro Cullén del Castillo, "Piratas ingleses en Canarias: El ataque de Fuerteventura en 1740",
+  pp. 636-639. **For October 1740 see III, part 1, pp. 245-248,** now read: [the attacks](attacks-1740.md). He cites Pedro Cullén del Castillo, "Piratas ingleses en Canarias: El ataque de Fuerteventura en 1740",
   _El Museo Canario_ 11 (1944): 79-85, which prints a Spanish account of the time and a Flemish text.
 - **Casola's _Discurso sobre la fortificación de Fuerteventura_, 8 October 1595:** Simancas, _Mar y Tierra_, leg. 448, printed in _El Museo Canario_ 5 (1882): 338-342
   (Rumeu de Armas I, p. 174). Not read. It describes the island soon after the raid of 1593.
