@@ -43,9 +43,10 @@ Miller's transcription of 1896 (_Mappaemundi_ IV, pp. 16-17) has one Dacia, "Hec
 and none in Scandinavia. It counts against the northern reading below. Details are in
 [the name ledger](../../../dacia/nomen-errans-ledger.md). Westrem has still not been read.
 
-## Added 24 December 2026 (KAN-593; read by AI, to be confirmed)
+## Added 24 December 2026 (KAN-593; notes drafted by AI, pages read by the author)
 
-Two articles, supplied by the author and read from the PDFs. Neither cites Westrem.
+Two articles, supplied by the author. Vlad Simion confirmed on 24 December 2026 having read Nacu p. 88 and
+Dana and Radu pp. 253-262. Neither article cites Westrem.
 
 - **Andrei Nacu**, "Primele reprezentări cartografice ale Transilvaniei (1325/1330-1520)", _Transilvania_ 10/2016,
   pp. 88-96. This is the article the reviewer cites.
