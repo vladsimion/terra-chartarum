@@ -10,18 +10,18 @@ on Ptolemy, the road stations on the Peutinger table, and the lower Danube on Fr
 
 ## The ten records
 
-| Record                | Holder and shelfmark                            | Still open                                                                    |
-| --------------------- | ----------------------------------------------- | ----------------------------------------------------------------------------- |
-| `ptolemy`             | None named                                      | The image names no manuscript. Replace it with a copy whose holder is known   |
-| `peutinger`           | Austrian National Library, from Commons only    | The library's own record and image terms: its site does not answer            |
-| `carta-pisana`        | BnF, GE B-1118 (RES)                            | The date: the catalogue gives both "ca 1270" and about 1275 to 1300           |
-| `trade-vesconte-1311` | Archivio di Stato di Firenze, from Commons only | **The image is a modern drawing, not the chart.** Shelfmark; a photograph     |
-| `trade-vesconte-1321` | Lyon municipal library, from Commons only       | No catalogue record found. Its image library is offline until the end of 2027 |
-| `trade-loc-portolan`  | Library of Congress, G5672.M4P5 13-- .P6        | Nothing. Dated 1320 to 1350; the record's 1335 is the midpoint                |
-| `trade-bianco-1436`   | Biblioteca Nazionale Marciana                   | Shelfmark; an image                                                           |
-| `fra-mauro`           | Biblioteca Nazionale Marciana                   | Shelfmark                                                                     |
-| `trade-roselli-1466`  | James Ford Bell Library, from Commons only      | The library's own record: its site refuses automated requests                 |
-| `trade-agnese-1544`   | Library of Congress, G1001 .A4 1544             | An image: the library says the atlas is free to use                           |
+| Record                | Holder and shelfmark                         | Still open                                                                    |
+| --------------------- | -------------------------------------------- | ----------------------------------------------------------------------------- |
+| `ptolemy`             | None named                                   | The image names no manuscript. Replace it with a copy whose holder is known   |
+| `peutinger`           | Austrian National Library, from Commons only | The library's own record and image terms: its site does not answer            |
+| `carta-pisana`        | BnF, GE B-1118 (RES)                         | The date: the catalogue gives both "ca 1270" and about 1275 to 1300           |
+| `trade-vesconte-1311` | Archivio di Stato di Firenze, C.N. 1         | **The image is a modern drawing, not the chart.** A photograph                |
+| `trade-vesconte-1321` | Lyon municipal library, from Commons only    | No catalogue record found. Its image library is offline until the end of 2027 |
+| `trade-loc-portolan`  | Library of Congress, G5672.M4P5 13-- .P6     | Nothing. Dated 1320 to 1350; the record's 1335 is the midpoint                |
+| `trade-bianco-1436`   | Biblioteca Nazionale Marciana                | Shelfmark; an image                                                           |
+| `fra-mauro`           | Biblioteca Nazionale Marciana                | Shelfmark                                                                     |
+| `trade-roselli-1466`  | James Ford Bell Library, from Commons only   | The library's own record: its site refuses automated requests                 |
+| `trade-agnese-1544`   | Library of Congress, G1001 .A4 1544          | An image: the library says the atlas is free to use                           |
 
 "From Commons only" means that Wikimedia Commons credits that institution and nobody has
 read the institution's own catalogue.
@@ -33,6 +33,10 @@ read the institution's own catalogue.
 - **The Vesconte 1311 image is labelled as a drawing.** Commons describes the file as a
   sketch of the chart, and its scale bar is in modern type. The site credited it as the
   chart itself. Whether to keep showing it is the author's call.
+- **The Vesconte 1311 shelfmark is C.N. 1,** _Carte nautiche_ 1. Tony Campbell's
+  [census of portolan charts](https://maphistory.info/portolancensus.html) lists it as no. 64, "Florence,
+  Arch. di Stato C.N.1, Vesconte chart, 1311", with the number C 1 in Pujades (2007). Read by AI on
+  24 December 2026. The archive's own site refused the connection, so its catalogue has not been seen.
 - **The Agnese atlas is the Library of Congress copy.** The archive left open which of the
   workshop's many atlases was meant. The essay's own manifest already names
   [item 98687206](https://www.loc.gov/item/98687206/).
@@ -58,9 +62,12 @@ credit to Gallica's line.
 
 - **The Carta Pisana may show the Danube mouths.** The BnF catalogue describes its coasts as
   running "jusqu'aux bouches du Danube", with part of the Crimea. Start the reading there.
-- **Bianco's shelfmark** may be It. Z. 76 (=4783). A Commons gallery gives "Fondo Ant. It.
+- **Bianco's shelfmark** is probably It. Z. 76 (=4783). Campbell's [census](https://maphistory.info/portolancensus.html)
+  lists "Venice, Marciana, It.Z.76 (4783), Bianco, 7-sheet atlas 1436". The record does not have it yet. A Commons gallery gives "Fondo Ant. It.
   Z.76", and the Marciana lists that number among its digitised manuscripts, without a
   title. Neither is a catalogue record of the atlas.
+- **The Lyon atlas of about 1321 is probably MS 175.** The same census lists, as no. 7, "Lyons, Bib. de la
+  Ville, MS 175. Vesconte, 7-sheet atlas, c.1321". The record does not have it yet.
 - **Lyon Ms 179** is a portolan of four charts with no maker named. It does not match the
   1321 atlas, so it was not taken for it.
 

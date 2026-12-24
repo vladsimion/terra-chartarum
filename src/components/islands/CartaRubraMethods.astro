@@ -1,0 +1,361 @@
+---
+/**
+ * One census table, coloured by four rules (KAN-355).
+ *
+ * Bars and tables only, no map: the data has no position inside a county, so none is
+ * drawn. Every number comes from the generated package. Nothing here needs script.
+ * The package is `publicReady: false`, so the only page that shows this figure is the
+ * held preview at src/pages/previews/[figure].astro.
+ */
+import { getCartaRubraPackage, type CartaRubraLanguage } from '../../lib/carta-rubra';
+
+const data = getCartaRubraPackage();
+const languages = data.languages as CartaRubraLanguage[];
+const names: Record<CartaRubraLanguage, string> = {
+  romanian: 'Romanian',
+  hungarian: 'Hungarian',
+  german: 'German',
+  other: 'Other',
+};
+const format = (value: number) => value.toLocaleString('en-GB');
+const percent = (value: number) => `${value.toFixed(1)}%`;
+const describe = (shares: Record<CartaRubraLanguage, number>) =>
+  languages.map((key) => `${names[key]} ${percent(shares[key])}`).join(', ');
+// Below this share the number does not fit inside its block on a phone.
+const FITS = 13;
+const rows = [
+  {
+    id: 'census',
+    label: 'The people themselves',
+    shares: data.censusShares,
+    blank: null,
+    notes: null,
+  },
+  ...data.methods.map((method) => ({
+    id: method.id,
+    label: method.label,
+    shares: method.inkShares,
+    blank: method.blankShareOfLand,
+    notes: method,
+  })),
+];
+---
+
+<figure class="rubra" data-carta-rubra>
+  <p class="flag">
+    <strong>Candidate data.</strong> Nobody has checked these figures against the census volume. Not for
+    publication.
+  </p>
+  <h3>One census, four ways to colour it</h3>
+  <p class="lede">
+    Mother tongue in 1910, for the land assigned to Romania in 1920. Each bar shows how a rule
+    divides the coloured ink. The first bar is the people.
+  </p>
+
+  <ul class="legend" aria-label="Colours">
+    {
+      languages.map((key) => (
+        <li>
+          <i class={`ink ${key}`} aria-hidden="true" />
+          {names[key]}
+        </li>
+      ))
+    }
+  </ul>
+
+  <ol class="methods">
+    {
+      rows.map((row) => (
+        <li class:list={['method', row.id === 'census' && 'is-census']} data-method={row.id}>
+          <h4>{row.label}</h4>
+          <div class="bar" role="img" aria-label={`${row.label}: ${describe(row.shares)}`}>
+            {languages
+              .filter((key) => row.shares[key] > 0)
+              .map((key) => (
+                <span
+                  class={`ink ${key}`}
+                  style={`flex-grow:${row.shares[key]}`}
+                  title={`${names[key]}: ${percent(row.shares[key])}`}
+                >
+                  {row.shares[key] >= FITS && percent(row.shares[key])}
+                </span>
+              ))}
+          </div>
+          {row.blank !== null && row.blank > 0 && (
+            <p class="blank">
+              <span class="land" aria-hidden="true">
+                <i style={`width:${100 - row.blank}%`} />
+              </span>
+              {percent(row.blank)} of the land stays white.
+            </p>
+          )}
+          {row.notes && (
+            <details>
+              <summary>What this rule does</summary>
+              <dl>
+                <dt>Rule</dt>
+                <dd>{row.notes.transformation}</dd>
+                <dt>It hides</dt>
+                <dd>{row.notes.hides}</dd>
+                <dt>Used by</dt>
+                <dd>{row.notes.historicalUse}</dd>
+                <dt>Claim made with it</dt>
+                <dd>{row.notes.claim}</dd>
+              </dl>
+            </details>
+          )}
+        </li>
+      ))
+    }
+  </ol>
+
+  <details class="data">
+    <summary>The shares as a table</summary>
+    <div class="scroll" tabindex="0" role="region" aria-label="Shares of ink by rule">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Rule</th>
+            {languages.map((key) => <th scope="col">{names[key]}</th>)}
+            <th scope="col">Land left white</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            rows.map((row) => (
+              <tr>
+                <th scope="row">{row.label}</th>
+                {languages.map((key) => (
+                  <td>{percent(row.shares[key])}</td>
+                ))}
+                <td>{row.blank === null ? 'not measured' : percent(row.blank)}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+  </details>
+
+  <details class="data">
+    <summary>The {data.units.length} counties behind the bars</summary>
+    <div class="scroll" tabindex="0" role="region" aria-label="People by county">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">County</th>
+            <th scope="col">Area, km²</th>
+            <th scope="col">People</th>
+            {languages.map((key) => <th scope="col">{names[key]}</th>)}
+          </tr>
+        </thead>
+        <tbody>
+          {
+            data.units.map((unit) => (
+              <tr>
+                <th scope="row">
+                  {unit.name}
+                  {unit.frontierSplit && ' (part)'}
+                </th>
+                <td>{format(unit.areaKm2)}</td>
+                <td>{format(unit.all.population)}</td>
+                {languages.map((key) => (
+                  <td>{format(unit.all[key])}</td>
+                ))}
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+    <p>"Part" marks a county that the frontier of 1920 cut. Only the Romanian side is counted.</p>
+  </details>
+
+  <figcaption>
+    The smallest unit is the county, so no bar says where in a county anyone lived. Teleki worked by
+    district, which would give other numbers for some rules. Mother tongue is not nationality. The
+    colours here are arbitrary: red, which Teleki used for Hungarian, is left out on purpose.
+    Source: {data.source.readFrom}, <a href={data.source.url}>online</a>.
+  </figcaption>
+</figure>
+
+<style>
+  .rubra {
+    /* Checked for colour-blind separation and contrast on --panel. */
+    --romanian: #e76624;
+    --hungarian: #338ced;
+    --german: #00a888;
+    --other: #d28e05;
+    margin: 2rem 0;
+    padding: clamp(0.9rem, 3vw, 1.5rem);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--panel);
+  }
+  .flag {
+    margin: 0 0 1rem;
+    padding: 0.5rem 0.75rem;
+    border: 1px dashed var(--gold);
+    border-radius: var(--radius);
+    font-size: var(--step--1);
+  }
+  h3,
+  h4 {
+    margin: 0;
+  }
+  h4 {
+    margin-bottom: 0.4rem;
+    font-family: var(--font-body);
+    font-size: var(--step-0);
+    font-weight: 600;
+  }
+  .lede {
+    margin: 0.4rem 0 1rem;
+    color: var(--ink-muted);
+  }
+  .legend,
+  .methods {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+    margin-bottom: 1.25rem;
+    font-size: var(--step--1);
+  }
+  .legend li {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+  .legend .ink {
+    width: 0.8rem;
+    height: 0.8rem;
+    border-radius: 2px;
+  }
+  .ink.romanian {
+    background: var(--romanian);
+  }
+  .ink.hungarian {
+    background: var(--hungarian);
+  }
+  .ink.german {
+    background: var(--german);
+  }
+  .ink.other {
+    background: var(--other);
+  }
+  .methods {
+    display: grid;
+    gap: 1.4rem;
+  }
+  .is-census {
+    padding-bottom: 1.4rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .bar {
+    display: flex;
+    gap: 2px;
+    height: 28px;
+  }
+  .bar .ink {
+    flex-basis: 0;
+    min-width: 0;
+    padding-left: 0.4rem;
+    border-radius: 4px;
+    color: var(--canvas);
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    line-height: 28px;
+    white-space: nowrap;
+  }
+  .bar .ink:empty {
+    padding: 0;
+  }
+  .blank {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 0.5rem 0 0;
+    font-size: var(--step--1);
+  }
+  .land {
+    flex: 0 0 8rem;
+    height: 8px;
+    border: 1px solid var(--ink-muted);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .land i {
+    display: block;
+    height: 100%;
+    background: var(--ink-muted);
+  }
+  summary {
+    padding: 0.35rem 0;
+    color: var(--gold);
+    font-size: var(--step--1);
+    cursor: pointer;
+  }
+  dl {
+    display: grid;
+    grid-template-columns: minmax(6rem, auto) 1fr;
+    gap: 0.35rem 1rem;
+    margin: 0.4rem 0 0;
+    font-size: var(--step--1);
+  }
+  dt {
+    color: var(--ink-muted);
+  }
+  dd {
+    margin: 0;
+  }
+  .data {
+    margin-top: 1rem;
+  }
+  .scroll {
+    overflow-x: auto;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: var(--step--1);
+    font-variant-numeric: tabular-nums;
+  }
+  th,
+  td {
+    padding: 0.3rem 0.6rem;
+    border-bottom: 1px solid var(--line);
+    text-align: right;
+    white-space: nowrap;
+  }
+  th:first-child {
+    text-align: left;
+  }
+  figcaption {
+    margin-top: 1.25rem;
+    color: var(--ink-muted);
+    font-size: var(--step--1);
+  }
+  figcaption a {
+    text-decoration: underline;
+  }
+  @media (max-width: 480px) {
+    dl {
+      grid-template-columns: 1fr;
+      gap: 0.1rem;
+    }
+    dd {
+      margin-bottom: 0.5rem;
+    }
+  }
+  @media (forced-colors: active) {
+    .ink,
+    .land i {
+      forced-color-adjust: none;
+    }
+  }
+</style>

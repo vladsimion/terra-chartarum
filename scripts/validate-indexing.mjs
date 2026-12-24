@@ -72,6 +72,10 @@ if (existsSync(DIST)) {
   // Staged release (KAN-263): a held essay must leave no trace in the build -
   // no route, no sitemap entry, no legacy embed payload, and no live essay
   // linking into its 404. Use EssayLink.astro for prose cross-references.
+  check(
+    process.env.SHOW_UNRELEASED === '1' || !existsSync(resolve(DIST, 'previews')),
+    'a held figure was built into dist/previews/ (src/pages/previews/[figure].astro)',
+  );
   const builtHtml = htmlFiles(DIST).map((path) => ({ path, html: readFileSync(path, 'utf8') }));
   for (const slug of heldSlugs) {
     check(

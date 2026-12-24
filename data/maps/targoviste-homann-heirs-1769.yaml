@@ -1,0 +1,37 @@
+# Târgoviște: Seat, Press and Frontier (KAN-601). Held with its essay.
+
+id: targoviste-homann-heirs-1769
+releaseAt: '2099-01-01'
+room: city
+secondaryRooms:
+  - archive
+title: 'Tabula Geographica continens Despotatus Wallachiae atque Moldaviae'
+year: 1769
+essaySlug: targoviste-seat-press-and-frontier
+region: Wallachia
+coords: [25.46, 44.93]
+blurb: 'The sheet shows Târgoviște twice, once as a small circle and once as a town with towers.'
+cartographer: 'Homann Heirs'
+publisher: 'Homann Heirs, Nuremberg'
+edition: '1769'
+medium: Engraved map
+custody: institutional
+repository: 'David Rumsey Map Collection'
+repositoryId: '9753.083'
+sourceUrl: https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~281662~90054497
+rightsStatement: 'CC BY-NC-SA 3.0'
+attribution: 'David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries'
+images:
+  - src: /images/targoviste-seat-press-and-frontier/homann-two-towns.jpg
+    alt: "Part of the Homann heirs' map of Wallachia. Tergovisto is a small circle among villages. Further south-east, Tergovisco is written in larger letters beside a drawing of towers."
+    credit: 'David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries; detail'
+    license: 'CC BY-NC-SA 3.0'
+    iiif: https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~281662~90054497/info.json
+uncertainties:
+  - field: attribution
+    question: 'That the double entry comes from joining a newer survey to an older map is an inference from the image.'
+    wouldResolve: "A study of the sheet's sources."
+tags:
+  - Wallachia
+  - Târgoviște
+  - princely seats

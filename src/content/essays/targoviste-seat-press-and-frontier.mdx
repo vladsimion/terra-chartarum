@@ -13,6 +13,7 @@ lenses: [Jurisdiction, Settlement, Print, Network, Memory]
 yearFrom: 1369
 yearTo: 1830
 readingMinutes: 13
+mapCount: 4
 accent: '#b8654e'
 order: 24
 featured: false
@@ -41,7 +42,7 @@ sections:
     room: city
     secondaryRooms: [map]
 publishedAt: '2026-12-23'
-updatedAt: '2026-12-23'
+updatedAt: '2026-12-24'
 releaseAt: '2099-01-01'
 metaScores:
   measure: 0.35
@@ -260,7 +261,7 @@ notes:
     locator: p. 174
     url: https://archive.org/details/bub_gb_ml8owXTmA8kC/page/n197
     confidence: probable
-  - claim: Gigli's map prints "TERGOVISTO" with the symbol for a large town, and "Dal" for Dealu on the hill.
+  - claim: Gigli's map prints "TERGOVISTO" beside a walled town with towers, drawn smaller than Bucharest, and "Dal" for Dealu on the hill.
     source: Marco Antonio Gigli, Indice topografico del Principato di Valachia (Venice, 1718), BnF GE DD-2987 (5946 B)
     locator: the town and the hill to its north-east
     url: https://commons.wikimedia.org/wiki/File:Cantacuzino_Wallachia.png
@@ -303,8 +304,12 @@ stillOpen:
   - The first printing of Cârlova's poem has not been seen. Web biographies place it in Curierul Românesc on 20 March 1830. The text comes from a modern edition.
   - Coresi's work at Târgoviște in 1557 and 1558 rests on a modern study. His epilogues have not been read.
   - The later use of "old capital", in schoolbooks, monuments and guidebooks, has not been researched.
-  - The manifest now lists eight maps. No reproduction has been cleared for the page.
+  - On Gigli's map both Târgoviște and Bucharest have a cross with several bars. The key gives such a cross to the residence of the prince, but the scan is too coarse to count the bars. A sharper image could settle it.
+  - An AI read the place names in the four figures. No person has checked them, or cleared the credits.
 changelog:
+  - version: v3
+    on: '2026-12-24'
+    note: Four figures added by AI - Mercator 1589, Blaeu 1665, Gigli 1718 and Homann Heirs 1769. The sentence on Gigli's map now describes the drawing, not a sign in the key. Not yet edited by a person.
   - version: v2
     on: '2026-12-23'
     note: Added by AI from newly found charter volumes - Michael the Brave, Matei Basarab after 1639, the steward of the seat of Bucharest, the charter of 1642 - and the maps of 1665 and 1769. Not yet edited by a person.
@@ -313,6 +318,7 @@ changelog:
     note: First full draft, written by AI from the project's records and the sources in the notes. Not yet edited by a person.
 ---
 
+import Plate from '../../components/Plate.astro';
 import Section from '../../components/Section.astro';
 
 <p class="essay-kicker">The City · The Road · The Archive</p>
@@ -327,6 +333,20 @@ of towers the engraver has cut _Targouisco vel Teruis sedes Vaiuode_: Târgoviș
 or Tervis, seat of the voivode. Other towns on the sheet have towers too. This one
 has a title. Bucharest is there as _Bucheresch_, next to a plain circle, with
 nothing to say that princes had been issuing charters from it for more than a century.
+
+<Plate
+  essay="targoviste-seat-press-and-frontier"
+  name="mercator-wallachia"
+  width={1600}
+  height={1066}
+  alt="Mercator's engraving of Wallachia. Beside a small drawing of towers, words read Targouisco vel Teruis sedes Vaiuode. South of it, Bucheresch stands by a plain circle. Other towns also have towers, but no title."
+>
+  <Fragment slot="caption">
+
+The label of 1589: _Targouisco vel Teruis sedes Vaiuode_. Bucharest, _Bucheresch_, is a plain circle. National and University Library "St Kliment Ohridski", Skopje, through the [Library of Congress](https://www.loc.gov/item/2021668532/), no known copyright restrictions; detail.
+
+  </Fragment>
+</Plate>
 
 It is tempting to read the label as "capital", and later writers have done so. The
 Latin says something narrower. A _sedes_ is a seat: the place where someone sits. This
@@ -539,9 +559,24 @@ the heaviest. That they appear at all shows that where a prince lived was still 
 act.
 
 The same year that Del Chiaro's book came out, a map engraved at Venice by Marco Antonio
-Gigli after an earlier one by Constantin Cantacuzino showed _TERGOVISTO_ with the sign for a
-large town, and _Dal_, for Dealu, on the hill above. Size had outlasted the title. In 1769
-the Homann firm of Nuremberg drew the town twice on one sheet: _Tergovisto_, a small circle
+Gigli after an earlier one by Constantin Cantacuzino showed _TERGOVISTO_ as a
+walled town with towers, smaller than Bucharest, and _Dal_, for Dealu, on the hill above.
+
+<Plate
+  essay="targoviste-seat-press-and-frontier"
+  name="gigli-wallachia"
+  width={1290}
+  height={860}
+  alt="Part of Gigli's map of Wallachia, crowded with villages, woods and rivers. TERGOVISTO stands beside a large church-like sign, with Dal on the hills just above it. Further south, BVCCORESTI has the largest sign of all."
+>
+  <Fragment slot="caption">
+
+_TERGOVISTO_, with _Dal_ above it. Bucharest, _BVCCORESTI_, has the larger sign. Marco Antonio Gigli, 1718. Bibliothèque nationale de France, GE DD-2987 (5946 B), through [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cantacuzino_Wallachia.png), public domain; detail.
+
+  </Fragment>
+</Plate>
+
+In 1769 the Homann firm of Nuremberg drew the town twice on one sheet: _Tergovisto_, a small circle
 among the villages, and further south-east _Tergovisco_, in larger letters beside a drawing of
 towers. It looks as if a newer survey and an older map had been joined without anyone
 noticing that they named the same place. By
@@ -549,6 +584,20 @@ noticing that they named the same place. By
 residence town". He noted that it alone, of all the places in Wallachia, was ringed with
 earthworks. He refused to call them Roman, and thought they dated from the time when princes
 lived there.
+
+<Plate
+  essay="targoviste-seat-press-and-frontier"
+  name="homann-two-towns"
+  width={1600}
+  height={1066}
+  alt="Part of the Homann heirs' map of Wallachia. Tergovisto is a small circle among villages. Further south-east, Tergovisco is written in larger letters beside a drawing of towers."
+>
+  <Fragment slot="caption">
+
+One town, drawn twice: _Tergovisto_ by a small circle and _Tergovisco_ beside towers. Homann Heirs, 1769. [David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~281662~90054497), 9753.083, [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/); detail.
+
+  </Fragment>
+</Plate>
 
 So the memory of a former seat is older than Romanian nationalism, and we should not credit
 the nineteenth century with inventing it. What changes is the use. Around 1830 the young
@@ -582,5 +631,19 @@ capitals of their own, could take it as a title deed. The towers beside the
 name are still there, and so are the words. Joan Blaeu's atlas was still printing them,
 unchanged, in 1665. The words tell us where a voivode was said to
 sit. They do not tell us that the seat could not move.
+
+<Plate
+  essay="targoviste-seat-press-and-frontier"
+  name="blaeu-wallachia"
+  width={1600}
+  height={1066}
+  alt="Blaeu's engraving of Wallachia. The words Targouisco vel Teruis sedes Vaiuode stand beside a small towered town, as on Mercator's map. Bucheresch has a plain circle."
+>
+  <Fragment slot="caption">
+
+The same words, 76 years later. Joan Blaeu, 1665. [David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~279856~90053130), 10017.113, [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/); detail.
+
+  </Fragment>
+</Plate>
 
 </Section>
