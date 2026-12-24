@@ -50,7 +50,9 @@ Aurelianic withdrawal.
 
 ## Sources and evidence
 
-Positions come from the Corpus Nominum Daciae. Identifications follow the
+Positions come from the Corpus Nominum Daciae. For most archaeological sites
+those are the representative points of the
+[Pleiades gazetteer](https://pleiades.stoa.org/). Identifications follow the
 Barrington Atlas and _Tabula Imperii Romani_ L-34 and L-35. Where those
 authorities disagree about which modern place corresponds to an ancient name,
 the corpus records the disagreement rather than picking a winner.
@@ -70,5 +72,5 @@ sources behind each identification are in the corpus record for the place.
 ## Data and downloads
 
 GeoJSON under CC BY 4.0. Attribution: _Terra Chartarum; positions from the
-Corpus Nominum Daciae; identifications after the Barrington Atlas and TIR
-L-34/L-35._
+Corpus Nominum Daciae, in part after Pleiades (CC BY); identifications after the
+Barrington Atlas and TIR L-34/L-35._

@@ -1,19 +1,14 @@
 {
+  "amendments": [
+    {
+      "amendedOn": "2026-12-24",
+      "note": "The ten editorially placed sites listed on 2026-08-25 now carry Pleiades representative points, compared and chosen by Vlad Simion. No place or attestation was promoted."
+    }
+  ],
   "candidate": "cnd-1.0-rc1",
   "checkedOn": "2026-08-25",
   "sensitiveRecords": {
-    "editorialReconstructionPlaceIds": [
-      "plc-arcidava",
-      "plc-bologa",
-      "plc-histria",
-      "plc-micia",
-      "plc-porolissum",
-      "plc-romula",
-      "plc-sarmizegetusa-regia",
-      "plc-sucidava",
-      "plc-tibiscum",
-      "plc-ulpia-traiana-sarmizegetusa"
-    ],
+    "editorialReconstructionPlaceIds": [],
     "lowConfidenceAttestationIds": ["att-0005", "att-0035", "att-0044"],
     "rightsUnknownSourceIds": ["src-secret-century", "src-teleki-ethnographic-map-1920"],
     "sourceSilentAttestationIds": ["att-0003", "att-0014", "att-0025", "att-0035", "att-0037"]

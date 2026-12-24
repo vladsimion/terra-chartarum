@@ -10,8 +10,8 @@
     {
       "geometry": {
         "coordinates": [
-          23.31,
-          45.62
+          23.307027,
+          45.619908
         ],
         "type": "Point"
       },
@@ -21,7 +21,7 @@
         "attestation_class_label": "Variant",
         "confidence": "medium",
         "confidence_label": "Medium",
-        "geometry_provenance": "editorial_reconstruction",
+        "geometry_provenance": "scholarly_reconstruction",
         "id": "att-0001",
         "is_silence": false,
         "language": "grc",
@@ -52,8 +52,8 @@
     {
       "geometry": {
         "coordinates": [
-          22.78,
-          45.51
+          22.785266,
+          45.514744
         ],
         "type": "Point"
       },
@@ -63,7 +63,7 @@
         "attestation_class_label": "Variant",
         "confidence": "medium",
         "confidence_label": "Medium",
-        "geometry_provenance": "editorial_reconstruction",
+        "geometry_provenance": "scholarly_reconstruction",
         "id": "att-0002",
         "is_silence": false,
         "language": "la",
@@ -94,8 +94,8 @@
     {
       "geometry": {
         "coordinates": [
-          22.78,
-          45.51
+          22.785266,
+          45.514744
         ],
         "type": "Point"
       },
@@ -105,7 +105,7 @@
         "attestation_class_label": "Source silent",
         "confidence": "medium",
         "confidence_label": "Medium",
-        "geometry_provenance": "editorial_reconstruction",
+        "geometry_provenance": "scholarly_reconstruction",
         "id": "att-0003",
         "is_silence": true,
         "language": "",
@@ -136,8 +136,8 @@
     {
       "geometry": {
         "coordinates": [
-          22.78,
-          45.51
+          22.785266,
+          45.514744
         ],
         "type": "Point"
       },
@@ -147,7 +147,7 @@
         "attestation_class_label": "Extra muros",
         "confidence": "high",
         "confidence_label": "High",
-        "geometry_provenance": "editorial_reconstruction",
+        "geometry_provenance": "scholarly_reconstruction",
         "id": "att-0004",
         "is_silence": true,
         "language": "",
@@ -178,8 +178,8 @@
     {
       "geometry": {
         "coordinates": [
-          22.78,
-          45.51
+          22.785266,
+          45.514744
         ],
         "type": "Point"
       },
@@ -189,7 +189,7 @@
         "attestation_class_label": "Survival unknown",
         "confidence": "low",
         "confidence_label": "Low",
-        "geometry_provenance": "editorial_reconstruction",
+        "geometry_provenance": "scholarly_reconstruction",
         "id": "att-0005",
         "is_silence": true,
         "language": "",
@@ -220,8 +220,8 @@
     {
       "geometry": {
         "coordinates": [
-          23.31,
-          45.62
+          23.307027,
+          45.619908
         ],
         "type": "Point"
       },
@@ -231,7 +231,7 @@
         "attestation_class_label": "Reconstructed",
         "confidence": "medium",
         "confidence_label": "Medium",
-        "geometry_provenance": "editorial_reconstruction",
+        "geometry_provenance": "scholarly_reconstruction",
         "id": "att-0006",
         "is_silence": false,
         "language": "la",
@@ -262,8 +262,8 @@
     {
       "geometry": {
         "coordinates": [
-          22.78,
-          45.51
+          22.785266,
+          45.514744
         ],
         "type": "Point"
       },
@@ -273,7 +273,7 @@
         "attestation_class_label": "Extra muros",
         "confidence": "high",
         "confidence_label": "High",
-        "geometry_provenance": "editorial_reconstruction",
+        "geometry_provenance": "scholarly_reconstruction",
         "id": "att-0007",
         "is_silence": true,
         "language": "",
@@ -304,8 +304,8 @@
     {
       "geometry": {
         "coordinates": [
-          22.78,
-          45.51
+          22.785266,
+          45.514744
         ],
         "type": "Point"
       },
@@ -315,7 +315,7 @@
         "attestation_class_label": "Extra muros",
         "confidence": "high",
         "confidence_label": "High",
-        "geometry_provenance": "editorial_reconstruction",
+        "geometry_provenance": "scholarly_reconstruction",
         "id": "att-0008",
         "is_silence": true,
         "language": "",
@@ -346,8 +346,8 @@
     {
       "geometry": {
         "coordinates": [
-          22.78,
-          45.51
+          22.785266,
+          45.514744
         ],
         "type": "Point"
       },
@@ -357,7 +357,7 @@
         "attestation_class_label": "Alternative",
         "confidence": "medium",
         "confidence_label": "Medium",
-        "geometry_provenance": "editorial_reconstruction",
+        "geometry_provenance": "scholarly_reconstruction",
         "id": "att-0009",
         "is_silence": false,
         "language": "hu",
@@ -388,8 +388,8 @@
     {
       "geometry": {
         "coordinates": [
-          22.78,
-          45.51
+          22.785266,
+          45.514744
         ],
         "type": "Point"
       },
@@ -399,7 +399,7 @@
         "attestation_class_label": "Extra muros",
         "confidence": "high",
         "confidence_label": "High",
-        "geometry_provenance": "editorial_reconstruction",
+        "geometry_provenance": "scholarly_reconstruction",
         "id": "att-0010",
         "is_silence": true,
         "language": "",
@@ -430,8 +430,8 @@
     {
       "geometry": {
         "coordinates": [
-          22.78,
-          45.51
+          22.785266,
+          45.514744
         ],
         "type": "Point"
       },
@@ -441,7 +441,7 @@
         "attestation_class_label": "Extra muros",
         "confidence": "high",
         "confidence_label": "High",
-        "geometry_provenance": "editorial_reconstruction",
+        "geometry_provenance": "scholarly_reconstruction",
         "id": "att-0011",
         "is_silence": true,
         "language": "",
@@ -1900,8 +1900,8 @@
     {
       "geometry": {
         "coordinates": [
-          22.78,
-          45.51
+          22.785266,
+          45.514744
         ],
         "type": "Point"
       },
@@ -1911,7 +1911,7 @@
         "attestation_class_label": "Variant",
         "confidence": "medium",
         "confidence_label": "Medium",
-        "geometry_provenance": "editorial_reconstruction",
+        "geometry_provenance": "scholarly_reconstruction",
         "id": "att-0046",
         "is_silence": false,
         "language": "ro",
@@ -5428,8 +5428,8 @@
     {
       "geometry": {
         "coordinates": [
-          22.78,
-          45.51
+          22.785266,
+          45.514744
         ],
         "type": "Point"
       },
@@ -5439,7 +5439,7 @@
         "attestation_class_label": "Variant",
         "confidence": "medium",
         "confidence_label": "Medium",
-        "geometry_provenance": "editorial_reconstruction",
+        "geometry_provenance": "scholarly_reconstruction",
         "id": "att-0130",
         "is_silence": false,
         "language": "la",

@@ -30,7 +30,7 @@
         "repository": "Princeton University Press",
         "review_status": "candidate",
         "rights_status": "in_copyright",
-        "source_url": "https://pleiades.stoa.org/places/207356",
+        "source_url": "https://pleiades.stoa.org/places/206917",
         "valid_from": 106,
         "valid_to": 271
       },
@@ -60,7 +60,7 @@
         "repository": "Princeton University Press",
         "review_status": "candidate",
         "rights_status": "in_copyright",
-        "source_url": "https://pleiades.stoa.org/places/207371",
+        "source_url": "https://pleiades.stoa.org/places/206927",
         "valid_from": 106,
         "valid_to": 271
       },
@@ -69,8 +69,8 @@
     {
       "geometry": {
         "coordinates": [
-          21.55,
-          45.02
+          21.543889,
+          45.083611
         ],
         "type": "Point"
       },
@@ -79,7 +79,7 @@
         "citation": "Talbert (ed.), Barrington Atlas of the Greek and Roman World (2000), map 21",
         "confidence": "low",
         "feature_type": "site",
-        "geometry_provenance": "editorial_reconstruction",
+        "geometry_provenance": "scholarly_reconstruction",
         "id": "rd-site-arcidava",
         "latin_name": "Arcidava",
         "name": "Arcidava",
@@ -90,7 +90,7 @@
         "repository": "Princeton University Press",
         "review_status": "candidate",
         "rights_status": "in_copyright",
-        "source_url": "https://pleiades.stoa.org/places/207362",
+        "source_url": "https://pleiades.stoa.org/places/206933",
         "valid_from": 106,
         "valid_to": 271
       },
@@ -99,8 +99,8 @@
     {
       "geometry": {
         "coordinates": [
-          22.9,
-          46.9
+          22.884609,
+          46.885685
         ],
         "type": "Point"
       },
@@ -109,7 +109,7 @@
         "citation": "Talbert (ed.), Barrington Atlas of the Greek and Roman World (2000), map 21",
         "confidence": "low",
         "feature_type": "site",
-        "geometry_provenance": "editorial_reconstruction",
+        "geometry_provenance": "scholarly_reconstruction",
         "id": "rd-site-bologa",
         "latin_name": "Resculvm",
         "name": "Resculum",
@@ -120,7 +120,7 @@
         "repository": "Princeton University Press",
         "review_status": "candidate",
         "rights_status": "in_copyright",
-        "source_url": "https://pleiades.stoa.org/places/207506",
+        "source_url": "https://pleiades.stoa.org/places/207385",
         "valid_from": 106,
         "valid_to": 271
       },
@@ -150,7 +150,7 @@
         "repository": "Princeton University Press",
         "review_status": "candidate",
         "rights_status": "in_copyright",
-        "source_url": "https://pleiades.stoa.org/places/207380",
+        "source_url": "https://pleiades.stoa.org/places/207078",
         "valid_from": 106,
         "valid_to": 271
       },
@@ -180,7 +180,7 @@
         "repository": "Princeton University Press",
         "review_status": "candidate",
         "rights_status": "in_copyright",
-        "source_url": "https://pleiades.stoa.org/places/207382",
+        "source_url": "https://pleiades.stoa.org/places/207100",
         "valid_from": 106,
         "valid_to": 271
       },
@@ -189,8 +189,8 @@
     {
       "geometry": {
         "coordinates": [
-          22.75,
-          45.9
+          22.815201,
+          45.91329
         ],
         "type": "Point"
       },
@@ -199,7 +199,7 @@
         "citation": "Talbert (ed.), Barrington Atlas of the Greek and Roman World (2000), map 21",
         "confidence": "medium",
         "feature_type": "site",
-        "geometry_provenance": "editorial_reconstruction",
+        "geometry_provenance": "scholarly_reconstruction",
         "id": "rd-site-micia",
         "latin_name": "Micia",
         "name": "Micia",
@@ -210,7 +210,7 @@
         "repository": "Princeton University Press",
         "review_status": "candidate",
         "rights_status": "in_copyright",
-        "source_url": "https://pleiades.stoa.org/places/207429",
+        "source_url": "https://pleiades.stoa.org/places/207286",
         "valid_from": 106,
         "valid_to": 271
       },
@@ -240,7 +240,7 @@
         "repository": "Princeton University Press",
         "review_status": "candidate",
         "rights_status": "in_copyright",
-        "source_url": "https://pleiades.stoa.org/places/207457",
+        "source_url": "https://pleiades.stoa.org/places/207304",
         "valid_from": 106,
         "valid_to": 271
       },
@@ -249,8 +249,8 @@
     {
       "geometry": {
         "coordinates": [
-          23.15,
-          47.18
+          23.15698,
+          47.179236
         ],
         "type": "Point"
       },
@@ -259,18 +259,18 @@
         "citation": "Talbert (ed.), Barrington Atlas of the Greek and Roman World (2000), map 21",
         "confidence": "medium",
         "feature_type": "site",
-        "geometry_provenance": "editorial_reconstruction",
+        "geometry_provenance": "scholarly_reconstruction",
         "id": "rd-site-porolissum",
         "latin_name": "Porolissum",
         "name": "Porolissum",
-        "note": "The northern frontier command. The CND record carries an editorial reconstruction of the site position, and that provenance is carried through rather than upgraded here.",
+        "note": "The northern frontier command. The point is the Pleiades representative point, carried from the CND place record.",
         "place_id": "plc-porolissum",
         "place_name": "Porolissum",
         "region": "transylvania",
         "repository": "Princeton University Press",
         "review_status": "candidate",
         "rights_status": "in_copyright",
-        "source_url": "https://pleiades.stoa.org/places/207487",
+        "source_url": "https://pleiades.stoa.org/places/207361",
         "valid_from": 106,
         "valid_to": 271
       },
@@ -300,7 +300,7 @@
         "repository": "Princeton University Press",
         "review_status": "candidate",
         "rights_status": "in_copyright",
-        "source_url": "https://pleiades.stoa.org/places/207489",
+        "source_url": "https://pleiades.stoa.org/places/207362",
         "valid_from": 106,
         "valid_to": 271
       },
@@ -309,8 +309,8 @@
     {
       "geometry": {
         "coordinates": [
-          24.42,
-          44.3
+          24.397206,
+          44.174213
         ],
         "type": "Point"
       },
@@ -319,7 +319,7 @@
         "citation": "Tabula Imperii Romani L-35: Romula, Durostorum, Tomis (1969)",
         "confidence": "medium",
         "feature_type": "site",
-        "geometry_provenance": "editorial_reconstruction",
+        "geometry_provenance": "scholarly_reconstruction",
         "id": "rd-site-romula",
         "latin_name": "Romvla",
         "name": "Romula",
@@ -330,7 +330,7 @@
         "repository": "Academia Republicii Socialiste România",
         "review_status": "candidate",
         "rights_status": "in_copyright",
-        "source_url": "https://pleiades.stoa.org/places/207516",
+        "source_url": "https://pleiades.stoa.org/places/216958",
         "valid_from": 106,
         "valid_to": 271
       },
@@ -339,8 +339,8 @@
     {
       "geometry": {
         "coordinates": [
-          24.48,
-          43.77
+          24.459444,
+          43.764285
         ],
         "type": "Point"
       },
@@ -349,7 +349,7 @@
         "citation": "Tabula Imperii Romani L-35: Romula, Durostorum, Tomis (1969)",
         "confidence": "medium",
         "feature_type": "site",
-        "geometry_provenance": "editorial_reconstruction",
+        "geometry_provenance": "scholarly_reconstruction",
         "id": "rd-site-sucidava",
         "latin_name": "Svcidava",
         "name": "Sucidava",
@@ -360,7 +360,7 @@
         "repository": "Academia Republicii Socialiste România",
         "review_status": "candidate",
         "rights_status": "in_copyright",
-        "source_url": "https://pleiades.stoa.org/places/207550",
+        "source_url": "https://pleiades.stoa.org/places/216996",
         "valid_from": 106,
         "valid_to": 271
       },
@@ -369,8 +369,8 @@
     {
       "geometry": {
         "coordinates": [
-          22.2,
-          45.45
+          22.189244,
+          45.466266
         ],
         "type": "Point"
       },
@@ -379,7 +379,7 @@
         "citation": "Talbert (ed.), Barrington Atlas of the Greek and Roman World (2000), map 21",
         "confidence": "medium",
         "feature_type": "site",
-        "geometry_provenance": "editorial_reconstruction",
+        "geometry_provenance": "scholarly_reconstruction",
         "id": "rd-site-tibiscum",
         "latin_name": "Tibiscvm",
         "name": "Tibiscum",
@@ -390,7 +390,7 @@
         "repository": "Princeton University Press",
         "review_status": "candidate",
         "rights_status": "in_copyright",
-        "source_url": "https://pleiades.stoa.org/places/207561",
+        "source_url": "https://pleiades.stoa.org/places/207495",
         "valid_from": 106,
         "valid_to": 271
       },
@@ -399,8 +399,8 @@
     {
       "geometry": {
         "coordinates": [
-          22.78,
-          45.51
+          22.785266,
+          45.514744
         ],
         "type": "Point"
       },
@@ -409,7 +409,7 @@
         "citation": "Talbert (ed.), Barrington Atlas of the Greek and Roman World (2000), map 21",
         "confidence": "medium",
         "feature_type": "site",
-        "geometry_provenance": "editorial_reconstruction",
+        "geometry_provenance": "scholarly_reconstruction",
         "id": "rd-site-ulpia-traiana",
         "latin_name": "Colonia Vlpia Traiana Sarmizegetvsa",
         "name": "Colonia Ulpia Traiana Sarmizegetusa",
@@ -420,7 +420,7 @@
         "repository": "Princeton University Press",
         "review_status": "candidate",
         "rights_status": "in_copyright",
-        "source_url": "https://pleiades.stoa.org/places/207580",
+        "source_url": "https://pleiades.stoa.org/places/207527",
         "valid_from": 106,
         "valid_to": 271
       },

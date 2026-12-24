@@ -340,7 +340,7 @@ def test_transposed_coordinates_are_rejected(dataset):
 
 def test_unverified_external_identifier_is_rejected(dataset):
     def mutate(rows):
-        rows[0]["pleiades_id"] = "999999"
+        find(rows, "place_id", "plc-apulum")["pleiades_id"] = "999999"
 
     edit(dataset, "places", mutate)
     refuses("recorded but not verified")

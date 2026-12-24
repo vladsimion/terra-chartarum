@@ -212,7 +212,7 @@
     "data/dacia/attestations.csv": "6f2c293c1056620caa25428172754894a27b6b443cfa1b185778efc5db4b9d34",
     "data/dacia/name-use-edges.csv": "fd92b5651b7686b07951924f50fbd18c091abdbb9bc47744a6d7c0f0f3740d7a",
     "data/dacia/name-uses.csv": "5f0011e5ff640532808c2a60b35f67bc9fcfc261ea3a32adc54cc4319607b18b",
-    "data/dacia/places.csv": "c5a2ed3917e1d42db72d388df2a5abe3d5b7b3513612e861864a21f8d0a83e76",
+    "data/dacia/places.csv": "f5d57caae97ec4721bab6a364b75eddfabea4a433063e7dec0af04742460c70f",
     "data/dacia/reference/verification-debt.csv": "89a73e4f3efa4aa8674de52b2c6cf7e1de12f89ed7b4d9f9f873226d45a8d1c9",
     "data/dacia/sources.csv": "16e1aed40f2729347b40da2b84c7025c7312834dc0350dfd7681a1de052dfbff",
     "data/dacia/transcriptions.csv": "5f9725c77027044eba2ba5fa4e828aa811534874e49cd1004c266c87db1e8ec9"
@@ -287,8 +287,8 @@
       "sha256": "fb64586e396b238fe3d26bad346389387f6d59e34908e69743a883121b1e5423"
     },
     "data/dacia/release/cnd-0.1/cnd.jsonld": {
-      "bytes": 309576,
-      "sha256": "518b646eb3f2dde1ab95a23de782e0352167b8e7c593d5ea01bfa5230b01dc5c"
+      "bytes": 311229,
+      "sha256": "02a8d0b3710c87e9238c25ae9b454802774c77e45ed6f97ec70e9c13970002de"
     },
     "data/dacia/release/cnd-0.1/name-use-edges.csv": {
       "bytes": 7897,
@@ -307,12 +307,12 @@
       "sha256": "a7ecd5a376de82b6a923c3f4f9ec48a88ab85276d68de9f2b8e84b10a3c6c675"
     },
     "data/dacia/release/cnd-0.1/places.csv": {
-      "bytes": 31525,
-      "sha256": "e1d568206c3fefe3fb11bd4cdf7a44710f7d5e01776643647edecafca482fcaa"
+      "bytes": 33198,
+      "sha256": "24e491344a037db6653319e11bba33e8728459a15cb0642435d6d82d65d1165f"
     },
     "data/dacia/release/cnd-0.1/places.parquet": {
-      "bytes": 8722,
-      "sha256": "f262489526f89da32f6d23a9022f9fb6e07b4f7c9dcc05c5d5f2ec59215568b9"
+      "bytes": 9027,
+      "sha256": "5ee8fbc16c2ef83b659f9dfce76bfdeeca7a2d2f8b25de1144cb897bcfb450c1"
     },
     "data/dacia/release/cnd-0.1/sources.csv": {
       "bytes": 23875,
@@ -331,28 +331,28 @@
       "sha256": "6753672089e8ce54838477aaba372a314da90e51caabdc6a79072c0f5ceace45"
     },
     "public/geo/dacia-attestations-research.geojson": {
-      "bytes": 167366,
-      "sha256": "21ae4a5b500705c5a9441a5e90d4eb8d285d5071381dfa242c45b396a4416804"
+      "bytes": 167470,
+      "sha256": "eb65017d8b62d91ded5e3d234f4899b527221f7c2ac19a7a588183bd9643a5ad"
     },
     "public/geo/dacia-attestations.geojson": {
       "bytes": 292,
       "sha256": "2aa1fa13a8681b3c13104fc2649b49112dd2c4f77cc09920da6092223e722980"
     },
     "public/geo/dacia-josephinian-sheets.geojson": {
-      "bytes": 21717,
-      "sha256": "4d563312e47f22e86e39741027de4b26947f5bb34aaa8e1ef9190abd5c375955"
+      "bytes": 21737,
+      "sha256": "3fe487be35c139ffb7a77a8ed044857d397ec4e6ae000a5a0fac703b64d4379d"
     },
     "public/geo/dacia-principalities.geojson": {
       "bytes": 22828,
       "sha256": "cf2a3919ee81a2c0a09b93397505828cf5b60f0376896a89b0558362870704dd"
     },
     "public/geo/dacia-roman-network.geojson": {
-      "bytes": 11757,
-      "sha256": "32b114b6942c16db841969e5e224dbec10dc67c5787bc784aad5278fc9a49616"
+      "bytes": 11841,
+      "sha256": "051ccb832fcd28ac4e46ebe02ed4cd4b99fcdbb08b3787a984427aaa6e1aee1d"
     },
     "public/geo/dacia-roman-sites.geojson": {
-      "bytes": 14358,
-      "sha256": "f40a3ec3f723f00be16d6f7c1fb51cb312fb39fd02c7d01ea2794c9c8a7f4cff"
+      "bytes": 14369,
+      "sha256": "318bb7004893b7b69bb40dc6b268738379b3eab49af69e66ed4ca84318f1756a"
     },
     "public/geo/dacia-treaty-frontiers.geojson": {
       "bytes": 14361,
@@ -379,12 +379,12 @@
       "sha256": "799ade5c0402d65a52030c0a50d061d69b9f5f6243e29bd214f5cfd8da226523"
     },
     "src/data/dacia/generated/programme.json": {
-      "bytes": 12403,
-      "sha256": "8da42e8257f720711f77b05225b8b868254a3fe868b2c1cc441fb0bd3fa961f1"
+      "bytes": 12549,
+      "sha256": "e364d777c3f78be07c955f5e772917d68aa2aa25cdd5181fda8e4d1f917e1800"
     },
     "src/data/dacia/generated/trench-a.json": {
-      "bytes": 11529,
-      "sha256": "80a2d5bbe6480def1bb207ee5ae5048a330d4b65fb1347e0b90e7d7473f087d2"
+      "bytes": 11545,
+      "sha256": "e35598d27f24b2149763c234fbd4823f326584c5e129706305bde564772ba357"
     }
   },
   "publicRecords": 0,

@@ -146,7 +146,7 @@ def test_v1_qa_enumerates_fail_closed_editorial_work():
     qa = build.v1_qa({name: build.read_table(name) for name in build.TABLES})
     assert len(qa["editorialReview"]["sourceSilent"]["excludedIds"]) == 5
     assert len(qa["editorialReview"]["lowConfidence"]["excludedIds"]) == 3
-    assert len(qa["editorialReview"]["editorialReconstruction"]["excludedIds"]) == 10
+    assert len(qa["editorialReview"]["editorialReconstruction"]["excludedIds"]) == 0
     assert qa["rights"]["researchOnlyRightsUnknownSourceIds"] == [
         "src-secret-century",
         "src-teleki-ethnographic-map-1920",
@@ -161,6 +161,13 @@ def test_v1_reconstructed_geometry_needs_place_review_before_publication():
         if row["place_id"] == "plc-sarmizegetusa-regia"
     )
     attestation["review_state"] = "approved"
+    # No live place is editorially positioned since 2026-12-24, so the rule is
+    # exercised on a copy that is.
+    place = next(
+        row for row in tables["places"]
+        if row["place_id"] == "plc-sarmizegetusa-regia"
+    )
+    place["ref_geometry_provenance"] = "editorial_reconstruction"
     qa = build.v1_qa(tables)
     assert "public_reconstructed_geometry_unreviewed" in qa["blockers"]
     assert qa["editorialReview"]["editorialReconstruction"]["publicUnreviewedIds"] == [
