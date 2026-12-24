@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "geo-6119a6295e783783",
+  "release": "geo-f36adc5a711625b4",
   "generatedBy": "scripts/geo-release.mjs",
   "assets": [
     {
@@ -265,10 +265,10 @@
       "source": "Terra Chartarum (compiled) - Corpus Nominum Daciae 1.0 release-candidate research tier, KAN-364",
       "license": "CC BY 4.0",
       "attribution": "Terra Chartarum; each source carries its own rights statement",
-      "bytes": 167366,
-      "sha256": "21ae4a5b500705c5a9441a5e90d4eb8d285d5071381dfa242c45b396a4416804",
-      "version": "21ae4a5b5007",
-      "url": "/geo/dacia-attestations-research.geojson?v=21ae4a5b5007"
+      "bytes": 167470,
+      "sha256": "eb65017d8b62d91ded5e3d234f4899b527221f7c2ac19a7a588183bd9643a5ad",
+      "version": "eb65017d8b62",
+      "url": "/geo/dacia-attestations-research.geojson?v=eb65017d8b62"
     },
     {
       "id": "dacia-roman-sites",
@@ -284,10 +284,10 @@
       "source": "Terra Chartarum (compiled) - Roman Dacia baseline, KAN-341",
       "license": "CC BY 4.0",
       "attribution": "Terra Chartarum; positions from the Corpus Nominum Daciae; identifications after the Barrington Atlas and TIR L-34/L-35",
-      "bytes": 14358,
-      "sha256": "f40a3ec3f723f00be16d6f7c1fb51cb312fb39fd02c7d01ea2794c9c8a7f4cff",
-      "version": "f40a3ec3f723",
-      "url": "/geo/dacia-roman-sites.geojson?v=f40a3ec3f723"
+      "bytes": 14369,
+      "sha256": "318bb7004893b7b69bb40dc6b268738379b3eab49af69e66ed4ca84318f1756a",
+      "version": "318bb7004893",
+      "url": "/geo/dacia-roman-sites.geojson?v=318bb7004893"
     },
     {
       "id": "dacia-roman-network",
@@ -303,10 +303,10 @@
       "source": "Terra Chartarum (compiled) - Roman Dacia baseline, KAN-341",
       "license": "CC BY 4.0",
       "attribution": "Terra Chartarum; roads joined from corpus stations, frontier corridors drawn editorially",
-      "bytes": 11757,
-      "sha256": "32b114b6942c16db841969e5e224dbec10dc67c5787bc784aad5278fc9a49616",
-      "version": "32b114b6942c",
-      "url": "/geo/dacia-roman-network.geojson?v=32b114b6942c"
+      "bytes": 11841,
+      "sha256": "051ccb832fcd28ac4e46ebe02ed4cd4b99fcdbb08b3787a984427aaa6e1aee1d",
+      "version": "051ccb832fcd",
+      "url": "/geo/dacia-roman-network.geojson?v=051ccb832fcd"
     },
     {
       "id": "dacia-principalities",
@@ -341,10 +341,10 @@
       "source": "Terra Chartarum (compiled) - Josephinian sheet index, KAN-343",
       "license": "CC BY 4.0",
       "attribution": "Terra Chartarum; sheets held by the Kriegsarchiv, Vienna; no scan redistributed",
-      "bytes": 21717,
-      "sha256": "4d563312e47f22e86e39741027de4b26947f5bb34aaa8e1ef9190abd5c375955",
-      "version": "4d563312e47f",
-      "url": "/geo/dacia-josephinian-sheets.geojson?v=4d563312e47f"
+      "bytes": 21737,
+      "sha256": "3fe487be35c139ffb7a77a8ed044857d397ec4e6ae000a5a0fac703b64d4379d",
+      "version": "3fe487be35c1",
+      "url": "/geo/dacia-josephinian-sheets.geojson?v=3fe487be35c1"
     },
     {
       "id": "dacia-treaty-frontiers",
