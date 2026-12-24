@@ -358,10 +358,9 @@ const essayChromeScript = `(function () {
      * about 60px wider before the self-hosted body face arrived; --content-max
      * is a px width, so that layout shift has no way in.
      *
-     * The blocks *inside* an essay keep their own measures - the islands, the
-     * pull quotes, the captions - and so does the running text, which is held to
-     * --essay-text-max in global.css. The full width is for the column, not for
-     * every element in it.
+     * The running text, captions and notes inside an essay fill that column too,
+     * edge to edge with the maps. Only figures drawn small on purpose, and the
+     * step cards that sit beside a pinned graphic, keep a width of their own.
      */
     max-width: var(--content-max);
   }

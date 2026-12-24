@@ -25,6 +25,8 @@ const SHELL_SURFACES = [
   { path: '/', selector: '.hero-inner' },
   { path: '/bibliography/', selector: '.biblio' },
   { path: '/about/', selector: '.prose' },
+  { path: '/privacy/', selector: '.prose' },
+  { path: '/colophon/', selector: '.prose' },
   { path: '/rooms/road/', selector: '.room' },
   { path: '/cartographers/battista-agnese/', selector: '.person' },
   { path: '/essays/dacia/', selector: '.native-essay' },
@@ -46,14 +48,15 @@ const FLUSH_BLOCKS = [
   { path: '/atlas/handbook/methods/dacia-shared-gis/', selector: '.hb-main p' },
   { path: '/atlas/layers/ne-land/', selector: '.hb-head .lede' },
   { path: '/collection/', selector: '.catalogue-head' },
+  { path: '/collection/hereford/', selector: '.detail-figure figcaption' },
+  { path: '/atlas/handbook/data-fields/crusades/', selector: '.review-note' },
+  { path: '/atlas/', selector: '.section-lede' },
+  { path: '/series/invisible-maps/', selector: '.series-head' },
+  { path: '/programmes/corpus-chartarum-daciae/', selector: '.programme-head' },
 ];
 
 const ALL_PATHS = [
-  ...new Set([
-    ...SHELL_SURFACES.map((s) => s.path),
-    ...FLUSH_BLOCKS.map((s) => s.path),
-    '/atlas/handbook/data-fields/crusades/',
-  ]),
+  ...new Set([...SHELL_SURFACES.map((s) => s.path), ...FLUSH_BLOCKS.map((s) => s.path)]),
 ];
 
 const boxOf = (page: Page, selector: string) =>
@@ -115,16 +118,14 @@ test.describe('editorial content width', () => {
     expect(essay.contentWidth).toBeGreaterThan(900);
   });
 
-  test('essay paragraphs keep a readable measure and are spaced apart', async ({ page }) => {
+  test('essay paragraphs span the page like the maps and are spaced apart', async ({ page }) => {
     await page.setViewportSize(VIEWPORTS[0]);
     for (const path of ['/essays/dacia/', '/essays/maps-that-age/']) {
       await page.goto(path);
       const essay = await boxOf(page, '.native-essay');
       const paragraph = await boxOf(page, '.essay-section > p');
       const map = await boxOf(page, '.essay-section > figure');
-      expect(paragraph.width, `${path} text is narrower than the page`).toBeLessThan(
-        essay.contentWidth * 0.7,
-      );
+      expect(paragraph.width, `${path} text fills the page`).toBeCloseTo(essay.contentWidth, 0);
       expect(map.width, `${path} figures keep the full width`).toBeCloseTo(essay.contentWidth, 0);
 
       const gap = await page.evaluate(() => {
@@ -158,10 +159,14 @@ test.describe('editorial content width', () => {
     // The lapidarium wraps authored prose, so the essay's text rules reach into it.
     const essay = await boxOf(page, '.native-essay');
     const stela = await boxOf(page, '.lapidarium > p:not([class])');
-    expect(stela.width).toBeLessThan(essay.contentWidth * 0.7);
+    expect(stela.width).toBeCloseTo(
+      await parentContentWidth(page, '.lapidarium > p:not([class])'),
+      0,
+    );
+    expect(stela.width).toBeGreaterThan(essay.contentWidth * 0.9);
   });
 
-  test('deliberate narrow blocks keep their own measure', async ({ page }) => {
+  test('the footer copy keeps its own measure', async ({ page }) => {
     await page.setViewportSize(VIEWPORTS[0]);
 
     // Footer copy is supporting text beside the page rather than the page, and
@@ -170,21 +175,6 @@ test.describe('editorial content width', () => {
     const footer = await boxOf(page, '.site-footer .footer-lede');
     const prose = await boxOf(page, '.prose');
     expect(footer.width).toBeLessThan(prose.width);
-
-    // A handbook review note is a rule-marked annotation on the document, not
-    // part of its text, so it stays narrower than the column it sits in.
-    await page.goto('/atlas/handbook/data-fields/crusades/');
-    const note = await boxOf(page, '.review-note');
-    const column = await boxOf(page, '.hb-main');
-    expect(note.width).toBeLessThan(column.width);
-
-    // Map credits are labels for an image rather than the page's principal
-    // description, so widening the map record must not turn them into a full
-    // shell-width line.
-    await page.goto('/collection/hereford/');
-    const caption = await boxOf(page, '.detail-figure figcaption');
-    const detail = await boxOf(page, '.detail');
-    expect(caption.width).toBeLessThan(detail.contentWidth);
   });
 
   test('the Atlas map and its controls fit a phone screen', async ({ page }) => {

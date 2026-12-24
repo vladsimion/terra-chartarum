@@ -65,7 +65,6 @@
      specificity at a bare element's, so any component class still wins. */
   :where(.native-essay, .essay-section, .lapidarium, [data-scrolly-step])
     > :is(p, ul, ol, blockquote) {
-    max-width: var(--essay-text-max);
     margin-block: 0 1.1em;
   }
   :where(.native-essay, .essay-section, .lapidarium, [data-scrolly-step]) > :is(ul, ol) > li + li {
