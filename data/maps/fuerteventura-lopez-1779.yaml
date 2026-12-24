@@ -1,0 +1,36 @@
+# Fuerteventura: From Sea to Land (KAN-591). Held with its essay.
+
+id: fuerteventura-lopez-1779
+releaseAt: '2099-01-01'
+room: map
+secondaryRooms:
+  - earth
+title: 'Mapa de la Isla de Fuerteventura'
+year: 1779
+essaySlug: fuerteventura-from-sea-to-land
+region: Canary Islands
+coords: [-14.0, 28.4]
+blurb: 'A printed map that joins the harbours to villages, roads and ravines inland.'
+cartographer: 'Tomás López'
+publisher: 'Tomás López, Madrid'
+edition: '1779'
+medium: Engraved map
+custody: institutional
+repository: 'Universitätsbibliothek Bern'
+repositoryId: 'MUE Ryh 7612 : 30'
+sourceUrl: https://doi.org/10.3931/e-rara-132288
+rightsStatement: 'Public Domain Mark'
+attribution: 'Universitätsbibliothek Bern, MUE Ryh 7612 : 30'
+images:
+  - src: /images/fuerteventura-from-sea-to-land/lopez-island.jpg
+    alt: "López's printed map of Fuerteventura, with hills, ravines, roads and villages inland."
+    credit: 'Universitätsbibliothek Bern, MUE Ryh 7612 : 30; cropped'
+    license: 'Public Domain Mark'
+uncertainties:
+  - field: attribution
+    question: 'López says he used the survey maps of Riviere and his engineers, and names other sources. Which details come from the survey is not known.'
+    wouldResolve: 'A comparison with the survey sheet of the 1740s in Madrid.'
+tags:
+  - Canary Islands
+  - survey
+  - roads

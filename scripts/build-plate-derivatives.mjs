@@ -176,6 +176,12 @@ const PLATES = [
       widths: [640, 1120],
     }),
   ),
+  ...['torriani-island', 'torriani-interior', 'lopez-island', 'lopez-interior'].map((name) => ({
+    essay: 'fuerteventura-from-sea-to-land',
+    file: `${name}.jpg`,
+    fallback: 'jpeg',
+    widths: [640, 1120],
+  })),
 ];
 
 /**

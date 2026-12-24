@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Fuerteventura: From Sea to Land</title>
+  <desc id="desc">The outline of a long island. Short strokes stand in the sea all round its coast, like names on a chart. Inside there are three small marks joined by a dotted road.</desc>
+  <rect width="1200" height="630" fill="#0a0806"/>
+  <path fill="none" stroke="#e8dec5" stroke-width="3" stroke-linejoin="round" d="M1006 74L1066 92L1104 130L1108 186L1076 236L1052 286L1010 330L984 384L964 440L920 468L852 476L790 488L742 520L704 552L664 534L618 516L594 486L616 452L664 452L720 466L766 458L792 414L816 362L848 312L872 262L906 212L934 160L958 112Z"/>
+  <g stroke="#c08a5a" stroke-width="3" stroke-linecap="round">
+    <path d="M940 96l-54-16M914 146l-58-16M886 200l-60-16M852 254l-62-16M826 306l-62-16M796 358l-64-14M772 408l-62-12M716 444l-20-46M660 432l-12-46M596 440l-48-24M574 492l-54 4M610 538l-34 38M664 558l-10 40M722 560l26 32M768 524l26 38M826 502l20 42M890 494l18 42M954 472l34 34M992 420l52 20M1010 364l54 16M1048 314l54 16M1080 264l54 14M1122 206l46 6M1122 132l44-8"/>
+  </g>
+  <path fill="none" stroke="#e8dec5" stroke-width="2.5" stroke-dasharray="2 9" stroke-linecap="round" d="M868 356L914 292L986 192"/>
+  <g fill="#e8dec5"><circle cx="868" cy="356" r="8"/><circle cx="914" cy="292" r="5"/><circle cx="986" cy="192" r="5"/></g>
+  <text x="80" y="250" fill="#e8dec5" font-family="serif" font-size="68">Fuerteventura</text>
+  <text x="80" y="326" fill="#e8dec5" font-family="serif" font-size="46">From Sea to Land</text>
+  <text x="84" y="376" fill="#c08a5a" font-family="monospace" font-size="20" letter-spacing="3">FOUR MAPS, 1339 TO 1779</text>
+</svg>
