@@ -104,11 +104,13 @@ the page images. On the later leaves only ff. 39-40v and 42-51 were read. The wr
 - **Rumeu de Armas dates the view "about 1590"** (II, part 2, plate XXIII).
 - **The passage on fra Diego may be older than the visit.** Two years after July 1588 is mid-1590, some months before early 1591. Rumeu de Armas says he put his
   earlier reports into the book almost unchanged (p. 359), so parts of it can have different dates.
-- **He may have relied on Casola.** Cioranescu holds that the description of Fuerteventura and the advice on its fort come from work that Próspero Casola did for him
+- **He relied on Casola, at least in part.** Casola wrote in 1595 that Torriani took away a model of the valley "hecho por mi mano", made by my hand
+  ([Casola's reports](casola-1595.md#who-made-the-view-of-betancuria)). Cioranescu holds that the description of Fuerteventura and the advice on its fort come from work that Próspero Casola did for him
   (1959 edition, p. 87, n. 1, as Lobo Cabrera gives it). Rumeu de Armas says most of his
   material came from others (p. 360). So do not write that Torriani drew the town on the spot.
 - **One passage says otherwise.** Lobo Cabrera also writes that after the raid of 1593 the king told the captain general to visit the island with Torriani (p. 17).
   On p. 30 he puts Torriani's reports on the island in the earlier visit, before the raid.
+- **The two churches alone prove little.** Casola still speaks of two in 1595, after the fire. The stronger evidence is that Torriani mentions no raid here.
 - **People, f. 29r ✓:** 2,000 souls, of whom only 300 can fight.
 
 **Sources, read by AI:**
@@ -161,7 +163,7 @@ Torriani_, master's thesis, Universidad de Cantabria, 2021, supervised by Begoñ
 1. Decide in KAN-583 whether f. 24v becomes the third map.
 2. Check in the 1959 PDF whether the map on f. 24v is reproduced, and which captions are left
    out. The concept page lists four Fuerteventura images without it.
-3. Check in Tous Meliá's atlas, p. 24, why the view of Betancuria may be by Casola.
+3. Check in Tous Meliá's atlas, p. 24, why the view of Betancuria may be by Casola, and whether he uses Casola's own words of 1595.
 4. Have the place names on f. 24v checked.
 5. To know whether Torriani was there in 1591, someone must see La Cueva's letter itself: Simancas, _Mar y Tierra_, leg. 345.
 6. Read Cioranescu's note 1 on p. 87 of the 1959 edition, on Casola's share.
