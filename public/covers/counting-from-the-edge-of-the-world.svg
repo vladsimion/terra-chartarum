@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Counting from the Edge of the World</title>
+  <desc id="desc">A ruled scale of degrees runs along the top. On the left a double line falls from zero past a small island. On the right two lines rise from one town and meet the scale at two different places.</desc>
+  <rect width="1200" height="630" fill="#0a0806"/>
+  <g fill="none" stroke="#e8dec5" stroke-width="3"><path d="M80 96h1040M80 72h1040"/><path d="M110 96v26"/><path d="M159 96v14"/><path d="M208 96v14"/><path d="M257 96v14"/><path d="M306 96v14"/><path d="M355 96v26"/><path d="M404 96v14"/><path d="M453 96v14"/><path d="M502 96v14"/><path d="M551 96v14"/><path d="M600 96v26"/><path d="M649 96v14"/><path d="M698 96v14"/><path d="M747 96v14"/><path d="M796 96v14"/><path d="M845 96v26"/><path d="M894 96v14"/><path d="M943 96v14"/><path d="M992 96v14"/><path d="M1041 96v14"/><path d="M1090 96v26"/></g>
+  <g fill="none" stroke="#e8dec5" stroke-width="2.5"><path d="M106 122V560M114 122V560"/><path stroke-linejoin="round" d="M118 452l24-16 34 4 12-10 8 22 20 14-12 26-22-4-14-18-32 2Z"/></g>
+  <g fill="none" stroke="#d98a7d" stroke-width="5" stroke-linecap="round"><path d="M960 452L845 136M960 452L1090 136"/><circle cx="960" cy="474" r="20"/></g>
+  <circle cx="960" cy="474" r="6" fill="#e8dec5"/>
+  <text x="250" y="270" fill="#e8dec5" font-family="serif" font-size="58">Counting from the</text>
+  <text x="250" y="338" fill="#e8dec5" font-family="serif" font-size="58">Edge of the World</text>
+  <text x="254" y="392" fill="#d98a7d" font-family="monospace" font-size="20" letter-spacing="3">ONE TOWN, TWO LONGITUDES</text>
+</svg>

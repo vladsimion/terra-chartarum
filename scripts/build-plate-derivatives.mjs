@@ -201,6 +201,25 @@ const PLATES = [
     fallback: 'jpeg',
     widths: [640, 1120],
   },
+  // The two Homann maps side by side; phones get the stacked version.
+  {
+    essay: 'counting-from-the-edge-of-the-world',
+    file: 'sibiu-twice.jpg',
+    fallback: 'jpeg',
+    widths: [1120, 2200],
+  },
+  {
+    essay: 'counting-from-the-edge-of-the-world',
+    file: 'sibiu-twice-stacked.jpg',
+    fallback: 'jpeg',
+    widths: [640, 1120],
+  },
+  {
+    essay: 'counting-from-the-edge-of-the-world',
+    file: 'sanson-zero.jpg',
+    fallback: 'jpeg',
+    widths: [640, 1120],
+  },
 ];
 
 /**

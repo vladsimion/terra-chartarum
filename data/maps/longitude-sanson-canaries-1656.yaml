@@ -1,0 +1,35 @@
+# Counting from the Edge of the World (KAN-592). Held with its field note.
+
+id: longitude-sanson-canaries-1656
+releaseAt: '2099-01-01'
+room: map
+title: 'Isles Canaries'
+year: 1656
+essaySlug: counting-from-the-edge-of-the-world
+region: Canary Islands
+coords: [-16.5, 28.2]
+blurb: 'A map that shows where the count of longitude begins: a double line at the western tip of El Hierro.'
+cartographer: 'Nicolas Sanson'
+publisher: 'Paris'
+edition: '1656'
+medium: Engraved map
+custody: institutional
+repository: 'David Rumsey Map Collection'
+repositoryId: 'not recorded'
+sourceUrl: https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~294892~90065890
+rightsStatement: 'CC BY-NC-SA 3.0'
+attribution: 'David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries'
+images:
+  - src: /images/counting-from-the-edge-of-the-world/sanson-zero.jpg
+    alt: 'The lower left corner of a map of the Canary Islands, with a double line touching the Isle de Fer.'
+    credit: 'David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries; cropped'
+    license: 'CC BY-NC-SA 3.0'
+    iiif: https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~294892~90065890/info.json
+uncertainties:
+  - field: edition
+    question: "Whether the author's own sheet after Sanson, printed in 1705, starts its count at the same line."
+    wouldResolve: 'Photographs of the margins of that sheet (KAN-585).'
+tags:
+  - Canary Islands
+  - prime meridian
+  - longitude

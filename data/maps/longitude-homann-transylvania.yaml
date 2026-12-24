@@ -1,0 +1,35 @@
+# Counting from the Edge of the World (KAN-592). Held with its field note.
+
+id: longitude-homann-transylvania
+releaseAt: '2099-01-01'
+room: map
+title: 'Principatus Transilvaniae in quinque nationes'
+year: 1716
+essaySlug: counting-from-the-edge-of-the-world
+region: Transylvania
+coords: [24.15, 45.8]
+blurb: "Sibiu stands near 47°50' in the margin, about six degrees too far east for El Hierro."
+cartographer: 'Johann Baptist Homann'
+publisher: 'Johann Baptist Homann, Nuremberg'
+edition: 'undated; the library estimates 1716'
+medium: Engraved map
+custody: institutional
+repository: 'David Rumsey Map Collection'
+repositoryId: '12499.198'
+sourceUrl: https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~306007~90076374
+rightsStatement: 'CC BY-NC-SA 3.0'
+attribution: 'David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries'
+images:
+  - src: /images/counting-from-the-edge-of-the-world/sibiu-twice.jpg
+    alt: 'Two printed maps side by side, each with a red line from Sibiu to the scale of longitude; this map is on the left.'
+    credit: 'David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries; cropped'
+    license: 'CC BY-NC-SA 3.0'
+    iiif: https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~306007~90076374/info.json
+uncertainties:
+  - field: date
+    question: 'The sheet is undated. Homann signs as Imperial Geographer, so it is no earlier than 1715.'
+    wouldResolve: 'A dated state, or a study of the plates.'
+tags:
+  - Transylvania
+  - Sibiu
+  - longitude

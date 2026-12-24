@@ -1,0 +1,35 @@
+# Counting from the Edge of the World (KAN-592). Held with its field note.
+
+id: longitude-homann-ottoman-empire
+releaseAt: '2099-01-01'
+room: map
+title: 'Imperium Turcicum in Europa, Asia et Africa'
+year: 1716
+essaySlug: counting-from-the-edge-of-the-world
+region: Ottoman Empire
+coords: [29.0, 41.0]
+blurb: 'Sibiu stands near 43° in the margin, and the error in longitude grows towards the south-east.'
+cartographer: 'Johann Baptist Homann'
+publisher: 'Johann Baptist Homann, Nuremberg'
+edition: 'undated; the library estimates 1716'
+medium: Engraved map
+custody: institutional
+repository: 'David Rumsey Map Collection'
+repositoryId: 'RUMSEY~8~1~306011'
+sourceUrl: https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~306011~90076370
+rightsStatement: 'CC BY-NC-SA 3.0'
+attribution: 'David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries'
+images:
+  - src: /images/counting-from-the-edge-of-the-world/sibiu-twice.jpg
+    alt: 'Two printed maps side by side, each with a red line from Sibiu to the scale of longitude; this map is on the right.'
+    credit: 'David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries; cropped'
+    license: 'CC BY-NC-SA 3.0'
+    iiif: https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~306011~90076370/info.json
+uncertainties:
+  - field: date
+    question: 'The sheet is undated and lacks the title that Homann held from 1715, so it may be earlier.'
+    wouldResolve: 'A dated state, or a study of the plates.'
+tags:
+  - Ottoman Empire
+  - Sibiu
+  - longitude
