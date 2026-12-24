@@ -30,11 +30,12 @@ Enlarged, the sheet shows this:
 | Pitești    | A smaller town                        | A plain cross              |
 | Colești    | The small building of the key         | The ring of "Ville grosse" |
 
-- **Târgoviște does not have the "Ville grosse" sign of the key,** by this reading. The essay says that it has the sign for a large town, from a reading
-  Vlad Simion checked on 6 December 2026. The two readings disagree, so the essay's sentence is unchanged until he decides.
+- **Târgoviște does not have the "Ville grosse" sign of the key,** by this reading. The essay used to say so. On 24 December 2026 Vlad Simion
+  chose to describe the drawing instead: a walled town with towers, smaller than Bucharest.
 - **The bars cannot be counted on this scan.** Buzău was a bishop's see, and its cross looks like the other two. So the cross does not prove that
   Târgoviște is marked as a residence of the prince.
-- **If a sharper image shows the first cross on both towns,** Gigli marks two seats in 1718. That would change "Size had outlasted the title".
+- **If a sharper image shows the first cross on both towns,** Gigli marks two seats in 1718, and the essay should say so. The line "Size had
+  outlasted the title" was taken out until this is settled.
 
 ## Rights
 

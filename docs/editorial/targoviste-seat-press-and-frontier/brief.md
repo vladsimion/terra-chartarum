@@ -86,7 +86,7 @@ Vlad Simion checked both.
   Wallachia. It is at 2950,1780,700,450 in the
   [Library of Congress image](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:81:1:wdl_11811:KKR-11/2950,1780,700,450/full/0/default.jpg).
 - **Gigli, _Indice topografico del Principato di Valachia_, Venice, 1718** (6 December
-  2026): "TERGOVISTO", with the legend's symbol for a large town, and "Dal" for Dealu
+  2026): "TERGOVISTO", a walled town with towers (first read as the legend's sign for a large town; see the [figure log](figures.md)), and "Dal" for Dealu
   Monastery on the hill above it. The sheet is Marco Antonio Gigli's reduction of
   Constantin Cantacuzino's map (Padua, 1700), not that map itself. BnF, GE DD-2987
   (5946 B), [on Commons](https://commons.wikimedia.org/wiki/File:Cantacuzino_Wallachia.png), public domain.
