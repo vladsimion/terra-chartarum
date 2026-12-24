@@ -39,31 +39,9 @@
   },
   "editorialReview": {
     "editorialReconstruction": {
-      "excludedIds": [
-        "plc-arcidava",
-        "plc-bologa",
-        "plc-histria",
-        "plc-micia",
-        "plc-porolissum",
-        "plc-romula",
-        "plc-sarmizegetusa-regia",
-        "plc-sucidava",
-        "plc-tibiscum",
-        "plc-ulpia-traiana-sarmizegetusa"
-      ],
+      "excludedIds": [],
       "publicUnreviewedIds": [],
-      "recordIds": [
-        "plc-arcidava",
-        "plc-bologa",
-        "plc-histria",
-        "plc-micia",
-        "plc-porolissum",
-        "plc-romula",
-        "plc-sarmizegetusa-regia",
-        "plc-sucidava",
-        "plc-tibiscum",
-        "plc-ulpia-traiana-sarmizegetusa"
-      ],
+      "recordIds": [],
       "reviewedIds": []
     },
     "lowConfidence": {
@@ -164,7 +142,7 @@
     "capturesFromWitnessOrEdition": 81,
     "lowConfidencePendingReview": 3,
     "publishableAttestations": 0,
-    "reconstructedPlaceGeometry": 10,
+    "reconstructedPlaceGeometry": 0,
     "sourceSilentPendingReview": 5
   },
   "stableIdAudit": {

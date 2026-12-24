@@ -63,58 +63,6 @@
         "coordinates": [
           [
             [
-              22.5,
-              45.9
-            ],
-            [
-              22.8,
-              45.9
-            ],
-            [
-              22.8,
-              46.05
-            ],
-            [
-              22.5,
-              46.05
-            ],
-            [
-              22.5,
-              45.9
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": "js-c02-s05",
-      "properties": {
-        "archive_sheet_id": "pending",
-        "citation": "Josephinische Landesaufnahme, Siebenbürgen, 1769-1773, 1:28,800",
-        "confidence": "low",
-        "covers": 1,
-        "covers_place_ids": "plc-micia",
-        "footprint_provenance": "editorial_reconstruction",
-        "geometry_provenance": "editorial_reconstruction",
-        "id": "js-c02-s05",
-        "name": "C02-S05",
-        "note": "The Mureș at Vețel, where the Roman customs station stood.",
-        "repository": "Österreichisches Staatsarchiv, Kriegsarchiv, Vienna",
-        "review_status": "candidate",
-        "rights_status": "in_copyright",
-        "scale": "1:28800",
-        "scan_redistributed": "no",
-        "source_url": "https://mapire.eu/en/map/firstsurvey-transylvania/",
-        "survey": "Josephinische Landesaufnahme (Siebenbürgen)",
-        "valid_from": 1769,
-        "valid_to": 9999
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               22.8,
               45.75
             ],
@@ -150,6 +98,58 @@
         "id": "js-c03-s04",
         "name": "C03-S04",
         "note": "The Cerna valley and the Hunyadi castle.",
+        "repository": "Österreichisches Staatsarchiv, Kriegsarchiv, Vienna",
+        "review_status": "candidate",
+        "rights_status": "in_copyright",
+        "scale": "1:28800",
+        "scan_redistributed": "no",
+        "source_url": "https://mapire.eu/en/map/firstsurvey-transylvania/",
+        "survey": "Josephinische Landesaufnahme (Siebenbürgen)",
+        "valid_from": 1769,
+        "valid_to": 9999
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              22.8,
+              45.9
+            ],
+            [
+              23.1,
+              45.9
+            ],
+            [
+              23.1,
+              46.05
+            ],
+            [
+              22.8,
+              46.05
+            ],
+            [
+              22.8,
+              45.9
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": "js-c03-s05",
+      "properties": {
+        "archive_sheet_id": "pending",
+        "citation": "Josephinische Landesaufnahme, Siebenbürgen, 1769-1773, 1:28,800",
+        "confidence": "low",
+        "covers": 2,
+        "covers_place_ids": "plc-micia|plc-pleiades-206951",
+        "footprint_provenance": "editorial_reconstruction",
+        "geometry_provenance": "editorial_reconstruction",
+        "id": "js-c03-s05",
+        "name": "C03-S05",
+        "note": "The Mureș at Vețel, where the Roman customs station stood.",
         "repository": "Österreichisches Staatsarchiv, Kriegsarchiv, Vienna",
         "review_status": "candidate",
         "rights_status": "in_copyright",

@@ -52,6 +52,13 @@ publishable row that refers to open debt. The validator rejects a stale audit,
 an unresolved authority locator, incomplete regional sampling, or a public row
 that still cites open debt.
 
+The ten place geometries were settled on 24 December 2026. Vlad Simion compared
+each with Pleiades and chose the Pleiades representative point, so those places
+now carry a `pleiades_id` and `scholarly_reconstruction`, the class every
+imported Pleiades place already has. The audit records this as an amendment. The
+reconstruction gate stays in place for any later editorial point, but it no
+longer holds these ten. No place or attestation was promoted.
+
 Terra Chartarum metadata and annotations are offered under CC BY 4.0. An
 upstream source's `rights_statement` applies to that source or work; it does not
 grant rights to redistribute repository imagery. The candidate redistributes no
