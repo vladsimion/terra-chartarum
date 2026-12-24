@@ -204,6 +204,9 @@ on 24 December 2026. **Every row is a candidate until a person checks it against
 - **Four of the excavated sites fit 455 to 567 badly** by their own wording: Cernat and Poian (from the second half of the 6th
   century), Țaga (4th to 5th century) and Hărman (no dwelling securely dated to the early 6th century; no years given).
 - **Coordinates and RAN codes** are not in the book, so the table has neither.
+- **Terms.** The volume is marked "All rights reserved" (p. 2) and was distributed free. No permission to reuse the catalogue has been
+  asked for. The table holds facts and short quotations, credited to Rustoiu. The author decided on 24 December 2026 to keep it in
+  the public repository. It is not offered as open data.
 
 ## The four rules for T-SD
 
