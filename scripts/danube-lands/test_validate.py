@@ -165,3 +165,19 @@ def test_settlement_record_must_fall_in_the_period(data):
 def test_settlement_record_names_a_known_source(data):
     edit(data, "settlement-records", "ran-1026.05", source_id="src-nobody")
     assert any("unknown source_id 'src-nobody'" in error for error in errors())
+
+
+@pytest.mark.parametrize(
+    ("row_id", "changes", "message"),
+    [
+        ("rus-001", {"source_id": "src-nobody"}, "unknown source_id 'src-nobody'"),
+        ("rus-007", {"method_basis": "stated"}, "method_basis goes with a known method"),
+        ("rus-030", {"dating_wording": ""}, "dating_wording goes with a date the entry itself gives"),
+        ("rus-041", {"valid_from": "0501"}, "valid_from is blank only when date_basis is none"),
+        ("rus-001", {"valid_to": "0400"}, "valid_to is before valid_from"),
+        ("rus-001", {"review_status": "reviewed"}, "names who checked it and when"),
+    ],
+)
+def test_settlement_catalogue_rules(data, row_id, changes, message):
+    edit(data, "settlement-catalogue", row_id, **changes)
+    assert any(message in error for error in errors())

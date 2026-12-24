@@ -181,6 +181,30 @@ count can be by century or by phase.
 What a source says about the language or origin of the inhabitants goes in a separate note,
 with the name of the scholar who argues it. It is never a field of the site.
 
+## The Rustoiu table
+
+`data/danube-lands/settlement-catalogue.csv` holds the catalogue in Rustoiu 2005, pp. 52-64: 113 rows, one per entry. AI copied it
+on 24 December 2026. **Every row is a candidate until a person checks it against the book** and fills in `checked_by` and `checked_on`.
+
+- **113 rows, not 111.** Cernat and Poian are in the catalogue without a number. That may be part of why p. 43 says 114.
+- **How each site is known** (`method`) sits beside the author's own words (`method_wording`):
+
+  | Method       | Rows |
+  | ------------ | ---- |
+  | Excavation   | 37   |
+  | Fieldwalking | 61   |
+  | Chance find  | 3    |
+  | Not stated   | 12   |
+
+- **These counts differ from the author's abstract,** which gives 31 excavated and 49 found on the surface. He does not say how he
+  counted. Three of the 37 are inferred from the description, not stated (`method_basis`), and two are the unnumbered sites. Test
+  trenches count as excavation.
+- **Dates.** An entry with no date of its own carries the years of the whole catalogue, 455 to 567 (`date_basis` = `catalogue`).
+  Only eight entries say something about their own date, and their words are kept in `dating_wording`.
+- **Four of the excavated sites fit 455 to 567 badly** by their own wording: Cernat and Poian (from the second half of the 6th
+  century), Țaga (4th to 5th century) and Hărman (no dwelling securely dated to the early 6th century; no years given).
+- **Coordinates and RAN codes** are not in the book, so the table has neither.
+
 ## The four rules for T-SD
 
 Decided by Vlad Simion on 24 December 2026 (KAN-600), before any grading.

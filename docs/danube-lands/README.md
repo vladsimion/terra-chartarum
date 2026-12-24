@@ -29,6 +29,7 @@ data/danube-lands/
   evidence.csv              the charter, passage or study behind each row
   sources.csv  places.csv  princes.csv
   settlement-records.csv    candidate sites, 271 to 1200, for the Transylvania programme
+  settlement-catalogue.csv  settlements from a printed catalogue, 455 to 567 (Rustoiu 2005)
 ```
 
 `npm run danube:validate` checks the tables, and runs inside `npm run build`.

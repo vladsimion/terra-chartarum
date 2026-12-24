@@ -123,6 +123,8 @@ VI-lea", in Z. K. Pinter, I. M. Ţiplic and M. E. Ţiplic (eds), _Relaţii inter
   running text says 114 on p. 43 and 111 in the English abstract. Cemeteries and stray grave goods are left out on purpose.
 - **Excavated:** 31, by the abstract, against 49 found on the surface. The remaining 31 are not explained there; many
   entries give no method.
+- **The entries themselves give other counts.** Copied into [a table](settlement-sources.md#the-rustoiu-table), 37 of 113 entries are
+  excavated, and four of those fit 455 to 567 badly. The test will use the checked table, not the figure of 31.
 - **Area:** the former Roman province inside the Carpathians, not all of modern Transylvania (p. 40).
 - **Dates:** 455 to 567, the years of the Gepid kingdom (p. 40). **567 to 650 is still not covered.**
 - **Its filter is strict.** Sites dated only broadly, such as "4th to 6th century" or "5th to 7th century", are left out
