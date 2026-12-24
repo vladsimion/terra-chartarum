@@ -193,7 +193,7 @@ Decided by Vlad Simion on 24 December 2026 (KAN-600), before any grading.
    because H1.1 is weakened by a gap after about 300.
 4. **The threshold for a gap, and the correction for excavation**, are drafted by AI and approved by
    the author before any count. The draft compares excavated sites only with excavated sites, and
-   sets a minimum number of sites. **Drafted, waiting for
-   approval:** [the gap rule](settlement-gap-rule.md).
+   sets a minimum number of sites. **Approved on
+   24 December 2026:** [the gap rule](settlement-gap-rule.md).
 
 A settlement shows that people lived there, not what language they spoke.

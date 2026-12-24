@@ -1,8 +1,8 @@
 # Test T-SD: when does a thin record count as a gap? (KAN-600)
 
-**Status: drafted by AI on 24 December 2026. Waiting for the author's approval.** It completes rule 4 of
-[the four rules](settlement-sources.md#the-four-rules-for-t-sd). No site has been counted by period, so the
-rule was written without knowing the result. **Once approved it does not change after counting starts.**
+**Status: approved by Vlad Simion on 24 December 2026.** Drafted by AI the same day. It completes rule 4 of
+[the four rules](settlement-sources.md#the-four-rules-for-t-sd). No site had been counted by period when it was
+approved, so the rule was fixed without knowing the result. **It does not change after counting starts.**
 
 ## The rule in short
 
@@ -99,10 +99,8 @@ A repeat that has too few sites to run is reported as not run. It does not count
 - **A gap in the finds is not proof that people left.** Mobile herders (H1.5) would leave little to find.
 - The 650-1100 result describes the later period. It bears on none of these by itself.
 
-## For the author to decide
+## Decided, and still open
 
-1. **"Less than half" as the meaning of a gap.** A stricter meaning, such as less than a quarter, would find fewer
-   gaps and need many more sites.
-2. **The minimum of 30 sites.**
-3. **The missing settlement lists.** Either look for one for Transylvania in 450-650 and two for the north-west, or accept
-   "cannot tell" there and say so in the essay.
+- **Decided:** a gap means less than half the rate, and a region needs at least 30 sites.
+- **Open:** the missing settlement lists, for Transylvania in 450-650 and for the north-west in 271-450 and 650-1100. Where
+  none is found, the answer is "cannot tell", and the essay says so.
