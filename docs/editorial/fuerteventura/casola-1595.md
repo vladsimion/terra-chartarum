@@ -43,6 +43,7 @@ In English: because they stand in a valley, as in the model that Leonardo Torria
 - RA quotes the sentence in other words (p. 112, n. 103). **Quote it from PR.**
 - RA thinks that the drawing in Torriani's book is Torriani's own, not Casola's.
 - "Modelo" may mean a drawing or a model in relief.
+- **He could draw a building in perspective.** PR prints a view of the main castle of Gran Canaria from above, lettered and with his signature (fig. 76, facing p. 207: "Según el diseño de Próspero Casola. 1595. (A.G.S.)"). So he had the skill to make such a view. **Do not compare hands or style from this plate:** "según el diseño" and its clean look suggest a modern redrawing. That is our judgement.
 - Cioranescu and Tous Meliá also connect Casola with this material: see [Torriani](torriani.md#when-he-was-there).
 - **For a caption, write** "Leonardo Torriani, perhaps after a model by Próspero Casola".
 
@@ -112,5 +113,5 @@ PR prints it from p. 133: _Breve descripción de la Ysla de Fuerteventura_, by t
 ## For the author
 
 1. Photograph the rest of Ruiz's description, from p. 134 of the _Apuntes_. The table of villages, the harbours and the lookouts are what the essay needs.
-2. Check the quotations above on the page. Ask Simancas whether the second model came with the report: _Mar y Tierra_, leg. 448.
+2. Check the quotations above on the page. Ask for the original of his castle drawing of 1595 too, to compare with f. 28r. Ask Simancas whether the second model came with the report: _Mar y Tierra_, leg. 448.
 3. Ask the archive of the Casa Condal de la Vega Grande whether Casola's plans of the island and the caves survive.
