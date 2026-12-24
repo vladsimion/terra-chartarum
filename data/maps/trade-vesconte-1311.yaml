@@ -13,12 +13,14 @@ cartographer: Pietro Vesconte
 cartographerId: pietro-vesconte
 custody: institutional
 repository: Archivio di Stato di Firenze
+# Tony Campbell's census of portolan charts, no. 64: https://maphistory.info/portolancensus.html
+repositoryId: C.N. 1 (Carte nautiche 1)
 bibliography:
   - campbell-1987
 uncertainties:
   - field: provenance
     question: The image is a modern line drawing after the chart, not a photograph of it. Wikimedia Commons calls the file a sketch of the 1311 chart and names neither its maker nor its date.
-    wouldResolve: A photograph of the chart itself from the Archivio di Stato di Firenze, with its shelfmark and reproduction terms.
+    wouldResolve: A photograph of the chart itself from the Archivio di Stato di Firenze, with its reproduction terms.
 relatedMapIds:
   - trade-vesconte-1321
 images:
