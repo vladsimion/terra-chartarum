@@ -55,8 +55,9 @@ Cite the **revised edition**: Cabildo de Fuerteventura, 2008, three volumes cove
 - **Rumeu de Armas, _Piraterías y ataques navales_:** published from 1947, three volumes in five parts, **all with the author.** For the raid of 1593 see II, part 2,
   pp. 636-639. **For October 1740 see III, part 1, pp. 245-248,** now read: [the attacks](attacks-1740.md). He cites Pedro Cullén del Castillo, "Piratas ingleses en Canarias: El ataque de Fuerteventura en 1740",
   _El Museo Canario_ 11 (1944): 79-85, which prints a Spanish account of the time and a Flemish text.
-- **Casola's _Discurso sobre la fortificación de Fuerteventura_, 8 October 1595:** Simancas, _Mar y Tierra_, leg. 448, printed in _El Museo Canario_ 5 (1882): 338-342
-  (Rumeu de Armas I, p. 174). **Still to obtain, and hard to find:** the issue was never published in 1882. See [where the printed text is](casola-1595.md#where-the-printed-text-is).
+- **Casola's _Discurso sobre la fortificación de Fuerteventura_, 8 October 1595:** Simancas, _Mar y Tierra_, leg. 448. **Now read in full** in José María Pinto de la Rosa, _Apuntes para la historia de
+  las antiguas fortificaciones de Canarias_ (Santa Cruz de Tenerife, 1996), pp. 132-133: [Casola's reports](casola-1595.md). The printing of 1882 was
+  [never published](casola-1595.md#the-text-of-1882).
 - **El Museo Canario, _Canarias en los mapas_:** the exhibition ran from December 2020 to
   February 2021. No printed catalogue found, so it may not exist.
 - **_Le Canarien_, 2003 and 2006 editions:** to obtain. Nothing free was found.
