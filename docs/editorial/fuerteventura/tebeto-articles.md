@@ -20,7 +20,7 @@ all. Pages 16-18, 44, 46, 60-61, 71, 80, 121 and 140-141 were checked on the ima
 2. **The interior was full of names that his map leaves out.** The deeds sell land, houses and water at Tetir, La Matilla, Tiscamanita, Agua de Bueyes and Río
    de Palmas, and give roads as boundaries (Lobo, pp. 24, 36). His map has three inland names and no roads. So the empty interior is a choice of the map,
    not a fact about the island.
-3. **Betancuria and its archive burned in 1593,** in the raid of Xabán Arráez (Lobo, pp. 16, 27-28). More than sixty people were taken. Torriani's view very probably shows
+3. **Betancuria and its archive burned in 1593,** in the raid of Xabán Arráez (Lobo, pp. 16, 27-28). The landing was on 16 August (Rumeu de Armas II, part 2, p. 637). More than sixty people were taken. Torriani's view very probably shows
    the town before the fire: see [when he was there](torriani.md#when-he-was-there). That step is ours, not Lobo's.
 4. **Ayose and Guise were working districts by March 1585,** 27 years before the minute of 1612 in
    [our notes on the two kingdoms](two-kingdoms-and-wall.md). The cathedral's tithe of grain was collected in each _banda_ (Lobo, deeds 25 and 26, pp. 60-61). In

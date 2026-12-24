@@ -90,15 +90,18 @@ because of who might land.
 **Verdict: the manuscript does not date the visit.** AI read the text of ff. 24r to 29v again on 24 December 2026, with the preface and parts of the Lanzarote chapters, on
 the page images. On the later leaves only ff. 39-40v and 42-51 were read. The writing and the visit have to be dated separately.
 
-| What        | Date                                | Evidence                                                                                                                                                                                                                                                                                                                                                                                             |
-| ----------- | ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| The order   | 20 May 1587                         | Philip II named him inspector of all the fortresses, on the royal and the lordship islands (Rumeu de Armas, _Piraterías_ I, p. 621). Fuerteventura was a lordship island                                                                                                                                                                                                                             |
-| The writing | About 1590 to 1592                  | f. 28v ✓: fra Diego was made a saint by Sixtus V "da doi anni in qua", two years ago. That was in [July 1588](https://sandiegohistory.org/journal/1988/january/year1588/), so about 1590. f. 49r ✓, on Gran Canaria: two old men died "l'anno passato di 1591", last year, so 1592. Rumeu de Armas reads both the same way and has the book finished in Las Palmas in 1592 (II, part 1, pp. 359-360) |
-| The visit   | Not documented. Probably early 1591 | Rumeu de Armas is sure he went, from Gran Canaria, but has "no information at all" on the date (II, part 1, pp. 416, 428). Pallarés and Lobo Cabrera give 1591: he toured with the captain general, Luis de la Cueva, and the bishop. La Cueva's letter to the king of 6 April 1591 records the visit to Lanzarote. Lobo Cabrera puts Fuerteventura in the same visit                                |
-| The fire    | 1593                                | f. 28v ✓ describes the town with its two churches, and f. 29r ✓ speaks of the danger "every year" from Moors, Turks and English. **Neither mentions a raid or a fire.** For Lanzarote he does tell of the raid and the burnt forts (f. 15r ✓)                                                                                                                                                        |
+| What                        | Date                        | Evidence                                                                                                                                                                                                                                                                                                                                                                                             |
+| --------------------------- | --------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| The order                   | 20 May 1587                 | Philip II named him inspector of all the fortresses, on the royal and the lordship islands (Rumeu de Armas, _Piraterías_ I, p. 621). Fuerteventura was a lordship island                                                                                                                                                                                                                             |
+| The writing                 | About 1590 to 1592          | f. 28v ✓: fra Diego was made a saint by Sixtus V "da doi anni in qua", two years ago. That was in [July 1588](https://sandiegohistory.org/journal/1988/january/year1588/), so about 1590. f. 49r ✓, on Gran Canaria: two old men died "l'anno passato di 1591", last year, so 1592. Rumeu de Armas reads both the same way and has the book finished in Las Palmas in 1592 (II, part 1, pp. 359-360) |
+| The captain general's visit | Early 1591, over by 6 April | Luis de la Cueva toured Lanzarote and then Fuerteventura with the bishop. He told the king in a letter of 6 April 1591 (Simancas, _Mar y Tierra_, leg. 345). Torriani's presence is only "probable" (Rumeu de Armas II, part 2, pp. 570-571, 618). Pallarés and Lobo Cabrera state it as fact                                                                                                        |
+| The fire                    | August 1593                 | Xabán Arráez landed on 16 August 1593. His men sacked the town and burned its main buildings (II, part 2, pp. 637-638). f. 28v ✓ describes the town with its two churches, and f. 29r ✓ speaks of the danger "every year" from Moors, Turks and English. **Neither mentions a raid or a fire.** For Lanzarote he does tell of the raid and the burnt forts (f. 15r ✓)                                |
 
 - **So the view of Betancuria very probably shows the town before the fire of 1593.** This is an inference from his silence and from the two dates. He left the
   islands in 1593. Write "about 1590-1592", or "shortly before the town burned in 1593".
+- **Torriani's own visit is still not documented.** In part 1 Rumeu de Armas has "no information at all" on its date (pp. 416, 428). Write that he probably went in
+  early 1591, with the captain general. Do not write that the letter says so: Rumeu de Armas does not claim that it names him, and AI has not seen the letter.
+- **Rumeu de Armas dates the view "about 1590"** (II, part 2, plate XXIII).
 - **The passage on fra Diego may be older than the visit.** Two years after July 1588 is mid-1590, some months before early 1591. Rumeu de Armas says he put his
   earlier reports into the book almost unchanged (p. 359), so parts of it can have different dates.
 - **He may have relied on Casola.** Cioranescu holds that the description of Fuerteventura and the advice on its fort come from work that Próspero Casola did for him
@@ -112,7 +115,8 @@ the page images. On the later leaves only ff. 39-40v and 42-51 were read. The wr
 
 - Antonio Rumeu de Armas, _Piraterías y ataques navales contra las Islas Canarias_ I (Madrid, 1947), pp. 620-622, on the page images of the author's copy. The
   rest was searched, not read. Torriani's first stay, on La Palma, began in August 1584 and lasted almost two years (p. 620).
-- The same work, II, part 1, pp. 359-360, 416 and 428, on the page images of the author's copy. The rest was searched, not read.
+- The same work, II, part 1, pp. 359-360, 416 and 428, and II, part 2, pp. 569-572, 618-619 and 636-639, plate XXIII, also from the author's copy. The rest was
+  searched, not read.
 - Manuel Lobo Cabrera, "El ingeniero militar Próspero Casola y las islas de Lanzarote y Fuerteventura", pp. 17, 20, 24 and 29-30.
   [Memoria de Lanzarote](https://bk.memoriadelanzarote.com/media/docs/items/01C_El_ingeniero_militar_Prospero_Casola.pdf). The volume it belongs to is still to be found.
 - Agustín Pallarés Padilla,
@@ -159,6 +163,5 @@ Torriani_, master's thesis, Universidad de Cantabria, 2021, supervised by Begoñ
    out. The concept page lists four Fuerteventura images without it.
 3. Check in Tous Meliá's atlas, p. 24, why the view of Betancuria may be by Casola.
 4. Have the place names on f. 24v checked.
-5. Find La Cueva's letter of 6 April 1591 in Rumeu de Armas, _Piraterías_, and see whether it names Fuerteventura. It is not in volume I or in volume II, part 1. The
-   likely place is **volume II, part 2**.
+5. To know whether Torriani was there in 1591, someone must see La Cueva's letter itself: Simancas, _Mar y Tierra_, leg. 345.
 6. Read Cioranescu's note 1 on p. 87 of the 1959 edition, on Casola's share.
