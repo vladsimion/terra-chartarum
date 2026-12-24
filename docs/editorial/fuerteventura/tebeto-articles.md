@@ -20,8 +20,8 @@ all. Pages 16-18, 44, 46, 60-61, 71, 80, 121 and 140-141 were checked on the ima
 2. **The interior was full of names that his map leaves out.** The deeds sell land, houses and water at Tetir, La Matilla, Tiscamanita, Agua de Bueyes and Río
    de Palmas, and give roads as boundaries (Lobo, pp. 24, 36). His map has three inland names and no roads. So the empty interior is a choice of the map,
    not a fact about the island.
-3. **Betancuria and its archive burned in 1593,** in the raid of Xabán Arráez (Lobo, pp. 16, 27-28). More than sixty people were taken. If Torriani saw the
-   town in about 1590, his view shows it a few years before the fire. That last step is ours, not Lobo's.
+3. **Betancuria and its archive burned in 1593,** in the raid of Xabán Arráez (Lobo, pp. 16, 27-28). The landing was on 16 August (Rumeu de Armas II, part 2, p. 637). More than sixty people were taken. Torriani's view very probably shows
+   the town before the fire: see [when he was there](torriani.md#when-he-was-there). That step is ours, not Lobo's.
 4. **Ayose and Guise were working districts by March 1585,** 27 years before the minute of 1612 in
    [our notes on the two kingdoms](two-kingdoms-and-wall.md). The cathedral's tithe of grain was collected in each _banda_ (Lobo, deeds 25 and 26, pp. 60-61). In
    1604 a deed lists "Guise, Ayose y Jandía" as three parts (deed 283, p. 121). That fits a Jandía outside both, but it is a contract for
@@ -58,13 +58,13 @@ Cape Verde (pp. 44-49). The ships took the island's goods to Tenerife, Gran Cana
 - **1629:** about 500 households "in many hamlets", with only some 100 in the Villa (Díaz, p. 22, from the bishop's synod).
 - **1682-1685:** harvests failed. Some 600 people left for Gran Canaria, and about 140 drowned off Jandía coming home (Díaz, pp. 23-24).
 
-| Year      | Count                                    | Source, as Díaz gives it (pp. 16-20) |
-| --------- | ---------------------------------------- | ------------------------------------ |
-| 1567      | 280 households                           | The Inquisition                      |
-| 1585      | 219 households                           | The bishops' return to the crown     |
-| 1590s     | No more than 2,000 people, under 300 men | Torriani, 1969 edition, pp. 84-86    |
-| 1629      | 500 households                           | Bishop Cámara y Murga's synod        |
-| 1676-1688 | Between 2,123 and 4,064 people           | A study by Sánchez Herrero           |
+| Year            | Count                               | Source, as Díaz gives it (pp. 16-20)                                            |
+| --------------- | ----------------------------------- | ------------------------------------------------------------------------------- |
+| 1567            | 280 households                      | The Inquisition                                                                 |
+| 1585            | 219 households                      | The bishops' return to the crown                                                |
+| About 1590-1592 | 2,000 people, of whom 300 can fight | Torriani, f. 29r, read on the leaf. Díaz has "no more than 2,000" and under 300 |
+| 1629            | 500 households                      | Bishop Cámara y Murga's synod                                                   |
+| 1676-1688       | Between 2,123 and 4,064 people      | A study by Sánchez Herrero                                                      |
 
 He turns households into people at 4.5 each.
 
@@ -112,4 +112,3 @@ He turns households into people at 4.5 each.
 ## For the author
 
 1. Read Lobo, pp. 43-50, and deeds 25, 26, 75, 283, 358 and 359.
-2. Check the date of Torriani's visit before writing that his view shows the town before the fire. Díaz says 1591 (p. 20). Our notes have about 1590.

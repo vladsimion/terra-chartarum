@@ -47,6 +47,22 @@ two years before the attacks (Capel). They may still have changed what was done 
 Fuerteventura: its coastal towers were built from 1741. The concept's hypothesis should be
 narrowed to that.
 
+**The engineers who drew Fuerteventura came after the attacks.** Riviere was on Tenerife from 1740. De Lisle and Hernández came with the new commander, Andrés
+Bonito, in January 1741, because of the war with Britain (Rumeu de Armas, _Piraterías_ III, part 1, pp. 410 and 478). So if they made the map, it was surveyed after
+October 1740. Rumeu de Armas does not say that the attacks were the reason. See [the attacks](attacks-1740.md).
+
+## A letter that may change the maker
+
+**On 22 January 1743 Bonito wrote that Manuel Hernández had "by himself" drawn the plans of all the islands** (_Piraterías_ III, part 1, p. 483, n. 48, reporting a letter
+in Simancas, _Secretaría de Guerra_, leg. 1289). Tous Meliá gives the Fuerteventura map to De Lisle, with Hernández helping.
+
+- Bonito was praising Hernández, whom he wanted to keep, so he may exaggerate. "Plans" may also mean plans of forts, not maps of islands.
+- If he means the maps, a plan of Fuerteventura existed by January 1743.
+- Rumeu de Armas gives the letter in his own words. The letter itself has not been seen.
+- The same pages agree that De Lisle died on Fuerteventura in 1743, and add that Riviere left the islands in May 1743.
+
+Until this is checked, write "attributed to Claudio de Lisle and Manuel Hernández".
+
 ## The edition and its reviews
 
 - Tous Meliá, Juan, ed. _Descripción Geográfica de las Islas Canarias (1740-1743) de Dn.
@@ -73,4 +89,5 @@ narrowed to that.
 
 1. Open the library record above. Confirm the title, maker, date and shelfmark.
 2. Ask the Centro Geográfico del Ejército for its reproduction terms. None were found.
-3. At the Archivo General Insular, ask for the 2018 atlas. It was presented there.
+3. In the 2018 atlas, see how Tous Meliá divides the work between De Lisle and Hernández, and whether he knows Bonito's letter.
+4. At the Archivo General Insular, ask for the 2018 atlas. It was presented there.
