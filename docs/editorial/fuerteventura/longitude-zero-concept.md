@@ -43,14 +43,17 @@ and follows it to a town 40 degrees away.
 
 1. **Ptolemy, about 150.** He puts zero at the Fortunate Isles, without knowing where they
    are. His degrees are too small, so his longitudes run high.
-2. **1541: zero runs through Fuerteventura.** Perrin says Mercator's globe of that year draws
-   its first meridian precisely through the island. This is the best link to the companion piece.
+2. **1541: zero runs through Fuerteventura.** ✓ in part. Perrin and, before him, Stevenson
+   ([_Terrestrial and Celestial Globes_](https://www.gutenberg.org/files/39866/39866-h/39866-h.htm), 1921, p. 128) both say so. Stevenson says the map of 1538 already did it.
+   The University of Lausanne [shows its own globe](https://www2.unil.ch/mercator/en/new-prime-meridian/index.html): the line meets the island's eastern end, but a modern red line covers the original.
+   This is the best link to the companion piece.
 3. **The meridian wanders.** Ortelius draws it through Tenerife in 1564 and further west in 1570.
    Mercator moves it to the Azores in 1569, where he thinks the compass points
    true. Blaeu brings it back to the peak of Tenerife in 1622.
-4. **1634: a king fixes it.** On 1 July Louis XIII orders French mapmakers to use the
-   westernmost of the Canaries, El Hierro (Ferro). Perrin says the aim was war, not science:
-   French ships were not to attack Spanish ones east of that line and north of the Tropic.
+4. **1634: a king fixes it.** ✓ The [order of 1 July](https://archive.org/details/recueilgnral16fran) is printed in Isambert, vol. XVI, no. 251, pp. 409-411.
+   It places the first meridian "en l'Isle-de-Fer" and has longitudes counted eastwards from it. The aim was law at sea, not science: French ships
+   were not to attack Spanish or Portuguese ones east of that line and north of the Tropic, but could beyond it. **Perrin is wrong on one point:** he says
+   open war with Spain had been declared the May before. That was in May 1635, a year after. The order marks where peace ended.
 5. **The island becomes a convention.** After Feuillée's voyage of 1724, Ferro is set at exactly 20° west of
    Paris. The real island is about 20°30' west. Zero is now a line in the sea that keeps the
    island's name. Austrian maps used it into the 20th century.
@@ -176,4 +179,4 @@ not been looked for.
 2. Choose the scene: the two Homann maps, as recommended, or the wider story of the meridian.
 3. Photograph the held sheet's margins with KAN-585, including the zero at El Hierro.
 4. Look for the zero in the text pages of the volume, and read more of Homann's regional sheets.
-5. Read Perrin's sources for 1541 and 1634. Both steps rest on Perrin alone.
+5. For 1541, read a clean image of the globe gores: no picture yet shows the original line at Fuerteventura uncovered.
