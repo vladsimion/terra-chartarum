@@ -14,7 +14,7 @@ inventario", _Tebeto_ 2 (1989): 265-295. [Dialnet](https://dialnet.unirioja.es/s
    very bad condition, with several leaves wholly illegible (p. 288, n. 1). She does not mention 1740. Before relying on the printed _Acuerdos_ for
    October 1740, see what Roldán Verdejo could read.
 2. **What is missing from the archive is not proof that nothing happened.** Damp, insects, moves and theft destroyed much of it
-   (pp. 269-276).
+   (pp. 269-276). The fire of 1593 had already destroyed the older papers, by [Lobo Cabrera](tebeto-articles.md) (p. 16).
 3. **No map is listed,** in the inventory of 1846 or in the modern one. The field note's maps come from outside the island's own records.
 
 ## Page by page
@@ -48,11 +48,5 @@ worth. This suits the "land" half of the title.
 
 ## Leads from the index of _Tebeto_
 
-From _Tebeto. Índices I-XV (1988-2002)_, Puerto del Rosario: Cabildo de Fuerteventura, 2003. **None of these has been read.** A fifth, by Cabrera Pérez, has: see [the two kingdoms and the wall](two-kingdoms-and-wall.md).
-
-| Article                                                                                                                                  | Where                  | Why it matters                              |
-| ---------------------------------------------------------------------------------------------------------------------------------------- | ---------------------- | ------------------------------------------- |
-| María Teresa Cáceres Lorenzo and Marcos Salas Pascual, "Algunas características peculiares en la toponimia de Lanzarote y Fuerteventura" | VI (1993): 255-266     | Place names, for Torriani's map             |
-| Ramón F. Díaz Hernández, "El poblamiento de Fuerteventura hasta el siglo XVII"                                                           | I (1988): 13-27        | Where people lived                          |
-| Constantino Criado Hernández, "La evolución del paisaje vegetal de Fuerteventura a partir de fuentes escritas (siglos XV-XIX)"           | III (1990): 247-259    | The land, from written sources              |
-| Manuel Lobo Cabrera, "Los antiguos protocolos de Fuerteventura. 1578-1606"                                                               | Anexo II (1990): 9-176 | Notaries' records from Torriani's own years |
+Four more articles were found in _Tebeto. Índices I-XV (1988-2002)_, Puerto del Rosario: Cabildo de Fuerteventura, 2003. They have now been read: see
+[four articles from _Tebeto_](tebeto-articles.md). A fifth, by Cabrera Pérez, is in [the two kingdoms and the wall](two-kingdoms-and-wall.md).

@@ -59,12 +59,16 @@ Fuerteventura is in the part named `21-41v` (20.7 MB).
 This suits the field note's question well. The coast is crowded with names a sailor or an
 engineer needs, and the interior has three.
 
+**The ports in use:** notaries' deeds of 1585-1606 load ships at several of these places, _Peña oradada_ above all. See
+[the coast and the deeds](tebeto-articles.md#torrianis-coast-and-the-deeds). The same deeds name many inland places that the map leaves out.
+
 ## What he says ✓
 
 - **f. 24r:** the island is 85 miles long, from the point of Mascona to that of Handia. Its
   longitude runs from 4°8' to 5°23', and its latitude from 28° to 28°55'. It has little water
   and few trees, except a valley of wild palms. By a report from its leading men it has
-  60,000 goats and sheep, 4,000 camels and 4,000 donkeys.
+  60,000 goats and sheep, 4,000 camels and 4,000 donkeys. Criado Hernández gives
+  [other figures](tebeto-articles.md#where-they-disagree-with-our-readings), so check the leaf.
 - **Those longitudes count from the Canaries themselves.** Fuerteventura lies about four
   degrees east of El Hierro. This links to the
   [meridian field note](longitude-zero-concept.md).
