@@ -1,0 +1,35 @@
+# Târgoviște: Seat, Press and Frontier (KAN-601). Held with its essay.
+
+id: targoviste-gigli-1718
+releaseAt: '2099-01-01'
+room: city
+secondaryRooms:
+  - archive
+title: Indice topografico del Principato di Valachia
+year: 1718
+essaySlug: targoviste-seat-press-and-frontier
+region: Wallachia
+coords: [25.46, 44.93]
+blurb: 'Gigli gives Târgoviște the sign of a large town and Bucharest a larger one still.'
+cartographer: 'Marco Antonio Gigli, after Constantin Cantacuzino'
+edition: '1718'
+medium: Engraved map
+custody: institutional
+repository: 'Bibliothèque nationale de France'
+repositoryId: 'GE DD-2987 (5946 B)'
+sourceUrl: https://commons.wikimedia.org/wiki/File:Cantacuzino_Wallachia.png
+rightsStatement: 'Public domain'
+attribution: 'Bibliothèque nationale de France, through Wikimedia Commons'
+images:
+  - src: /images/targoviste-seat-press-and-frontier/gigli-wallachia.jpg
+    alt: "Part of Gigli's map of Wallachia, crowded with villages, woods and rivers. TERGOVISTO stands beside a large church-like sign, with Dal on the hills just above it. Further south, BVCCORESTI has the largest sign of all."
+    credit: 'Bibliothèque nationale de France, through Wikimedia Commons; detail'
+    license: 'Public domain'
+uncertainties:
+  - field: attribution
+    question: "The sheet's key has a sign for the residence of the prince. Bucharest seems to carry it, which has only been read by AI."
+    wouldResolve: 'A reading of the sign and the key by a person, on the full image.'
+tags:
+  - Wallachia
+  - Târgoviște
+  - princely seats

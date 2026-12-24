@@ -1,0 +1,36 @@
+# Târgoviște: Seat, Press and Frontier (KAN-601). Held with its essay.
+
+id: targoviste-mercator-1589
+releaseAt: '2099-01-01'
+room: city
+secondaryRooms:
+  - archive
+title: 'Walachia, Servia, Bulgaria, Romania'
+year: 1589
+essaySlug: targoviste-seat-press-and-frontier
+region: Wallachia
+coords: [25.46, 44.93]
+blurb: 'Mercator labels Târgoviște the seat of the voivode. Bucharest has a plain circle and no title.'
+cartographer: 'Gerard Mercator'
+cartographerId: mercator
+edition: '1589'
+medium: Engraved map
+custody: institutional
+repository: 'National and University Library "St Kliment Ohridski", Skopje'
+sourceUrl: https://www.loc.gov/item/2021668532/
+rightsStatement: 'No known copyright restrictions'
+attribution: 'National and University Library "St Kliment Ohridski", Skopje, through the Library of Congress, World Digital Library'
+images:
+  - src: /images/targoviste-seat-press-and-frontier/mercator-wallachia.jpg
+    alt: "Mercator's engraving of Wallachia. Beside a small drawing of towers, words read Targouisco vel Teruis sedes Vaiuode. South of it, Bucheresch stands by a plain circle. Other towns also have towers, but no title."
+    credit: 'National and University Library "St Kliment Ohridski", Skopje, through the Library of Congress, World Digital Library; detail'
+    license: 'No known copyright restrictions'
+    iiif: https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:81:1:wdl_11811:KKR-11/info.json
+uncertainties:
+  - field: provenance
+    question: "The project's records have no charter dated between 1581 and 1593, so where the court was when the map appeared is not known."
+    wouldResolve: 'The volumes of Documenta Romaniae Historica B for those years.'
+tags:
+  - Wallachia
+  - Târgoviște
+  - princely seats

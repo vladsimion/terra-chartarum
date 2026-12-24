@@ -1,0 +1,37 @@
+# Târgoviște: Seat, Press and Frontier (KAN-601). Held with its essay.
+
+id: targoviste-blaeu-1665
+releaseAt: '2099-01-01'
+room: city
+secondaryRooms:
+  - archive
+title: 'Walachia, Servia, Bulgaria, Romania'
+year: 1665
+essaySlug: targoviste-seat-press-and-frontier
+region: Wallachia
+coords: [25.46, 44.93]
+blurb: "Blaeu still prints Mercator's label for Târgoviște, word for word, 76 years later."
+cartographer: 'Joan Blaeu'
+publisher: 'Joan Blaeu, Amsterdam'
+edition: 'Atlas Maior, 1665'
+medium: Engraved map
+custody: institutional
+repository: 'David Rumsey Map Collection'
+repositoryId: '10017.113'
+sourceUrl: https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~279856~90053130
+rightsStatement: 'CC BY-NC-SA 3.0'
+attribution: 'David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries'
+images:
+  - src: /images/targoviste-seat-press-and-frontier/blaeu-wallachia.jpg
+    alt: "Blaeu's engraving of Wallachia. The words Targouisco vel Teruis sedes Vaiuode stand beside a small towered town, as on Mercator's map. Bucheresch has a plain circle."
+    credit: 'David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries; detail'
+    license: 'CC BY-NC-SA 3.0'
+    iiif: https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~279856~90053130/info.json
+uncertainties:
+  - field: attribution
+    question: "Whether Blaeu printed from Mercator's plate or had the map engraved again has not been examined."
+    wouldResolve: 'A comparison of the two sheets at full size.'
+tags:
+  - Wallachia
+  - Târgoviște
+  - princely seats

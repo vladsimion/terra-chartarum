@@ -168,6 +168,14 @@ const PLATES = [
     fallback: 'jpeg',
     widths: [640, 1120],
   })),
+  ...['mercator-wallachia', 'blaeu-wallachia', 'gigli-wallachia', 'homann-two-towns'].map(
+    (name) => ({
+      essay: 'targoviste-seat-press-and-frontier',
+      file: `${name}.jpg`,
+      fallback: 'jpeg',
+      widths: [640, 1120],
+    }),
+  ),
 ];
 
 /**

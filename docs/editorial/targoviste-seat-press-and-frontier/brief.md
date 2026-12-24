@@ -96,9 +96,8 @@ Vlad Simion checked both.
 - **Maps.** Decided on 24 December 2026: all eight in the manifest are the corpus, and four are shown
   in the essay: Mercator 1589, Blaeu 1665, Gigli 1718 and Homann Heirs 1769. Blaeu and Homann Heirs are
   David Rumsey images under CC BY-NC-SA 3.0, to be credited on those terms. AI read the town's name on
-  each image except Gigli's, which Vlad Simion had checked. The four plates are not on the page yet.
-  Neither Mercator nor Gigli has a map record in `data/maps/`: a record has to name an essay
-  that already has a page.
+  each image except Gigli's, which Vlad Simion had checked. All four are on the page: see the
+  [figure log](figures.md).
 - **Charters.** The draft tests H1 on the residence intervals. The seat formula ("cetatea de
   scaun") is in 22 of the 47 cited charters from Târgoviște and 23 of the 55 from Bucharest,
   which supports H1. Newly found volumes add Mihai Viteazul (1593 to 1600) and Matei Basarab
