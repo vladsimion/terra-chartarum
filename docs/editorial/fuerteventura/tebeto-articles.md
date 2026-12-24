@@ -58,14 +58,14 @@ Cape Verde (pp. 44-49). The ships took the island's goods to Tenerife, Gran Cana
 - **1629:** about 500 households "in many hamlets", with only some 100 in the Villa (Díaz, p. 22, from the bishop's synod).
 - **1682-1685:** harvests failed. Some 600 people left for Gran Canaria, and about 140 drowned off Jandía coming home (Díaz, pp. 23-24).
 
-| Year            | Count                               | Source, as Díaz gives it (pp. 16-20)                                                                             |
-| --------------- | ----------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| 1567            | 280 households                      | The Inquisition                                                                                                  |
-| 1585            | 219 households                      | The bishops' return to the crown                                                                                 |
-| About 1590-1592 | 2,000 people, of whom 300 can fight | Torriani, f. 29r, read on the leaf. Díaz has "no more than 2,000" and under 300                                  |
-| 1629            | 500 households                      | Bishop Cámara y Murga's synod                                                                                    |
-| 1676-1688       | Between 2,123 and 4,064 people      | A study by Sánchez Herrero                                                                                       |
-| 1772            | 4,408 people in 1,056 families      | Joseph Ruiz, printed by Pinto de la Rosa, p. 133: [details](casola-1595.md#the-next-document-the-island-in-1772) |
+| Year            | Count                               | Source, as Díaz gives it (pp. 16-20)                                                                                         |
+| --------------- | ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| 1567            | 280 households                      | The Inquisition                                                                                                              |
+| 1585            | 219 households                      | The bishops' return to the crown                                                                                             |
+| About 1590-1592 | 2,000 people, of whom 300 can fight | Torriani, f. 29r, read on the leaf. Díaz has "no more than 2,000" and under 300                                              |
+| 1629            | 500 households                      | Bishop Cámara y Murga's synod                                                                                                |
+| 1676-1688       | Between 2,123 and 4,064 people      | A study by Sánchez Herrero                                                                                                   |
+| 1772            | 4,408 people in 1,056 families      | Joseph Ruiz Cermeño, printed by Pinto de la Rosa, pp. 133-134: [details](ruiz-1772.md#a-hungry-island). About 11,000 in 1768 |
 
 He turns households into people at 4.5 each.
 

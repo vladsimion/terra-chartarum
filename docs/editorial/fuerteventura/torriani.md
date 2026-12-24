@@ -56,6 +56,8 @@ Fuerteventura is in the part named `21-41v` (20.7 MB).
   ([the two versions](le-canarien-versions.md)). That this line is that wall is likely, but
   it is an inference.
 
+**Compared with 1772:** [Ruiz Cermeño's list](ruiz-1772.md#his-harbours-and-torrianis) has 16 harbours, eight of them on this map by name.
+
 This suits the field note's question well. The coast is crowded with names a sailor or an
 engineer needs, and the interior has three.
 

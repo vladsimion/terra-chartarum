@@ -38,8 +38,7 @@ commander had two towers planned. The date of the second attack is disputed, so 
   fits the essay's theme. The comparison is ours.
 - **Lookouts were on mountains.** An account of the 1770s names lookout posts and the harbours each one watched: Tarajalejo, Gran Tarajal, Pozo Negro, Fustes, Puerto
   de Cabras, Corralejo, El Tostón, La Peña and others (III.2, 607-608). Compare these with the harbours on [Torriani's map](torriani.md).
-- **A _Descripción de la isla de Fuerteventura_ by Ruiz Cermeño, from about 1771,** is at Simancas, _Secretaría de Guerra_, leg. 3797 (III.2, 607, n. 99). It is probably the description of 1772 by Joseph Ruiz that Pinto de la Rosa prints from p. 133:
-  [its first page](casola-1595.md#the-next-document-the-island-in-1772).
+- **An engineer's survey of 1772 is now read:** [Ruiz Cermeño](ruiz-1772.md), with every harbour and lookout. He advises against more towers on the coast.
 
 **Take care.** The story is told from the winning side. The English captain and ship are not named (III.1, 245). Rumeu de Armas does not say that the attacks caused the
 towers to be built. He gives the war with Britain as the reason for bringing engineers (III.1, 478).

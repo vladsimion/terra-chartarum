@@ -58,6 +58,7 @@ Cite the **revised edition**: Cabildo de Fuerteventura, 2008, three volumes cove
 - **Casola's _Discurso sobre la fortificación de Fuerteventura_, 8 October 1595:** Simancas, _Mar y Tierra_, leg. 448. **Now read in full** in José María Pinto de la Rosa, _Apuntes para la historia de
   las antiguas fortificaciones de Canarias_ (Santa Cruz de Tenerife, 1996), pp. 132-133: [Casola's reports](casola-1595.md). The printing of 1882 was
   [never published](casola-1595.md#the-text-of-1882).
+- **Ruiz Cermeño, _Breve descripción de la Ysla de Fuerteventura_, 26 August 1772:** read in full in the same book, pp. 133-135: [notes](ruiz-1772.md).
 - **El Museo Canario, _Canarias en los mapas_:** the exhibition ran from December 2020 to
   February 2021. No printed catalogue found, so it may not exist.
 - **_Le Canarien_, 2003 and 2006 editions:** to obtain. Nothing free was found.

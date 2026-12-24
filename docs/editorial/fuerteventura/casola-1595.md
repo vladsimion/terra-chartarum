@@ -100,18 +100,9 @@ PR prints the same report, so the first printing is no longer needed. It is cite
 from p. 320 to the index on p. 353, which lists the report at p. 338. In 1899 the editor wrote of "el número que no llegó á publicarse" (VI, p. 3), and proofs of the issue of 7 August 1882 still existed
 (VI, p. 29). Volume VI does not print the report. Cite PR.
 
-## The next document: the island in 1772
-
-PR prints it from p. 133: _Breve descripción de la Ysla de Fuerteventura_, by the engineer Joseph Ruiz, who surveyed the island in 1772 with Luis Marqueli. **AI read only the part on p. 133.**
-
-- **People:** 1,056 families and 4,408 persons, 2,076 men and 2,332 women, by that year's count. A table by village follows. Betancuria, the capital, has 53 households, fewer than Antigua with 87 or
-  Pájara with 79.
-- **Drought:** five years running without a harvest. In wet years, more than 76,000 fanegas of wheat and 153,000 of barley.
-- **The name:** he says that nobody knows for certain where it comes from.
-- He calls the islanders lazy. That is his prejudice, not evidence.
+PR prints another useful text straight after it: [Ruiz Cermeño's description of 1772](ruiz-1772.md).
 
 ## For the author
 
-1. Photograph the rest of Ruiz's description, from p. 134 of the _Apuntes_. The table of villages, the harbours and the lookouts are what the essay needs.
-2. Check the quotations above on the page. Ask for the original of his castle drawing of 1595 too, to compare with f. 28r. Ask Simancas whether the second model came with the report: _Mar y Tierra_, leg. 448.
-3. Ask the archive of the Casa Condal de la Vega Grande whether Casola's plans of the island and the caves survive.
+1. Check the quotations above on the page. Ask for the original of his castle drawing of 1595 too, to compare with f. 28r. Ask Simancas whether the second model came with the report: _Mar y Tierra_, leg. 448.
+2. Ask the archive of the Casa Condal de la Vega Grande whether Casola's plans of the island and the caves survive.
