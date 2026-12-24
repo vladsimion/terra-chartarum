@@ -47,8 +47,9 @@ sections:
     secondaryRooms: [archive]
 publishedAt: '2026-12-23'
 updatedAt: '2026-12-23'
-# First draft (KAN-536), written by AI. The author has not approved the outline or the
-# text: docs/editorial/the-taste-of-a-place/. Held until then.
+# Draft (KAN-536), written by AI. The author approved the outline and the title on
+# 24 December 2026. Held until a person has checked the map readings and a date is set:
+# docs/editorial/the-taste-of-a-place/.
 releaseAt: '2099-01-01'
 # Provisional: rescore once the draft is approved.
 metaScores:
@@ -146,6 +147,21 @@ notes:
     locator: 'slopes of Etna; the coast east of Scicli'
     url: https://www.lasiciliainrete.it/en/nova-et-accurata-siciliae-di-samuel-schmettau-1721/
     confidence: possible
+  - claim: "Orcel's later Sicilian edition of Schmettau's map letters the same place Vignazzi"
+    source: 'Gian Giuseppe Orcel, Descrizione Geografica del Regno di Sicilia, dated 1779 by the dealer; read by AI from screenshots of the online image'
+    locator: 'east of Scicli, between Connata and Quartarella'
+    url: https://www.geographicus.com/P/AntiqueMap/sicily-orcel-1779
+    confidence: possible
+  - claim: "Mylne's map, improved from Schmettau's, marks belts on Etna by key letters; A is the cultivated parts, and no crop is named"
+    source: 'Robert Mylne, map of Sicily (London, Robert Sayer, 1788), David Rumsey Map Collection'
+    locator: 'key, and the southern slope of Etna; read by AI in two areas only'
+    url: https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~352784~90120067
+    confidence: probable
+  - claim: 'The manuscript map of 1640 names the villages above Catania singly, has no vineyard label there, and shows Vittoria'
+    source: 'Francesco Negro and Carlo Maria Ventimiglia, manuscript atlas of Sicily (1640), Madrid, Biblioteca Nacional, ms. 1; general map signed by Negro'
+    locator: 'general map, from Catania to Etna and around Vittoria; read by AI'
+    url: https://bdh.bne.es/bnesearch/detalle/bdh0000175807
+    confidence: probable
   - claim: 'Vignazza is explained as a neglected or old vineyard'
     source: 'Michele Pasqualino, Vocabolario siciliano etimologico, vol. 5 (Palermo, 1795)'
     locator: 'entry vignazza'
@@ -196,7 +212,7 @@ notes:
     locator: 'pp. 114-115'
     url: https://archive.org/details/giornaledelviagg00bals
     confidence: probable
-  - claim: 'In sixteen maps of the island from 1570 to 1790, no vineyard district is named except the slope above Catania'
+  - claim: 'In sixteen maps of the island from 1570 to 1790, read whole, no vineyard district is named except the slope above Catania; the manuscript map of 1640, read only near Etna and Vittoria, names none there'
     source: "Working table of the project's map corpus"
     locator: 'docs/editorial/the-taste-of-a-place/map-corpus.md, What each map says about wine'
     confidence: possible
@@ -208,6 +224,9 @@ stillOpen:
   - "The size of the cask in Balsamo's figure, and whether customs records support it."
   - 'When and how the export of wine from Marsala began. The essay makes no claim about it, because no scholarly source has been read.'
 changelog:
+  - version: v2
+    on: '2026-12-24'
+    note: Outline and title approved by the author. Added the Madrid map of 1640, and the maps of Mylne and Orcel after Schmettau. The contrast is now between surveys and atlases.
   - version: v1
     on: '2026-12-23'
     note: First full draft, written by AI from the map corpus and the source chronology. Awaiting the author's review.
@@ -234,10 +253,11 @@ in type. It did not reach the map.
 
 This essay asks what maps of Sicily recorded about the island's vineyards and its trade in wine
 between about 1570 and 1800. It rests on sixteen maps that show the whole island, each read from
-coast to coast in an online scan, and on a handful of texts that say where wine was grown and
+coast to coast in an online scan. A seventeenth, a manuscript of 1640, was read on the slopes of
+Etna and around Vittoria. Beside them stand a handful of texts that say where wine was grown and
 who bought it. The maps are the subject. They are not used to prove how much wine was made.
 
-The result is lopsided. Five of the sixteen name a district of vineyards, and all five name the
+The result is lopsided. Five of the seventeen name a district of vineyards, and all five name the
 same one, a slope above Catania. A sixth mentions vines on that mountain in a sentence. No map
 says anything about wine at the town of Vittoria, on the other side of the island, although
 merchants in Malta had been buying it there since at least the 1690s.
@@ -410,14 +430,20 @@ ships things. It is a compliment to the island and not a record of a cargo.
 
 <Section id="survey-leaves-it-out" title="The survey leaves it out" rooms={['earth', 'map']}>
 
-If maps copied one another, the cure should be to go and measure. In the years around 1720 Sicily
-was measured. An Austrian army had taken the island, and Samuel von Schmettau, a military engineer,
-directed a survey of it. The large engraved map that resulted is far more detailed than anything
-before it.
+If maps copied one another, the cure should be to go and measure. Sicily was measured more than
+once. In 1640 Francesco Negro signed a general map of the island in a manuscript atlas, the work of
+Negro and Carlo Maria Ventimiglia, which is now in Madrid. On the slope above Catania it names the
+villages singly, each with its sign: Pedara, Trecastagni, Viagrande, Mascalucia. It has no word for
+vineyards there, eighty-two years after Fazello's book.
+
+In the years around 1720 the island was surveyed again. An Austrian army had taken it, and Samuel von Schmettau, a military engineer,
+directed a survey of it. The large engraved map that resulted is far more detailed than any
+printed map before it.
 
 One would expect the survey to add vineyards. It does the reverse. On the slope above Catania
 Schmettau's map names the villages one by one, and the common name that Fazello gave them is
-gone. A library's image of that map could not be obtained for this essay, but its descendant can be
+gone. So the line to draw is not between early maps and late ones. It runs between surveys and
+atlases. A library's image of that map could not be obtained for this essay, but its descendant can be
 shown. In 1747 the heirs of Johann Baptist Homann published a reduction in Nuremberg, and said on
 the sheet that they had reduced it from a larger original.
 
@@ -448,13 +474,20 @@ the sheet that they had reduced it from a larger original.
 There is a good reason for the change. A survey party fixes points. It can stand in Trecastagni and
 take a bearing on Viagrande, and each goes on the sheet as a sign with a name. "The vineyards of the
 Catanians" is not a point. It has no centre and no edge, only a habit of speech. A method that
-improved almost everything else about the map had no place to put it.
+improved almost everything else about the map made no provision for it.
+
+It could have been done. Robert Mylne's map, published in London in 1788 and improved, it says, from
+Schmettau's, sets letters on the mountain for its three belts. In the key, A stands for "the
+Cultivated parts of Mount Aetna". So a survey map could carry an area without edges. Even then it
+does not say what was cultivated.
 
 But the survey may have caught vineyards in another way, by accident. Because it names farms and
 hamlets that nobody had mapped, it prints words that no atlas had. Near Scicli, in the far south,
 it has a place called _Vinghiazzi_. No such word is in the old dictionaries. _Vignazza_ is, and one
 of 1795 explains it as a neglected or old vineyard. If the engraver slipped by a letter or two, this
-is a farm named after its vines.
+is a farm named after its vines. A later edition supports that. Gian Giuseppe Orcel republished
+Schmettau's map with additions of his own, and at the same spot he has _Vignazzi_. The slip is
+likely. It is not proved, because Orcel may have been guessing too.
 
 It is a slender thing to rest on, and even if the reading is right it does not say what was growing
 there in 1720. A name can stay long after the vines have gone. It does show the direction of the
@@ -468,9 +501,10 @@ perhaps, the name of a single holding.
 North-west of Scicli is Vittoria. It is a young town by Sicilian standards,
 settled in 1607 on the lands of the county of Modica and called after the countess, Vittoria
 Colonna. The date clears up one silence at once. Mercator's plate could not have shown the town. On
-the maps read here it first appears on Delisle's, in 1717.
+the maps read here it first appears on the manuscript of 1640, and among the printed ones on
+Delisle's, in 1717.
 
-By then it had been selling wine for at least twenty years. The evidence comes from the buyers. In
+By 1717 it had been selling wine for at least twenty years. The evidence comes from the buyers. In
 December 1697 a wine merchant in Malta, named in the records as Salvaloco, wrote to complain that
 his colleagues were bidding against each other in Sicily and driving up the price. If they formed a
 company, he argued, their agents could look further than Syracuse, Augusta and Vittoria, "the
@@ -538,8 +572,9 @@ had not been built. That is not silence at all.
 text. Its engraved sheet had another job. The absence tells us how the book was divided and nothing
 about what the publisher knew.
 
-**The method could not hold it.** The survey of around 1720 fixed villages and let go of a district
-name that had no fixed position. More accuracy produced less information of this one kind.
+**The method did not provide for it.** The surveys of 1640 and of around 1720 fixed villages, and
+passed over a district name that had no fixed position. Mylne's lettered belts show that an area could
+be marked when someone wanted to. More accuracy produced less information of this one kind.
 
 **The source did not say so.** This is the case of Vittoria on the maps of the eighteenth century, and
 it is the one that matters most. Nothing in the method or the scale prevented a note. The same
@@ -550,9 +585,9 @@ A fifth kind is often proposed for old maps, the silence that is a decision: som
 a patron or a state preferred it. No evidence of that was found here. It is listed so that its absence
 is not mistaken for an oversight.
 
-There are limits to all this. Sixteen maps are not every map of Sicily. The atlas that may matter most,
-a manuscript of 1640 now in Madrid, could not be opened for this draft. Two of the sixteen were read
-only from poor images. The labels say nothing about how much was planted, and one merchant's letter
+There are limits to all this. Seventeen maps are not every map of Sicily. Two of them were read only
+from poor images. The Madrid atlas of 1640 has more to give: its plans of Catania and Lipari draw rows
+of crops outside the walls, and their keys do not say what was growing. The labels say nothing about how much was planted, and one merchant's letter
 says nothing about how the wine tasted. A single customs register from Scoglitti could change the
 balance.
 

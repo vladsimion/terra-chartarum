@@ -10,7 +10,7 @@ far each source was read.
 
 **The author chose the proposed set on 23 December 2026:** RAN as the frame, Lăzărescu and
 Horedt for 271 to about 450, Stanciu and Dobos for about 450 to 650, and Gáll and others for
-the 7th to 11th centuries. The other questions at the end are still open. The six are rows in
+the 7th to 11th centuries. **The author settled the four rules at the end on 24 December 2026.** The six are rows in
 `data/danube-lands/sources.csv`. Five carry a proposed tier (G); RAN has none yet.
 
 ## What the search found
@@ -43,13 +43,13 @@ The authors call RAN "regrettably, incomplete, with several mistakes and lacunas
 
 ## To fill the gaps
 
-| Source                                                                                                                                             | Covers                                                                        | Terms                       | Read                                                |
-| -------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------------------------- | --------------------------------------------------- |
-| Stanciu, [_Locuirea teritoriului nord-vestic al României_](https://zenon.dainst.org/Record/001325991), Cluj-Napoca, 2011                           | North-west, mid-5th to early 7th century                                      | Print                       | Catalogue record                                    |
-| Dobos, doctoral thesis on row-grave cemeteries, Budapest (ELTE), 2018                                                                              | Transylvania, Partium and Banat, late 5th to mid-7th century. Cemeteries only | Not checked                 | Search text; the site refused the download          |
-| Demian, [doctoral thesis](https://teze.doctorat.ubbcluj.ro/doctorat/teza/fisier/319), Cluj, 2012                                                   | Banat, 275-380. Coins, with a repertory of archaeological finds               | Only the abstract is online | Contents of the abstract                            |
-| Toropu, _Romanitatea tîrzie și străromânii în Dacia Traiană sud-carpatică_, Craiova, 1976                                                          | Oltenia, late Roman period                                                    | Print                       | Search text                                         |
-| Rădulescu, [doctoral thesis](https://doctorat.ubbcluj.ro/sustinerea_publica/rezumate/2011/istorie/RADULESCU_GABRIELA_HORTENZIA_EN.pdf), Cluj, 2011 | North-east Transylvania, 7th to 12th centuries                                | Only the summary is online  | Parts of the summary. A lead for the gap after 1100 |
+| Source                                                                                                                                             | Covers                                                                        | Terms                                                                          | Read                                                            |
+| -------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------ | --------------------------------------------------------------- |
+| Stanciu, [_Locuirea teritoriului nord-vestic al României_](https://zenon.dainst.org/Record/001325991), Cluj-Napoca, 2011                           | North-west, mid-5th to early 7th century                                      | Print                                                                          | Catalogue record                                                |
+| Dobos, doctoral thesis on row-grave cemeteries, Budapest (ELTE), 2018                                                                              | Transylvania, Partium and Banat, late 5th to mid-7th century. Cemeteries only | [Free at ELTE](https://edit.elte.hu/xmlui/handle/10831/33372), three PDF files | Record only. The thesis can be downloaded and has not been read |
+| Demian, [doctoral thesis](https://teze.doctorat.ubbcluj.ro/doctorat/teza/fisier/319), Cluj, 2012                                                   | Banat, 275-380. Coins, with a repertory of archaeological finds               | Only the abstract is online                                                    | Contents of the abstract                                        |
+| Toropu, _Romanitatea tîrzie și străromânii în Dacia Traiană sud-carpatică_, Craiova, 1976                                                          | Oltenia, late Roman period                                                    | Print                                                                          | Search text                                                     |
+| Rădulescu, [doctoral thesis](https://doctorat.ubbcluj.ro/sustinerea_publica/rezumate/2011/istorie/RADULESCU_GABRIELA_HORTENZIA_EN.pdf), Cluj, 2011 | North-east Transylvania, 7th to 12th centuries                                | Only the summary is online                                                     | Parts of the summary. A lead for the gap after 1100             |
 
 **County repertories.** Catalogue records or citations were found for Cluj (Crișan and
 others, 1992), Alba (1995), Mureș (Lazăr, 1995), Covasna (1998), Harghita (2000), Sibiu (Luca
@@ -155,9 +155,9 @@ Two measures are possible with these sources:
 
 | What                                                                                  | Who                                           |
 | ------------------------------------------------------------------------------------- | --------------------------------------------- |
-| The full Lăzărescu thesis, for its Annex 1                                            | The author, from Cluj                         |
+| Lăzărescu's Annex 1, pp. 316-321 of the thesis                                        | The author, from Cluj                         |
 | Horedt 1982 and Stanciu 2011, in print                                                | The author, from a library                    |
-| The full Dobos thesis, for its catalogue                                              | The author, from ELTE                         |
+| The Dobos catalogue, from the free PDF files                                          | AI, for the author to check                   |
 | Permission to reuse Annex 1 of Gáll and others as data, or a decision to cite it only | The author, from the authors or the publisher |
 
 ## Proposed record
@@ -180,14 +180,19 @@ count can be by century or by phase.
 What a source says about the language or origin of the inhabitants goes in a separate note,
 with the name of the scholar who argues it. It is never a field of the site.
 
-## For the author to decide
+## The four rules for T-SD
 
-1. **Where the test ends.** At about 1100, where the lists stop, or at 1200, which needs another
-   source.
-2. **Which regions.** Transylvania and the north-west only, or Banat and Oltenia too. H1.3 and
-   H1.4 need the comparison, but the sources there are weaker.
-3. **The unit of time.** Centuries, as the register says, or three phases (271-450, 450-650,
-   650-1100) that fit the dating better.
-4. **The threshold for a gap**, and how to correct for excavation, before any grading.
+Decided by Vlad Simion on 24 December 2026 (KAN-600), before any grading.
+
+1. **The test ends at about 1100**, where the site lists stop. The essay says that 1100 to 1200 is
+   untested.
+2. **Transylvania and the north-west are graded.** Banat and Oltenia are described and not graded,
+   because their sources are weaker. H1.3 and H1.4 can therefore be tested only in part.
+3. **Three periods: 271-450, 450-650 and 650-1100**, compared per century because their lengths
+   differ. Exact dates are kept for each site. The first period is split if enough sites allow it,
+   because H1.1 is weakened by a gap after about 300.
+4. **The threshold for a gap, and the correction for excavation**, are drafted by AI and approved by
+   the author before any count. The draft compares excavated sites only with excavated sites, and
+   sets a minimum number of sites. **Not drafted yet.**
 
 A settlement shows that people lived there, not what language they spoke.

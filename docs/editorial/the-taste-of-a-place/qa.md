@@ -47,21 +47,21 @@ In the held build, in Chromium, at desktop and phone width:
 
 ## Known limits, and what is proposed
 
-| Limit                                                       | Proposal                                                  |
-| ----------------------------------------------------------- | --------------------------------------------------------- |
-| Coronelli and Schmettau were read from poor images          | Accept. The essay says so                                 |
-| The atlas of 1640 in Madrid was not opened                  | Accept. The essay says so                                 |
-| _Vinghiazzi_ as a vineyard name is a guess                  | Accept. The essay says so. Cut it if the author disagrees |
-| Who copied the label from whom is not known                 | Accept. It is listed as open                              |
-| The Donia link rests on one signature and a catalogue entry | Accept as "possible"                                      |
-| No claim about Marsala                                      | Accept until a scholarly source is read                   |
+| Limit                                                       | Proposal                                                    |
+| ----------------------------------------------------------- | ----------------------------------------------------------- |
+| Coronelli and Schmettau were read from poor images          | Accepted. Better images are wanted and do not block release |
+| The atlas of 1640 in Madrid was not opened                  | **Resolved.** Its general map is now in the essay           |
+| _Vinghiazzi_ as a vineyard name is likely, not proved       | Accepted. Orcel's _Vignazzi_ supports it                    |
+| Who copied the label from whom is not known                 | Accepted. It is listed as open                              |
+| The Donia link rests on one signature and a catalogue entry | Accepted as "possible"                                      |
+| No claim about Marsala                                      | Accepted until a scholarly source is read                   |
 
-**The author decides on each of these.**
+**Decided by Vlad Simion on 24 December 2026.**
 
 ## Before release
 
-1. Approve the outline and the claim ledger.
-2. Check the readings of the sixteen maps, starting with the seven figures.
+1. Approve the claim ledger. The outline was approved on 24 December 2026.
+2. Check the readings of the seventeen maps, starting with the seven figures.
 3. Choose links to other essays.
 4. Try the page with a screen reader, and in Safari and Firefox.
 5. Set a date, and make the social image with `npm run build-og-images`.

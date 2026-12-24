@@ -1,6 +1,6 @@
 # Hiatus: the held essay and its timeline
 
-**KAN-350. Drafted by AI on 23 December 2026. Held. Not approved by the author.**
+**KAN-350. Drafted by AI on 23 December 2026. Held. The author approved the text and the room (Archive) on 24 December 2026.**
 
 The essay is [`hiatus.mdx`](../../src/content/essays/hiatus.mdx), with `releaseAt: 2099-01-01`. See it with `npm run dev:held`.
 The figure is [`HiatusTimeline.astro`](../../src/components/islands/HiatusTimeline.astro).
@@ -28,13 +28,13 @@ Only `not_named` may be solid. A test holds that rule. All six stay in the key, 
 
 ## Against the ticket
 
-| Criterion                                            | State                                                                                        |
-| ---------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| Silence, irrelevance, loss and frame look different  | Done                                                                                         |
-| A missing map is never shown as missing evidence     | Done                                                                                         |
-| Filters and panels lead to **reviewed** records      | **Open.** They lead to records. All five are candidates, and each panel says so.             |
-| Argument, rights, room and cross-links complete      | Drafted. There are no reproductions, so no image rights are needed. The author must approve. |
-| Keyboard, reduced motion, mobile, Playwright and axe | Checked in the held build, in Chromium only                                                  |
+| Criterion                                            | State                                                                                       |
+| ---------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| Silence, irrelevance, loss and frame look different  | Done                                                                                        |
+| A missing map is never shown as missing evidence     | Done                                                                                        |
+| Filters and panels lead to **reviewed** records      | **Open.** They lead to records. All five are candidates, and each panel says so.            |
+| Argument, rights, room and cross-links complete      | Drafted. There are no reproductions, so no image rights are needed. Approved by the author. |
+| Keyboard, reduced motion, mobile, Playwright and axe | Checked in the held build, in Chromium only                                                 |
 
 ## Before release
 
@@ -42,4 +42,4 @@ Only `not_named` may be solid. A test holds that rule. All six stay in the key, 
 2. Promote the state with a named reviewer, and freeze the package again.
 3. Review the three labels of 1570, or leave them out for good.
 4. Rewrite the sentences that count groups. "Four of the five" is written by hand.
-5. Approve the text and set a date.
+5. Set a date. The text was approved on 24 December 2026; approve again any sentence that step 4 changes.

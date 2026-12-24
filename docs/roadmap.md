@@ -87,11 +87,11 @@ Programme stream, carried by `targetRelease` and released when the gates close:
 | Target     | Essay                           | Room    | Gate                                              |
 | ---------- | ------------------------------- | ------- | ------------------------------------------------- |
 | 2026-10-15 | Terra Incognita                 | Theatre | KAN-432 review; 0 of 108 records reviewed         |
-| 2026-11-15 | HIATVS · Argumentum ex Silentio | Border  | KAN-349/350; draft held, no source group reviewed |
+| 2026-11-15 | HIATVS · Argumentum ex Silentio | Archive | KAN-349/350; draft held, no source group reviewed |
 | 2026-12-15 | Ada Kaleh                       | Earth   | draft awaiting review; satellite frames (KAN-513) |
 | 2027-01-15 | Maps for a Crusade              | Road    | KAN-384; 14 of 16 sources untranscribed           |
 
-Only the first and last carry a `targetRelease`. HIATVS has had a held draft since 2026-12-23. Its target has passed too, so it carries none until the author sets a new date. The draft sits in the Archive, as the Dacia programme record has it, and this table says Border: the author should pick one.
+Only the first and last carry a `targetRelease`. HIATVS has had a held draft since 2026-12-23. Its target has passed too, so it carries none until the author sets a new date. The author chose the Archive as its room and approved the text on 2026-12-24; it stays on hold.
 Ada Kaleh has had a full draft since 2026-12-23, and its target above has passed; it needs a new date from the author before it carries one.
 
 **This stream slipped one slot on 2026-09-08.** Terra Incognita was intended for
