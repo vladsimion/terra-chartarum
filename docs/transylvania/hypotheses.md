@@ -24,7 +24,7 @@ Transylvania programme, Phase 0 (KAN-540). Moved from `terra-chartarum-next` on 
 | **T-CN** | Cartographic naming and borders; **added:** a _copying tree_ of shared errors in names and coastlines, and the publisher or patron of each map                                                               | the map corpus plus digitised atlases     |
 | **T-LX** | Romanian–Albanian shared non-Latin vocabulary, classed by domain (pastoral, other) and by whether contact is required, against a "long contact" share fixed before the count (H1.1, H1.2)                    | Orel 1998; Brâncuș 1983 as a second check |
 
-**T-SD, rules fixed on 24 December 2026:** it ends at about 1100, grades Transylvania and the north-west only, and compares three periods per century (271-450, 450-650, 650-1100). The threshold for a gap is still to be approved. See [the settlement sources](settlement-sources.md#the-four-rules-for-t-sd).
+**T-SD, rules fixed on 24 December 2026:** it ends at about 1100, grades Transylvania and the north-west only, and compares three periods per century (271-450, 450-650, 650-1100). The threshold for a gap is [drafted](settlement-gap-rule.md) and still to be approved. See [the settlement sources](settlement-sources.md#the-four-rules-for-t-sd).
 
 Four registers the lines also rely on are to be built in Phase 1: the earliest charters naming Vlachs; the first attestation of each jurisdiction; the estate–language _fit index_; and the 1980s controversy's publications by channel.
 

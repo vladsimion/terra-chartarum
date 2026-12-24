@@ -1,0 +1,108 @@
+# Test T-SD: when does a thin record count as a gap? (KAN-600)
+
+**Status: drafted by AI on 24 December 2026. Waiting for the author's approval.** It completes rule 4 of
+[the four rules](settlement-sources.md#the-four-rules-for-t-sd). No site has been counted by period, so the
+rule was written without knowing the result. **Once approved it does not change after counting starts.**
+
+## The rule in short
+
+A period has a **gap** in a region when its rate of excavated settlements per century is shown to be less
+than half the rate of the periods it is compared with. If the sites are too few to show that, or to show
+the opposite, the answer is **cannot tell**. "Cannot tell" is a result, and it is reported.
+
+## Before counting: three conditions
+
+A region is graded only if all three hold. Otherwise its answer is "cannot tell".
+
+1. **Like with like.** Every period compared is covered by a source that set out to list all the known
+   settlements of the same area. A list of cemeteries does not count as a list of settlements.
+2. **Same filter.** The same reasons for leaving a site out are applied to every source. The Lăzărescu thesis
+   kept 37 of 119 published sites; a period filtered that hard cannot be set beside one that was not.
+3. **Enough sites.** At least 30 excavated and dated settlements in the region, over all the periods
+   compared, and at least 10 of them outside the period being tested.
+
+**The chosen sources do not meet condition 1 yet:**
+
+| Region       | 271-450                                              | 450-650                    | 650-1100                  |
+| ------------ | ---------------------------------------------------- | -------------------------- | ------------------------- |
+| Transylvania | Horedt, not read; Lăzărescu for the upper Someș only | **Dobos: cemeteries only** | Gáll and others, from 600 |
+| North-west   | **None chosen**                                      | Stanciu, to about 625      | **None chosen**           |
+
+The annex of Gáll and others covers the nine Transylvanian counties and none of the north-west. As things
+stand, the most that can be tested is 271-450 against 650-1100 in Transylvania, once Horedt has been read. The period
+most in dispute, 450 to 650, needs a list of settlements for Transylvania.
+
+## What is counted
+
+- **One row per site and phase.** Two sources that list the same site give one row.
+- **Settlements only.** Cemeteries and stray finds are counted beside them and never added in.
+- **Excavated sites only.** Fieldwalked sites are counted beside them, as a check.
+- **Placing a phase in a period.** It goes to the period that holds at least two thirds of its date range.
+  "7th to 8th century" (600-800) goes to 650-1100. "7th century" alone cannot be placed, because the
+  boundary cuts it in half. Unplaced phases are left out, and their number is reported.
+- **A site used in two periods** counts in both, if the source dates finds to each.
+
+## The calculation
+
+Take the number of settlements in the tested period, `x`, and in all the periods compared, `n`. With `L` the
+length of the tested period and `R` the total length of the others, a rate exactly half that of the others would put
+a share `p = 0.5L / (0.5L + R)` of the sites in the tested period.
+
+- **Gap:** the chance of `x` or fewer sites, at that share, is 5% or less (one-sided binomial test).
+- **No gap:** the chance of `x` or more is 5% or less.
+- **Cannot tell:** neither.
+
+With all three periods compared:
+
+| Sites in all | 271-450: gap if / no gap if | 450-650: gap if / no gap if | 650-1100: gap if / no gap if |
+| ------------ | --------------------------- | --------------------------- | ---------------------------- |
+| 30           | 0 / 8 or more               | 0 / 8 or more               | 6 or fewer / 17 or more      |
+| 40           | 1 or fewer / 9 or more      | 1 or fewer / 10 or more     | 9 or fewer / 21 or more      |
+| 60           | 2 or fewer / 13 or more     | 3 or fewer / 14 or more     | 15 or fewer / 30 or more     |
+| 80           | 4 or fewer / 16 or more     | 5 or fewer / 17 or more     | 22 or fewer / 38 or more     |
+| 100          | 6 or fewer / 19 or more     | 7 or fewer / 21 or more     | 28 or fewer / 46 or more     |
+
+**How often it would be wrong.** If settlement had really stayed level, the rule would announce a gap less than
+once in a thousand. It is weaker the other way: if settlement in 271-450 had fallen to a tenth, 30
+sites would show it 44% of the time, 60 sites 78% and 100 sites 98%. A small sample will usually end in "cannot tell".
+
+## Allowing for excavation
+
+- **Between periods in one region**, the amount of digging is the same for all periods, so it cancels out. What does not cancel
+  is what archaeologists looked for, and how easily each period's pottery is recognised. No figure
+  corrects for that, so it is stated beside every result.
+- **Between regions or counties**, digging does not cancel. Counts are divided by the number of excavation
+  reports for that county in the _Cronica cercetărilor arheologice_ (1983 to 2023). This comparison is needed for H1.4. It
+  is descriptive only, because older digs are missing.
+
+## Four repeats
+
+A gap, or no gap, is reported only if the same answer comes back each time. If one repeat disagrees, the
+answer is "cannot tell" and the disagreement is named.
+
+1. **After 300.** Use 300-450 in place of 271-450, since H1.1 speaks of a gap after about 300.
+2. **Unplaced phases** put into every period they touch.
+3. **Close dates only:** phases dated to 200 years or less.
+4. **Each source left out in turn**, where another covers the same period.
+
+A repeat that has too few sites to run is reported as not run. It does not count as agreement.
+
+## What each answer means for the hypotheses
+
+| Answer in Transylvania    | H1.1 (stayed north)      | H1.2 (came later)                                                      | H1.4 (stayed at the margins)      |
+| ------------------------- | ------------------------ | ---------------------------------------------------------------------- | --------------------------------- |
+| Gap in 300-450 or 450-650 | Weakened                 | Consistent; not proved                                                 | Consistent, if the margins differ |
+| No gap in either          | Not weakened; not proved | Weakened only if the settlements are shown to be Romanised, separately | Weakened, if the margins match    |
+| Cannot tell               | No change                | No change                                                              | No change                         |
+
+- **A settlement shows that people lived there.** It does not show what language they spoke.
+- **A gap in the finds is not proof that people left.** Mobile herders (H1.5) would leave little to find.
+- The 650-1100 result describes the later period. It bears on none of these by itself.
+
+## For the author to decide
+
+1. **"Less than half" as the meaning of a gap.** A stricter meaning, such as less than a quarter, would find fewer
+   gaps and need many more sites.
+2. **The minimum of 30 sites.**
+3. **The missing settlement lists.** Either look for one for Transylvania in 450-650 and two for the north-west, or accept
+   "cannot tell" there and say so in the essay.
