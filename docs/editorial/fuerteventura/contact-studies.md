@@ -40,7 +40,7 @@ will differ from the older translations.
 | 183      | They do not salt their meat, though salt is plentiful                                                    | B LXVIII, LXXI; G 69-70  |
 
 **For the field note:** the wall. B does not say that it divides the kingdoms, and Aznar thinks it clear that it did not. The common
-story of a wall between two kingdoms needs a later source.
+story of a wall between two kingdoms comes from Abreu Galindo: see [the two kingdoms and the wall](two-kingdoms-and-wall.md).
 
 ## Rodríguez Wittmann 2018
 
@@ -62,4 +62,4 @@ a view of the island. Before showing it, ask the library in Rouen for its terms.
 
 - [ ] Look up G 27 and G 42, and confirm that they are about Lanzarote.
 - [ ] Check the page references in the table on the PDF.
-- [ ] Read the thesis on Torriani, the one text still missing: see the [bibliography](bibliography.md).
+- [x] Read the texts that were missing: see the [bibliography](bibliography.md).

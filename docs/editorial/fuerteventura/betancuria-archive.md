@@ -48,11 +48,10 @@ worth. This suits the "land" half of the title.
 
 ## Leads from the index of _Tebeto_
 
-From _Tebeto. Índices I-XV (1988-2002)_, Puerto del Rosario: Cabildo de Fuerteventura, 2003. **None of these has been read.**
+From _Tebeto. Índices I-XV (1988-2002)_, Puerto del Rosario: Cabildo de Fuerteventura, 2003. **None of these has been read.** A fifth, by Cabrera Pérez, has: see [the two kingdoms and the wall](two-kingdoms-and-wall.md).
 
 | Article                                                                                                                                  | Where                  | Why it matters                              |
 | ---------------------------------------------------------------------------------------------------------------------------------------- | ---------------------- | ------------------------------------------- |
-| José Carlos Cabrera Pérez, "Organización política de los aborígenes de Fuerteventura"                                                    | II (1989): 211-222     | The two kingdoms, and perhaps the wall      |
 | María Teresa Cáceres Lorenzo and Marcos Salas Pascual, "Algunas características peculiares en la toponimia de Lanzarote y Fuerteventura" | VI (1993): 255-266     | Place names, for Torriani's map             |
 | Ramón F. Díaz Hernández, "El poblamiento de Fuerteventura hasta el siglo XVII"                                                           | I (1988): 13-27        | Where people lived                          |
 | Constantino Criado Hernández, "La evolución del paisaje vegetal de Fuerteventura a partir de fuentes escritas (siglos XV-XIX)"           | III (1990): 247-259    | The land, from written sources              |

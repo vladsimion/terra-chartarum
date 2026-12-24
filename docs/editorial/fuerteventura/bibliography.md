@@ -16,15 +16,13 @@ locator has been checked by a person.
 | Aznar Vallejo, Eduardo. "Identidad y alteridad en los procesos de expansión ultramarina: el ejemplo de _Le Canarien_." _Cuadernos del CEMYR_ 10 (2002): 169-183. [riull.ull.es](https://riull.ull.es/xmlui/handle/915/22263). The repository gives 169-184; the article's first page gives 169-183 | [Notes](contact-studies.md)                                                                                                                                            |
 | Rodríguez Wittmann, Kevin. "«Ciertas islas que por allí se encuentran». El contacto entre europeos y nativos en las miniaturas de _Le Canarien_." _Revista de Historia Canaria_ 200 (2018): 285-299. [riull.ull.es](https://riull.ull.es/xmlui/handle/915/10066)                                   | [Notes](contact-studies.md)                                                                                                                                            |
 | Cerdeña Ruiz, M.ª del Rosario. "El fondo «Betancuria» del Archivo Histórico Insular de Fuerteventura: noticias históricas, organización e inventario." _Tebeto_ 2 (1989): 265-295. [Dialnet](https://dialnet.unirioja.es/servlet/articulo?codigo=2235524)                                          | [Notes](betancuria-archive.md). Pages checked on the scan. The concept's 181-199 belongs to another article, on the chapel of San Agustín at Tefía, _Tebeto_ 12 (1999) |
+| Cabrera Pérez, José Carlos. "Organización política de los aborígenes de Fuerteventura." _Tebeto_ 2 (1989): 211-222. [Dialnet](https://dialnet.unirioja.es/servlet/articulo?codigo=2235517)                                                                                                         | [The two kingdoms and the wall](two-kingdoms-and-wall.md)                                                                                                              |
+| Gómez Pereyra-García, David. _Imágenes, silencios y construcciones._ Master's thesis, Universidad de Cantabria, 2021. [repositorio.unican.es](https://repositorio.unican.es/xmlui/handle/10902/22329). Read in part: the passages on Fuerteventura                                                 | [Notes](torriani.md#the-thesis-on-his-images)                                                                                                                          |
 | Torriani, Coimbra Ms. 314                                                                                                                                                                                                                                                                          | [Torriani](torriani.md)                                                                                                                                                |
 
 ## Found, free online, not read
 
-The site runs a check that only a browser passes. Tried again on 24 December 2026.
-
-- Gómez Pereyra-García, David. _Imágenes, silencios y construcciones._ Master's thesis,
-  Universidad de Cantabria, 2021.
-  [repositorio.unican.es](https://repositorio.unican.es/xmlui/handle/10902/22329).
+Four articles from the index of _Tebeto_: see the [list](betancuria-archive.md#leads-from-the-index-of-tebeto). Dialnet has a page for each author.
 
 ## Details found, copy still needed
 
@@ -69,8 +67,7 @@ refuse automated downloads. They may open in a browser.
 ## For the author
 
 1. On the island, look for the 2018 atlas, _Ataques ingleses_ and the 2008 _Acuerdos_.
-2. Open the thesis on Torriani in a browser: it is the one free text still unread.
-3. Choose from the [five _Tebeto_ articles](betancuria-archive.md#leads-from-the-index-of-tebeto) found in the journal's index.
+2. Choose from the four _Tebeto_ articles still unread.
 
 Most details in the third table come from the Museos de Tenerife
 [Fuerteventura reading list](https://www.museosdetenerife.org/cedocam-centro-de-documentacion-de-canarias-y-america/wp-content/uploads/sites/5/2023/02/Monografico_Fuerteventura.pdf)
