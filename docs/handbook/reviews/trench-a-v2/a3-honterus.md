@@ -106,13 +106,28 @@ to be cutting better ones.
 ([site](http://lazarus.elte.hu/kardesterkep/content.htm), in Hungarian; pp. 243-249 of a PDF print; no author
 named there):
 
-- **The count differs.** It finds 231 settlement names on the second edition, plus 27 with a variant. The
-  reviewer's 219 may cover another edition or category. Quote neither without its source.
-- **The surviving complete copy may not be a print of 1532.** The study says that only fragments of the first
-  edition survive. The complete copy is a second edition, printed at Brașov after 1546 from the 1532 blocks,
-  with the Basel imprint still on it. The essay speaks of a single 1532 print, so check this first.
+- **The count differs.** It finds 231 settlement names, plus 27 with a variant, on what it calls the second
+  edition. That is probably the complete copy (see below). Quote neither 231 nor the reviewer's 219 without
+  its source.
+- **It has the two editions the wrong way round,** as far as we can tell. It calls the complete copy the second
+  edition and the fragments the first. Borsa, whom it cites, says the reverse.
 - **Lazarus 1528 is the frame** of Honterus's map, stated as certain.
 - **_Blechis dörfel_ and _Blechischfeld_** are listed as regional names, not as settlements.
+
+**The surviving complete copy was probably printed at Brașov in 1539.** Gedeon Borsa, "Die beiden Ausgaben
+der 'Chorographia Transylvaniae' von Johannes Honter", _Zeitschrift für Siebenbürgische Landeskunde_ (1988),
+pp. 150-160 ([online](https://www.mek.oszk.hu/03300/03301/html/bgkvti_1/bgki0115de.htm)), read in full by AI.
+The page names no author; the ELTE study gives the book it belongs to as Borsa's.
+
+- **First edition:** one complete copy, National Széchényi Library, Budapest, RMK III 296. It comes from the
+  blocks cut at Basel in 1532 and keeps that imprint. It was printed in two pulls on a half-sheet press, and its
+  watermark is that of Honterus's Brașov book of 1539. No copy printed at Basel is known.
+- **Second edition, about 1546-1548:** four fragments from a binding of 1645, on paper from the Brașov mill.
+  The dedication to Sibiu and the verses are gone, and a new strip shows Wallachia.
+- **On selection:** Honterus "evidently on purpose" left out smaller places not inhabited by Saxons (n. 39).
+  This supports the hierarchy of visibility.
+- **For the essay:** "a single print of 1532" survives needs rewording. The blocks are of 1532; this impression
+  is probably later. The library has still to be asked.
 
 **Still to read:** _The History of Cartography_, vol. 3, ch. 61, pp. 1829-1830
 ([PDF](https://press.uchicago.edu/books/HOC/HOC_V3_Pt2/HOC_VOLUME3_Part2_chapter61.pdf)). A summary says that it
