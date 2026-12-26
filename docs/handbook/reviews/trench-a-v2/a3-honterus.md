@@ -75,6 +75,51 @@ The stratum's "trilingual inclusions throughout" (1657) and "evenly spread" (165
 - Whether Lazarus 1528 is the geometry.
 - Then the new wording, and whether the Find (566) changes.
 
+## Added 26 December 2026 (KAN-563; read by AI, to be confirmed)
+
+**A critic of 1549 says the map showed only the Saxon "seats".** Antonius Verantius to Christian
+Pomarius, Alba Iulia, 15 July 1549, in _Antonii Verancii Epistolae_, ed. L. Szalay (Pest, 1860), no. 140,
+p. 332 ([scan](http://www.archive.org/details/verancsicsantal06vera)). The Latin was checked against the
+page image; the translation still needs a Latinist.
+
+> ut tabellam Hontheri, Basileae impressam, cui tantum Saxonum sedes, idque tumultuarie visus est voluisse
+> includere, non imiteris omni ex parte, nam informe nonnihil opus est, dum praeter veram ejus provinciae
+> speciem quadratam fecit, et fluvios sine debitis suis recessibus in rectum direxit.
+
+"[I want you warned] not to imitate in every respect Honterus's map, printed at Basel, in which he seems
+to have wished to include only the seats of the Saxons, and that hastily; for it is a somewhat shapeless
+work, since he made the province square, against its true appearance, and ran the rivers straight, without
+their proper bends."
+
+- **It supports** reading the stela as a hierarchy of visibility. The witness wrote in Transylvania in the
+  year Honterus died.
+- **It is one critic's opinion,** written to encourage a rival map. "Only" is polemical.
+- **_Saxonum sedes_ is unsettled:** the official Saxon Seats, or Saxon settlements in general.
+- **It confirms neither the 219 names nor the _Blechisdörfer_ reading.** He gives no date for the Basel
+  map; taking it as the map of 1532 is an inference.
+
+**Honterus was withdrawing the map by 1544.** Verantius to Andreas Surianus, 20 August 1544 (same edition,
+no. 79, p. 174): Honterus suppresses the copies that reach him, as a first and unfinished work, and is said
+to be cutting better ones.
+
+**An online study from ELTE, Budapest, gives other leads**
+([site](http://lazarus.elte.hu/kardesterkep/content.htm), in Hungarian; pp. 243-249 of a PDF print; no author
+named there):
+
+- **The count differs.** It finds 231 settlement names on the second edition, plus 27 with a variant. The
+  reviewer's 219 may cover another edition or category. Quote neither without its source.
+- **The surviving complete copy may not be a print of 1532.** The study says that only fragments of the first
+  edition survive. The complete copy is a second edition, printed at Brașov after 1546 from the 1532 blocks,
+  with the Basel imprint still on it. The essay speaks of a single 1532 print, so check this first.
+- **Lazarus 1528 is the frame** of Honterus's map, stated as certain.
+- **_Blechis dörfel_ and _Blechischfeld_** are listed as regional names, not as settlements.
+
+**Still to read:** _The History of Cartography_, vol. 3, ch. 61, pp. 1829-1830
+([PDF](https://press.uchicago.edu/books/HOC/HOC_V3_Pt2/HOC_VOLUME3_Part2_chapter61.pdf)). A summary says that it
+gives the 219 German names and cites the letter of 1549. Bartos-Elekes is also unread.
+
+The verdict stays "verify", and no essay text changed.
+
 ## What closes the item
 
 - **Confirmed (about 219 names, German, Romanians generic, Saxon density).**
