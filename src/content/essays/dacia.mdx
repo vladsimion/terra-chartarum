@@ -46,7 +46,7 @@ sections:
     room: border
     secondaryRooms: [city]
 publishedAt: '2025-01-01'
-updatedAt: '2026-12-22'
+updatedAt: '2026-12-27'
 releaseAt: '2025-01-01'
 programme: corpus-chartarum-daciae
 thesis: >-
@@ -79,6 +79,26 @@ notes:
     source: Johannes Honterus, Chorographia Transylvaniae – Sybembürgen, 1532
     locator: The complete woodcut sheet, RMK III 296
     confidence: probable
+  - claim: The Honterus map gives its place names in German, and the Romanians only two general labels
+    source: Zsolt G. Török, Renaissance Cartography in East-Central Europe, ca. 1450–1650, in The History of Cartography, vol. 3, part 2, 2007
+    locator: p. 1829
+    url: https://press.uchicago.edu/books/HOC/HOC_V3_Pt2/HOC_VOLUME3_Part2_chapter61.pdf
+    confidence: probable
+  - claim: Settlements on the Honterus map are much denser in the Saxon districts
+    source: Zsombor Bartos-Elekes, Digital analyses concerning Honter's map, Acta Geodaetica et Geophysica Hungarica 45, no. 1, 2010
+    locator: pp. 3–8; only the abstract has been read
+    url: https://real.mtak.hu/82228/
+    confidence: probable
+  - claim: The complete Honterus print is the first edition, printed at Brașov from the blocks of 1532
+    source: Gedeon Borsa, Die beiden Ausgaben der Chorographia Transylvaniae von Johannes Honter, Zeitschrift für Siebenbürgische Landeskunde, 1988
+    locator: pp. 150–160
+    url: https://www.mek.oszk.hu/03300/03301/html/bgkvti_1/bgki0115de.htm
+    confidence: possible
+  - claim: The complete Honterus print is the second edition, printed at Brașov after 1546
+    source: Katalin Plihál, Johannes Honterus Chorographia Transylvaniae Sybembürgen című térképeinek kiadástörténeti áttekintése, Geodézia és Kartográfia 66, 2014
+    locator: nos 9–10, pp. 7–14, and nos 11–12, pp. 11–18
+    url: https://real-j.mtak.hu/18357/11/GeK_2014_11-12.pdf
+    confidence: possible
   - claim: Ortelius reconstructs Dacia and Moesia for the Parergon
     source: Abraham Ortelius, Daciarum, Moesiarumque, vetus descriptio, in the Parergon, 1595
     locator: Plate XXVI; Van den Broecke 212
@@ -123,8 +143,8 @@ stillOpen:
     The Josephine and Szathmári notes name the survey and the work, not the individual
     sheet each stone relies on.
   - >-
-    The holder of the one known print of the Honterus map has not been confirmed; the
-    essay says "likely Budapest".
+    Which edition of the Honterus map came first, the complete print in Budapest or the four
+    fragments, is disputed. The library that holds the print has still to be asked.
   - >-
     Four VACAT verdicts name no cause yet: Cantemir, the Russian staff map, the Charta and
     the secret century. The essay's text does not say why these maps leave space blank.
@@ -133,6 +153,13 @@ stillOpen:
     4, the secret century 5 and the present survey 2.5. Each describes secrecy or distortion,
     but the rule asks for the erasure to be shown.
 changelog:
+  - version: v1.10
+    on: '2026-12-27'
+    note: >-
+      Corrected the Honterus stone and its layer. The map does not name places in three languages:
+      The History of Cartography counts 219 names, given in German, and the Romanians appear only
+      under two general labels. The complete print in Budapest was printed at Brașov, later than the
+      date it carries, and which of the two editions came first is disputed. No score changed.
   - version: v1.9
     on: '2026-12-22'
     note: >-
@@ -777,8 +804,8 @@ and invention, on the same presses.
 
 _A native woodcut: the country as a walled garden seen from above._ Basel, 1532, reworked
 into the Rudimenta Cosmographica at Brașov in 1542. Johannes Honterus, Saxon humanist of
-Kronstadt: a printed woodcut, pictorial chorography, no graticule. A single known print
-survives, likely in Budapest.
+Kronstadt: a printed woodcut, pictorial chorography, no graticule. One complete print
+survives, in Budapest. It keeps the date 1532, but was printed later, at Brașov.
 
 <CorpusRef stela="honterus" />
 
@@ -863,7 +890,9 @@ survives, likely in Budapest.
 In Basel in 1532 a Saxon humanist of Kronstadt cut his homeland in wood: the first
 separate printed map of Transylvania, made from inside it. The Carpathians stand as
 molehill ranges around the rim; within the ring, towers and trees crowd a country he had
-walked - hundreds of names, German foremost, with Hungarian and Romanian beneath.
+walked - some two hundred names, German foremost, with Latin and Hungarian forms among
+them. The Saxon districts are thick with them. The Romanians have no named village, only
+two labels: _Blechisdörfer_, Vlach villages, and _Blechisfeld_, Vlach field.
 
 This is chorography rather than geodesy - the land as a portrait, dense to the edges,
 with hardly a blank to decorate. A decade later he folded the matter into his _Rudimenta
@@ -873,17 +902,18 @@ Transylvania for a century.
 > **Find.** The first map of Transylvania drawn by someone who had slept in its towns.
 
 _Nota._ Lazarus's _Tabula Hungariae_ (1528) showed the region first; Honterus gave
-Transylvania its own sheet. A single print of 1532 is known to survive - and the claim
-that he set south at the top is repeated more often than it is proven.
+Transylvania its own sheet. One complete print survives, with four fragments of another
+edition; which came first is disputed. The claim that he set south at the top is repeated
+more often than it is proven.
 
-| Reading    | Score | Verdict                                               |
-| ---------- | ----- | ----------------------------------------------------- |
-| ORDINATIO  | 2     | chorography, not geodesy - a walled garden from above |
-| LITTERAE   | 4.5   | three peoples' names on one woodcut; Saxon first      |
-| RESTITVTIO | 2     | some Lazarus in the bones; mostly his own valleys     |
-| CORRECTIO  | 3     | corrected by eyewitness, not by instrument            |
-| RASVRA     | 0     | nothing suppressed inside the ring                    |
-| VACAT      | 0.5   | inside the mountains, hardly room for emptiness       |
+| Reading    | Score | Verdict                                                       |
+| ---------- | ----- | ------------------------------------------------------------- |
+| ORDINATIO  | 2     | chorography, not geodesy - a walled garden from above         |
+| LITTERAE   | 4.5   | one people named in full, another by seat, a third by a label |
+| RESTITVTIO | 2     | some Lazarus in the bones; mostly his own valleys             |
+| CORRECTIO  | 3     | corrected by eyewitness, not by instrument                    |
+| RASVRA     | 0     | no erasure shown; the silence is in what was chosen           |
+| VACAT      | 0.5   | inside the mountains, hardly room for emptiness               |
 
 <h4 id="stela-ortelius">VI · ORTELIVS · DACIARVM MOESIARVMQVE VETVS DESCRIPTIO</h4>
 
@@ -2046,8 +2076,8 @@ _On the wall:_ [stela VI](#stela-ortelius).
 <h4 id="stratum-honterus">Stratum VIII · 49.4 cm · Honterus</h4>
 
 First substantial layer above the sterile band: a true local deposit at last, after twelve
-barren centuries. The matrix is dense and domestic - settlement debris evenly spread to the
-mountain ring, trilingual inclusions throughout, German consistently uppermost in the
+barren centuries. The matrix is dense and domestic - settlement debris densest in the
+Saxon districts and thinner towards the ring, German consistently uppermost in the
 sorting.
 
 _Field note._ The layer survives in a single fragile fragment. Its stratigraphic importance
@@ -2218,13 +2248,13 @@ scored on the Five Seals in the field, surface to bedrock.
 
 **Stratum VIII · 49.4 cm · Honterus**
 
-| Seal       | Score | Reading                                                         |
-| ---------- | ----- | --------------------------------------------------------------- |
-| MENSVRA    | 2     | paced and remembered, never triangulated                        |
-| AVCTORITAS | 1     | a humanist's press, no chancery behind it                       |
-| NOMINA     | 4     | German over Hungarian over Romanian - the Saxon order of speech |
-| LIMES      | 2     | the Carpathian ring is frame, wall and border at once           |
-| SILENTIVM  | 1     | little withheld; this is a portrait, not a dossier              |
+| Seal       | Score | Reading                                                          |
+| ---------- | ----- | ---------------------------------------------------------------- |
+| MENSVRA    | 2     | paced and remembered, never triangulated                         |
+| AVCTORITAS | 1     | a humanist's press, no chancery behind it                        |
+| NOMINA     | 4     | German names for the towns; the Romanians only as a label        |
+| LIMES      | 2     | the Carpathian ring is frame, wall and border at once            |
+| SILENTIVM  | 1     | a portrait of one people's country; the others stand at its edge |
 
 **Stratum IX · 71.5 cm · Vesconte _(lens)_**
 
@@ -2351,21 +2381,21 @@ The pit is sunk on the colonia - within sight of Densuș.
 
 <CorpusRef pit="sarmizegetusa" />
 
-| Stratum         | Name found            | Tongue          | Note                                                                           |
-| --------------- | --------------------- | --------------- | ------------------------------------------------------------------------------ |
-| 0 · Satelles    | Sarmizegetusa         | Romanian        | the colonia's village keeps the name; Regia is a UNESCO site                   |
-| I · Secretum    | Sarmizegetusa         | Romanian, Hung. | the village of Grădiștea (Várhely), formally renamed in 1941                   |
-| II · Charta     | _extra muros_         | -               | the Charta covers Wallachia, not Hațeg country                                 |
-| III · Russia    | _extra muros_         | -               | the Russian sheets stop at the mountains                                       |
-| IV · Iosephina  | Várhely               | Hungarian       | "castle place" over the colonia's ruins                                        |
-| V · Cantemir    | _extra muros_         | -               | Moldavia only                                                                  |
-| VI · Cantacuz.  | _extra muros_         | -               | Wallachia only                                                                 |
-| VII · Ortelius  | Zarmizegethusa regia  | Latin           | restored to the sheet from the ancient authors                                 |
-| VIII · Honterus | Várhely _(uncertain)_ | Hungarian       | the village existed; whether the single surviving print marks it is unverified |
-| IX · Vesconte   | _absent_              | -               | a coastal chart has no use for an inland ruin                                  |
-| X · Hereford    | _absent_              | -               | the region is named Dacia; the town is not                                     |
-| XI · Peutinger  | Sarmategte            | Latin           | a road station on the Tibiscum line, miles marked                              |
-| XII · Ptolemy   | Zarmizegethousa       | Greek, Dacian   | the royal seat - βασίλειον - of Decebalus                                      |
+| Stratum         | Name found            | Tongue          | Note                                                                   |
+| --------------- | --------------------- | --------------- | ---------------------------------------------------------------------- |
+| 0 · Satelles    | Sarmizegetusa         | Romanian        | the colonia's village keeps the name; Regia is a UNESCO site           |
+| I · Secretum    | Sarmizegetusa         | Romanian, Hung. | the village of Grădiștea (Várhely), formally renamed in 1941           |
+| II · Charta     | _extra muros_         | -               | the Charta covers Wallachia, not Hațeg country                         |
+| III · Russia    | _extra muros_         | -               | the Russian sheets stop at the mountains                               |
+| IV · Iosephina  | Várhely               | Hungarian       | "castle place" over the colonia's ruins                                |
+| V · Cantemir    | _extra muros_         | -               | Moldavia only                                                          |
+| VI · Cantacuz.  | _extra muros_         | -               | Wallachia only                                                         |
+| VII · Ortelius  | Zarmizegethusa regia  | Latin           | restored to the sheet from the ancient authors                         |
+| VIII · Honterus | Várhely _(uncertain)_ | Hungarian       | the village existed; whether the complete print marks it is unverified |
+| IX · Vesconte   | _absent_              | -               | a coastal chart has no use for an inland ruin                          |
+| X · Hereford    | _absent_              | -               | the region is named Dacia; the town is not                             |
+| XI · Peutinger  | Sarmategte            | Latin           | a road station on the Tibiscum line, miles marked                      |
+| XII · Ptolemy   | Zarmizegethousa       | Greek, Dacian   | the royal seat - βασίλειον - of Decebalus                              |
 
 ### Pit 2 · APVLVM
 
@@ -2502,7 +2532,8 @@ people, the maps are silent, and this essay leaves that silence as it finds it.
 - Tabula Peutingeriana - ÖNB Vienna, Cod. 324 · UNESCO Memory of the World, 2007
 - Hereford mappa mundi - Hereford Cathedral; read through Bevan and Phillott, _Mediæval
   Geography_ (London, 1873)
-- Honterus, _Chorographia Transylvaniae_ - a single known print, likely Budapest
+- Honterus, _Chorographia Transylvaniae_ - one complete print, National Széchényi
+  Library, Budapest, RMK III 296
 - Cantacuzino's Wallachia - a handful of copies; one at the BnF, Paris
 - Josephine Survey of Transylvania - Kriegsarchiv, Vienna
 - Planurile directoare de tragere - georeferenced by geo-spatial.org
