@@ -62,14 +62,12 @@
         "att-0003",
         "att-0014",
         "att-0025",
-        "att-0035",
         "att-0037"
       ],
       "recordIds": [
         "att-0003",
         "att-0014",
         "att-0025",
-        "att-0035",
         "att-0037"
       ],
       "reviewedIds": []
@@ -139,11 +137,11 @@
   "schemaVersion": 1,
   "scholarlyReview": {
     "attestationsReviewedOrAbove": 0,
-    "capturesFromWitnessOrEdition": 81,
+    "capturesFromWitnessOrEdition": 82,
     "lowConfidencePendingReview": 3,
     "publishableAttestations": 0,
     "reconstructedPlaceGeometry": 0,
-    "sourceSilentPendingReview": 5
+    "sourceSilentPendingReview": 4
   },
   "stableIdAudit": {
     "migrationRegister": "data/dacia/reference/cnd-id-migrations.csv",
@@ -154,7 +152,6 @@
     "openIds": [
       "vd-borroczyn-production-witness",
       "vd-carta-rubra-claim-review",
-      "vd-drobeta-ptolemy",
       "vd-hiatus-witness-review",
       "vd-honterus-impression",
       "vd-honterus-orientation",

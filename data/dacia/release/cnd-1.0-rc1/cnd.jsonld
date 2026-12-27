@@ -760,26 +760,26 @@
         "source_lon": ""
       },
       {
-        "attestation_class": "source_silent",
+        "attestation_class": "variant",
         "attestation_id": "att-0035",
         "confidence": "low",
-        "language": "",
+        "language": "grc",
         "last_verified": "",
-        "locator": "pending",
-        "locator_type": "none",
-        "name_normalized": "",
-        "name_original": "",
-        "name_transliterated": "",
+        "locator": "III.8.10; ed. Stückelberger and Graßhoff (Basel 2006), pp. 316-317",
+        "locator_type": "section",
+        "name_normalized": "Drobeta",
+        "name_original": "Δρουφηγίς",
+        "name_transliterated": "Druphegis",
         "normalization_method": "llm_assisted",
-        "note": "The catalogue survives complete and no entry matches securely. See vd-drobeta-ptolemy.",
+        "note": "Vaticanus Graecus 191 alone reads Δρουβητίς (Drubetis); the main manuscripts read Δρουφηγίς. The match with Drobeta rests on that one reading: the edition gives no modern site.",
         "place_id": "plc-drobeta",
         "review_date": "",
         "review_state": "raw",
         "reviewer": "",
-        "script": "",
+        "script": "grek",
         "source_id": "src-ptolemy-geographia",
-        "source_lat": "",
-        "source_lon": ""
+        "source_lat": "44.5",
+        "source_lon": "47.75"
       },
       {
         "attestation_class": "variant",
@@ -6190,7 +6190,7 @@
         "review_state": "normalized",
         "reviewer": "",
         "rights_statement": "public_domain",
-        "scope": "A coordinate catalogue of Dacia between the Tisia the Danube and the Hierasus; towns and tribes only",
+        "scope": "A coordinate catalogue of Dacia between the Tibiskos the Danube and the Hierasus; towns and tribes only",
         "short_title": "Ptolemaeus",
         "source_family": "coordinate_catalogue",
         "source_id": "src-ptolemy-geographia",
@@ -6552,6 +6552,15 @@
         "note": "Captured from this project's own exhibition, not from the witness.",
         "transcription_id": "tr-0032",
         "verbatim": "Kolozsvar"
+      },
+      {
+        "attestation_id": "att-0035",
+        "capture_method": "from_edition",
+        "capture_source": "Stückelberger and Graßhoff (Basel 2006), p. 316",
+        "captured_on": "2026-12-27",
+        "note": "Read from a scan of the edition. Its bracketed variant from Vaticanus Graecus 191 is Δρουβητίς.",
+        "transcription_id": "tr-0035",
+        "verbatim": "Δρουφηγίς"
       },
       {
         "attestation_id": "att-0036",
