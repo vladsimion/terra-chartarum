@@ -173,12 +173,12 @@ rejects Borsa's order: [part 1](https://real-j.mtak.hu/18357/10/GeK_2014_9-10.pd
   explaining. No reply to Plihál has been found.
 - **What all three share:** the complete copy was not printed at Basel in 1532, although it says so.
 
-**Recommendation: change the verdict from "verify" to "accept"** once a person has read p. 1829. The edition
-question does not affect it.
+**Verdict: accept.** The author accepted it on 27 December 2026. The edition question does not affect it.
 
-### Wording for the author to approve
+### Wording approved by the author
 
-No essay text has changed. The rows are in `src/content/essays/dacia.mdx`.
+Approved on 27 December 2026 and applied in `src/content/essays/dacia.mdx` as v1.10. "Now" is the wording before
+that change.
 
 | Place                 | Now                                                                       | Proposed                                                                                                                                                                                                                                             |
 | --------------------- | ------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -191,12 +191,18 @@ No essay text has changed. The rows are in `src/content/essays/dacia.mdx`.
 | NOMINA, reading       | "German over Hungarian over Romanian - the Saxon order of speech"         | "German names for the towns; the Romanians only as a label"                                                                                                                                                                                          |
 | SILENTIVM, reading    | "little withheld; this is a portrait, not a dossier"                      | "a portrait of one people's country; the others stand at its edge"                                                                                                                                                                                   |
 
-The scores for LITTERAE (4.5), NOMINA (4) and SILENTIVM (1) need the author's judgement again. RASVRA stays 0: a
-selection is not an erasure that is shown. The Find can stand.
+The scores for LITTERAE (4.5), NOMINA (4) and SILENTIVM (1) are unchanged; the author has not given new ones. RASVRA
+stays 0: a selection is not an erasure that is shown. The Find stands.
+
+v1.10 also changed what the new wording contradicted: the open question about the holder, the list of
+repositories, and "the single surviving print" in test pit 1. It added four source notes, none marked `checked`.
+The author then asked for two leftover phrases to be fixed: "dense to the edges" (stela V) is now "dense where the
+Saxons lived", and "a single fragile fragment" (stratum VIII) is now "one complete sheet and four fragments".
 
 **Still open**
 
-- A person to read p. 1829.
+- New scores for LITTERAE, NOMINA and SILENTIVM, if the author wants them.
+- The copy of p. 1829 the author read, and the date, so that the essay's note can be marked `checked`.
 - The National Széchényi Library's view of the two editions. The question to ask is now "Borsa or Plihál?"
 - Bartos-Elekes in full.
 
