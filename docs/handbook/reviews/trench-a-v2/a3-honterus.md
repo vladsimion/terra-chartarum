@@ -109,12 +109,14 @@ named there):
 - **The count differs.** It finds 231 settlement names, plus 27 with a variant, on what it calls the second
   edition. That is probably the complete copy (see below). Quote neither 231 nor the reviewer's 219 without
   its source.
-- **It has the two editions the wrong way round,** as far as we can tell. It calls the complete copy the second
-  edition and the fragments the first. Borsa, whom it cites, says the reverse.
+- **It puts the fragments first and the complete copy second.** Borsa, whom it cites, says the reverse. Plihál
+  (2014) argues for the study's order: see the section of 27 December. An earlier version of this sheet
+  called the study's order wrong; that was premature.
 - **Lazarus 1528 is the frame** of Honterus's map, stated as certain.
 - **_Blechis dörfel_ and _Blechischfeld_** are listed as regional names, not as settlements.
 
-**The surviving complete copy was probably printed at Brașov in 1539.** Gedeon Borsa, "Die beiden Ausgaben
+**Borsa's view: the surviving complete copy is the first edition, printed at Brașov in 1539.** This is disputed
+(see 27 December). Gedeon Borsa, "Die beiden Ausgaben
 der 'Chorographia Transylvaniae' von Johannes Honter", _Zeitschrift für Siebenbürgische Landeskunde_ (1988),
 pp. 150-160 ([online](https://www.mek.oszk.hu/03300/03301/html/bgkvti_1/bgki0115de.htm)), read in full by AI.
 The page names no author; the ELTE study gives the book it belongs to as Borsa's.
@@ -129,11 +131,74 @@ The page names no author; the ELTE study gives the book it belongs to as Borsa's
 - **For the essay:** "a single print of 1532" survives needs rewording. The blocks are of 1532; this impression
   is probably later. The library has still to be asked.
 
-**Still to read:** _The History of Cartography_, vol. 3, ch. 61, pp. 1829-1830
-([PDF](https://press.uchicago.edu/books/HOC/HOC_V3_Pt2/HOC_VOLUME3_Part2_chapter61.pdf)). A summary says that it
-gives the 219 German names and cites the letter of 1549. Bartos-Elekes is also unread.
+## Added 27 December 2026 (KAN-563; read by AI, to be confirmed)
 
-The verdict stays "verify", and no essay text changed.
+**_The History of Cartography_ confirms the reviewer's lead.** Zsolt G. Török, "Renaissance Cartography in
+East-Central Europe, ca. 1450-1650", vol. 3, part 2, ch. 61, pp. 1828-1832
+([PDF](https://press.uchicago.edu/books/HOC/HOC_V3_Pt2/HOC_VOLUME3_Part2_chapter61.pdf)). On p. 1829:
+
+- "The 219 place-names on the map, given in German", with many settlement signs that have no name.
+- Honterus "represented only the German population of the region". Some settlements with Hungarian majorities
+  are included.
+- The Romanian population is "consistently symbolized only in generic terms: _Blechisdörfer_ (villages of the
+  Vlach) and _Blechisfeld_ (field of the Vlach)".
+- "The map's silence is clearly ideological." Török cites the letter of 1549 for this.
+
+"Given in German" is a simplification. The sheet also has Latin names, and Plihál (2014, part 2, p. 13) finds
+Latin or Hungarian forms outside the Saxon areas.
+
+**Bartos-Elekes supports the density and the Lazarus base.** Only the abstract was read: "Digital analyses
+concerning Honter's map", _Acta Geodaetica et Geophysica Hungarica_ 45, no. 1 (2010), pp. 3-8
+([record](https://real.mtak.hu/82228/)). Settlements are "remarkably" denser in the Saxon districts, whose
+mapping the abstract calls Honterus's main purpose. It supposes that Lazarus's map, or a similar one, was the base.
+
+**The order of the two editions is disputed.** Katalin Plihál, in _Geodézia és Kartográfia_ 66 (2014),
+rejects Borsa's order: [part 1](https://real-j.mtak.hu/18357/10/GeK_2014_9-10.pdf), nos. 9-10, pp. 7-14, and
+[part 2](https://real-j.mtak.hu/18357/11/GeK_2014_11-12.pdf), nos. 11-12, pp. 11-18.
+
+|                         | Borsa 1988                      | Plihál 2014                        |
+| ----------------------- | ------------------------------- | ---------------------------------- |
+| Four fragments          | Second edition, about 1546-1548 | First edition, Basel, 1532         |
+| Complete copy, Budapest | First edition, Brașov, 1539     | Second edition, Brașov, after 1546 |
+
+- **Plihál's reasons:**
+  - The Brașov paper mill, whose mark is in the complete copy, began work only in 1546.
+  - Münster's map of Transylvania (Basel, 1540) has names that the complete copy lacks in print.
+  - The fragments place some towns more accurately.
+  - The verses and the dedication suit Honterus's later years as a reformer.
+- **Plihál sees no usable watermark on the fragments.** Borsa reported one.
+- **Török (2007) sides with neither in full.** That chapter keeps the fragments as the second edition, but its text also
+  puts the complete copy's paper after the mill's founding in 1546. The caption says "after 1539".
+- **Not settled:** Borsa found the same watermark in a Brașov book of 1539. If the mill began in 1546, that needs
+  explaining. No reply to Plihál has been found.
+- **What all three share:** the complete copy was not printed at Basel in 1532, although it says so.
+
+**Recommendation: change the verdict from "verify" to "accept"** once a person has read p. 1829. The edition
+question does not affect it.
+
+### Wording for the author to approve
+
+No essay text has changed. The rows are in `src/content/essays/dacia.mdx`.
+
+| Place                 | Now                                                                       | Proposed                                                                                                                                                                                                                                             |
+| --------------------- | ------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Stela V, body         | "hundreds of names, German foremost, with Hungarian and Romanian beneath" | "some two hundred names, German foremost, with Latin and Hungarian forms among them. The Saxon districts are thick with them. The Romanians have no named village, only two labels: _Blechisdörfer_, Vlach villages, and _Blechisfeld_, Vlach field" |
+| Stela V, introduction | "A single known print survives, likely in Budapest"                       | "One complete print survives, in Budapest. It keeps the date 1532, but was printed later, at Brașov"                                                                                                                                                 |
+| Stela V, Nota         | "A single print of 1532 is known to survive"                              | "One complete print survives, with four fragments of another edition; which came first is disputed"                                                                                                                                                  |
+| LITTERAE, verdict     | "three peoples' names on one woodcut; Saxon first"                        | "one people named in full, another by seat, a third by a label"                                                                                                                                                                                      |
+| RASVRA, verdict       | "nothing suppressed inside the ring"                                      | "no erasure shown; the silence is in what was chosen"                                                                                                                                                                                                |
+| Stratum VIII          | "evenly spread to the mountain ring, trilingual inclusions throughout"    | "densest in the Saxon districts and thinner towards the ring"                                                                                                                                                                                        |
+| NOMINA, reading       | "German over Hungarian over Romanian - the Saxon order of speech"         | "German names for the towns; the Romanians only as a label"                                                                                                                                                                                          |
+| SILENTIVM, reading    | "little withheld; this is a portrait, not a dossier"                      | "a portrait of one people's country; the others stand at its edge"                                                                                                                                                                                   |
+
+The scores for LITTERAE (4.5), NOMINA (4) and SILENTIVM (1) need the author's judgement again. RASVRA stays 0: a
+selection is not an erasure that is shown. The Find can stand.
+
+**Still open**
+
+- A person to read p. 1829.
+- The National Széchényi Library's view of the two editions. The question to ask is now "Borsa or Plihál?"
+- Bartos-Elekes in full.
 
 ## What closes the item
 
