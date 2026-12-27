@@ -198,7 +198,8 @@ stays 0: a selection is not an erasure that is shown. The Find stands.
 
 v1.10 also changed what the new wording contradicted: the open question about the holder, the list of
 repositories, and "the single surviving print" in test pit 1. It added four source notes.
-The author read p. 1829 in the publisher's PDF on 27 December 2026, so v1.11 marks that note `checked`; the other three are not.
+The author read p. 1829 in the publisher's PDF on 27 December 2026, so v1.11 marks that note `checked`. The author read Borsa, and nos. 11-12 of Plihál, the same day; v1.12 marks both. The note on
+Bartos-Elekes is not checked.
 The author then asked for two leftover phrases to be fixed: "dense to the edges" (stela V) is now "dense where the
 Saxons lived", and "a single fragile fragment" (stratum VIII) is now "one complete sheet and four fragments".
 
