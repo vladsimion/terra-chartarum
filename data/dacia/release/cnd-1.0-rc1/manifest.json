@@ -35,7 +35,7 @@
       {
         "creator": "Constantin Cantacuzino, stolnic; printed by Chrysanthos",
         "id": "src-cantacuzino-wallachia",
-        "repository": "BnF Paris",
+        "repository": "British Library, Maps *44170(1)",
         "title": "Map of Wallachia"
       },
       {
@@ -233,7 +233,7 @@
     "data/dacia/reference/cnd-v1-qa.json": "87edcbeaeffc5f5eb88bb64be7b2fd24c84196d8150681a54f5ebc6155d4d1ed",
     "data/dacia/reference/cnd-v1-release.json": "095a857ea0140559741828d513847f2511107083fad3f0f844cb119a6e488761",
     "data/dacia/reference/verification-debt.csv": "bb0358aba45baf645b7010b2dc7bd27fe8d8880d16de25da3226bb8bb7ddc914",
-    "data/dacia/sources.csv": "915d607cfcf7f710db2c1eb1194ed910c2a199801d206ccda88e07c70d4db123",
+    "data/dacia/sources.csv": "60b0c0111521a3bf4b5e6f51e16a959e7559ac987012707f9e9ddcb629f6f7bb",
     "data/dacia/transcriptions.csv": "2f07182d8bcc2074c9074b11d891237f1833ed35292c76f5e8611ae3fb83d407"
   },
   "knownLimits": [
@@ -289,8 +289,8 @@
       "sha256": "49eaa7a5b8101d7bcea69b5f1cf9e7fca8927383484b9083cac3c4d5e3ef076c"
     },
     "data/dacia/release/cnd-1.0-rc1/cnd.jsonld": {
-      "bytes": 311858,
-      "sha256": "40d80f23752ea5b460cceac0300a158f2e47bbbecc17e09cd092185912788aae"
+      "bytes": 311875,
+      "sha256": "9553de816eaa2cf16586504bec7017fc84284e6c5eb2937c5c6dd1dddb787bc4"
     },
     "data/dacia/release/cnd-1.0-rc1/name-use-edges.csv": {
       "bytes": 7897,
@@ -321,12 +321,12 @@
       "sha256": "5f4d5476fc3afd75514233841896ef8e403dcee9c207ca5bc79b1678a29a23e7"
     },
     "data/dacia/release/cnd-1.0-rc1/sources.csv": {
-      "bytes": 23878,
-      "sha256": "92813c4660c492c25cee9b6b3c940bf6e89cfdf805d17e9e628b547b0fe22c32"
+      "bytes": 23897,
+      "sha256": "f505b85a4c01a25b43a7ba3d96cc9350a41bdf1881e154c3a356282ecbf66ec9"
     },
     "data/dacia/release/cnd-1.0-rc1/sources.parquet": {
-      "bytes": 16598,
-      "sha256": "31e2f0132a976e71d34b241ee2fb86ba0e6bcf0db42961916a563064798b9a6f"
+      "bytes": 16606,
+      "sha256": "6f2b45d52a1a8bd6d079f15256dc8395b992698d50ea1fd12165acbad5fd312f"
     },
     "data/dacia/release/cnd-1.0-rc1/transcriptions.csv": {
       "bytes": 22579,

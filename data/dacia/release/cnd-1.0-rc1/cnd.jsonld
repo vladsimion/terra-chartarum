@@ -5680,7 +5680,7 @@
         "edition_state": "1700 printing; a 1718 reduction follows",
         "normalization_method": "llm_assisted",
         "note": "Known partly through the 1718 reduction.",
-        "repository": "BnF Paris",
+        "repository": "British Library, Maps *44170(1)",
         "repository_object_id": "",
         "review_date": "",
         "review_state": "normalized",
@@ -5692,7 +5692,7 @@
         "source_id": "src-cantacuzino-wallachia",
         "title": "Map of Wallachia",
         "trench_a_stela": "VII",
-        "witness": "A handful of copies",
+        "witness": "One known copy",
         "year_from": "1700",
         "year_to": "1700"
       },
