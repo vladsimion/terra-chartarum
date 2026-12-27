@@ -191,18 +191,19 @@ that change.
 | NOMINA, reading       | "German over Hungarian over Romanian - the Saxon order of speech"         | "German names for the towns; the Romanians only as a label"                                                                                                                                                                                          |
 | SILENTIVM, reading    | "little withheld; this is a portrait, not a dossier"                      | "a portrait of one people's country; the others stand at its edge"                                                                                                                                                                                   |
 
-The scores for LITTERAE (4.5), NOMINA (4) and SILENTIVM (1) are unchanged; the author has not given new ones. RASVRA
+Three scores were judged again in v1.11, on 27 December 2026. The author accepted the AI's advice on the direction.
+NOMINA goes from 4 to 2.5 and SILENTIVM from 1 to 2.5, the AI's numbers, from the 2.5 anchor of each scale. LITTERAE
+goes from 4.5 to 3.5: the author asked for 3 or 3.5, and the AI chose 3.5 by comparison with the other maps. RASVRA
 stays 0: a selection is not an erasure that is shown. The Find stands.
 
 v1.10 also changed what the new wording contradicted: the open question about the holder, the list of
-repositories, and "the single surviving print" in test pit 1. It added four source notes, none marked `checked`.
+repositories, and "the single surviving print" in test pit 1. It added four source notes.
+The author read p. 1829 in the publisher's PDF on 27 December 2026, so v1.11 marks that note `checked`; the other three are not.
 The author then asked for two leftover phrases to be fixed: "dense to the edges" (stela V) is now "dense where the
 Saxons lived", and "a single fragile fragment" (stratum VIII) is now "one complete sheet and four fragments".
 
 **Still open**
 
-- New scores for LITTERAE, NOMINA and SILENTIVM, if the author wants them.
-- The copy of p. 1829 the author read, and the date, so that the essay's note can be marked `checked`.
 - The National Széchényi Library's view of the two editions. The question to ask is now "Borsa or Plihál?"
 - Bartos-Elekes in full.
 
