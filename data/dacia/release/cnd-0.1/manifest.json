@@ -213,8 +213,8 @@
     "data/dacia/name-use-edges.csv": "fd92b5651b7686b07951924f50fbd18c091abdbb9bc47744a6d7c0f0f3740d7a",
     "data/dacia/name-uses.csv": "5f0011e5ff640532808c2a60b35f67bc9fcfc261ea3a32adc54cc4319607b18b",
     "data/dacia/places.csv": "f5d57caae97ec4721bab6a364b75eddfabea4a433063e7dec0af04742460c70f",
-    "data/dacia/reference/verification-debt.csv": "bb0358aba45baf645b7010b2dc7bd27fe8d8880d16de25da3226bb8bb7ddc914",
-    "data/dacia/sources.csv": "60b0c0111521a3bf4b5e6f51e16a959e7559ac987012707f9e9ddcb629f6f7bb",
+    "data/dacia/reference/verification-debt.csv": "69995e16edd98ba09806d99621cb8bca312381180f7f7c1e025d1da0e5c42b7e",
+    "data/dacia/sources.csv": "171d31021a93b6c7b25d2a422eeea16ac0f81b4312e09cdbdf16e6c8a2cdf641",
     "data/dacia/transcriptions.csv": "2f07182d8bcc2074c9074b11d891237f1833ed35292c76f5e8611ae3fb83d407"
   },
   "kind": "pilot_research_release",
@@ -234,10 +234,6 @@
     {
       "id": "vd-honterus-impression",
       "statement": "The single known print is recorded as 'likely Budapest'; the holding institution is not confirmed."
-    },
-    {
-      "id": "vd-honterus-orientation",
-      "statement": "The orientation of the 1532 Honterus Chorographia resists verification and is marked uncertain rather than asserted."
     },
     {
       "id": "vd-in-manibus-essay-claims",
@@ -283,8 +279,8 @@
       "sha256": "49eaa7a5b8101d7bcea69b5f1cf9e7fca8927383484b9083cac3c4d5e3ef076c"
     },
     "data/dacia/release/cnd-0.1/cnd.jsonld": {
-      "bytes": 311882,
-      "sha256": "a2f9c2076962d5aca7019d13126fb25d5e48e13dd7bebaf4d3723c01d26adb8b"
+      "bytes": 311872,
+      "sha256": "34e89d5c8b0f6a69f98290ca0b0032da6440ff0cc0e25fcca152dd824a704df6"
     },
     "data/dacia/release/cnd-0.1/name-use-edges.csv": {
       "bytes": 7897,
@@ -311,12 +307,12 @@
       "sha256": "6f252f8b643cc9e2a7c0ca93ad30f6b61d306fb25134c5922216d43c23d1d3d9"
     },
     "data/dacia/release/cnd-0.1/sources.csv": {
-      "bytes": 23897,
-      "sha256": "f505b85a4c01a25b43a7ba3d96cc9350a41bdf1881e154c3a356282ecbf66ec9"
+      "bytes": 23887,
+      "sha256": "9c707110a9960d766c4078554e5308ca5929c06d2d44e2b628c52e2e0f31941b"
     },
     "data/dacia/release/cnd-0.1/sources.parquet": {
-      "bytes": 16606,
-      "sha256": "6f2b45d52a1a8bd6d079f15256dc8395b992698d50ea1fd12165acbad5fd312f"
+      "bytes": 16602,
+      "sha256": "7dcda9d146387caa9aa48f52c364436b229045b889415cd52b06d2b7166e8a54"
     },
     "data/dacia/release/cnd-0.1/transcriptions.csv": {
       "bytes": 22579,
@@ -376,7 +372,7 @@
     },
     "src/data/dacia/generated/programme.json": {
       "bytes": 12549,
-      "sha256": "70a59a3bfc61c3d4ad92ffff6323fca9a1f1bff20d89dc4438b522872a72ad5a"
+      "sha256": "4891bb6dba933dd0332f61848135096af81bf95a6c2de3a3b54da18ed4d14c00"
     },
     "src/data/dacia/generated/trench-a.json": {
       "bytes": 11567,
