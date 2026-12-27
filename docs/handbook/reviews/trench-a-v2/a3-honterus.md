@@ -196,11 +196,12 @@ stays 0: a selection is not an erasure that is shown. The Find stands.
 
 v1.10 also changed what the new wording contradicted: the open question about the holder, the list of
 repositories, and "the single surviving print" in test pit 1. It added four source notes, none marked `checked`.
+The author then asked for two leftover phrases to be fixed: "dense to the edges" (stela V) is now "dense where the
+Saxons lived", and "a single fragile fragment" (stratum VIII) is now "one complete sheet and four fragments".
 
 **Still open**
 
 - New scores for LITTERAE, NOMINA and SILENTIVM, if the author wants them.
-- Two phrases that no longer fit: "dense to the edges" (stela V) and "a single fragile fragment" (stratum VIII).
 - The copy of p. 1829 the author read, and the date, so that the essay's note can be marked `checked`.
 - The National Széchényi Library's view of the two editions. The question to ask is now "Borsa or Plihál?"
 - Bartos-Elekes in full.
