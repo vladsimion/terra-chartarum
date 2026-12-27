@@ -37,7 +37,8 @@ const open = ESSAY.slice(ESSAY.indexOf('\nstillOpen:'), ESSAY.indexOf('\nchangel
 // Decided with the author: the essay's text gives these no cause or no source yet,
 // and "Still open" says so. Take a stone off its list when it gains one.
 const CAUSE_OPEN = ['cantemir', 'russia', 'szathmari', 'secret'];
-const UNCITED_ERASURE = ['josephine', 'russia', 'secret', 'satellite'];
+const UNCITED_ERASURE = ['josephine', 'russia', 'satellite'];
+const CITED_ERASURE = ['secret'];
 
 describe('the blanks and erasures on the wall', () => {
   it('reads all thirteen stones, six Readings each', () => {
@@ -59,14 +60,16 @@ describe('the blanks and erasures on the wall', () => {
     },
   );
 
-  it('scores RASVRA above 0 only on the stones listed as still to be cited', () => {
+  it('scores RASVRA above 0 only on the stones listed as cited or still to be cited', () => {
     const scored = stones.filter((s) => s.reading.RASVRA!.score > 0).map((s) => s.id);
-    expect(scored).toEqual(UNCITED_ERASURE);
+    expect(scored.filter((id) => !CITED_ERASURE.includes(id))).toEqual(UNCITED_ERASURE);
+    expect(scored).toEqual(expect.arrayContaining(CITED_ERASURE));
   });
 
   it('lists both gaps under "Still open"', () => {
     expect(open).toMatch(/Four VACAT verdicts name no cause yet: Cantemir, the Russian/);
-    expect(open).toMatch(/Four RASVRA verdicts cite no source yet: the Josephine survey 4\.5/);
+    expect(open).toMatch(/Three RASVRA verdicts cite no source yet: the Josephine survey 4\.5/);
+    expect(open).toMatch(/The secret century's RASVRA 4\.5 rests on/);
   });
 
   it('repeats the stones’ scores in the Collatio', () => {
