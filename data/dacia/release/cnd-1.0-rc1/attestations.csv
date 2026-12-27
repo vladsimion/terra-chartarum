@@ -33,7 +33,7 @@ att-0031,plc-napoca,src-iosephina-survey,alternative,Klausenburg,latn,de,,Klause
 att-0032,plc-napoca,src-iosephina-survey,alternative,Kolozsvar,latn,hu,,Kolozsvar,none,pending,,,medium,raw,llm_assisted,,,,Hungarian name printed beside the German on the same sheet.
 att-0033,plc-napoca,src-russian-staff-1835,extra_muros,,,,,,none,pending,,,high,raw,llm_assisted,,,,Beyond the Russian survey.
 att-0034,plc-napoca,src-szathmari-charta,extra_muros,,,,,,none,pending,,,high,raw,llm_assisted,,,,North of the Charta.
-att-0035,plc-drobeta,src-ptolemy-geographia,source_silent,,,,,,none,pending,,,low,raw,llm_assisted,,,,The catalogue survives complete and no entry matches securely. See vd-drobeta-ptolemy.
+att-0035,plc-drobeta,src-ptolemy-geographia,variant,Δρουφηγίς,grek,grc,Druphegis,Drobeta,section,"III.8.10; ed. Stückelberger and Graßhoff (Basel 2006), pp. 316-317",47.75,44.5,low,raw,llm_assisted,,,,Vaticanus Graecus 191 alone reads Δρουβητίς (Drubetis); the main manuscripts read Δρουφηγίς. The match with Drobeta rests on that one reading: the edition gives no modern site.
 att-0036,plc-drobeta,src-tabula-peutingeriana,variant,Drubetis,latn,la,,Drobeta,none,pending,,,medium,raw,llm_assisted,,,,First station north of the river on the Lederata road.
 att-0037,plc-drobeta,src-hereford-mappa,source_silent,,,,,,none,pending,,,medium,raw,llm_assisted,,,,The crossing survives only in the authors.
 att-0038,plc-drobeta,src-vesconte-portolan,extra_muros,,,,,,none,pending,,,high,raw,llm_assisted,,,,Far upstream of any pilot's chart.

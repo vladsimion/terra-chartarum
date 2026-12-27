@@ -3,6 +3,10 @@
     {
       "amendedOn": "2026-12-24",
       "note": "The ten editorially placed sites listed on 2026-08-25 now carry Pleiades representative points, compared and chosen by Vlad Simion. No place or attestation was promoted."
+    },
+    {
+      "amendedOn": "2026-12-27",
+      "note": "att-0035 is no longer a silence. Ptolemy III.8.10 lists Druphegis, or Drubetis in Vaticanus Graecus 191 (ed. Stückelberger and Graßhoff, Basel 2006, pp. 316-317). It stays raw, at low confidence."
     }
   ],
   "candidate": "cnd-1.0-rc1",
@@ -11,7 +15,7 @@
     "editorialReconstructionPlaceIds": [],
     "lowConfidenceAttestationIds": ["att-0005", "att-0035", "att-0044"],
     "rightsUnknownSourceIds": ["src-secret-century", "src-teleki-ethnographic-map-1920"],
-    "sourceSilentAttestationIds": ["att-0003", "att-0014", "att-0025", "att-0035", "att-0037"]
+    "sourceSilentAttestationIds": ["att-0003", "att-0014", "att-0025", "att-0037"]
   },
   "performedBy": {
     "kind": "machine_assisted",

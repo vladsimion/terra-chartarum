@@ -8,7 +8,7 @@ ex-att-mapped-unlabelled,attestation_class,mapped_unlabelled,illustrative,,,,"A 
 ex-att-extra-muros,attestation_class,extra_muros,trench_a,plc-ulpia-traiana-sarmizegetusa,src-cantacuzino-wallachia,,"The map covers Wallachia; Hațeg country is outside its declared scope.",source_silent
 ex-att-extra-muros-scope,attestation_class,extra_muros,trench_a,plc-ulpia-traiana-sarmizegetusa,src-vesconte-portolan,,"A portolan's scope is the coastline; inland silence is scope, not omission.",source_silent
 ex-att-source-silent,attestation_class,source_silent,trench_a,plc-ulpia-traiana-sarmizegetusa,src-hereford-mappa,,"The mappa mundi covers the region and still does not name it.",extra_muros
-ex-att-source-silent-unid,attestation_class,source_silent,trench_a,plc-drobeta,src-ptolemy-geographia,,"The catalogue survives complete and no entry can securely be matched.",survival_unknown
+ex-att-source-silent-unid,attestation_class,source_silent,trench_a,plc-napoca,src-hereford-mappa,,The mappa mundi survives complete and no legend on it names this town.,survival_unknown
 ex-att-not-applicable,attestation_class,not_applicable,illustrative,,,,"A town founded in 1833 cannot be absent from a 1716 map; the question does not arise.",source_silent
 ex-att-survival-unknown,attestation_class,survival_unknown,trench_a,plc-ulpia-traiana-sarmizegetusa,src-honterus-chorographia,,"One impression is known and cannot be consulted; the question stays open.",source_silent
 ex-att-reconstructed,attestation_class,reconstructed,trench_a,plc-apulum,src-ortelius-parergon,Apulum,"An antiquarian restores the legion town to a modern sheet from the authors.",exact

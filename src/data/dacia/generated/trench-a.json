@@ -70,7 +70,7 @@
           "region": "oltenia"
         }
       ],
-      "silences": 6
+      "silences": 5
     },
     {
       "attestations": 13,
@@ -293,7 +293,7 @@
         "reviewState": "raw"
       },
       "shortTitle": "Ptolemaeus",
-      "silences": 1,
+      "silences": 0,
       "sourceFamily": "coordinate_catalogue",
       "sourceId": "src-ptolemy-geographia",
       "stela": "ptolemy",
