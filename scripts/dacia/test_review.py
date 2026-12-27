@@ -266,8 +266,9 @@ def test_blocked_surfaces_open_debt_that_blocks_no_gate(dataset, capsys):
         fieldnames = list(reader.fieldnames or [])
         rows = list(reader)
 
-    target = rows[0]["debt_id"]
-    rows[0]["blocks"] = ""
+    orphan = next(row for row in rows if row["status"] == "open")
+    target = orphan["debt_id"]
+    orphan["blocks"] = ""
     with path.open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=fieldnames)
         writer.writeheader()
