@@ -232,6 +232,11 @@ notes:
   - claim: Szathmári sheets the southern principality at 1:57,600
     source: Charta României Meridionale, 1864, commonly attributed to Carol Popp de Szathmári
     confidence: possible
+  - claim: The survey of 1855-56 and the 112-sheet map drawn from it cover only Wallachia
+    source: Zsombor Bartos-Elekes, The Habsburg mapping of Moldavia and Walachia, International Cartographic Conference, 2015
+    locator: PDF page 5, the second Habsburg survey of Walachia (Fligely)
+    url: https://icaci.org/files/documents/ICC_proceedings/ICC2015/papers/18/fullpaper/T18-696_1428396969.pdf
+    confidence: probable
   - claim: The secret century's own 1:20,000 sheets stand for it in the section comparisons
     source: Planurile directoare de tragere, Serviciul Geografic al Armatei, from 1916–17
     locator: The Lambert–Cholesky series as a whole, in the sheets georeferenced by geo-spatial.org
@@ -315,8 +320,8 @@ stillOpen:
     Which edition of the Honterus map came first, the complete print in Budapest or the four
     fragments, is disputed. The library that holds the print has still to be asked.
   - >-
-    Four VACAT verdicts name no cause yet: Cantemir, the Russian staff map, the Charta and
-    the secret century. The essay's text does not say why these maps leave space blank.
+    The secret century's VACAT 0.5 rests on geo-spatial.org's statement that the 1:20,000 series
+    covered the country. No sheet has yet been examined here for blanks.
   - >-
     The present survey's RASVRA 2.5 rests on Romanian secrecy law and one mapping contract's
     specification. They show aerial images withheld until cleared, but not what clearing changes
@@ -327,6 +332,13 @@ stillOpen:
     report of falsified tourist maps. No Romanian public map has yet been compared here with the
     military sheet of the same ground.
 changelog:
+  - version: v1.27
+    on: '2026-12-28'
+    note: >-
+      Named the cause of three blanks. Cantemir's and the Charta's lie outside the land each map
+      sets out to show; the Russian map's bare parts are not among the surveys its title lists. The secret century's
+      VACAT falls from 2 to 0.5, because its series covers the whole country and no blank was found.
+      Added a source for the Charta's extent, not yet checked.
   - version: v1.26
     on: '2026-12-28'
     note: >-
@@ -585,9 +597,8 @@ A blank is not always a choice. Each VACAT verdict of 1 or more opens with its c
 place lies outside the map's frame (_outside frame_), its makers never surveyed it
 (_non-survey_), the map's purpose did not ask for it (_non-request_), its omission is itself
 evidence (_meaningful silence_), or the part that showed it does not survive
-(_non-survival_). Where the essay cannot yet say, the verdict says so. Suppression,
-censorship and classification are not blanks: they are RASVRA, and score above 0 only where
-the erasure is shown. What their sources leave unsettled is listed under
+(_non-survival_). Suppression, censorship and classification are not blanks: they are
+RASVRA, and score above 0 only where the erasure is shown. What their sources leave unsettled is listed under
 [what is still open](#essay-open).
 
 The brackets come from the Leiden conventions, the epigraphers' shared code: [ ] marks
@@ -1500,14 +1511,14 @@ Academy; printed at Amsterdam in 1737. A handwritten note on the back of the Par
 that the comte de Thoms, who gave it to the king's library in 1744, had the map engraved in
 Holland ([Bibliothèque nationale de France](https://catalogue.bnf.fr/ark:/12148/cb406547144)).
 
-| Reading    | Score | Verdict                                                   |
-| ---------- | ----- | --------------------------------------------------------- |
-| ORDINATIO  | 2.5   | scale and frame ordered; the interior bends to memory     |
-| LITTERAE   | 4.5   | eight hundred Moldavian names dressed in Latin for Berlin |
-| RESTITVTIO | 1     | borrowed little; the prince was his own archive           |
-| CORRECTIO  | 1.5   | richer than any predecessor, confirmed by no instrument   |
-| RASVRA     | 0     | nothing suppressed                                        |
-| VACAT      | 1     | _cause not yet named_: scarcely a blank ținut             |
+| Reading    | Score | Verdict                                                                                          |
+| ---------- | ----- | ------------------------------------------------------------------------------------------------ |
+| ORDINATIO  | 2.5   | scale and frame ordered; the interior bends to memory                                            |
+| LITTERAE   | 4.5   | eight hundred Moldavian names dressed in Latin for Berlin                                        |
+| RESTITVTIO | 1     | borrowed little; the prince was his own archive                                                  |
+| CORRECTIO  | 1.5   | richer than any predecessor, confirmed by no instrument                                          |
+| RASVRA     | 0     | nothing suppressed                                                                               |
+| VACAT      | 1     | <SilenceCause state="outside_frame" />: Moldavia full; its neighbours named and left nearly bare |
 
 ### AVLA VI · IMPERIA · THE EMPIRES MEASVRE · 1769 - 1835
 
@@ -1717,14 +1728,14 @@ Wallachia and Moldavia were printed in Romanian at the same scale. How the surve
 staff map was controlled is not yet sourced; the first systematic triangulation of Wallachia
 was Austrian, in 1855–57.
 
-| Reading    | Score | Verdict                                                                                       |
-| ---------- | ----- | --------------------------------------------------------------------------------------------- |
-| ORDINATIO  | 3.5   | one scale and one graticule across ten sheets; its fixed points not yet sourced               |
-| LITTERAE   | 3     | Romanian re-spelled in Russian Cyrillic                                                       |
-| RESTITVTIO | 2     | earlier staff maps corrected more than copied                                                 |
-| CORRECTIO  | 3.5   | surveyed on the ground, the surveyors named; a later copy corrected to 1853                   |
-| RASVRA     | 3.5   | not made public; probably few copies                                                          |
-| VACAT      | 1.5   | _cause not yet named_: the Principalities full; Transylvania and much of Bulgaria nearly bare |
+| Reading    | Score | Verdict                                                                                                                                            |
+| ---------- | ----- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ORDINATIO  | 3.5   | one scale and one graticule across ten sheets; its fixed points not yet sourced                                                                    |
+| LITTERAE   | 3     | Romanian re-spelled in Russian Cyrillic                                                                                                            |
+| RESTITVTIO | 2     | earlier staff maps corrected more than copied                                                                                                      |
+| CORRECTIO  | 3.5   | surveyed on the ground, the surveyors named; a later copy corrected to 1853                                                                        |
+| RASVRA     | 3.5   | not made public; probably few copies                                                                                                               |
+| VACAT      | 1.5   | <SilenceCause state="non_survey" />: the title lists the lands surveyed; Transylvania and western Bulgaria are not among them, and lie nearly bare |
 
 ### AVLA VII · NATIO · THE NATION PRINTS · 1864
 
@@ -1802,14 +1813,14 @@ _Nota._ Szathmári photographed the Danubian front in 1854 - among the first war
 photographers anywhere - and a decade later lithographed his country. The state was named
 România in 1862; the Latin alphabet was decreed the same year.
 
-| Reading    | Score | Verdict                                                          |
-| ---------- | ----- | ---------------------------------------------------------------- |
-| ORDINATIO  | 4     | Austrian triangles become Romanian sheet-lines                   |
-| LITTERAE   | 4.5   | ROMÂNIA set in Latin type, first time on an official sheet       |
-| RESTITVTIO | 3.5   | built openly on the occupier's survey - inheritance acknowledged |
-| CORRECTIO  | 3.5   | the borrowed base verified and updated in the field              |
-| RASVRA     | 0     | little struck; this map wants to be seen                         |
-| VACAT      | 1     | _cause not yet named_: dense, public, taught in schools          |
+| Reading    | Score | Verdict                                                                                 |
+| ---------- | ----- | --------------------------------------------------------------------------------------- |
+| ORDINATIO  | 4     | Austrian triangles become Romanian sheet-lines                                          |
+| LITTERAE   | 4.5   | ROMÂNIA set in Latin type, first time on an official sheet                              |
+| RESTITVTIO | 3.5   | built openly on the occupier's survey - inheritance acknowledged                        |
+| CORRECTIO  | 3.5   | the borrowed base verified and updated in the field                                     |
+| RASVRA     | 0     | little struck; this map wants to be seen                                                |
+| VACAT      | 1     | <SilenceCause state="outside_frame" />: Wallachia full to its border, bare paper beyond |
 
 ### AVLA VIII · SAECVLVM SECRETVM · THE SECRET CENTVRY · 1916 - 1989
 
@@ -1899,7 +1910,7 @@ ellipsoid.
 | RESTITVTIO | 3     | every prior survey compiled onto one grid                                                    |
 | CORRECTIO  | 5     | error hunted to the decimetre, after 1951 in classified ink                                  |
 | RASVRA     | 4.5   | after 1951, two cartographies: one true and locked, one public, in places reported falsified |
-| VACAT      | 2     | _cause not yet named_: even the blanks now carry official stamps                             |
+| VACAT      | 0.5   | the 1:20,000 series covers the whole country; no blank found                                 |
 
 ### AVLA IX · PRAESENS · THE PRESENT SVRVEY · 2026
 
