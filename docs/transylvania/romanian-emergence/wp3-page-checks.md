@@ -74,3 +74,31 @@ The author takes these as the Mureș, Olt, Timiș and Criș. What stays open is 
 - **`hf-0008`:** Ptolemy's Tibiskos is Dacia's western boundary, where the Tisza runs. The row is already marked contested, so it stays `possible`.
 - **`hf-0017`:** the charter does not say which of the three rivers called Criș it means.
 - **Herodotus's year:** the title page of this copy has no date. The library catalogue gives "[1908]".
+
+## What scholars say about which river
+
+Read by AI on 28 December 2026 in the publishers' own open copies, starting from links the author sent. No person has checked these citations, and no
+rating changes because of them.
+
+- **Alexandru Vulpe,** "Herodotus and the Scythian Problem in Romania", _Dacia_ N.S. LVI (2012), 47-75,
+  [open PDF](https://daciajournal.ro/pdf/dacia_2012/art03.pdf):
+  - **One name, four sources (p. 56).** The Marisia is "none other than the Herodotean Μάρις, which became the Μάρισος in Strabo (VII, 3, 13), the
+    Marisia in Jordanes … and Μορήσης in Constantine Porphyrogenitus". That covers `hf-0010`, `hf-0011`, `hf-0004` and `hf-0001`.
+  - **Herodotus's Maris is disputed, by a minority (pp. 56-58).** "Most researchers have identified Μάρις as being the Mureş." Against: Hasdeu (1873,
+    pp. 185-193) made it the Olt, and István Ferenczi (1971, p. 27) thought the Mureș "not entirely certain". Vulpe keeps the Mureș: if it is not
+    the Mureș, "there is no point in searching for it elsewhere".
+  - **Grisia (p. 56)** is "most likely" one of the Criș rivers: `hf-0005`.
+- **Bence Fehér,** "The Cities of the Iazygians", _Acta Classica Univ. Scient. Debreceniensis_ XLVII (2011), 173-186,
+  [open PDF](https://ojs.lib.unideb.hu/classica/article/download/8023/7302/14742), p. 176: Ptolemy's Tibiskos is "highly self-contradictory". The
+  mouth is the Timiș (after Müller) or, in Fehér's view, perhaps the Krassó (Caraș); the source is "unambiguously" that of the Tisza. This supports
+  keeping `hf-0008` contested.
+- **Laurențiu Nistorescu,** "O atestare documentară a Timișoarei de acum 13 secole",
+  [open PDF](https://www.diacronia.ro/indexing/details/A32109/pdf), notes 27-29: in the Ravenna Cosmographer's list, which cites Jordanes, Tibisia is
+  the Timiș. This supports `hf-0006`.
+- **University of Debrecen,** ["Latin nyelvű víznevek a magyarországi oklevelekben"](https://mnhp.unideb.hu/kutatasi_segedletek/mhntort/vizn3.htm):
+  in charters _Morisium_ is the Latin form of the Maros and _Morus_ the Hungarian one; _Crisius_ is the Latin form of the Körös. This supports
+  `hf-0015`, `hf-0016` and `hf-0017`, but does not say which Criș. `hf-0016` is therefore probably a Hungarian name in a Latin text;
+  `form_language` records the text, so it stays `la`.
+
+**Not found:** a study of Jordanes's Aluta (`hf-0007`). **Not opened:** the _Argesis_ 10 (2001) article and the paperzz copy of a "Revue d'archéologie
+et d'histoire ancienne LVI", whose sites refuse automated visits. By its title the second is probably the _Dacia_ volume above.
