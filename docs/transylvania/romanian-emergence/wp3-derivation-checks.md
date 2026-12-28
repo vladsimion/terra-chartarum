@@ -67,9 +67,9 @@ AI added these on 28 December 2026, and the author confirmed both on 28 December
 | `hd-0015` | Drăganu | through Slavic | [p. 240](https://archive.org/download/draganu-nicolae-romanii-in-veacurile-ix-xiv-pe-baza-toponimiei-si-a-onomasticei_202508/Draganu%2C%20Nicolae%20-%20Romanii%20In%20Veacurile%20Ix-Xiv%20Pe%20Baza%20Toponimiei%20Si-A%20Onomasticei.pdf#page=240) | V.-bg. _\*Čьrna_ > _Cerna_ […] a dat în românește în mod normal _Cerna_ |
 | `hd-0016` | Kniezsa | through Slavic | [p. 64](https://adatbank.ro/html/alcim_pdf8457.pdf#page=38)                                                                                                                                                                                           | A román név a szlávból való                                             |
 
-They do not appear on `/river-names/` yet: the page shows a river only when it has a checked form.
+The page shows a river only when it has a checked form, which the Cerna now has.
 
-**A dated form to check: `hf-0042`, _Zerna_, 18 September 1739.** Article V of the Treaty of Belgrade names the river in Latin: "a rivo Zerna, a Meadea defluente", the stream flowing down from Mehadia. It is printed in Wenck, _Codex iuris gentium recentissimi_ I (1781), [p. 334](https://archive.org/details/fridaugguilwenck13wenc/page/n353/mode/1up), and dated on [p. 359](https://archive.org/details/fridaugguilwenck13wenc/page/n378/mode/1up). AI read it on 28 December 2026; no person has checked it. Once it is checked, the Cerna and both rows above appear on `/river-names/`.
+**A dated form: `hf-0042`, _Zerna_, 18 September 1739.** Article V of the Treaty of Belgrade names the river in Latin: "a rivo Zerna, a Meadea defluente", the stream flowing down from Mehadia. It is printed in Wenck, _Codex iuris gentium recentissimi_ I (1781), [p. 334](https://archive.org/details/fridaugguilwenck13wenc/page/n353/mode/1up), and dated on [p. 359](https://archive.org/details/fridaugguilwenck13wenc/page/n378/mode/1up). AI read it on 28 December 2026, and the author checked it on 28 December 2026 and rated it `secure`. So the Cerna and both rows above appear on `/river-names/`.
 
 **Nothing earlier found yet.** AI searched the machine-read text of all three volumes of Pesty's _A szörényi bánság és Szörény vármegye története_ on 28 December 2026.
 

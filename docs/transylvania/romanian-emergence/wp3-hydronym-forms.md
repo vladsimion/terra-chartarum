@@ -239,7 +239,8 @@ Points weighed in the ratings:
 - [x] Decide on release: the author approved publishing the river names on 28 December 2026. The derivations followed the same day, once their pages were checked.
 - [x] Choose how to publish: a page with a table for each river, `/river-names/` (28 December 2026).
 - [x] Check slices 7 and 8 on the page (`hf-0026` to `hf-0041`), name each river and rate it: done on 28 December 2026.
-- [ ] Check `hf-0042`, _Zerna_ (1739), the first dated form of the Cerna, with the [check sheet](./wp3-derivation-checks.md), and rate it.
+- [x] Check `hf-0042`, _Zerna_ (1739), the first dated form of the Cerna: done by the author on 28 December 2026, rated `secure`.
+- [ ] Look for an earlier form of the Cerna, for example in Ortvay 1882.
 
 **Needs WP1 first**
 
