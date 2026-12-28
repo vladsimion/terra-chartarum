@@ -14,7 +14,7 @@ Atlas, cited by an essay or shown to readers.
 | -------------- | ------- | ------------------------------------------ | ------------------------------------------------------------- |
 | Princely seats | KAN-554 | 89 intervals, 169 charters                 | One prince is attested holding court at one seat over a span  |
 | Vlach mentions | KAN-558 | 14 mentions, 15 passages                   | One source places the Vlachs, or Romance speech, at one place |
-| River names    | KAN-559 | 17 forms, 14 derivations with 14 citations | One source writes a river's name in one form, at one date     |
+| River names    | KAN-559 | 21 forms, 14 derivations with 14 citations | One source writes a river's name in one form, at one date     |
 | Printing       | KAN-595 | 6 editions, 4 printers, 18 citations       | One edition was made at one place, by one printer             |
 | Corridors      | KAN-596 | 5 corridors, 18 citations                  | A route joined these places, in this order                    |
 
@@ -151,7 +151,8 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
   the towns coordinates from a cited source: no mention has a located place yet.
 - **River names.** The Someș has its first forms, of 1231 and 1236. Check on the page the
   six charter forms and the six derivations by Kniezsa and Paliga that AI added on 24 December 2026.
-  Still wanted: medieval forms of the Olt and the Timiș, and the derivations by Melich, Kiss,
+  The Olt has four, of 1211 to 1291, added on
+  28 December 2026 from page images, also to be checked. Still wanted: medieval forms of the Timiș, and the derivations by Melich, Kiss,
   Ivănescu and Schramm. Decide whether the Maris,
   the Marisos and Jordanes's Aluta are contested identifications.
 - **Printing network (KAN-598).** All 18 citations are verified. The 1544 catechism rests

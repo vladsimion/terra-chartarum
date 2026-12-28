@@ -113,7 +113,7 @@ checked a page, so every locator is `pending` and every row is `possible`.
 | `hf-0017` | Criș  | Crisium  | 1234 | VI, p. 548      | In a confirmation of 1243                   |
 
 - `hf-0013` is the best witness for the Someș: it is the only one of the six printed from the original.
-- **None for the Olt or the Timiș.** Kniezsa dates Hungarian _Alt_ from 1211 and _Olt_ from 1233, but no charter with either was read.
+- **None for the Timiș.** The Olt had none either until slice 5, below.
 - _Zamus_ (1297) and an ancient _Samum_ (CIL III 7633, of 239) are cited by Kniezsa, p. 31. They are leads: neither edition could be opened.
 
 **Derivations:**
@@ -134,6 +134,24 @@ checked a page, so every locator is `pending` and every row is `possible`.
 - **Leads, not evidence:** Paliga reports that Ivănescu (1980, pp. 72-73) has _Mureș_ direct and _Someș_ through Slavic, and that
   Kiss (1980) has all the pre-Roman names through Slavic or Hungarian.
 - Kniezsa is no longer behind the bot check: [an open text](https://adatbank.ro/html/alcim_pdf8457.pdf) keeps his page numbers.
+
+## Slice 5 (28 December 2026): the Olt in charters
+
+Four forms from G. D. Teutsch and Fr. Firnhaber, _Urkundenbuch zur Geschichte Siebenbürgens_ I (Vienna, 1857),
+[on the Internet Archive](https://archive.org/details/bub_gb_o8BWZw9iip8C). AI read them on the page images, not only in the
+machine-read text. No person has checked them, so every locator is `pending` and every row is `possible`.
+
+| Row       | Form | Date | Charter and page | Words                                    |
+| --------- | ---- | ---- | ---------------- | ---------------------------------------- |
+| `hf-0018` | Alt  | 1211 | X, p. 9          | "ubi aqua defluit, que vocatur Alt"      |
+| `hf-0019` | Alt  | 1223 | XXIII, p. 24     | "incipiens a fluuio Alt"                 |
+| `hf-0020` | Olth | 1233 | LIV, p. 56       | "Lothur vocata, que fluit ad aquam Olth" |
+| `hf-0021` | Olth | 1291 | CLXX, p. 167     | "iuxta fluvium Olth existentes"          |
+
+- **They match Kniezsa's dates:** _Alt_ from 1211 and _Olt_ from 1233. Four charters are too few to show when one spelling gave way to the other.
+- **How each charter survives was not checked.** A spelling may belong to a later copy. Look for this in Zimmermann and Werner's edition.
+- **Lead:** a grant of 1222 (p. 18) has _Alt_ again and names the Mureș as _Mors_. It has no row.
+- **The Timiș still has no form.** A search of the machine-read text of this volume and of nine volumes of Wenzel found none naming the river.
 
 ## Still to do
 
