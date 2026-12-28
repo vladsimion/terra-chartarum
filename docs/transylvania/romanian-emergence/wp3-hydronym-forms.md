@@ -141,16 +141,19 @@ Four forms from G. D. Teutsch and Fr. Firnhaber, _Urkundenbuch zur Geschichte Si
 [on the Internet Archive](https://archive.org/details/bub_gb_o8BWZw9iip8C). AI read them on the page images, not only in the
 machine-read text. No person has checked them, so every locator is `pending` and every row is `possible`.
 
-| Row       | Form | Date | Charter and page | Words                                    |
-| --------- | ---- | ---- | ---------------- | ---------------------------------------- |
-| `hf-0018` | Alt  | 1211 | X, p. 9          | "ubi aqua defluit, que vocatur Alt"      |
-| `hf-0019` | Alt  | 1223 | XXIII, p. 24     | "incipiens a fluuio Alt"                 |
-| `hf-0020` | Olth | 1233 | LIV, p. 56       | "Lothur vocata, que fluit ad aquam Olth" |
-| `hf-0021` | Olth | 1291 | CLXX, p. 167     | "iuxta fluvium Olth existentes"          |
+| Row       | Form | Date | Charter and page | Words                                    | How the charter survives, says the edition |
+| --------- | ---- | ---- | ---------------- | ---------------------------------------- | ------------------------------------------ |
+| `hf-0018` | Alt  | 1211 | X, p. 9          | "ubi aqua defluit, que vocatur Alt"      | In a copy of 1279 (p. XIX)                 |
+| `hf-0019` | Alt  | 1223 | XXIII, p. 24     | "incipiens a fluuio Alt"                 | The original (p. XXV)                      |
+| `hf-0020` | Olth | 1233 | LIV, p. 56       | "Lothur vocata, que fluit ad aquam Olth" | In a confirmation of 1265 (p. XXXIII)      |
+| `hf-0021` | Olth | 1291 | CLXX, p. 167     | "iuxta fluvium Olth existentes"          | The original (p. LXIX)                     |
 
 - **They match Kniezsa's dates:** _Alt_ from 1211 and _Olt_ from 1233. Four charters are too few to show when one spelling gave way to the other.
-- **How each charter survives was not checked.** A spelling may belong to a later copy. Look for this in Zimmermann and Werner's edition.
-- **Lead:** a grant of 1222 (p. 18) has _Alt_ again and names the Mureș as _Mors_. It has no row.
+- **The two first dates rest on copies.** 1211 and 1233 may show the spelling of 1279 and 1265. By this edition, the earliest original here
+  with _Alt_ is of 1223, and with _Olth_ of 1291. Zimmermann and Werner's later edition has not been checked.
+- **Leads, without rows:** a grant of 1222 (XVIII, p. 18) has _Alt_ again and names the Mureș as _Mors_. A grant of 20 August 1252
+  (LXVIII, p. 70) has _Olth_ twice, and places the land Zek "inter terras Olahorum de Kircz, Saxonum de Barassu, et terras Siculorum de Sebus".
+  The second also belongs in the Vlach charters register.
 - **The Timiș still has no form.** A search of the machine-read text of this volume and of nine volumes of Wenzel found none naming the river.
 
 ## Still to do
