@@ -101,3 +101,12 @@ Gefe D. Antonio de Riviere, en compañia de otros Ingenieros subalternos": he ha
 2. Ask the Centro Geográfico del Ejército for its reproduction terms. None were found.
 3. In the 2018 atlas, see how Tous Meliá divides the work between De Lisle and Hernández, and whether he knows Bonito's letter.
 4. At the Archivo General Insular, ask for the 2018 atlas. It was presented there.
+
+## Update, 28 December 2026
+
+Read by AI in the author's PDF of Tous Meliá, _Fuerteventura a través de la cartografía [1507-1899]_ (La Laguna, 2017).
+
+- **Date: 1742 or 1743, not 1745.** On 6 September 1742 Claudio de Lisle signed a payment for the boat that had helped him to survey the island (p. 50).
+- **Makers:** de Lisle, with Manuel Hernández taking part (p. 50).
+- **The sheet is photographed** on pp. 51, 53 and 54. The drawing on p. 52 is a modern copy. The atlas credits the Centro Geográfico del Ejército, Madrid (Can 47, p. 59). The image is not cleared for this site.
+- **Coello:** the atlas says that he used mainly this survey (p. 11), but prints his own note, which names mainly Webb and Berthelot (p. 164). It says that his small inset maps are reductions of the survey's.

@@ -42,17 +42,19 @@ If one of these falls, the conclusion changes. Sources and pages are in the essa
 | K4  | Notaries of the same years name inland places that his map leaves out                         | Probable   |
 | K5  | Torriani and Casola describe the interior because of who might land                           | Probable   |
 | K6  | Sanson's map of 1656 has the two strongholds of the chronicle and no Betancuria               | Probable   |
-| K7  | Those names come from the book of 1630, directly or through another map                       | Possible   |
+| K7  | Those names come from the book of 1630, probably through Du Val's map of 1653                 | Possible   |
 | K8  | The survey was ordered before the attacks of 1740                                             | Probable   |
 | K9  | López's map draws partly on that survey, and has villages, roads and ravines inland           | Probable   |
 | K10 | Ruiz wants the defence in the centre and lists the inhabited places                           | Probable   |
 
 ### K7: the competing explanations
 
-| Explanation                             | For it                                                                                                 | What would weaken it                                 |
-| --------------------------------------- | ------------------------------------------------------------------------------------------------------ | ---------------------------------------------------- |
-| Sanson used the book                    | Printed in Paris in 1630. Both names on p. 138, one spelt _Richerocque_. It has the wall and the palms | A map with both names that is older than the book    |
-| He copied an earlier map, not yet found | Common practice. The harbour names come from another source in any case                                | A search of maps from before 1656 that finds nothing |
+| Explanation               | For it                                                                                                                       | What would weaken it                           |
+| ------------------------- | ---------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| Through Du Val, 1653      | His map has both names and the others on Sanson's island. Tous Meliá says that he had consulted _Le Canarien_ (atlas, p. 38) | A different common source for both maps        |
+| Sanson also used the book | Printed in Paris in 1630. It has the wall, which cannot be seen on Du Val's map                                              | A map with the bar that is older than Sanson's |
+
+**Changed on 28 December 2026.** Du Val's map answers the question that stood here: a map from before 1656 with both names. The names have still to be checked on the original.
 
 ## The main secondary sources and their bias
 
