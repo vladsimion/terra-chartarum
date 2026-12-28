@@ -185,7 +185,7 @@ The rating covers which river is meant, not the spelling.
 
 ## Slice 7 (28 December 2026): the Criș
 
-`hf-0017` does not say which Criș it means. Claude found two forms that seem to. **No person has checked these pages**, so both are `pending` and `possible`.
+`hf-0017` does not say which Criș it means. Claude found two forms that seem to. The author checked both on 28 December 2026; they are `verified` and `secure`.
 
 | Row       | Form              | Date | Edition and page                                                                                                                          | Which Criș                                    |
 | --------- | ----------------- | ---- | ----------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------- |
@@ -196,7 +196,7 @@ A false lead: _Erdélyi okmánytár_ III, no. 229 (1344, "ad Keresum amnem") is 
 
 ## Slice 8 (28 December 2026): five more rivers
 
-The author chose the Tisa, Prut, Siret, Argeș and Cerna. Claude read these forms; **no person has checked them**, so all are `pending` and `possible`.
+The author chose the Tisa, Prut, Siret, Argeș and Cerna. Claude read these forms, and the author checked them all on 28 December 2026. Rated `secure`: `hf-0028`, `hf-0031`, `hf-0035`, `hf-0038` and `hf-0039`. Rated `possible`: `hf-0040` and `hf-0041` (the Argeș). The rest are `probable`. AI proposed the ratings, and the author accepted them with the check.
 
 | Row       | River | Form     | Date          | Page                                                                                                                                                                                                      |
 | --------- | ----- | -------- | ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -215,7 +215,7 @@ The author chose the Tisa, Prut, Siret, Argeș and Cerna. Claude read these form
 | `hf-0040` | Argeș | Ὀρδησσός | c. 440–425 BC | the same Herodotus page, l. 24                                                                                                                                                                            |
 | `hf-0041` | Argeș | Аргїиши  | 1388          | DRH B I, no. 9, [p. 26](https://archive.org/download/arhive_documente_privind_istoria_romaniei/Documenta-Romaniae-Historica-Seria-B-%C5%A2ara-Romaneasc%C4%83-Volumul-1-1247-1500.pdf#page=86)            |
 
-Points to weigh when rating them:
+Points weighed in the ratings:
 
 - **Argeș.** The 1388 words, "на Аргїиши", could also mean the town, and the charter survives only as a register copy. Herodotus's Ordessos rests on Paroń (2021, p. 30).
 - **Siret.** No study that identifies Ptolemy's Hierasos is cited yet. Herodotus's Araros, which Paroń takes as the Siret, has no row.
@@ -238,7 +238,7 @@ Points to weigh when rating them:
 - [x] Choose the further rivers: Tisa, Prut, Siret, Argeș and Cerna (28 December 2026).
 - [x] Decide on release: the author approved publishing the river names on 28 December 2026. The derivations stay held until their pages are checked.
 - [x] Choose how to publish: a page with a table for each river, `/river-names/` (28 December 2026).
-- [ ] Check slices 7 and 8 on the page (`hf-0026` to `hf-0041`), name each river and rate it.
+- [x] Check slices 7 and 8 on the page (`hf-0026` to `hf-0041`), name each river and rate it: done on 28 December 2026.
 - [ ] Find a dated form of the Cerna.
 
 **Needs WP1 first**

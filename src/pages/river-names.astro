@@ -10,15 +10,15 @@ const total = shown.reduce((sum, river) => sum + river.forms.length, 0);
 
 <PortalLayout
   title="River names"
-  description="How dated sources wrote the names of the rivers of Transylvania and its neighbours, with the page each form was read on."
+  description="How dated sources wrote the names of the rivers of Transylvania, the Banat, Wallachia and Moldavia, with the page each form was read on."
 >
   <section class="shell rivers">
     <header class="rivers-head">
       <p class="eyebrow">Sources</p>
       <h1>River names in dated sources</h1>
       <p class="lede">
-        {total} written forms of {shown.length} river names in Transylvania and the Banat. Each was checked
-        against the page it is printed on.
+        {total} written forms of {shown.length} river names in Transylvania, the Banat, Wallachia and
+        Moldavia. Each was checked against the page it is printed on.
       </p>
       <p>
         The rating says how sure it is that the source means this river. It does not rate the
@@ -90,8 +90,8 @@ const total = shown.reduce((sum, river) => sum + river.forms.length, 0);
         <section class="river" aria-labelledby="in-preparation">
           <h2 id="in-preparation">In preparation</h2>
           <p>
-            {waiting.map((river) => river.name).join(', ')}. No form of these names has been checked
-            on the page yet.
+            {waiting.map((river) => river.name).join(', ')}. We have not yet found and checked a
+            form of the name in a dated source.
           </p>
         </section>
       )
