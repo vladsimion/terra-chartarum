@@ -201,6 +201,19 @@ const PLATES = [
     fallback: 'jpeg',
     widths: [640, 1120],
   },
+  // Du Val and Sanson side by side; phones get the stacked version.
+  {
+    essay: 'fuerteventura-from-sea-to-land',
+    file: 'du-val-sanson.jpg',
+    fallback: 'jpeg',
+    widths: [1120, 2200],
+  },
+  {
+    essay: 'fuerteventura-from-sea-to-land',
+    file: 'du-val-sanson-stacked.jpg',
+    fallback: 'jpeg',
+    widths: [640, 1120],
+  },
   // The two Homann maps side by side; phones get the stacked version.
   {
     essay: 'counting-from-the-edge-of-the-world',
