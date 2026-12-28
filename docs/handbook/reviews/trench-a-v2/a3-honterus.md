@@ -228,7 +228,7 @@ Saxons lived", and "a single fragile fragment" (stratum VIII) is now "one comple
   - As a hypothesis ("avansăm ipoteza"), the second place from the left might be Ulpia Traiana, because its front could have the shape of
     an amphitheatre.
   - Note 20 confirms that the reference to Sarmisgethusa is on Sambucus's map, which it calls inspired by Honterus's.
-- **Decided:** `source_silent`, and _absent_ in the essay's test pit 1 (v1.22), with the hypothesis in the note. The row is `normalized`
+- **Decided:** `source_silent`, and _absent_ in the essay's test pit 1 (v1.23), with the hypothesis in the note. The row is `normalized`
   until `src-honterus-chorographia` is reviewed. `mapped_unlabelled` would need
   the sign to be identified, and the article only suggests it from the sign's shape.
 
