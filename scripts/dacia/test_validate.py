@@ -262,9 +262,18 @@ def test_v1_qa_exclusions_enumerate_every_sensitive_record(dataset):
 
 
 def test_publishable_attestation_may_not_reference_open_debt(dataset):
+    # The citation is written here, not borrowed from a live row: a live debt can
+    # be resolved, and the rule must still be tested when it is.
     def mutate(rows):
-        find(rows, "attestation_id", "att-0005")["review_state"] = "approved"
+        row = find(rows, "attestation_id", "att-0005")
+        row["review_state"] = "approved"
+        row["note"] = "See vd-test-open."
 
+    def open_debt(rows):
+        row = find(rows, "debt_id", "vd-vicina-site")
+        rows.append({**row, "debt_id": "vd-test-open", "status": "open"})
+
+    edit(dataset, "verification_debt", open_debt)
     edit(dataset, "attestations", mutate)
     refuses("publishable att-0005 references open verification debt")
 

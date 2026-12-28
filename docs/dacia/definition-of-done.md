@@ -82,7 +82,8 @@ The register opens with four items inherited from Trench A, which already marks
 these claims uncertain rather than asserting them: the orientation of the 1532
 Honterus Chorographia; the repository of its single known impression, recorded
 only as "likely Budapest"; whether Drobeta can be matched to an entry in
-Ptolemy's catalogue; and the unsettled site of Vicina.
+Ptolemy's catalogue; and the unsettled site of Vicina. The first three are now resolved: the print is in the National
+Széchényi Library, Budapest, RMK III 296.
 
 The rule is that debt is recorded where it can block something. A verification
 question that blocks nothing is either resolved or it is not really a question.
