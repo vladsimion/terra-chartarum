@@ -10,7 +10,7 @@
     },
     {
       "amendedOn": "2026-12-28",
-      "note": "att-0005 moves from the low-confidence list to the silences. Vlad Simion chose source_silent: the Honterus print letters the district Hazek and does not name the town. It is not reviewed, because its source record is not. att-0131 and att-0132 were added at normalized."
+      "note": "att-0005 moves from the low-confidence list to the silences. Vlad Simion chose source_silent: the Honterus print letters the district Hazek and does not name the town. It is not reviewed, because its source record is not. att-0131 and att-0132 were added, and Vlad Simion checked both against the sheet; they are reviewed, not approved."
     }
   ],
   "candidate": "cnd-1.0-rc1",

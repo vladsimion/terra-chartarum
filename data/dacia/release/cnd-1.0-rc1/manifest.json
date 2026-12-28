@@ -1,6 +1,5 @@
 {
   "blockers": [
-    "human_scholarly_review_not_recorded",
     "no_publishable_attestations"
   ],
   "counts": {
@@ -225,16 +224,16 @@
     "status": "deferred"
   },
   "inputs": {
-    "data/dacia/attestations.csv": "2a76675ae9c83330cd254819dd91389000c9e9e1184c9e7489a05608a52bad33",
+    "data/dacia/attestations.csv": "0b9907370af20dd4cd0d494a60d287dc390532868472fa2d3dd7416738b0c871",
     "data/dacia/name-use-edges.csv": "fd92b5651b7686b07951924f50fbd18c091abdbb9bc47744a6d7c0f0f3740d7a",
     "data/dacia/name-uses.csv": "5f0011e5ff640532808c2a60b35f67bc9fcfc261ea3a32adc54cc4319607b18b",
     "data/dacia/places.csv": "f5d57caae97ec4721bab6a364b75eddfabea4a433063e7dec0af04742460c70f",
     "data/dacia/reference/cnd-id-migrations.csv": "d8c4866a8df5db0d02b433bfaa692dad2b246f057658e92e4e074cc468027e5d",
-    "data/dacia/reference/cnd-v1-qa.json": "43677b5be5131db512a27af27dc582c58aea18a2a011b6bd3e307d2665d969c5",
+    "data/dacia/reference/cnd-v1-qa.json": "07a4b66790eea8db7b7c9c0cce1fd07ee5a09ed2b8a97a808d5f57fd14a8de72",
     "data/dacia/reference/cnd-v1-release.json": "095a857ea0140559741828d513847f2511107083fad3f0f844cb119a6e488761",
     "data/dacia/reference/verification-debt.csv": "39006f3d94979fbce3f08e0587573743ab4f8968acc66b6667a78d36e1925d71",
     "data/dacia/sources.csv": "e392de16f3aa894b46ded186b4d6a159c8afcf16ba9731bc273bb242069b879a",
-    "data/dacia/transcriptions.csv": "a129cd55038e8fe38f4626664a7af69028800fec4eee05c80de4169fb536872b"
+    "data/dacia/transcriptions.csv": "a4e57f0ad826ed9852b30610b1483e41f40a4f175d54927a40325cdbf111be48"
   },
   "knownLimits": [
     {
@@ -269,20 +268,20 @@
       "sha256": "f02168571c8a41dc645bee6a93a6f1722d2c665dfc421c7630edf29361b8c0f2"
     },
     "data/dacia/release/cnd-1.0-rc1/atlas-research.geojson": {
-      "bytes": 170492,
-      "sha256": "94f19cae8d6002f9411ccadd9eb3b061b1904ad7454552862140e35a4677cfe5"
+      "bytes": 170488,
+      "sha256": "9a15328eb65eafefaefb42d6b9851e532c8837b3d688562076e207b8d391ba59"
     },
     "data/dacia/release/cnd-1.0-rc1/attestations.csv": {
-      "bytes": 37563,
-      "sha256": "2a76675ae9c83330cd254819dd91389000c9e9e1184c9e7489a05608a52bad33"
+      "bytes": 37621,
+      "sha256": "0b9907370af20dd4cd0d494a60d287dc390532868472fa2d3dd7416738b0c871"
     },
     "data/dacia/release/cnd-1.0-rc1/attestations.parquet": {
-      "bytes": 10423,
-      "sha256": "5f16f39c046c632b3e430ba92cdf4ce4df34c1ac4a57c71746fad1fcfdfd475d"
+      "bytes": 10493,
+      "sha256": "1dee6e8c27b07c8c1a714661bf38698585d585a6b22578d272b10370cc7498a8"
     },
     "data/dacia/release/cnd-1.0-rc1/cnd.jsonld": {
-      "bytes": 315573,
-      "sha256": "0bdf072a6ae4c538f8c595a5fa53cda50c1874cbd9133d6cf3c46de1ec731198"
+      "bytes": 315677,
+      "sha256": "351a36478b36ce9b3b8cfc5e4c355bbdec3de0afd79d814db1c453b367077778"
     },
     "data/dacia/release/cnd-1.0-rc1/name-use-edges.csv": {
       "bytes": 7897,
@@ -309,8 +308,8 @@
       "sha256": "6f252f8b643cc9e2a7c0ca93ad30f6b61d306fb25134c5922216d43c23d1d3d9"
     },
     "data/dacia/release/cnd-1.0-rc1/qa.json": {
-      "bytes": 4053,
-      "sha256": "4c518ba3ee87254dc2370b9c5f6532c162b113852970bd80ce7431b600c1f5c6"
+      "bytes": 4010,
+      "sha256": "d964fb1359e958984edd2244ae2730975ee4192d85c9d1cf3d0cb0b2108d2570"
     },
     "data/dacia/release/cnd-1.0-rc1/sources.csv": {
       "bytes": 24185,
@@ -321,12 +320,12 @@
       "sha256": "52dd6032ccd689a1e65c205466486ec432d5227c01218821533284efc65e3f51"
     },
     "data/dacia/release/cnd-1.0-rc1/transcriptions.csv": {
-      "bytes": 23195,
-      "sha256": "c873cd3c3bd4744feabde7ab98b00d64205a4345feaec10c19178b3ee4153d1f"
+      "bytes": 23241,
+      "sha256": "77ba2ba29cadb4db980d63eb0e2bc48324a4a81b6a0fb67b1f3638e390c6a8d9"
     },
     "data/dacia/release/cnd-1.0-rc1/transcriptions.parquet": {
-      "bytes": 3923,
-      "sha256": "7486a309f9e7eed7452f35e6228ac911fb5013bcf45743f5da5370612993ef9e"
+      "bytes": 3945,
+      "sha256": "e3847306721c9933322f65883a611e361b0f1129006abefc5e38b4a50845c70a"
     }
   },
   "release": "cnd-1.0-rc1",
@@ -339,11 +338,12 @@
   "reviews": {
     "attestations": {
       "byState": {
-        "normalized": 84,
-        "raw": 48
+        "normalized": 82,
+        "raw": 48,
+        "reviewed": 2
       },
-      "firstReviewed": null,
-      "lastReviewed": null
+      "firstReviewed": "2026-12-28",
+      "lastReviewed": "2026-12-28"
     },
     "name-use-edges": {
       "byState": {

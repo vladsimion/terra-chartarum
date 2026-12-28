@@ -86,7 +86,8 @@ def test_v1_candidate_is_complete_but_fail_closed():
     assert "required_evidence_regime_missing" not in qa["blockers"]
     assert "hiatus_authority_reconciliation_pending" not in qa["blockers"]
     assert "scholarly_spot_check_not_recorded" not in qa["blockers"]
-    assert "human_scholarly_review_not_recorded" in qa["blockers"]
+    # Cleared on 2026-12-28 by the first two human reviews, att-0131 and att-0132.
+    assert "human_scholarly_review_not_recorded" not in qa["blockers"]
     assert "no_publishable_attestations" in qa["blockers"]
     assert qa["coverage"]["places"]["current"] >= 120
     assert qa["coverage"]["sources"]["current"] >= 25

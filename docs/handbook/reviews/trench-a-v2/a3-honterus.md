@@ -219,7 +219,8 @@ Saxons lived", and "a single fragile fragment" (stratum VIII) is now "one comple
 - **On the fragments:** Borsa says "Hazek" is gone without trace from the recut southern strip.
 - **The phrase "Vallis Hatzag ubi ..." is on Sambucus's map,** not on this one. The sheet in Ortelius 1570
   ([Rumsey 10000.095](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~275308~90048457)) reads "Vallis Hatzag Vbi olim
-  ciuitas Sarmisgethusa." and marks a settlement _Varheli_ above it. They are `att-0132` and `att-0131`.
+  ciuitas Sarmisgethusa." and marks a settlement _Varheli_ above it. They are `att-0132` and `att-0131`,
+  which the author checked against the sheet on 28 December 2026.
 - **A chapter hints otherwise.** D. Măndescu and V. Sîrbu, in _Hidden Landscapes_ (Târgoviște: Cetatea de Scaun, 2022), p. 43,
   offer Honterus 1532 as a possible first record of the town ("if not even"), and quote no label. The passage cites the article below.
 - **The article it cites reads no name either.** M. Radu and I. Lazăr, "Ţara Haţegului în izvoare cartografice, secolele XIV-XVIII",

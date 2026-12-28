@@ -139,7 +139,8 @@ checked a page, so every locator is `pending` and every row is `possible`.
 
 Four forms from G. D. Teutsch and Fr. Firnhaber, _Urkundenbuch zur Geschichte Siebenbürgens_ I (Vienna, 1857),
 [on the Internet Archive](https://archive.org/details/bub_gb_o8BWZw9iip8C). AI read them on the page images, not only in the
-machine-read text. No person has checked them, so every locator is `pending` and every row is `possible`.
+machine-read text. The author confirmed all four in the edition on 28 December 2026, so every locator is `verified`. Every row stays
+`possible` until the author reviews its confidence.
 
 | Row       | Form | Date | Charter and page | Words                                    | How the charter survives, says the edition |
 | --------- | ---- | ---- | ---------------- | ---------------------------------------- | ------------------------------------------ |

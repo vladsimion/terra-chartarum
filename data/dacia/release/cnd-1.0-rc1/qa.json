@@ -17,7 +17,6 @@
     ]
   },
   "blockers": [
-    "human_scholarly_review_not_recorded",
     "no_publishable_attestations"
   ],
   "candidate": "cnd-1.0-rc1",
@@ -136,7 +135,7 @@
   },
   "schemaVersion": 1,
   "scholarlyReview": {
-    "attestationsReviewedOrAbove": 0,
+    "attestationsReviewedOrAbove": 2,
     "capturesFromWitnessOrEdition": 84,
     "lowConfidencePendingReview": 2,
     "publishableAttestations": 0,
