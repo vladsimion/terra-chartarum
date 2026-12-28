@@ -115,22 +115,22 @@ checked a page, so every locator is `pending` and every row is `possible`.
 - **Withdrawn on 28 December 2026:** this note called `hf-0013` the best witness for the Someș. Szentpétery judges its charter a forgery, and that of
   `hf-0012` suspect ([details](wp3-page-checks.md#are-the-charters-genuine)). Slice 6 adds two forms from charters that survive in the original.
 - **None for the Timiș.** The Olt had none either until slice 5, below.
-- _Zamus_ (1297) and an ancient _Samum_ (CIL III 7633, of 239) are cited by Kniezsa, p. 31. They are leads: neither edition could be opened.
+- _Zamus_ (1297) and an ancient _Samum_ (CIL III 7633, of 239) are cited by Kniezsa, pp. 32-33. They are leads: neither edition could be opened.
 
 **Derivations:**
 
 | Row       | River | Path            | Scholar                | Evidence          |
 | --------- | ----- | --------------- | ---------------------- | ----------------- |
-| `hd-0009` | Someș | `via_hungarian` | Kniezsa 1942, p. 32    | `evidence-000263` |
-| `hd-0010` | Mureș | `via_hungarian` | Kniezsa 1942, p. 44    | `evidence-000264` |
-| `hd-0011` | Timiș | `via_hungarian` | Kniezsa 1942, p. 57    | `evidence-000265` |
+| `hd-0009` | Someș | `via_hungarian` | Kniezsa 1942, p. 33    | `evidence-000263` |
+| `hd-0010` | Mureș | `via_hungarian` | Kniezsa 1942, p. 45    | `evidence-000264` |
+| `hd-0011` | Timiș | `via_hungarian` | Kniezsa 1942, p. 58    | `evidence-000265` |
 | `hd-0012` | Mureș | `direct`        | Paliga 1999, pp. 67-68 | `evidence-000266` |
 | `hd-0013` | Someș | `direct`        | Paliga 1999, pp. 69-70 | `evidence-000267` |
 | `hd-0014` | Olt   | `direct`        | Paliga 1999, pp. 69-70 | `evidence-000268` |
 
 - **The two disagree on one point of sound.** Kniezsa holds that an inherited _a_ stays _a_ in Romanian, so _Mureș_ and _Someș_ need an intermediary.
   Paliga holds that the change happened before Romanian, in Thracian, so they do not. Neither row settles this.
-- **Kniezsa has no row for the Criș or the Olt.** He rejects an inherited Romanian name for both (pp. 39-40 and 51-52), but does not
+- **Kniezsa has no row for the Criș or the Olt.** He rejects an inherited Romanian name for both (pp. 40-41 and 52-53), but does not
   say by which path Romanian got it.
 - **Leads, not evidence:** Paliga reports that Ivănescu (1980, pp. 72-73) has _Mureș_ direct and _Someș_ through Slavic, and that
   Kiss (1980) has all the pre-Roman names through Slavic or Hungarian.
@@ -243,7 +243,8 @@ Points weighed in the ratings:
 
 **Needs WP1 first**
 
-- [ ] Read Drăganu's sections in the page images (slice 3): confirm each page, set each locator to `verified`, and decide on `hd-0003` (is it `direct`?) and `hd-0008`.
+- [ ] Check the 14 derivations with the [check sheet](./wp3-derivation-checks.md): confirm each page, set each locator to `verified`, and decide on `hd-0003` (is it `direct`?) and `hd-0008`.
+- [ ] Record what Drăganu (p. 240) and Kniezsa (p. 64) say about the Cerna.
 - [ ] Add the other toponymy studies to the registry (Melich, _A honfoglaláskori Magyarország_; Kniezsa, _Erdély víznevei_; Kiss, _Földrajzi nevek etimológiai szótára_; Schramm, _Eroberer und Eingesessene_; Iordan; Poghirc), then record each derivation they give as an `hd-` row or as further Evidence on an existing row. Drăganu 1933 is done (slice 3). Melich and Kniezsa are in REAL-EOD, which needs a person's browser.
 - [ ] Record the readings of Ptolemy's Tibiskos (`hf-0008`), each as Evidence citing its scholars.
 - [x] Add Herodotus IV.48 (Μάρις) and Strabo VII.3.13 (Μάρισος) from editions whose Greek OCR reads cleanly (slice 2).
