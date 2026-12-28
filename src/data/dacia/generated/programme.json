@@ -42,7 +42,7 @@
       "kind": "trench",
       "label": "Terra Sigillata · Lapidarivm Dacicvm",
       "note": "published before the programme; joins the corpus by migration",
-      "openDebts": 2,
+      "openDebts": 1,
       "room": "border",
       "state": "live"
     },
@@ -399,7 +399,7 @@
     }
   ],
   "generatedBy": "scripts/dacia/build.py",
-  "openDebts": 12,
+  "openDebts": 11,
   "programmeId": "ccd",
   "release": "cnd-0.1",
   "schemaVersion": 1,

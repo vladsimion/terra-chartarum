@@ -83,7 +83,7 @@
       {
         "creator": "Johannes Honterus",
         "id": "src-honterus-chorographia",
-        "repository": "Repository unconfirmed - recorded as likely Budapest",
+        "repository": "National Széchényi Library, Budapest",
         "title": "Chorographia Transylvaniae"
       },
       {
@@ -209,12 +209,12 @@
     ]
   },
   "inputs": {
-    "data/dacia/attestations.csv": "f2c7d2ba2adf078add6e1ea3f958e0cbb8cbb3d6a40d558220f1f2462bb45192",
+    "data/dacia/attestations.csv": "5344fc75deb278661d6a03782c0dafef023bb4b63b3307b001bbe4378d694d9f",
     "data/dacia/name-use-edges.csv": "fd92b5651b7686b07951924f50fbd18c091abdbb9bc47744a6d7c0f0f3740d7a",
     "data/dacia/name-uses.csv": "5f0011e5ff640532808c2a60b35f67bc9fcfc261ea3a32adc54cc4319607b18b",
     "data/dacia/places.csv": "f5d57caae97ec4721bab6a364b75eddfabea4a433063e7dec0af04742460c70f",
-    "data/dacia/reference/verification-debt.csv": "69995e16edd98ba09806d99621cb8bca312381180f7f7c1e025d1da0e5c42b7e",
-    "data/dacia/sources.csv": "8548c7d77b1752f19395c38e7ca3d3d4bfe8ef84d269fa2a56ee81d4b0f83503",
+    "data/dacia/reference/verification-debt.csv": "39006f3d94979fbce3f08e0587573743ab4f8968acc66b6667a78d36e1925d71",
+    "data/dacia/sources.csv": "f6cb92064c1eb845a6863fb21a6b73f242b44bf88dc17f6ba117c93c736758eb",
     "data/dacia/transcriptions.csv": "2f07182d8bcc2074c9074b11d891237f1833ed35292c76f5e8611ae3fb83d407"
   },
   "kind": "pilot_research_release",
@@ -230,10 +230,6 @@
     {
       "id": "vd-hiatus-witness-review",
       "statement": "The KAN-349 timeline is normalized but no witness scope or absence state has been reviewed by a named researcher."
-    },
-    {
-      "id": "vd-honterus-impression",
-      "statement": "The single known print is recorded as 'likely Budapest'; the holding institution is not confirmed."
     },
     {
       "id": "vd-in-manibus-essay-claims",
@@ -271,16 +267,16 @@
   "licence": "CC BY 4.0 for the compiled records; each source carries its own rights_statement.",
   "outputs": {
     "data/dacia/release/cnd-0.1/attestations.csv": {
-      "bytes": 36231,
-      "sha256": "f2c7d2ba2adf078add6e1ea3f958e0cbb8cbb3d6a40d558220f1f2462bb45192"
+      "bytes": 36292,
+      "sha256": "5344fc75deb278661d6a03782c0dafef023bb4b63b3307b001bbe4378d694d9f"
     },
     "data/dacia/release/cnd-0.1/attestations.parquet": {
-      "bytes": 9845,
-      "sha256": "6fdcc90c71087bf8d32496bef7e28af52ade2f86248b4030a82a35b563214f7e"
+      "bytes": 9885,
+      "sha256": "81c10987afc58bbec62936399353cf912709533b31ee6919f80e827ef1110c54"
     },
     "data/dacia/release/cnd-0.1/cnd.jsonld": {
-      "bytes": 311911,
-      "sha256": "30e58a733667b5427d6e8e994d17504bc8c52a3a18c3fa52eba82944b20f18dd"
+      "bytes": 312149,
+      "sha256": "2184c9f9114928a3fac9e39471fc806ea97a736caa630f065810e599c04d9eda"
     },
     "data/dacia/release/cnd-0.1/name-use-edges.csv": {
       "bytes": 7897,
@@ -307,12 +303,12 @@
       "sha256": "6f252f8b643cc9e2a7c0ca93ad30f6b61d306fb25134c5922216d43c23d1d3d9"
     },
     "data/dacia/release/cnd-0.1/sources.csv": {
-      "bytes": 23930,
-      "sha256": "04f77ffb24003089b25c03f54949b17faa570cf9fcb0e293da16625f623ccf06"
+      "bytes": 24113,
+      "sha256": "f87d1bc4d493beec30cef1913ed4e4c6dde5a0b3311338c08f549a3c3ca79941"
     },
     "data/dacia/release/cnd-0.1/sources.parquet": {
-      "bytes": 16626,
-      "sha256": "37398845711ed99874b94d5f8074066249ef24c8f7c15cd4074b8abe02532059"
+      "bytes": 16729,
+      "sha256": "0097287ee3690b5953229d6e2c010d7617cd90352bbc11be672bf451c704e233"
     },
     "data/dacia/release/cnd-0.1/transcriptions.csv": {
       "bytes": 22579,
@@ -372,11 +368,11 @@
     },
     "src/data/dacia/generated/programme.json": {
       "bytes": 12549,
-      "sha256": "4891bb6dba933dd0332f61848135096af81bf95a6c2de3a3b54da18ed4d14c00"
+      "sha256": "d549218567410d1cfa682d235970d1251c7484226cd2b9d715438808434da186"
     },
     "src/data/dacia/generated/trench-a.json": {
-      "bytes": 11567,
-      "sha256": "6b45fb2d20659bbdd41f0b2bac99f3271720060c9894666f76c67f23cfaf3c9f"
+      "bytes": 11553,
+      "sha256": "a44ec462af2c56e57c1b87b4e27d5f1344aff7caf8c4e293abf8f4abd05fb6bd"
     }
   },
   "publicRecords": 0,

@@ -3,7 +3,7 @@ inv-src-ptolemy,source,STONES[ptolemy],Ptolemy · Geographia III.8,,,,migrate,sr
 inv-src-peutinger,source,STONES[peutinger],Tabula Peutingeriana segm. VII–VIII,,,,migrate,src-tabula-peutingeriana,done,data/dacia/sources.csv,KAN-338,Content date and witness date differ; the trench's dating rule migrates with it.
 inv-src-hereford,source,STONES[hereford],Hereford Mappa Mundi,,,,migrate,src-hereford-mappa,done,data/dacia/sources.csv,KAN-338,
 inv-src-vesconte,source,STONES[vesconte],Pietro Vesconte portolan 1311,,,,migrate,src-vesconte-portolan,done,data/dacia/sources.csv,KAN-338,Scope statement is load-bearing for the absence taxonomy.
-inv-src-honterus,source,STONES[honterus],Honterus · Chorographia 1532,,,,migrate,src-honterus-chorographia,done,data/dacia/sources.csv,KAN-338,Repository unconfirmed; carries two verification-debt entries.
+inv-src-honterus,source,STONES[honterus],Honterus · Chorographia 1532,,,,migrate,src-honterus-chorographia,done,data/dacia/sources.csv,KAN-338,"Held at Budapest, RMK III 296; both verification-debt entries are resolved."
 inv-src-ortelius,source,STONES[ortelius],Ortelius · Parergon 1595,,,,migrate,src-ortelius-parergon,done,data/dacia/sources.csv,KAN-338,
 inv-src-cantacuzino,source,STONES[cantacuzino],Cantacuzino · Wallachia 1700,,,,migrate,src-cantacuzino-wallachia,done,data/dacia/sources.csv,KAN-338,
 inv-src-cantemir,source,STONES[cantemir],Cantemir · Moldavia 1716,,,,migrate,src-cantemir-moldavia,done,data/dacia/sources.csv,KAN-338,
