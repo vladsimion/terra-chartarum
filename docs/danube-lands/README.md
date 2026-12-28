@@ -5,7 +5,7 @@ when that repository was archived. They serve two programmes: Wallachia and
 Moldavia (KAN-541) and Transylvania (KAN-540).
 
 **Status: held research. A person has checked only 61 citations: all 18 in the
-printing network, all 18 for the corridors and all 25 river-name forms.** Every other locator is `pending`. Most rows were proposed by AI from
+printing network, all 18 for the corridors and 25 of the 27 river-name forms.** Every other locator is `pending`. Most rows were proposed by AI from
 machine-read (OCR) text. Some dates and the first
 summaries come from general knowledge, as the notes say. Nothing here is drawn on the
 Atlas, cited by an essay or shown to readers.
@@ -14,7 +14,7 @@ Atlas, cited by an essay or shown to readers.
 | -------------- | ------- | ------------------------------------------ | ------------------------------------------------------------- |
 | Princely seats | KAN-554 | 89 intervals, 169 charters                 | One prince is attested holding court at one seat over a span  |
 | Vlach mentions | KAN-558 | 14 mentions, 15 passages                   | One source places the Vlachs, or Romance speech, at one place |
-| River names    | KAN-559 | 21 forms, 14 derivations with 14 citations | One source writes a river's name in one form, at one date     |
+| River names    | KAN-559 | 27 forms, 14 derivations with 14 citations | One source writes a river's name in one form, at one date     |
 | Printing       | KAN-595 | 6 editions, 4 printers, 18 citations       | One edition was made at one place, by one printer             |
 | Corridors      | KAN-596 | 5 corridors, 18 citations                  | A route joined these places, in this order                    |
 
@@ -153,8 +153,8 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
   both charters; two more, of 1308 and 1332, rest on originals. Check on the page the six derivations by Kniezsa and Paliga that AI added on 24 December 2026.
   The Olt has four, of 1211 to 1291, added on
   28 December 2026 from page images. Still wanted: the derivations by Melich, Kiss,
-  Ivănescu and Schramm. All 25 forms are checked and rated;
-  the Maris and Ptolemy's Tibiskos are contested. Still wanted too: a study that argues which river Jordanes's Aluta is.
+  Ivănescu and Schramm. `hf-0001` to `hf-0025` are checked and rated, and `hf-0026` and `hf-0027` (the Criș) are to be checked. The author approved release on 28 December 2026; nothing is published yet.
+  The Maris and Ptolemy's Tibiskos are contested. Still wanted too: a study that argues which river Jordanes's Aluta is.
 - **Printing network (KAN-598).** All 18 citations are verified. The 1544 catechism rests
   on the two documents printed in BRV I. Demény and Demény (1986) also discuss it, but the
   book has not been reached, so it is no longer cited (`evidence-000021`, dropped by the

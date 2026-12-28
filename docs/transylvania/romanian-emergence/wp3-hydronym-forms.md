@@ -183,6 +183,17 @@ The rating covers which river is meant, not the spelling.
   ([PDF p. 379](https://digital.bibliotecaarad.ro/s/monografii/item/150187)), which reprints Pesty and Ortvay, _Oklevelek Temesvármegye_ I (1896),
   pp. 56–59. The 1896 edition is wanted first.
 
+## Slice 7 (28 December 2026): the Criș
+
+`hf-0017` does not say which Criș it means. Claude found two forms that seem to. **No person has checked these pages**, so both are `pending` and `possible`.
+
+| Row       | Form              | Date | Edition and page                                                                                                                          | Which Criș                                    |
+| --------- | ----------------- | ---- | ----------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------- |
+| `hf-0026` | Crysij (genitive) | 1257 | Wenzel VII, no. 335, [pp. 475–476](https://real-eod.mtak.hu/2824/1/1_MHHD_Okmanytarak_Diplomataria_12_ArpadkoriOkmanytar_07.pdf#page=503) | The Crișul Repede, if Thelegd is Tileagd      |
+| `hf-0027` | Crisius           | 1326 | _Erdélyi okmánytár_ II, no. 560, [p. 208](https://real-eod.mtak.hu/16929/1/MolDigiLib_MOLkiadv2_40.pdf#page=210)                          | The Crișul Repede, if Geres is Girișu de Criș |
+
+A false lead: _Erdélyi okmánytár_ III, no. 229 (1344, "ad Keresum amnem") is a forgery, says the edition.
+
 ## Still to do
 
 **For the author**
@@ -194,7 +205,9 @@ The rating covers which river is meant, not the spelling.
 - [x] Rate the confidence of `hf-0022` to `hf-0025`: `secure` (28 December 2026).
 - [ ] Find a study that argues what Jordanes's _Aluta_ is (`hf-0007`). Kovács 2022 takes it as the Olt without argument. It stays `possible` and not contested.
 - [ ] Choose the further rivers for the "6–10" (Danube, Siret, Argeș, Jiu, Cerna, or others).
-- [ ] Decide on release.
+- [x] Decide on release: the author approved publishing the river names on 28 December 2026. The derivations stay held until their pages are checked.
+- [ ] Choose how to publish. No river has a drawn course, so an Atlas layer would show nothing; a page with a table would work.
+- [ ] Check slice 7 on the page (`hf-0026`, `hf-0027`), name each river and rate it.
 
 **Needs WP1 first**
 
