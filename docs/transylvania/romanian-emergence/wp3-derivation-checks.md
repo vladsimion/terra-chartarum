@@ -69,9 +69,11 @@ AI added these on 28 December 2026, and the author confirmed both on 28 December
 
 They do not appear on `/river-names/` yet: the page shows a river only when it has a checked form.
 
-**No dated form of the river found yet.** AI searched the machine-read text of all three volumes of Pesty's _A szörényi bánság és Szörény vármegye története_ on 28 December 2026.
+**A dated form to check: `hf-0042`, _Zerna_, 18 September 1739.** Article V of the Treaty of Belgrade names the river in Latin: "a rivo Zerna, a Meadea defluente", the stream flowing down from Mehadia. It is printed in Wenck, _Codex iuris gentium recentissimi_ I (1781), [p. 334](https://archive.org/details/fridaugguilwenck13wenc/page/n353/mode/1up), and dated on [p. 359](https://archive.org/details/fridaugguilwenck13wenc/page/n378/mode/1up). AI read it on 28 December 2026; no person has checked it. Once it is checked, the Cerna and both rows above appear on `/river-names/`.
+
+**Nothing earlier found yet.** AI searched the machine-read text of all three volumes of Pesty's _A szörényi bánság és Szörény vármegye története_ on 28 December 2026.
 
 - Volume II describes the stream on [p. 43](https://archive.org/details/szrnyibns02pestuoft/page/n46/mode/1up) and gives no old spelling of it.
 - _Csorna_ and _Chorna_, from 1400, are the village on [p. 46](https://archive.org/details/szrnyibns02pestuoft/page/n49/mode/1up), "which without doubt took its name from the Cserna stream". The charters in volume III use the name only for the village and its lords.
 - The Wallachian charters before 1501 (DRH B I) have no Cerna in their machine-read text either. That text is poor for the Cyrillic, so this is weak evidence.
-- Still to try: Ortvay, _Magyarország régi vízrajza_, and the Latin text of the 1739 Treaty of Belgrade. Pesty (vol. I, p. 157) retells in Hungarian its clause about diverting the Cerna.
+- Still to try: Ortvay, _Magyarország régi vízrajza a XIII-ik század végéig_ (1882). AI found no open copy.
