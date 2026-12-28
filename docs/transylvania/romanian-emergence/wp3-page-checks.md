@@ -3,8 +3,17 @@
 **Done.** The author confirmed all 17 forms on the page images on 28 December 2026, so every river-name locator in
 `data/danube-lands/hydronym-forms.csv` is now `verified`. AI had found the pages. Each link opens the scanned page on the Internet Archive.
 
-The author also identified the river for each form on the same day. All 17 agree with the river headings below. Confidence stays `possible` on these
-17 rows until the author rates it.
+The author also identified the river for each form on the same day. All 17 agree with the river headings below. The author then rated all 17.
+
+## Ratings
+
+Set by the author on 28 December 2026. They cover only which river is meant, not the date or whether the charter is genuine.
+
+| Rating     | Rows                                                               |
+| ---------- | ------------------------------------------------------------------ |
+| `secure`   | `hf-0013` to `hf-0016`                                             |
+| `probable` | `hf-0001` to `hf-0006`, `hf-0009`, `hf-0011`, `hf-0012`, `hf-0017` |
+| `possible` | `hf-0007`; `hf-0008` and `hf-0010`, both contested                 |
 
 ## Mureș
 
@@ -67,9 +76,9 @@ The author also identified the river for each form on the same day. All 17 agree
 
 ## Not settled by a page check
 
-The author takes these as the Mureș, Olt, Timiș and Criș. What stays open is whether scholars dispute that, and how sure the rating should be.
+The author takes these as the Mureș, Olt, Timiș and Criș. These doubts are why none of them is rated `secure`.
 
-- **`hf-0010`, `hf-0011`:** both authors have the river reach the Danube, but the Mureș joins the Tisza. Is the identification contested?
+- **`hf-0010`, `hf-0011`:** both authors have the river reach the Danube, but the Mureș joins the Tisza. The author marked `hf-0010` contested.
 - **`hf-0007`:** Jordanes's Aluta divides the Iazyges from the Roxolani. Is it the Olt?
 - **`hf-0008`:** Ptolemy's Tibiskos is Dacia's western boundary, where the Tisza runs. The row is already marked contested, so it stays `possible`.
 - **`hf-0017`:** the charter does not say which of the three rivers called Criș it means.
@@ -77,8 +86,8 @@ The author takes these as the Mureș, Olt, Timiș and Criș. What stays open is 
 
 ## What scholars say about which river
 
-Read by AI on 28 December 2026 in the publishers' own open copies, starting from links the author sent. No person has checked these citations, and no
-rating changes because of them.
+Read by AI on 28 December 2026 in the publishers' own open copies, starting from links the author sent. No person has checked these citations. The
+author set the ratings above with them in view.
 
 - **Alexandru Vulpe,** "Herodotus and the Scythian Problem in Romania", _Dacia_ N.S. LVI (2012), 47-75,
   [open PDF](https://daciajournal.ro/pdf/dacia_2012/art03.pdf):
@@ -102,7 +111,7 @@ rating changes because of them.
 
 - **Herodotus, the Loeb edition** (vol. II, 1921, [on LacusCurtius](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/4C*.html)): its editor
   notes that "None of the rivers in this chapter can be certainly identified". The chapter there is 49, which includes the Maris; Hude prints that
-  sentence as 48.4. This supports marking `hf-0010` contested.
+  sentence as 48.4. This supports the contested mark on `hf-0010`.
 - **Aleksander Paroń,** _The Pechenegs_ (Brill, 2021), p. 30,
   [open PDF](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/21/01/58/48/2021015848/2021015848.pdf#page=43): the Maris is
   "usually identified with modern-day Mureș River". He cites Łowmiański, Piskozub, and Asheri, Lloyd and Corcella.
