@@ -149,12 +149,12 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
 - **Vlach mentions.** The edition of Anonymus is chosen: Endlicher (1849) for
   the Latin and Rady (2009) for the English. Add its rows once the author has confirmed the passages. Fill in `form` from the page. Give
   the towns coordinates from a cited source: no mention has a located place yet.
-- **River names.** The Someș has its first forms, of 1231 and 1236. Check on the page the
-  six charter forms and the six derivations by Kniezsa and Paliga that AI added on 24 December 2026.
+- **River names.** The Someș has two forms, of 1231 and 1236, but Szentpétery doubts
+  both charters, so one from a sound charter is wanted. Check on the page the six derivations by Kniezsa and Paliga that AI added on 24 December 2026.
   The Olt has four, of 1211 to 1291, added on
-  28 December 2026 from page images, also to be checked. Still wanted: medieval forms of the Timiș, and the derivations by Melich, Kiss,
-  Ivănescu and Schramm. Decide whether the Maris,
-  the Marisos and Jordanes's Aluta are contested identifications.
+  28 December 2026 from page images. Still wanted: medieval forms of the Timiș, and the derivations by Melich, Kiss,
+  Ivănescu and Schramm. All 21 forms are checked and rated;
+  the Maris and Ptolemy's Tibiskos are contested. A study of Jordanes's Aluta is still wanted.
 - **Printing network (KAN-598).** All 18 citations are verified. The 1544 catechism rests
   on the two documents printed in BRV I. Demény and Demény (1986) also discuss it, but the
   book has not been reached, so it is no longer cited (`evidence-000021`, dropped by the

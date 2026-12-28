@@ -66,11 +66,11 @@ The two classical forms that slice 1 could not read. Both were found by Claude i
 
 | Row       | River | Form (language of the text) | Source and locator                                                                | Date             |
 | --------- | ----- | --------------------------- | --------------------------------------------------------------------------------- | ---------------- |
-| `hf-0010` | Mureș | Μάρις (grc)                 | Herodotus IV.48.4, Hude 1908 (OCT), vol. 1, l. 5 of its page; `source-000035`     | -0439~ to -0424~ |
+| `hf-0010` | Mureș | Μάρις (grc), **contested**  | Herodotus IV.48.4, Hude 1908 (OCT), vol. 1, l. 5 of its page; `source-000035`     | -0439~ to -0424~ |
 | `hf-0011` | Mureș | Μάρισος (grc)               | Strabo VII.3.13, Kramer 1847, vol. 2, p. 29, l. 8 (Casaubon 304); `source-000036` | 0018~ to 0024~   |
 
 - **The Herodotus page is not read.** The OCR of Hude's text has no page numbers, so the locator gives the chapter, the section by the standard division and the line on its page. A person reads the page number in the images.
-- **Both rivers reach the Danube.** Herodotus has the Maris joining the Ister; Strabo has the Marisos flowing through the Dacians into the Danube. The Mureș joins the Tisza. Neither row is marked `contested`, because the identification with the Mureș is the usual one; whether scholars dispute it is for a person to check, as with Jordanes's _Aluta_.
+- **Both rivers reach the Danube.** Herodotus has the Maris joining the Ister; Strabo has the Marisos flowing through the Dacians into the Danube. The Mureș joins the Tisza. The author marked the Maris `contested` on 28 December 2026, because scholars have disputed it ([sources](wp3-page-checks.md#what-scholars-say-about-which-river)). The Marisos is `probable`.
 - **No variant at Μάρισος.** Kramer's apparatus for that line notes only Δανούβιον in earlier editions. The Μαρίσου conjecture in the same apparatus belongs to VII.5.2 (the Parisos), not to this passage.
 - **Kramer and the year are on the title page:** "Recensuit … Gustavus Kramer", MDCCCXLVII. The Internet Archive record names no editor and says 1844.
 - **The Someș still has no form.** _Samus_ is not in any classical text found here. Its first medieval form (_Zomus_, in Anonymus) waits for the author's choice of edition.
@@ -163,9 +163,9 @@ rated every row `secure`: each charter places the river clearly. The rating cove
 **For the author**
 
 - [x] Read each form in the page images: done by the author for all 21 forms on 28 December 2026 ([page check sheet](wp3-page-checks.md)). Every locator is `verified`; the notes on `pending` in the slices above describe the day they were written.
-- [ ] Rate the confidence of `hf-0001` to `hf-0017`. The four Olt charter forms are `secure`.
-- [ ] Decide whether the Maris and Marisos (`hf-0010`, `hf-0011`), which both reach the Danube, are contested identifications of the Mureș.
-- [ ] Decide whether Jordanes's _Aluta_ (`hf-0007`), placed between the Iazyges and the Roxolani, is a contested identification of the Olt.
+- [x] Rate the confidence of `hf-0001` to `hf-0017`: done on 28 December 2026 ([ratings](wp3-page-checks.md#ratings)).
+- [x] Decide whether the Maris and Marisos (`hf-0010`, `hf-0011`) are contested: the Maris is, the Marisos is not (28 December 2026).
+- [ ] Find a study of Jordanes's _Aluta_ (`hf-0007`), placed between the Iazyges and the Roxolani. Until then it is `possible` and not marked contested.
 - [ ] Choose the further rivers for the "6–10" (Danube, Siret, Argeș, Jiu, Cerna, or others).
 - [ ] Decide on release.
 
