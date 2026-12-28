@@ -1862,8 +1862,9 @@ def validate_carta_rubra_package(errors: list[str]) -> None:
         ):
             if not row[field]:
                 errors.append(f"{label}: {field} is required")
-        if not row["issued_year"].isdigit() or not 1900 <= int(row["issued_year"] or 0) <= 1920:
-            errors.append(f"{label}: issued_year must be between 1900 and 1920")
+        # 1922 admits the later issues of the 1919-20 maps, such as Teleki's.
+        if not row["issued_year"].isdigit() or not 1900 <= int(row["issued_year"] or 0) <= 1922:
+            errors.append(f"{label}: issued_year must be between 1900 and 1922")
         _check_https(row["source_url"], label, "source_url", errors)
         _check_https(row["rights_basis_url"], label, "rights_basis_url", errors)
         if row["rights_status"] not in RESEARCH_RIGHTS:

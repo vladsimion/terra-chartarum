@@ -32,17 +32,18 @@
     "carta_rubra_sources": {
       "ticket": "KAN-354",
       "path": "reference/carta-rubra-sources.csv",
-      "recordCount": 7,
+      "recordCount": 8,
       "recordIds": [
         "cr-map-war-office-1918",
         "cr-map-kaba-1919",
         "cr-map-teleki-1920",
+        "cr-map-teleki-boston-1922",
         "cr-map-demartonne-1920",
         "cr-stat-kaba-report-1919",
         "cr-stat-hungary-census-1910",
         "cr-diplomatic-trianon-1920"
       ],
-      "sha256": "c3e1ab13618d388773d0a11b3c02a6a5a2eb589b7671dd559c48128776c4b1be"
+      "sha256": "228ffae64876a7d0dc0aaed267247c191476a59ae1f156c3f8cdada9af3394a7"
     },
     "carta_rubra_claims": {
       "ticket": "KAN-354",

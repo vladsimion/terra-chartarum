@@ -80,6 +80,5 @@ points are still proposals:
 - **The map was shown at the peace talks.** Dániel Segyevy ([2019](https://doi.org/10.5194/ica-abs-1-328-2019)) writes that Albert Apponyi showed it to the Entente's representatives in
   Paris on 16 January 1920. Now recorded as `cc-apponyi-teleki-1920`.
 - **The first edition is of 21 February 1919**, not 1920 (the same source). Segyevy counts 12 editions.
-- **A reusable copy exists.** The Boston Public Library's copy, marked 1922, has
-  ["no known restrictions on use"](https://ark.digitalcommonwealth.org/ark:/50959/ht250848w). The Illinois copy in the package may be reused only under United States law.
+- **A possibly reusable copy exists** at the Boston Public Library. Now recorded as `cr-map-teleki-boston-1922`, with its terms and date still to be confirmed.
 - **Kaba gives population figures by county and race** in his report, but in running text and as estimates. They are not a table and were not used.
