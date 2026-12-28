@@ -161,7 +161,8 @@ rated every row `secure`: each charter places the river clearly. The rating cove
 ## Slice 6 (28 December 2026): the Timiș and sounder forms of the Someș
 
 The author sent a list of leads made with another AI tool. Claude checked each in the edition, on the page image. The author confirmed all four
-pages and rivers on 28 December 2026, so every locator is `verified`. Every row stays `possible` until the author rates it.
+pages and rivers on 28 December 2026, so every locator is `verified`. The author also rated every row `secure`.
+The rating covers which river is meant, not the spelling.
 
 | Row       | River | Form      | Date | Edition and page                                                                                                            | How the charter survives, says the edition |
 | --------- | ----- | --------- | ---- | --------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ |
@@ -190,7 +191,7 @@ pages and rivers on 28 December 2026, so every locator is `verified`. Every row 
 - [x] Rate the confidence of `hf-0001` to `hf-0017`: done on 28 December 2026 ([ratings](wp3-page-checks.md#ratings)).
 - [x] Decide whether the Maris and Marisos (`hf-0010`, `hf-0011`) are contested: the Maris is, the Marisos is not (28 December 2026).
 - [x] Check slice 6 on the page and name each river (`hf-0022` to `hf-0025`): done on 28 December 2026.
-- [ ] Rate the confidence of `hf-0022` to `hf-0025`.
+- [x] Rate the confidence of `hf-0022` to `hf-0025`: `secure` (28 December 2026).
 - [ ] Find a study that argues what Jordanes's _Aluta_ is (`hf-0007`). Kovács 2022 takes it as the Olt without argument. It stays `possible` and not contested.
 - [ ] Choose the further rivers for the "6–10" (Danube, Siret, Argeș, Jiu, Cerna, or others).
 - [ ] Decide on release.
