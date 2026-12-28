@@ -210,8 +210,8 @@ Saxons lived", and "a single fragile fragment" (stratum VIII) is now "one comple
 
 ## Added 28 December 2026 (KAN-365; read by AI, to be confirmed)
 
-**Question: does the print mark Sarmizegetusa (Várhely, in the Hațeg country)?** `att-0005` stays `survival_unknown`. On
-28 December 2026 the author chose to wait for the _Cumidava_ article below before changing it.
+**Question: does the print mark Sarmizegetusa (Várhely, in the Hațeg country)?** `att-0005` stays `survival_unknown` until
+the author chooses its class. The author supplied the _Cumidava_ article below on 28 December 2026.
 
 - **On the complete print: no name was found.** The district is lettered _HAZEK_, at the bottom edge. The settlement signs
   near it have no names. Read on the [facsimile of 1898](https://resolver.sub.uni-goettingen.de/purl?PPN517643464)
@@ -222,10 +222,14 @@ Saxons lived", and "a single fragile fragment" (stratum VIII) is now "one comple
   ciuitas Sarmisgethusa." and marks a settlement _Varheli_ above it. Neither has an attestation yet.
 - **A chapter hints otherwise.** D. Măndescu and V. Sîrbu, in _Hidden Landscapes_ (Târgoviște: Cetatea de Scaun, 2022), p. 43,
   offer Honterus 1532 as a possible first record of the town ("if not even"), and quote no label. The passage cites the article below.
-- **To read:** M. Radu and I. Lazăr, "Ţara Haţegului în izvoare cartografice, secolele XIV-XVIII", _Cumidava_ 22-24
-  (1998-2000), pp. 267-286, at p. 268. No open copy was found. Does it read a name on Honterus, or infer the town from _HAZEK_?
-- **If it reads no name,** the proposal is `source_silent`, and _absent_ in the essay's test pit 1. `mapped_unlabelled` would claim
-  that one of the signs is Várhely, which nothing shows.
+- **The article it cites reads no name either.** M. Radu and I. Lazăr, "Ţara Haţegului în izvoare cartografice, secolele XIV-XVIII",
+  _Cumidava_ 22-24 (1998-2000), pp. 267-286, at p. 268, read on the page image:
+  - The district is named _HAZEK_, with "patru simboluri aparţinând tot atâtor localităţi nenumite": four signs for four unnamed places.
+  - As a hypothesis ("avansăm ipoteza"), the second place from the left might be Ulpia Traiana, because its front could have the shape of
+    an amphitheatre.
+  - Note 20 confirms that the reference to Sarmisgethusa is on Sambucus's map, which it calls inspired by Honterus's.
+- **Proposal:** `source_silent`, and _absent_ in the essay's test pit 1, with the hypothesis in the note. `mapped_unlabelled` would need
+  the sign to be identified, and the article only suggests it from the sign's shape.
 
 ## What closes the item
 
