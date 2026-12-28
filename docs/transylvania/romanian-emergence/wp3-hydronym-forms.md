@@ -161,7 +161,8 @@ rated every row `secure`: each charter places the river clearly. The rating cove
 
 **For the author**
 
-- [ ] Read each form in the page images, using the [page check sheet](wp3-page-checks.md): confirm the locator, the form as printed, and the composition dates. Then set each locator to `verified` and review its confidence. For `hf-0010`, also read the page number.
+- [x] Read each form in the page images: done by the author for all 21 forms on 28 December 2026 ([page check sheet](wp3-page-checks.md)). Every locator is `verified`; the notes on `pending` in the slices above describe the day they were written.
+- [ ] Rate the confidence of `hf-0001` to `hf-0017`. The four Olt charter forms are `secure`.
 - [ ] Decide whether the Maris and Marisos (`hf-0010`, `hf-0011`), which both reach the Danube, are contested identifications of the Mureș.
 - [ ] Decide whether Jordanes's _Aluta_ (`hf-0007`), placed between the Iazyges and the Roxolani, is a contested identification of the Olt.
 - [ ] Choose the further rivers for the "6–10" (Danube, Siret, Argeș, Jiu, Cerna, or others).

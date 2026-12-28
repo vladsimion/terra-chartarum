@@ -1,52 +1,51 @@
 # River names: page check sheet (KAN-559)
 
-The 17 forms in `data/danube-lands/hydronym-forms.csv` whose locators were still `pending` on 28 December 2026. Each link opens the scanned page on the
-Internet Archive. AI found the pages and saw the words on every image. That is not a person's check, so the rows stay `pending`.
+**Done.** The author confirmed all 17 forms on the page images on 28 December 2026, so every river-name locator in
+`data/danube-lands/hydronym-forms.csv` is now `verified`. AI had found the pages. Each link opens the scanned page on the Internet Archive.
 
-**For each form, check** the page number, the spelling as printed, and the date. Then tick it, or write the correction beside it. The four Olt forms
-from charters (`hf-0018` to `hf-0021`) are done.
+The check covers the form, the page and the date, not which river is meant. Confidence stays `possible` on these 17 rows until the author rates it.
 
 ## Mureș
 
 | Done | Row       | Form     | Date   | Page                                                                                                              | Line        | Words to look for                                           |
 | ---- | --------- | -------- | ------ | ----------------------------------------------------------------------------------------------------------------- | ----------- | ----------------------------------------------------------- |
-| ☐    | `hf-0001` | Μορήσης  | 948~   | [174](https://archive.org/details/dethematibusetd01bekkgoog/page/n182/mode/1up)                                   | 7           | ποταμὸς τρίτος ὁ **Μορήσης**                                |
-| ☐    | `hf-0004` | Marisia  | 551    | [87](https://archive.org/details/cuaiordanisroman00jord/page/n160/mode/1up)                                       | 15          | iuxta flumina **Marisia**, Miliare et Gilpil et Grisia      |
-| ☐    | `hf-0010` | Μάρις    | -0439~ | [no number](https://archive.org/details/herodotihistoria01herouoft/herodotihistoria01herouoft/page/n357/mode/1up) | 5           | ἐκ δὲ Ἀγαθύρσων **Μάρις** ποταμὸς ῥέων συμμίσγεται τῷ Ἴστρῳ |
-| ☐    | `hf-0011` | Μάρισος  | 18~    | [29](https://archive.org/details/strabonisgeogra03kramgoog/page/n37/mode/1up)                                     | 8           | Ῥεῖ δὲ δι’ αὐτῶν **Μάρισος** ποταμὸς                        |
-| ☐    | `hf-0014` | Moris    | 1231   | [220](https://archive.org/details/rpdkorijok11wenzuoft/page/n261/mode/1up)                                        | middle      | usque ad uiam que ducit ad **Moris**                        |
-| ☐    | `hf-0015` | Morisium | 1231   | [220](https://archive.org/details/rpdkorijok11wenzuoft/page/n261/mode/1up)                                        | lower third | sex naues saliferas super **Morisium**                      |
-| ☐    | `hf-0016` | Morus    | 1295   | [131](https://archive.org/details/rpdkorijokmnytr01wenzgoog/page/n163/mode/1up)                                   | lower half  | Mokoutelukey vocatam iuxta **Morus** in Comitatu Albensi    |
+| ☑    | `hf-0001` | Μορήσης  | 948~   | [174](https://archive.org/details/dethematibusetd01bekkgoog/page/n182/mode/1up)                                   | 7           | ποταμὸς τρίτος ὁ **Μορήσης**                                |
+| ☑    | `hf-0004` | Marisia  | 551    | [87](https://archive.org/details/cuaiordanisroman00jord/page/n160/mode/1up)                                       | 15          | iuxta flumina **Marisia**, Miliare et Gilpil et Grisia      |
+| ☑    | `hf-0010` | Μάρις    | -0439~ | [no number](https://archive.org/details/herodotihistoria01herouoft/herodotihistoria01herouoft/page/n357/mode/1up) | 5           | ἐκ δὲ Ἀγαθύρσων **Μάρις** ποταμὸς ῥέων συμμίσγεται τῷ Ἴστρῳ |
+| ☑    | `hf-0011` | Μάρισος  | 18~    | [29](https://archive.org/details/strabonisgeogra03kramgoog/page/n37/mode/1up)                                     | 8           | Ῥεῖ δὲ δι’ αὐτῶν **Μάρισος** ποταμὸς                        |
+| ☑    | `hf-0014` | Moris    | 1231   | [220](https://archive.org/details/rpdkorijok11wenzuoft/page/n261/mode/1up)                                        | middle      | usque ad uiam que ducit ad **Moris**                        |
+| ☑    | `hf-0015` | Morisium | 1231   | [220](https://archive.org/details/rpdkorijok11wenzuoft/page/n261/mode/1up)                                        | lower third | sex naues saliferas super **Morisium**                      |
+| ☑    | `hf-0016` | Morus    | 1295   | [131](https://archive.org/details/rpdkorijokmnytr01wenzgoog/page/n163/mode/1up)                                   | lower half  | Mokoutelukey vocatam iuxta **Morus** in Comitatu Albensi    |
 
 ## Criș
 
 | Done | Row       | Form    | Date | Page                                                                            | Line   | Words to look for                                      |
 | ---- | --------- | ------- | ---- | ------------------------------------------------------------------------------- | ------ | ------------------------------------------------------ |
-| ☐    | `hf-0002` | Κρίσος  | 948~ | [174](https://archive.org/details/dethematibusetd01bekkgoog/page/n182/mode/1up) | 7      | τέταρτος ὁ **Κρίσος**                                  |
-| ☐    | `hf-0005` | Grisia  | 551  | [87](https://archive.org/details/cuaiordanisroman00jord/page/n160/mode/1up)     | 15     | iuxta flumina Marisia, Miliare et Gilpil et **Grisia** |
-| ☐    | `hf-0017` | Crisium | 1234 | [548](https://archive.org/details/rpdkorijok06wenzuoft/page/n589/mode/1up)      | middle | per pratum reuertitur ad **Crisium** in metam priorem  |
+| ☑    | `hf-0002` | Κρίσος  | 948~ | [174](https://archive.org/details/dethematibusetd01bekkgoog/page/n182/mode/1up) | 7      | τέταρτος ὁ **Κρίσος**                                  |
+| ☑    | `hf-0005` | Grisia  | 551  | [87](https://archive.org/details/cuaiordanisroman00jord/page/n160/mode/1up)     | 15     | iuxta flumina Marisia, Miliare et Gilpil et **Grisia** |
+| ☑    | `hf-0017` | Crisium | 1234 | [548](https://archive.org/details/rpdkorijok06wenzuoft/page/n589/mode/1up)      | middle | per pratum reuertitur ad **Crisium** in metam priorem  |
 
 ## Timiș
 
 | Done | Row       | Form     | Date | Page                                                                            | Line | Words to look for                                 |
 | ---- | --------- | -------- | ---- | ------------------------------------------------------------------------------- | ---- | ------------------------------------------------- |
-| ☐    | `hf-0003` | Τιμήσης  | 948~ | [174](https://archive.org/details/dethematibusetd01bekkgoog/page/n182/mode/1up) | 6    | ποταμὸς πρῶτος ὁ **Τιμήσης**                      |
-| ☐    | `hf-0006` | Tibisia  | 551  | [104](https://archive.org/details/cuaiordanisroman00jord/page/n177/mode/1up)    | 17   | id est Tisia **Tibisia**que et Dricca transientes |
-| ☐    | `hf-0008` | Τίβισκος | 150~ | [177](https://archive.org/details/claudiiptolemaei01ptol/page/n206/mode/1up)    | 16   | κατὰ τὸν **Τίβισκον** ποταμόν                     |
+| ☑    | `hf-0003` | Τιμήσης  | 948~ | [174](https://archive.org/details/dethematibusetd01bekkgoog/page/n182/mode/1up) | 6    | ποταμὸς πρῶτος ὁ **Τιμήσης**                      |
+| ☑    | `hf-0006` | Tibisia  | 551  | [104](https://archive.org/details/cuaiordanisroman00jord/page/n177/mode/1up)    | 17   | id est Tisia **Tibisia**que et Dricca transientes |
+| ☑    | `hf-0008` | Τίβισκος | 150~ | [177](https://archive.org/details/claudiiptolemaei01ptol/page/n206/mode/1up)    | 16   | κατὰ τὸν **Τίβισκον** ποταμόν                     |
 
 ## Olt
 
 | Done | Row       | Form   | Date | Page                                                                         | Line | Words to look for                                             |
 | ---- | --------- | ------ | ---- | ---------------------------------------------------------------------------- | ---- | ------------------------------------------------------------- |
-| ☐    | `hf-0007` | Aluta  | 551  | [75](https://archive.org/details/cuaiordanisroman00jord/page/n148/mode/1up)  | 12   | nam Iazyges ab Aroxolanis **Aluta** tantum fluvio segregantur |
-| ☐    | `hf-0009` | Ἀλούτα | 150~ | [178](https://archive.org/details/claudiiptolemaei01ptol/page/n207/mode/1up) | 3    | τὸ κατὰ τὴν ἐκτροπὴν **Ἀλούτα** τοῦ ποταμοῦ                   |
+| ☑    | `hf-0007` | Aluta  | 551  | [75](https://archive.org/details/cuaiordanisroman00jord/page/n148/mode/1up)  | 12   | nam Iazyges ab Aroxolanis **Aluta** tantum fluvio segregantur |
+| ☑    | `hf-0009` | Ἀλούτα | 150~ | [178](https://archive.org/details/claudiiptolemaei01ptol/page/n207/mode/1up) | 3    | τὸ κατὰ τὴν ἐκτροπὴν **Ἀλούτα** τοῦ ποταμοῦ                   |
 
 ## Someș
 
 | Done | Row       | Form  | Date | Page                                                                       | Line        | Words to look for                                      |
 | ---- | --------- | ----- | ---- | -------------------------------------------------------------------------- | ----------- | ------------------------------------------------------ |
-| ☐    | `hf-0012` | Zomus | 1231 | [232](https://archive.org/details/rpdkorijok11wenzuoft/page/n273/mode/1up) | upper third | cadit in aquam **Zomus**, et ibi terminatur            |
-| ☐    | `hf-0013` | Zomus | 1236 | [286](https://archive.org/details/rpdkorijok11wenzuoft/page/n327/mode/1up) | middle      | in portu Regio iux(ta) fluuium **Zomus** descendencium |
+| ☑    | `hf-0012` | Zomus | 1231 | [232](https://archive.org/details/rpdkorijok11wenzuoft/page/n273/mode/1up) | upper third | cadit in aquam **Zomus**, et ibi terminatur            |
+| ☑    | `hf-0013` | Zomus | 1236 | [286](https://archive.org/details/rpdkorijok11wenzuoft/page/n327/mode/1up) | middle      | in portu Regio iux(ta) fluuium **Zomus** descendencium |
 
 ## The editions
 

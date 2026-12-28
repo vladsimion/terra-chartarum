@@ -4,8 +4,8 @@ Five research datasets that were built in `terra-chartarum-next` and moved here
 when that repository was archived. They serve two programmes: Wallachia and
 Moldavia (KAN-541) and Transylvania (KAN-540).
 
-**Status: held research. A person has checked only 36 citations: all 18 in the
-printing network and all 18 for the corridors.** Every other locator is `pending`. Most rows were proposed by AI from
+**Status: held research. A person has checked only 57 citations: all 18 in the
+printing network, all 18 for the corridors and all 21 river-name forms.** Every other locator is `pending`. Most rows were proposed by AI from
 machine-read (OCR) text. Some dates and the first
 summaries come from general knowledge, as the notes say. Nothing here is drawn on the
 Atlas, cited by an essay or shown to readers.

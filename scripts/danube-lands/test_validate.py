@@ -98,7 +98,7 @@ BROKEN = {
     "secure from one source": ("vlach-mentions", "vm-0002", {"confidence": "secure"}, "two independent sources"),
     "form of a region": ("hydronym-forms", "hf-0001", {"river_id": "plc-haemus"}, "is not a river"),
     "contested form": ("hydronym-forms", "hf-0008", {"confidence": "probable"}, "a contested identification allows"),
-    "secure form nobody read": ("hydronym-forms", "hf-0001", {"confidence": "secure"}, "secure needs a verified locator"),
+    "secure form nobody read": ("hydronym-forms", "hf-0001", {"confidence": "secure", "locator_state": "pending", "reviewer": "", "review_date": ""}, "secure needs a verified locator"),
     "derivation without a scholar": ("evidence", "evidence-000140", {"evidence_type": "archival"}, "citing the scholar"),
     "unexplained path": ("hydronym-derivations", "hd-0001", {"path": "other", "note": ""}, "path other needs a note"),
     "undated evidence": ("evidence", "evidence-000229", {"date": ""}, "date is required"),
