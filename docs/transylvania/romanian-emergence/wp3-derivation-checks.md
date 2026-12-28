@@ -58,16 +58,16 @@ For each row, the check answered one question: **does the scholar give this path
 
 - **Kniezsa's pages were one too low.** They now read pp. 32-33 (Someș), p. 45 (Mureș) and pp. 57-58 (Timiș). The number at the foot of each page had been read as belonging to the next one. His study starts on p. 27, not p. 25.
 
-## The Cerna: two rows to check
+## The Cerna: two more rows
 
-AI added these on 28 December 2026. No person has checked them, so both are `pending`. The question is the same as above.
+AI added these on 28 December 2026, and the author confirmed both on 28 December 2026, so both are `verified`.
 
 | Row       | Scholar | The path given | Page                                                                                                                                                                                                                                                  | Words to look for                                                       |
 | --------- | ------- | -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
 | `hd-0015` | Drăganu | through Slavic | [p. 240](https://archive.org/download/draganu-nicolae-romanii-in-veacurile-ix-xiv-pe-baza-toponimiei-si-a-onomasticei_202508/Draganu%2C%20Nicolae%20-%20Romanii%20In%20Veacurile%20Ix-Xiv%20Pe%20Baza%20Toponimiei%20Si-A%20Onomasticei.pdf#page=240) | V.-bg. _\*Čьrna_ > _Cerna_ […] a dat în românește în mod normal _Cerna_ |
 | `hd-0016` | Kniezsa | through Slavic | [p. 64](https://adatbank.ro/html/alcim_pdf8457.pdf#page=38)                                                                                                                                                                                           | A román név a szlávból való                                             |
 
-They would not appear on `/river-names/` even once checked: the page shows a river only when it has a checked form.
+They do not appear on `/river-names/` yet: the page shows a river only when it has a checked form.
 
 **No dated form of the river found yet.** AI searched the machine-read text of all three volumes of Pesty's _A szörényi bánság és Szörény vármegye története_ on 28 December 2026.
 

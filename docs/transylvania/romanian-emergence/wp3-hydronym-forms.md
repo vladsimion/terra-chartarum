@@ -245,7 +245,7 @@ Points weighed in the ratings:
 
 - [x] Check the 14 derivations with the [check sheet](./wp3-derivation-checks.md): done by the author on 28 December 2026. `hd-0003` is now `other`; `hd-0008` stays `via_slavic`.
 - [ ] Rate the 14 citations: each still says `possible`, the value given before the check.
-- [ ] Check the two derivations of the Cerna, `hd-0015` and `hd-0016`, with the [check sheet](./wp3-derivation-checks.md).
+- [x] Check the two derivations of the Cerna, `hd-0015` and `hd-0016`, with the [check sheet](./wp3-derivation-checks.md): done by the author on 28 December 2026.
 - [ ] Add the other toponymy studies to the registry (Melich, _A honfoglaláskori Magyarország_; Kniezsa, _Erdély víznevei_; Kiss, _Földrajzi nevek etimológiai szótára_; Schramm, _Eroberer und Eingesessene_; Iordan; Poghirc), then record each derivation they give as an `hd-` row or as further Evidence on an existing row. Drăganu 1933 is done (slice 3). Melich and Kniezsa are in REAL-EOD, which needs a person's browser.
 - [ ] Record the readings of Ptolemy's Tibiskos (`hf-0008`), each as Evidence citing its scholars.
 - [x] Add Herodotus IV.48 (Μάρις) and Strabo VII.3.13 (Μάρισος) from editions whose Greek OCR reads cleanly (slice 2).
