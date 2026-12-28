@@ -1,15 +1,15 @@
 {
   "attestationsByReviewState": {
-    "normalized": 81,
-    "raw": 49
+    "normalized": 84,
+    "raw": 48
   },
   "counts": {
-    "attestations": 130,
+    "attestations": 132,
     "name-use-edges": 18,
     "name-uses": 17,
     "places": 120,
     "sources": 32,
-    "transcriptions": 106
+    "transcriptions": 108
   },
   "credits": {
     "compiledBy": "Terra Chartarum",
@@ -209,13 +209,13 @@
     ]
   },
   "inputs": {
-    "data/dacia/attestations.csv": "5344fc75deb278661d6a03782c0dafef023bb4b63b3307b001bbe4378d694d9f",
+    "data/dacia/attestations.csv": "2a76675ae9c83330cd254819dd91389000c9e9e1184c9e7489a05608a52bad33",
     "data/dacia/name-use-edges.csv": "fd92b5651b7686b07951924f50fbd18c091abdbb9bc47744a6d7c0f0f3740d7a",
     "data/dacia/name-uses.csv": "5f0011e5ff640532808c2a60b35f67bc9fcfc261ea3a32adc54cc4319607b18b",
     "data/dacia/places.csv": "f5d57caae97ec4721bab6a364b75eddfabea4a433063e7dec0af04742460c70f",
     "data/dacia/reference/verification-debt.csv": "39006f3d94979fbce3f08e0587573743ab4f8968acc66b6667a78d36e1925d71",
     "data/dacia/sources.csv": "f6cb92064c1eb845a6863fb21a6b73f242b44bf88dc17f6ba117c93c736758eb",
-    "data/dacia/transcriptions.csv": "2f07182d8bcc2074c9074b11d891237f1833ed35292c76f5e8611ae3fb83d407"
+    "data/dacia/transcriptions.csv": "a129cd55038e8fe38f4626664a7af69028800fec4eee05c80de4169fb536872b"
   },
   "kind": "pilot_research_release",
   "knownLimits": [
@@ -267,16 +267,16 @@
   "licence": "CC BY 4.0 for the compiled records; each source carries its own rights_statement.",
   "outputs": {
     "data/dacia/release/cnd-0.1/attestations.csv": {
-      "bytes": 36292,
-      "sha256": "5344fc75deb278661d6a03782c0dafef023bb4b63b3307b001bbe4378d694d9f"
+      "bytes": 37563,
+      "sha256": "2a76675ae9c83330cd254819dd91389000c9e9e1184c9e7489a05608a52bad33"
     },
     "data/dacia/release/cnd-0.1/attestations.parquet": {
-      "bytes": 9885,
-      "sha256": "81c10987afc58bbec62936399353cf912709533b31ee6919f80e827ef1110c54"
+      "bytes": 10423,
+      "sha256": "5f16f39c046c632b3e430ba92cdf4ce4df34c1ac4a57c71746fad1fcfdfd475d"
     },
     "data/dacia/release/cnd-0.1/cnd.jsonld": {
-      "bytes": 312149,
-      "sha256": "2184c9f9114928a3fac9e39471fc806ea97a736caa630f065810e599c04d9eda"
+      "bytes": 315510,
+      "sha256": "131668a40898b38f53be27ba7cf93d7d124aea8df167317c773adcf4b60887f6"
     },
     "data/dacia/release/cnd-0.1/name-use-edges.csv": {
       "bytes": 7897,
@@ -311,16 +311,16 @@
       "sha256": "0097287ee3690b5953229d6e2c010d7617cd90352bbc11be672bf451c704e233"
     },
     "data/dacia/release/cnd-0.1/transcriptions.csv": {
-      "bytes": 22579,
-      "sha256": "7161ca9aca41561bb38d7efeefc529b817f4ab2d8674a2067050ed2aba6c880b"
+      "bytes": 23195,
+      "sha256": "c873cd3c3bd4744feabde7ab98b00d64205a4345feaec10c19178b3ee4153d1f"
     },
     "data/dacia/release/cnd-0.1/transcriptions.parquet": {
-      "bytes": 3782,
-      "sha256": "6bcc4bf1409e9ee8ec8a67af3a52c6736a2e5daecbe28272383197cf4b1adc84"
+      "bytes": 3923,
+      "sha256": "7486a309f9e7eed7452f35e6228ac911fb5013bcf45743f5da5370612993ef9e"
     },
     "public/geo/dacia-attestations-research.geojson": {
-      "bytes": 167573,
-      "sha256": "1ed87887f702388fe04ec82cb7dbf56632c41d14f3d6e140d4bd2f776d3739ad"
+      "bytes": 170493,
+      "sha256": "c482867369bccd8473ddb2102fc1435b7aef6fd6c3d9cf269bd5e0a398c94793"
     },
     "public/geo/dacia-attestations.geojson": {
       "bytes": 292,
@@ -368,11 +368,11 @@
     },
     "src/data/dacia/generated/programme.json": {
       "bytes": 12549,
-      "sha256": "d549218567410d1cfa682d235970d1251c7484226cd2b9d715438808434da186"
+      "sha256": "ffb1f47baec94a34ce657d9f216aa360a8538c9afcc77268ba81f41f900080a3"
     },
     "src/data/dacia/generated/trench-a.json": {
       "bytes": 11553,
-      "sha256": "a44ec462af2c56e57c1b87b4e27d5f1344aff7caf8c4e293abf8f4abd05fb6bd"
+      "sha256": "476ab5dea46a01b9cfbfa04c6c756803a21865e3e590030de681c9af1a6809b9"
     }
   },
   "publicRecords": 0,
@@ -380,8 +380,8 @@
   "reviews": {
     "attestations": {
       "byState": {
-        "normalized": 81,
-        "raw": 49
+        "normalized": 84,
+        "raw": 48
       },
       "firstReviewed": null,
       "lastReviewed": null

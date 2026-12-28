@@ -144,8 +144,8 @@ def test_v1_qa_records_the_authority_sample_without_promoting_it():
 
 def test_v1_qa_enumerates_fail_closed_editorial_work():
     qa = build.v1_qa({name: build.read_table(name) for name in build.TABLES})
-    assert len(qa["editorialReview"]["sourceSilent"]["excludedIds"]) == 4
-    assert len(qa["editorialReview"]["lowConfidence"]["excludedIds"]) == 3
+    assert len(qa["editorialReview"]["sourceSilent"]["excludedIds"]) == 5
+    assert len(qa["editorialReview"]["lowConfidence"]["excludedIds"]) == 2
     assert len(qa["editorialReview"]["editorialReconstruction"]["excludedIds"]) == 0
     assert qa["rights"]["researchOnlyRightsUnknownSourceIds"] == [
         "src-secret-century",

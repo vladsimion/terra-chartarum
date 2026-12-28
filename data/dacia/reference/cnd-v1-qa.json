@@ -7,15 +7,19 @@
     {
       "amendedOn": "2026-12-27",
       "note": "att-0035 is no longer a silence. Ptolemy III.8.10 lists Druphegis, or Drubetis in Vaticanus Graecus 191 (ed. Stückelberger and Graßhoff, Basel 2006, pp. 316-317). It stays raw, at low confidence."
+    },
+    {
+      "amendedOn": "2026-12-28",
+      "note": "att-0005 moves from the low-confidence list to the silences. Vlad Simion chose source_silent: the Honterus print letters the district Hazek and does not name the town. It is not reviewed, because its source record is not. att-0131 and att-0132 were added at normalized."
     }
   ],
   "candidate": "cnd-1.0-rc1",
   "checkedOn": "2026-08-25",
   "sensitiveRecords": {
     "editorialReconstructionPlaceIds": [],
-    "lowConfidenceAttestationIds": ["att-0005", "att-0035", "att-0044"],
+    "lowConfidenceAttestationIds": ["att-0035", "att-0044"],
     "rightsUnknownSourceIds": ["src-secret-century", "src-teleki-ethnographic-map-1920"],
-    "sourceSilentAttestationIds": ["att-0003", "att-0014", "att-0025", "att-0037"]
+    "sourceSilentAttestationIds": ["att-0003", "att-0005", "att-0014", "att-0025", "att-0037"]
   },
   "performedBy": {
     "kind": "machine_assisted",

@@ -210,8 +210,8 @@ Saxons lived", and "a single fragile fragment" (stratum VIII) is now "one comple
 
 ## Added 28 December 2026 (KAN-365; read by AI, to be confirmed)
 
-**Question: does the print mark Sarmizegetusa (Várhely, in the Hațeg country)?** `att-0005` stays `survival_unknown` until
-the author chooses its class. The author supplied the _Cumidava_ article below on 28 December 2026.
+**Question: does the print mark Sarmizegetusa (Várhely, in the Hațeg country)?** The author chose `source_silent` for `att-0005` on
+28 December 2026. The author supplied the _Cumidava_ article below on 28 December 2026.
 
 - **On the complete print: no name was found.** The district is lettered _HAZEK_, at the bottom edge. The settlement signs
   near it have no names. Read on the [facsimile of 1898](https://resolver.sub.uni-goettingen.de/purl?PPN517643464)
@@ -219,7 +219,7 @@ the author chooses its class. The author supplied the _Cumidava_ article below o
 - **On the fragments:** Borsa says "Hazek" is gone without trace from the recut southern strip.
 - **The phrase "Vallis Hatzag ubi ..." is on Sambucus's map,** not on this one. The sheet in Ortelius 1570
   ([Rumsey 10000.095](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~275308~90048457)) reads "Vallis Hatzag Vbi olim
-  ciuitas Sarmisgethusa." and marks a settlement _Varheli_ above it. Neither has an attestation yet.
+  ciuitas Sarmisgethusa." and marks a settlement _Varheli_ above it. They are `att-0132` and `att-0131`.
 - **A chapter hints otherwise.** D. Măndescu and V. Sîrbu, in _Hidden Landscapes_ (Târgoviște: Cetatea de Scaun, 2022), p. 43,
   offer Honterus 1532 as a possible first record of the town ("if not even"), and quote no label. The passage cites the article below.
 - **The article it cites reads no name either.** M. Radu and I. Lazăr, "Ţara Haţegului în izvoare cartografice, secolele XIV-XVIII",
@@ -228,7 +228,8 @@ the author chooses its class. The author supplied the _Cumidava_ article below o
   - As a hypothesis ("avansăm ipoteza"), the second place from the left might be Ulpia Traiana, because its front could have the shape of
     an amphitheatre.
   - Note 20 confirms that the reference to Sarmisgethusa is on Sambucus's map, which it calls inspired by Honterus's.
-- **Proposal:** `source_silent`, and _absent_ in the essay's test pit 1, with the hypothesis in the note. `mapped_unlabelled` would need
+- **Decided:** `source_silent`, and _absent_ in the essay's test pit 1 (v1.22), with the hypothesis in the note. The row is `normalized`
+  until `src-honterus-chorographia` is reviewed. `mapped_unlabelled` would need
   the sign to be identified, and the article only suggests it from the sign's shape.
 
 ## What closes the item
