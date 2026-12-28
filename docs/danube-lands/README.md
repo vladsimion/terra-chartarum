@@ -150,11 +150,11 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
   the Latin and Rady (2009) for the English. Add its rows once the author has confirmed the passages. Fill in `form` from the page. Give
   the towns coordinates from a cited source: no mention has a located place yet.
 - **River names.** The Someș has two forms, of 1231 and 1236, but Szentpétery doubts
-  both charters, so one from a sound charter is wanted. Check on the page the six derivations by Kniezsa and Paliga that AI added on 24 December 2026.
+  both charters; two more, of 1308 and 1332, rest on originals. Check on the page the six derivations by Kniezsa and Paliga that AI added on 24 December 2026.
   The Olt has four, of 1211 to 1291, added on
-  28 December 2026 from page images. Still wanted: medieval forms of the Timiș, and the derivations by Melich, Kiss,
-  Ivănescu and Schramm. All 21 forms are checked and rated;
-  the Maris and Ptolemy's Tibiskos are contested. A study of Jordanes's Aluta is still wanted.
+  28 December 2026 from page images. Still wanted: the derivations by Melich, Kiss,
+  Ivănescu and Schramm. Forms `hf-0001` to `hf-0021` are checked and rated;
+  the Maris and Ptolemy's Tibiskos are contested. `hf-0022` to `hf-0025`, for the Timiș and the Someș, are to be checked on the page. Still wanted too: a study that argues which river Jordanes's Aluta is.
 - **Printing network (KAN-598).** All 18 citations are verified. The 1544 catechism rests
   on the two documents printed in BRV I. Demény and Demény (1986) also discuss it, but the
   book has not been reached, so it is no longer cited (`evidence-000021`, dropped by the

@@ -113,7 +113,7 @@ checked a page, so every locator is `pending` and every row is `possible`.
 | `hf-0017` | Criș  | Crisium  | 1234 | VI, p. 548      | In a confirmation of 1243                   |
 
 - **Withdrawn on 28 December 2026:** this note called `hf-0013` the best witness for the Someș. Szentpétery judges its charter a forgery, and that of
-  `hf-0012` suspect ([details](wp3-page-checks.md#are-the-charters-genuine)). The Someș has no form yet from a charter free of doubt.
+  `hf-0012` suspect ([details](wp3-page-checks.md#are-the-charters-genuine)). Slice 6 adds two forms from charters that survive in the original.
 - **None for the Timiș.** The Olt had none either until slice 5, below.
 - _Zamus_ (1297) and an ancient _Samum_ (CIL III 7633, of 239) are cited by Kniezsa, p. 31. They are leads: neither edition could be opened.
 
@@ -156,7 +156,31 @@ rated every row `secure`: each charter places the river clearly. The rating cove
 - **Leads, without rows:** a grant of 1222 (XVIII, p. 18) has _Alt_ again and names the Mureș as _Mors_. A grant of 20 August 1252
   (LXVIII, p. 70) has _Olth_ twice, and places the land Zek "inter terras Olahorum de Kircz, Saxonum de Barassu, et terras Siculorum de Sebus".
   The second also belongs in the Vlach charters register.
-- **The Timiș still has no form.** A search of the machine-read text of this volume and of nine volumes of Wenzel found none naming the river.
+- **The Timiș had no charter form at this point.** A search of this volume and of other volumes of Wenzel found none; slice 6 found one in Wenzel VII.
+
+## Slice 6 (28 December 2026): the Timiș and sounder forms of the Someș
+
+The author sent a list of leads made with another AI tool. Claude checked each in the edition, on the page image. **No person has checked these pages**,
+so every locator is `pending` and every row is `possible`.
+
+| Row       | River | Form      | Date | Edition and page                                                                                                            | How the charter survives, says the edition |
+| --------- | ----- | --------- | ---- | --------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ |
+| `hf-0022` | Timiș | Themesium | 1256 | Wenzel VII, [p. 429](https://real-eod.mtak.hu/2824/1/1_MHHD_Okmanytarak_Diplomataria_12_ArpadkoriOkmanytar_07.pdf#page=457) | Printed from a copy of 1572                |
+| `hf-0023` | Timiș | Tymus     | 1342 | _Erdélyi okmánytár_ III, no. 88, [p. 63](https://real-eod.mtak.hu/16937/1/MolDigiLib_MOLkiadv2_47.pdf#page=65)              | The original, DL 87130                     |
+| `hf-0024` | Someș | Zomus     | 1308 | _Erdélyi okmánytár_ II, no. 84, [p. 60](https://real-eod.mtak.hu/16929/1/MolDigiLib_MOLkiadv2_40.pdf#page=62)               | The original, DL 29067                     |
+| `hf-0025` | Someș | Zomus     | 1332 | _Erdélyi okmánytár_ II, no. 746, [p. 273](https://real-eod.mtak.hu/16929/1/MolDigiLib_MOLkiadv2_40.pdf#page=275)            | Two originals, DF 255214 and 255215        |
+
+- **Best witnesses:** `hf-0023` for the Timiș and `hf-0025` for the Someș. Both editions quote the Latin from an original.
+- **Drăganu's _Tymus_ is not on Wenzel's pages.** For 1247 and 1256 he cites Wenzel VII, pp. 244 and 429. The pages print _Themes_ and _Themesium_.
+
+**Leads left without rows**
+
+- **1247** (Wenzel VII, p. 244, "a parte Themes"): Szentpétery calls the charter a forgery (no. 872, p. 262).
+- **1279** (Endlicher, _Monumenta Arpadiana_, p. 561, "inter flumina Tymus et Moros"): this is the second Cuman law. Its text survives only in late
+  copies. Nora Berend is reported to call it an 18th-century forgery, and Szilvia Somogyi (_Századok_ 2022) argues for earlier copies. Neither was opened.
+- **1338** ("in fluvium Tymes vocatum"): seen only in Vasile Faur, _Țara Zărandului_, document 67
+  ([PDF p. 379](https://digital.bibliotecaarad.ro/s/monografii/item/150187)), which reprints Pesty and Ortvay, _Oklevelek Temesvármegye_ I (1896),
+  pp. 56–59. The 1896 edition is wanted first.
 
 ## Still to do
 
@@ -165,7 +189,8 @@ rated every row `secure`: each charter places the river clearly. The rating cove
 - [x] Read each form in the page images: done by the author for all 21 forms on 28 December 2026 ([page check sheet](wp3-page-checks.md)). Every locator is `verified`; the notes on `pending` in the slices above describe the day they were written.
 - [x] Rate the confidence of `hf-0001` to `hf-0017`: done on 28 December 2026 ([ratings](wp3-page-checks.md#ratings)).
 - [x] Decide whether the Maris and Marisos (`hf-0010`, `hf-0011`) are contested: the Maris is, the Marisos is not (28 December 2026).
-- [ ] Find a study of Jordanes's _Aluta_ (`hf-0007`), placed between the Iazyges and the Roxolani. Until then it is `possible` and not marked contested.
+- [ ] Check slice 6 on the page (`hf-0022` to `hf-0025`), name each river and rate it.
+- [ ] Find a study that argues what Jordanes's _Aluta_ is (`hf-0007`). Kovács 2022 takes it as the Olt without argument. It stays `possible` and not contested.
 - [ ] Choose the further rivers for the "6–10" (Danube, Siret, Argeș, Jiu, Cerna, or others).
 - [ ] Decide on release.
 
@@ -176,7 +201,8 @@ rated every row `secure`: each charter places the river clearly. The rating cove
 - [ ] Record the readings of Ptolemy's Tibiskos (`hf-0008`), each as Evidence citing its scholars.
 - [x] Add Herodotus IV.48 (Μάρις) and Strabo VII.3.13 (Μάρισος) from editions whose Greek OCR reads cleanly (slice 2).
 - [x] Add a form of the Someș (slice 4). _Samus_ was not found in a classical text.
-- [ ] Add the medieval Hungarian-chancery forms still missing (Olt and Timiș; slice 4 has the others) and the first Romanian-language forms, from editions the author chooses. Anonymus waits for the author's choice of edition (WP1).
+- [x] Add the medieval Hungarian-chancery forms still missing: Olt (slice 5) and Timiș (slice 6).
+- [ ] Add the first Romanian-language forms, from editions the author chooses. Anonymus waits for the author's choice of edition (WP1).
 
 **Later**
 
