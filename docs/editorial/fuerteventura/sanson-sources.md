@@ -33,3 +33,11 @@ _Casa de la Señora_, _Punta de Gandia_ and _Baixas_. The interior is empty, and
 
 1. Look for _Baltarhays_ or _Richeroque_ on any map from before 1656. One such map would change the claim.
 2. Read the same names on the held sheet of 1705 (KAN-585).
+
+## Update, 28 December 2026
+
+- **Du Val's map of 1653 has both strongholds**, and the other names on Sanson's island. Copy at the [Archivo General Insular](https://patrimoniofuerteventura.com/archivo-general-insular-de-fuerteventura/cartografia/). This answers point 1 above.
+- Tous Meliá says that Du Val placed the names after consulting _Le Canarien_ (_Fuerteventura a través de la cartografía_, 2017, p. 38).
+- **The harbour names are older than both.** Giroldi's chart of 1426 has _p. cabras_, _poço negro_ and _tarafalz_ (the same atlas, p. 9).
+- **The wall is on Sanson's map only.** The line at Du Val's narrows is a river, labelled _Vien de Palme R._
+- **The same names stand in different places** (compared by the author). Pozo Negro is on the north-west shore on Du Val, and on the east, beside the wall, on Sanson. Chabras, Lanagala and the two strongholds differ too. So Sanson did not simply copy Du Val.

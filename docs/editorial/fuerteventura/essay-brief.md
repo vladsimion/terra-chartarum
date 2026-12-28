@@ -49,10 +49,13 @@ If one of these falls, the conclusion changes. Sources and pages are in the essa
 
 ### K7: the competing explanations
 
-| Explanation                             | For it                                                                                                 | What would weaken it                                 |
-| --------------------------------------- | ------------------------------------------------------------------------------------------------------ | ---------------------------------------------------- |
-| Sanson used the book                    | Printed in Paris in 1630. Both names on p. 138, one spelt _Richerocque_. It has the wall and the palms | A map with both names that is older than the book    |
-| He copied an earlier map, not yet found | Common practice. The harbour names come from another source in any case                                | A search of maps from before 1656 that finds nothing |
+| Explanation                   | For it                                                                                                                                               | What would weaken it                                                                                       |
+| ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| Through Du Val, 1653          | The earliest map we know with both names, and with the others on Sanson's island. Tous Meliá says that he had consulted _Le Canarien_ (atlas, p. 38) | The two maps put the same names in different places: Pozo Negro is north-west on Du Val and east on Sanson |
+| Sanson used the book          | Printed in Paris in 1630. It has the wall, which is on Sanson's map and not on Du Val's                                                              | A map with the bar that is older than Sanson's                                                             |
+| Both used a map not yet found | Shared names, different places and outlines                                                                                                          | A search of maps from before 1653 that finds nothing                                                       |
+
+**Changed on 28 December 2026.** Du Val's map answers the question that stood here: a map from before 1656 with both names. The author compared the two maps the same day. The line at Du Val's narrows is a river, _Vien de Palme R._, and not a wall.
 
 ## The main secondary sources and their bias
 

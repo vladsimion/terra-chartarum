@@ -5,10 +5,13 @@
 **Decision by Vlad Simion, 24 December 2026:** the essay shows Torriani's map and López's map of 1779 side by side. López stands in for the
 [1740s survey sheet](riviere-survey.md), which is still unseen. Torriani stays the third map, as decided on KAN-583.
 
-| #   | File in `docs/editorial/fuerteventura/figures/` | What it shows                                                                 | Its role in the argument                         |
-| --- | ----------------------------------------------- | ----------------------------------------------------------------------------- | ------------------------------------------------ |
-| 1   | `torriani-lopez-as-drawn.jpg`                   | Both maps as they stand on the page                                           | An empty interior, then a full one               |
-| 2   | `torriani-lopez-north-up.jpg`                   | Both with north at the top and at the same length. Twelve shared names marked | The names on the coast last for almost 200 years |
+| #   | File in `docs/editorial/fuerteventura/figures/`                          | What it shows                                                                 | Its role in the argument                              |
+| --- | ------------------------------------------------------------------------ | ----------------------------------------------------------------------------- | ----------------------------------------------------- |
+| 1   | `torriani-lopez-as-drawn.jpg`                                            | Both maps as they stand on the page                                           | An empty interior, then a full one                    |
+| 2   | `torriani-lopez-north-up.jpg`                                            | Both with north at the top and at the same length. Twelve shared names marked | The names on the coast last for almost 200 years      |
+| 3   | `du-val-sanson.jpg` (in `public/images/fuerteventura-from-sea-to-land/`) | Fuerteventura on Du Val, 1653, and Sanson, 1656. Seven shared names marked    | Shared names in different places, so not a plain copy |
+
+**Figure 3, added 28 December 2026.** Both scans are from the Instituto Geográfico Nacional, Madrid: Du Val [42-I-25](https://www.ign.es/web/catalogo-cartoteca/resources/html/016515.html), Sanson [42-I-24](https://www.ign.es/web/catalogo-cartoteca/resources/html/016514.html). The IGN describes its licence as [compatible with CC BY 4.0](https://www.ign.es/web/ign/portal/politica-datos). The author downloaded them. Cropped and enlarged, numbers placed by eye. The copies used were reduced on upload, so a crop from the full scans would be sharper.
 
 ## The two maps
 
