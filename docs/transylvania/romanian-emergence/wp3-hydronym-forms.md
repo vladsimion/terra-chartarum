@@ -219,7 +219,7 @@ Points weighed in the ratings:
 
 - **Argeș.** The 1388 words, "на Аргїиши", could also mean the town, and the charter survives only as a register copy. Herodotus's Ordessos rests on Paroń (2021, p. 30).
 - **Siret.** No study that identifies Ptolemy's Hierasos is cited yet. Herodotus's Araros, which Paroń takes as the Siret, has no row.
-- **Cerna.** It has no row, because no form of the river's own name was found. Ptolemy's Δίερνα (III.8.10, p. 180) is the town at its mouth. A charter of 1436 has a village "Chorna" (Pesty, _A Szörényi bánság_ III, p. 31). Pesty and Ortvay's other volumes are the next place to look.
+- **Cerna.** It had no row in this slice, because no form of the river's own name was found. `hf-0042` of 1739 was added later the same day. Ptolemy's Δίερνα (III.8.10, p. 180) is the town at its mouth. A charter of 1436 has a village "Chorna" (Pesty, _A Szörényi bánság_ III, p. 31). Pesty and Ortvay's other volumes are the next place to look.
 
 ## The public page
 
@@ -239,13 +239,14 @@ Points weighed in the ratings:
 - [x] Decide on release: the author approved publishing the river names on 28 December 2026. The derivations followed the same day, once their pages were checked.
 - [x] Choose how to publish: a page with a table for each river, `/river-names/` (28 December 2026).
 - [x] Check slices 7 and 8 on the page (`hf-0026` to `hf-0041`), name each river and rate it: done on 28 December 2026.
-- [ ] Find a dated form of the Cerna.
+- [x] Check `hf-0042`, _Zerna_ (1739), the first dated form of the Cerna: done by the author on 28 December 2026, rated `secure`.
+- [ ] Look for an earlier form of the Cerna, for example in Ortvay 1882.
 
 **Needs WP1 first**
 
 - [x] Check the 14 derivations with the [check sheet](./wp3-derivation-checks.md): done by the author on 28 December 2026. `hd-0003` is now `other`; `hd-0008` stays `via_slavic`.
 - [ ] Rate the 14 citations: each still says `possible`, the value given before the check.
-- [ ] Record what Drăganu (p. 240) and Kniezsa (p. 64) say about the Cerna.
+- [x] Check the two derivations of the Cerna, `hd-0015` and `hd-0016`, with the [check sheet](./wp3-derivation-checks.md): done by the author on 28 December 2026.
 - [ ] Add the other toponymy studies to the registry (Melich, _A honfoglaláskori Magyarország_; Kniezsa, _Erdély víznevei_; Kiss, _Földrajzi nevek etimológiai szótára_; Schramm, _Eroberer und Eingesessene_; Iordan; Poghirc), then record each derivation they give as an `hd-` row or as further Evidence on an existing row. Drăganu 1933 is done (slice 3). Melich and Kniezsa are in REAL-EOD, which needs a person's browser.
 - [ ] Record the readings of Ptolemy's Tibiskos (`hf-0008`), each as Evidence citing its scholars.
 - [x] Add Herodotus IV.48 (Μάρις) and Strabo VII.3.13 (Μάρισος) from editions whose Greek OCR reads cleanly (slice 2).
