@@ -16,7 +16,7 @@ They are hash-frozen in
 | `cr-map-kaba-1919`            | Map witness               | Primary; LOC/WDL free-use advisory and high-resolution downloads | Sheet transcription pending                      |
 | `cr-map-war-office-1918`      | Map witness               | Fallback; LOC/WDL free-use advisory                              | Sheet and explanatory note review pending        |
 | `cr-map-teleki-1920`          | Map witness               | Research only; no-copyright statement is U.S.-specific           | Global production rights not inferred            |
-| `cr-map-teleki-boston-1922`   | Map witness               | Research only; reuse terms not confirmed                         | Date, terms and full-size image pending          |
+| `cr-map-teleki-boston-1922`   | Map witness               | Research only; reuse terms not confirmed                         | Terms and full-size image pending                |
 | `cr-map-demartonne-1920`      | Map witness/article       | Research only                                                    | Plate state, scale, and reuse review pending     |
 | `cr-stat-kaba-report-1919`    | Statistical/report source | Research source with free-use advisory                           | Table-to-map derivation review pending           |
 | `cr-stat-hungary-census-1910` | Statistical tables        | Research only; repository permission required                    | Exact table-to-map derivation review pending     |
@@ -68,9 +68,10 @@ Library's copy, read from an image supplied by the author.
 - **It says what the rule cost.** The people of the largest towns, above all
   Budapest, "had to be spread over the empty spaces of the neighbouring
   districts".
-- **Not confirmed:** the date 1922 and the terms "no known restrictions on use".
-  Both come from an earlier note on KAN-354. The allowed years for this package
-  now run to 1922 to admit it.
+- **Date: 1922**, confirmed by the author on 28 December 2026. The allowed years
+  for this package now run to 1922 to admit it.
+- **Not confirmed:** the terms "no known restrictions on use", from an earlier
+  note on KAN-354.
 - **Not shown by the sheet:** which edition Apponyi used in Paris.
 
 ## Open review debt
