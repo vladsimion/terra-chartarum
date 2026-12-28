@@ -3,7 +3,8 @@
 **Done.** The author confirmed all 17 forms on the page images on 28 December 2026, so every river-name locator in
 `data/danube-lands/hydronym-forms.csv` is now `verified`. AI had found the pages. Each link opens the scanned page on the Internet Archive.
 
-The check covers the form, the page and the date, not which river is meant. Confidence stays `possible` on these 17 rows until the author rates it.
+The author also identified the river for each form on the same day. All 17 agree with the river headings below. Confidence stays `possible` on these
+17 rows until the author rates it.
 
 ## Mureș
 
@@ -65,6 +66,8 @@ The check covers the form, the page and the date, not which river is meant. Conf
 - **`hf-0001` is clear on the image.** The page prints Μορήσης; only the machine-read text was garbled.
 
 ## Not settled by a page check
+
+The author takes these as the Mureș, Olt, Timiș and Criș. What stays open is whether scholars dispute that, and how sure the rating should be.
 
 - **`hf-0010`, `hf-0011`:** both authors have the river reach the Danube, but the Mureș joins the Tisza. Is the identification contested?
 - **`hf-0007`:** Jordanes's Aluta divides the Iazyges from the Roxolani. Is it the Olt?
