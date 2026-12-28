@@ -51,7 +51,7 @@ Checks made:
 ## The figure
 
 `src/components/islands/CartaRubraMethods.astro` draws the result as five bars: the people, then the ink under each rule. It opens the rule,
-what it hides, its use and its claim, and it has the numbers as tables. It draws no map.
+what it hides, its use and its claim, and it has the numbers as tables. It draws no map. The preview page shows Teleki's own map above it, in the Boston copy of 1922.
 
 **It is not public.** It says "Candidate data" at the top, and its one page is `/previews/carta-rubra/`, which exists only in the private
 preview or with `SHOW_UNRELEASED=1 npm run dev`. `npm run indexing:validate` fails if that page reaches the public build. No essay
@@ -80,6 +80,5 @@ points are still proposals:
 - **The map was shown at the peace talks.** Dániel Segyevy ([2019](https://doi.org/10.5194/ica-abs-1-328-2019)) writes that Albert Apponyi showed it to the Entente's representatives in
   Paris on 16 January 1920. Now recorded as `cc-apponyi-teleki-1920`.
 - **The first edition is of 21 February 1919**, not 1920 (the same source). Segyevy counts 12 editions.
-- **A reusable copy exists.** The Boston Public Library's copy, marked 1922, has
-  ["no known restrictions on use"](https://ark.digitalcommonwealth.org/ark:/50959/ht250848w). The Illinois copy in the package may be reused only under United States law.
+- **A reusable copy exists** at the Boston Public Library, printed in 1922. Recorded as `cr-map-teleki-boston-1922`, and chosen as the Teleki map to show.
 - **Kaba gives population figures by county and race** in his report, but in running text and as estimates. They are not a table and were not used.

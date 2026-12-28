@@ -1561,3 +1561,13 @@ def test_one_use_cannot_be_routed_two_ways(dataset):
 
     edit(dataset, "nomen_errans_atlas_states", mutate)
     refuses("name use 'nmu-dacia-province' is routed twice")
+
+
+@pytest.mark.parametrize("year, allowed", [("1922", True), ("1923", False)])
+def test_carta_rubra_sources_stop_at_1922(dataset, year, allowed):
+    def mutate(rows):
+        find(rows, "source_id", "cr-map-teleki-boston-1922")["issued_year"] = year
+
+    edit(dataset, "carta_rubra_sources", mutate)
+    found = any("issued_year must be between" in error for error in validate_inputs())
+    assert found is not allowed

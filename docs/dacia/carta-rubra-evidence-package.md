@@ -16,17 +16,19 @@ They are hash-frozen in
 | `cr-map-kaba-1919`            | Map witness               | Primary; LOC/WDL free-use advisory and high-resolution downloads | Sheet transcription pending                      |
 | `cr-map-war-office-1918`      | Map witness               | Fallback; LOC/WDL free-use advisory                              | Sheet and explanatory note review pending        |
 | `cr-map-teleki-1920`          | Map witness               | Research only; no-copyright statement is U.S.-specific           | Global production rights not inferred            |
+| `cr-map-teleki-boston-1922`   | Map witness               | Primary; no known restrictions, full resolution                  | Reading of the sheet pending                     |
 | `cr-map-demartonne-1920`      | Map witness/article       | Research only                                                    | Plate state, scale, and reuse review pending     |
 | `cr-stat-kaba-report-1919`    | Statistical/report source | Research source with free-use advisory                           | Table-to-map derivation review pending           |
 | `cr-stat-hungary-census-1910` | Statistical tables        | Research only; repository permission required                    | Exact table-to-map derivation review pending     |
 | `cr-diplomatic-trianon-1920`  | Diplomatic context        | Research only                                                    | UN reuse and legal interpretation review pending |
 
-The two production map roles are explicit and cannot pass validation unless
+The production map roles are explicit and cannot pass validation unless
 the record has both sufficient resolution and production-wide reuse terms.
 The Kaba map is available from the Library of Congress at up to 9654 by 11528
 pixels and as JPEG2000. The War Office portfolio supplies a separately cleared
-fallback. An exact downloaded derivative and its checksum still need to be
-frozen before the interaction is built.
+fallback. Teleki's map is primary too, in the Boston copy of 1922: the shown
+image and its checksum are in the source record. The other two still need an
+exact downloaded derivative and its checksum before the interaction is built.
 
 ## Claim discipline
 
@@ -56,8 +58,26 @@ Re-frozen with two changes, both from Segyevy (2019) and both still candidates:
 - a note on `cr-map-teleki-1920` that the 1920 issue is not the first edition,
   which he dates to 21 February 1919.
 
-Not added: the Boston Public Library copy, reported on KAN-354 as free to reuse.
-Its page blocks automated visits, so the terms could not be checked again.
+Added later the same day: `cr-map-teleki-boston-1922`, the Boston Public
+Library's copy, read from the library's scan, supplied by the author.
+
+- **It is another issue.** Title and text are in English, and the printer is A
+  Magyar Földrajzi Intézet R.T., not Klösz.
+- **It prints the rule** used in [the methods note](carta-rubra-methods.md):
+  "Every square millimeter coloured indicates 100 inhabitants". At 1:1,000,000
+  that is 100 people to a square kilometre.
+- **It says what the rule cost.** The people of the largest towns, above all
+  Budapest, "had to be spread over the empty spaces of the neighbouring
+  districts".
+- **Date: 1922**, printed in the lower left corner. The allowed years for this
+  package now run to 1922 to admit it.
+- **Terms:** "No known copyright restrictions. No known restrictions on use."
+  The author read them on the library page on 28 December 2026.
+- **Image:** the library's TIFF, 6342 by 4666 pixels. Its checksum is in the
+  source record; the file is not in the repository.
+- **Chosen by the author** the same day as the Teleki map that _Carta Rubra_
+  shows. It is a later issue, so a caption must say 1922, not 1919 or 1920.
+- **Not shown by the sheet:** which edition Apponyi used in Paris.
 
 ## Open review debt
 
