@@ -1,8 +1,8 @@
 # River names: how each name reached Romanian (check sheet, KAN-559)
 
-**To check.** Three scholars give 14 explanations in `data/danube-lands/hydronym-derivations.csv`. AI read each one and compared the quotations below with the page on 28 December 2026. No person has checked them, so every locator in `evidence.csv` is still `pending`, and `/river-names/` shows none of them.
+**Done.** Three scholars give 14 explanations in `data/danube-lands/hydronym-derivations.csv`. AI found the pages and quotations. The author confirmed all 14 on 28 December 2026, so every locator in `evidence.csv` is now `verified`, and `/river-names/` shows them.
 
-For each row, open the page and answer one question: **does the scholar give this path for this name?** Whether the scholar is right is a separate matter, and is not rated.
+For each row, the check answered one question: **does the scholar give this path for this name?** Whether the scholar is right is a separate matter, and is not rated.
 
 ## Mureș
 
@@ -17,7 +17,7 @@ For each row, open the page and answer one question: **does the scholar give thi
 
 | Row       | Scholar | The path given                               | Page                                                                                                                                                                                                                                                  | Words to look for                                                                    |
 | --------- | ------- | -------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| `hd-0003` | Drăganu | directly (see the question below)            | [p. 319](https://archive.org/download/draganu-nicolae-romanii-in-veacurile-ix-xiv-pe-baza-toponimiei-si-a-onomasticei_202508/Draganu%2C%20Nicolae%20-%20Romanii%20In%20Veacurile%20Ix-Xiv%20Pe%20Baza%20Toponimiei%20Si-A%20Onomasticei.pdf#page=319) | nu Ungurii au fost cei ce ni l-au dat, căci forma noastră este mai veche decât a lor |
+| `hd-0003` | Drăganu | other: origin left open (see below)          | [p. 319](https://archive.org/download/draganu-nicolae-romanii-in-veacurile-ix-xiv-pe-baza-toponimiei-si-a-onomasticei_202508/Draganu%2C%20Nicolae%20-%20Romanii%20In%20Veacurile%20Ix-Xiv%20Pe%20Baza%20Toponimiei%20Si-A%20Onomasticei.pdf#page=319) | nu Ungurii au fost cei ce ni l-au dat, căci forma noastră este mai veche decât a lor |
 | `hd-0004` | Drăganu | through Slavic, if an intermediary is needed | [p. 319](https://archive.org/download/draganu-nicolae-romanii-in-veacurile-ix-xiv-pe-baza-toponimiei-si-a-onomasticei_202508/Draganu%2C%20Nicolae%20-%20Romanii%20In%20Veacurile%20Ix-Xiv%20Pe%20Baza%20Toponimiei%20Si-A%20Onomasticei.pdf#page=319) | dacă este nevoie de un intermediar […] acolo este slavul _Križ_ sau _Kriš_           |
 
 ## Timiș
@@ -49,10 +49,10 @@ For each row, open the page and answer one question: **does the scholar give thi
 - **Kniezsa:** István Kniezsa, _Erdély víznevei_ (1942), in Hungarian. The PDF is retyped, not a scan. The printed page number stands at the foot of each page.
 - **Paliga:** Sorin Paliga, "Hidronimia și dialectele trace", _Dacoromania_, new series, III–IV (1998–1999).
 
-## Two rows for the author to decide
+## Two rows that needed a decision
 
-- **`hd-0003`, the Criș: is it `direct`?** Drăganu leaves the origin open: Latin or "barbar" (Illyrian, Thraco-Dacian "și chiar slav", even Slavic). He says only that the Romanian form is older than the Hungarian one. On the same page he also writes of the Slavs giving the name back to the Romanians ("redându-ni-l"). AI recommends changing the path to `other`, with the note "origin left open; older than the Hungarian form".
-- **`hd-0008`, the Someș: is it `via_slavic`?** Drăganu prefers a second explanation, in which the name itself is Slavic (_som_ with the ending _-eš_). AI recommends keeping `via_slavic`, because both explanations pass through Slavic, and the note already gives both.
+- **`hd-0003`, the Criș: is it `direct`?** Drăganu leaves the origin open: Latin or "barbar" (Illyrian, Thraco-Dacian "și chiar slav", even Slavic). He says only that the Romanian form is older than the Hungarian one. On the same page he also writes of the Slavs giving the name back to the Romanians ("redându-ni-l"). The author changed the path from `direct` to `other`, with the note "origin left open; older than the Hungarian form".
+- **`hd-0008`, the Someș: is it `via_slavic`?** Drăganu prefers a second explanation, in which the name itself is Slavic (_som_ with the ending _-eš_). It stays `via_slavic`, because both explanations pass through Slavic, and the note already gives both.
 
 ## Corrected while making this sheet
 

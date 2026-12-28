@@ -4,11 +4,11 @@ Five research datasets that were built in `terra-chartarum-next` and moved here
 when that repository was archived. They serve two programmes: Wallachia and
 Moldavia (KAN-541) and Transylvania (KAN-540).
 
-**Status: held research. A person has checked only 77 citations: all 18 in the
-printing network, all 18 for the corridors and all 41 river-name forms.** Every other locator is `pending`. Most rows were proposed by AI from
+**Status: held research. A person has checked only 91 citations: all 18 in the
+printing network, all 18 for the corridors, all 41 river-name forms and the 14 explanations of those names.** Every other locator is `pending`. Most rows were proposed by AI from
 machine-read (OCR) text. Some dates and the first
 summaries come from general knowledge, as the notes say. Nothing here is drawn on the
-Atlas or cited by an essay. Readers see one part: the checked river-name forms, on `/river-names/`.
+Atlas or cited by an essay. Readers see one part: the checked river-name forms and explanations, on `/river-names/`.
 
 | Dataset        | Ticket  | Rows                                       | What a row says                                               |
 | -------------- | ------- | ------------------------------------------ | ------------------------------------------------------------- |
@@ -152,10 +152,10 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
   the Latin and Rady (2009) for the English. Add its rows once the author has confirmed the passages. Fill in `form` from the page. Give
   the towns coordinates from a cited source: no mention has a located place yet.
 - **River names.** The Someș has two forms, of 1231 and 1236, but Szentpétery doubts
-  both charters; two more, of 1308 and 1332, rest on originals. Check on the page the six derivations by Kniezsa and Paliga that AI added on 24 December 2026.
+  both charters; two more, of 1308 and 1332, rest on originals. All 14 derivations are checked.
   The Olt has four, of 1211 to 1291, added on
   28 December 2026 from page images. Still wanted: the derivations by Melich, Kiss,
-  Ivănescu and Schramm. `hf-0001` to `hf-0041` are checked and rated. The author approved release on 28 December 2026: the page `/river-names/` shows the `verified` forms. The Cerna has no form yet.
+  Ivănescu and Schramm. `hf-0001` to `hf-0041` are checked and rated. The author approved release on 28 December 2026: the page `/river-names/` shows the `verified` forms and derivations. The Cerna has no form yet.
   The Maris and Ptolemy's Tibiskos are contested. Still wanted too: a study that argues which river Jordanes's Aluta is.
 - **Printing network (KAN-598).** All 18 citations are verified. The 1544 catechism rests
   on the two documents printed in BRV I. Demény and Demény (1986) also discuss it, but the

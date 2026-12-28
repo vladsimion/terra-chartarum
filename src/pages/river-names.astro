@@ -28,7 +28,8 @@ const total = shown.reduce((sum, river) => sum + river.forms.length, 0);
       </p>
       <p>
         Forms are given as printed, so some are not in the nominative. How each name reached
-        Romanian is a separate question, and this page does not answer it.
+        Romanian is a separate question. Under five rivers, the page sets out what three scholars
+        answer. They disagree, and we do not choose between them.
       </p>
       <nav aria-label="Rivers">
         <ul class="jump">
@@ -81,6 +82,22 @@ const total = shown.reduce((sum, river) => sum + river.forms.length, 0);
               </tbody>
             </table>
           </div>
+          {river.paths.length > 0 && (
+            <div class="paths">
+              <h3 id={`${river.id}-paths`}>How the name reached Romanian</h3>
+              <ul aria-labelledby={`${river.id}-paths`}>
+                {river.paths.map((entry) => (
+                  <li id={entry.id}>
+                    <strong>{entry.path}.</strong> {entry.note}
+                    <span class="muted">
+                      <a href={entry.sourceUrl}>{entry.source}</a>
+                      <span class="locator">{entry.locator}</span>
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </section>
       ))
     }
@@ -132,6 +149,7 @@ const total = shown.reduce((sum, river) => sum + river.forms.length, 0);
   }
   .river h2 {
     margin: 0;
+    font-size: var(--step-2);
     scroll-margin-top: 6rem;
   }
   .muted,
@@ -141,6 +159,22 @@ const total = shown.reduce((sum, river) => sum + river.forms.length, 0);
     font-size: var(--step--1);
   }
   .table-wrap {
+    margin-top: 0.9rem;
+  }
+  .paths {
+    margin-top: 1.5rem;
+    max-width: var(--prose-max);
+  }
+  .paths h3 {
+    margin: 0;
+    font-size: var(--step-0);
+  }
+  .paths ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .paths li {
     margin-top: 0.9rem;
   }
   table {
