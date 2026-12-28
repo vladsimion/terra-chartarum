@@ -4,8 +4,8 @@ Five research datasets that were built in `terra-chartarum-next` and moved here
 when that repository was archived. They serve two programmes: Wallachia and
 Moldavia (KAN-541) and Transylvania (KAN-540).
 
-**Status: held research. A person has checked only 94 citations: all 18 in the
-printing network, all 18 for the corridors, all 42 river-name forms and the 16 explanations of those names.** Every other locator is `pending`. Most rows were proposed by AI from
+**Status: held research. A person has checked only 102 citations: all 18 in the
+printing network, all 18 for the corridors, all 50 river-name forms and the 16 explanations of those names.** Every other locator is `pending`. Most rows were proposed by AI from
 machine-read (OCR) text. Some dates and the first
 summaries come from general knowledge, as the notes say. Nothing here is drawn on the
 Atlas or cited by an essay. Readers see one part: the checked river-name forms and explanations, on `/river-names/`.
@@ -14,7 +14,7 @@ Atlas or cited by an essay. Readers see one part: the checked river-name forms a
 | -------------- | ------- | ------------------------------------------ | ------------------------------------------------------------- |
 | Princely seats | KAN-554 | 89 intervals, 169 charters                 | One prince is attested holding court at one seat over a span  |
 | Vlach mentions | KAN-558 | 14 mentions, 15 passages                   | One source places the Vlachs, or Romance speech, at one place |
-| River names    | KAN-559 | 42 forms, 16 derivations with 16 citations | One source writes a river's name in one form, at one date     |
+| River names    | KAN-559 | 50 forms, 16 derivations with 16 citations | One source writes a river's name in one form, at one date     |
 | Printing       | KAN-595 | 6 editions, 4 printers, 18 citations       | One edition was made at one place, by one printer             |
 | Corridors      | KAN-596 | 5 corridors, 18 citations                  | A route joined these places, in this order                    |
 
@@ -155,7 +155,7 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
   both charters; two more, of 1308 and 1332, rest on originals. All 16 derivations are checked.
   The Olt has four, of 1211 to 1291, added on
   28 December 2026 from page images. Still wanted: the derivations by Melich, Kiss,
-  Ivănescu and Schramm. `hf-0001` to `hf-0042` are checked and rated. The author approved release on 28 December 2026: the page `/river-names/` shows the `verified` forms and derivations. The Cerna has one form, `hf-0042` of 1739.
+  Ivănescu and Schramm. `hf-0001` to `hf-0050` are checked and rated; `hf-0043` to `hf-0050` are the first from Romanian texts. The author approved release on 28 December 2026: the page `/river-names/` shows the `verified` forms and derivations. The Cerna has one form, `hf-0042` of 1739.
   The Maris and Ptolemy's Tibiskos are contested. Still wanted too: a study that argues which river Jordanes's Aluta is.
 - **Printing network (KAN-598).** All 18 citations are verified. The 1544 catechism rests
   on the two documents printed in BRV I. Demény and Demény (1986) also discuss it, but the
