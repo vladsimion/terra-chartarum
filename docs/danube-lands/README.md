@@ -14,7 +14,7 @@ Atlas or cited by an essay. Readers see one part: the checked river-name forms a
 | -------------- | ------- | ------------------------------------------ | ------------------------------------------------------------- |
 | Princely seats | KAN-554 | 89 intervals, 169 charters                 | One prince is attested holding court at one seat over a span  |
 | Vlach mentions | KAN-558 | 14 mentions, 15 passages                   | One source places the Vlachs, or Romance speech, at one place |
-| River names    | KAN-559 | 41 forms, 14 derivations with 14 citations | One source writes a river's name in one form, at one date     |
+| River names    | KAN-559 | 41 forms, 16 derivations with 16 citations | One source writes a river's name in one form, at one date     |
 | Printing       | KAN-595 | 6 editions, 4 printers, 18 citations       | One edition was made at one place, by one printer             |
 | Corridors      | KAN-596 | 5 corridors, 18 citations                  | A route joined these places, in this order                    |
 
@@ -152,7 +152,7 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
   the Latin and Rady (2009) for the English. Add its rows once the author has confirmed the passages. Fill in `form` from the page. Give
   the towns coordinates from a cited source: no mention has a located place yet.
 - **River names.** The Someș has two forms, of 1231 and 1236, but Szentpétery doubts
-  both charters; two more, of 1308 and 1332, rest on originals. All 14 derivations are checked.
+  both charters; two more, of 1308 and 1332, rest on originals. `hd-0001` to `hd-0014` are checked; the two for the Cerna are not.
   The Olt has four, of 1211 to 1291, added on
   28 December 2026 from page images. Still wanted: the derivations by Melich, Kiss,
   Ivănescu and Schramm. `hf-0001` to `hf-0041` are checked and rated. The author approved release on 28 December 2026: the page `/river-names/` shows the `verified` forms and derivations. The Cerna has no form yet.
