@@ -24,6 +24,7 @@ const VIEWPORTS = [
 const SHELL_SURFACES = [
   { path: '/', selector: '.hero-inner' },
   { path: '/bibliography/', selector: '.biblio' },
+  { path: '/river-names/', selector: '.rivers' },
   { path: '/about/', selector: '.prose' },
   { path: '/privacy/', selector: '.prose' },
   { path: '/colophon/', selector: '.prose' },

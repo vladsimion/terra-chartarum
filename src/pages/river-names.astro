@@ -1,0 +1,181 @@
+---
+import PortalLayout from '../layouts/PortalLayout.astro';
+import { getRivers } from '../lib/river-names';
+
+const rivers = getRivers();
+const shown = rivers.filter((river) => river.forms.length > 0);
+const waiting = rivers.filter((river) => river.forms.length === 0);
+const total = shown.reduce((sum, river) => sum + river.forms.length, 0);
+---
+
+<PortalLayout
+  title="River names"
+  description="How dated sources wrote the names of the rivers of Transylvania and its neighbours, with the page each form was read on."
+>
+  <section class="shell rivers">
+    <header class="rivers-head">
+      <p class="eyebrow">Sources</p>
+      <h1>River names in dated sources</h1>
+      <p class="lede">
+        {total} written forms of {shown.length} river names in Transylvania and the Banat. Each was checked
+        against the page it is printed on.
+      </p>
+      <p>
+        The rating says how sure it is that the source means this river. It does not rate the
+        spelling, the date or the charter. <strong>Secure</strong> is the strongest, then{' '}
+        <strong>probable</strong>, then <strong>possible</strong>. <strong>Disputed</strong> means that
+        scholars disagree on the river.
+      </p>
+      <p>
+        Forms are given as printed, so some are not in the nominative. How each name reached
+        Romanian is a separate question, and this page does not answer it.
+      </p>
+      <nav aria-label="Rivers">
+        <ul class="jump">
+          {
+            shown.map((river) => (
+              <li>
+                <a href={`#${river.id}`}>{river.name}</a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+    </header>
+
+    {
+      shown.map((river) => (
+        <section class="river" aria-labelledby={river.id}>
+          <h2 id={river.id}>{river.name}</h2>
+          {river.otherNames && <p class="muted">{river.otherNames}</p>}
+          <div class="table-wrap">
+            <table aria-labelledby={river.id}>
+              <thead>
+                <tr>
+                  <th scope="col">Form and date</th>
+                  <th scope="col">Source and page</th>
+                  <th scope="col">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                {river.forms.map((entry) => (
+                  <tr id={entry.id}>
+                    <th scope="row">
+                      <span class="form" lang={entry.lang}>
+                        {entry.form}
+                      </span>
+                      <span class="muted">{`${entry.language}, ${entry.date}`}</span>
+                    </th>
+                    <td>
+                      {entry.sourceUrl ? (
+                        <a href={entry.sourceUrl}>{entry.source}</a>
+                      ) : (
+                        entry.source
+                      )}
+                      <span class="locator">{entry.locator}</span>
+                      {entry.note && <p class="note">{entry.note}</p>}
+                    </td>
+                    <td>{entry.contested ? `${entry.confidence}, disputed` : entry.confidence}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      ))
+    }
+
+    {
+      waiting.length > 0 && (
+        <section class="river" aria-labelledby="in-preparation">
+          <h2 id="in-preparation">In preparation</h2>
+          <p>
+            {waiting.map((river) => river.name).join(', ')}. No form of these names has been checked
+            on the page yet.
+          </p>
+        </section>
+      )
+    }
+  </section>
+</PortalLayout>
+
+<style>
+  .rivers {
+    padding-block: clamp(2.5rem, 6vw, 4.5rem);
+  }
+  .rivers-head p:not(.eyebrow) {
+    margin: 0 0 0.9rem;
+    max-width: var(--prose-max);
+  }
+  h1 {
+    margin: 0.25rem 0 0.8rem;
+    font-size: var(--step-5);
+  }
+  .lede {
+    color: var(--ink-muted);
+    font-size: var(--step-1);
+  }
+  .jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+    margin: 1.25rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .jump a {
+    display: inline-block;
+    padding-block: 0.4rem;
+  }
+  .river {
+    margin-top: clamp(2rem, 5vw, 3rem);
+  }
+  .river h2 {
+    margin: 0;
+    scroll-margin-top: 6rem;
+  }
+  .muted,
+  .note {
+    margin: 0.2rem 0 0;
+    color: var(--ink-muted);
+    font-size: var(--step--1);
+  }
+  .table-wrap {
+    margin-top: 0.9rem;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  th,
+  td {
+    padding: 0.65rem 1rem 0.65rem 0;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  thead th {
+    font-size: var(--step--1);
+    color: var(--ink-muted);
+  }
+  tbody th {
+    width: clamp(6.5rem, 24%, 13rem);
+    font-weight: 400;
+  }
+  .form {
+    display: block;
+    font-size: var(--step-1);
+  }
+  .muted,
+  .locator {
+    display: block;
+  }
+  td {
+    overflow-wrap: anywhere;
+  }
+  td:last-child {
+    width: clamp(4.8rem, 16%, 9rem);
+    padding-right: 0;
+    overflow-wrap: normal;
+  }
+</style>

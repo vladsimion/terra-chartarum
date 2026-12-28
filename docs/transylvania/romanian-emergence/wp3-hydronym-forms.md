@@ -194,6 +194,37 @@ The rating covers which river is meant, not the spelling.
 
 A false lead: _Erdélyi okmánytár_ III, no. 229 (1344, "ad Keresum amnem") is a forgery, says the edition.
 
+## Slice 8 (28 December 2026): five more rivers
+
+The author chose the Tisa, Prut, Siret, Argeș and Cerna. Claude read these forms; **no person has checked them**, so all are `pending` and `possible`.
+
+| Row       | River | Form     | Date          | Page                                                                                                                                                                                                      |
+| --------- | ----- | -------- | ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `hf-0028` | Timiș | Tymes    | 1338          | Pesty and Ortvay I, no. 33, p. 57 (the author's PDF, page 4)                                                                                                                                              |
+| `hf-0029` | Tisa  | Τίτζα    | c. 950        | Constantine, ch. 40, [p. 174](https://archive.org/details/dethematibusetd01bekkgoog/page/n182/mode/1up), l. 8                                                                                             |
+| `hf-0030` | Tisa  | Tisia    | 551           | Jordanes §33, [p. 62](https://archive.org/details/cuaiordanisroman00jord/page/n135/mode/1up), l. 11                                                                                                       |
+| `hf-0031` | Tisa  | Tycia    | 1325          | _Erdélyi okmánytár_ II, no. 528, [p. 199](https://real-eod.mtak.hu/16929/1/MolDigiLib_MOLkiadv2_40.pdf#page=201)                                                                                          |
+| `hf-0032` | Prut  | Πόρατα   | c. 440–425 BC | Herodotus IV.48, [this page](https://archive.org/details/herodotihistoria01herouoft/page/n356/mode/1up), l. 22                                                                                            |
+| `hf-0033` | Prut  | Πυρετόν  | c. 440–425 BC | the same page, l. 23                                                                                                                                                                                      |
+| `hf-0034` | Prut  | Βροῦτος  | c. 950        | Constantine, ch. 38, [p. 171](https://archive.org/details/dethematibusetd00consgoog/page/n189/mode/1up), l. 12                                                                                            |
+| `hf-0035` | Prut  | Прутѣ    | 1409          | DRH A I, no. 26, [p. 38](https://archive.org/download/arhive_documente_privind_istoria_romaniei/Documenta%20Romaniae%20Historica%20-%20A.Moldova%20-%20Vol.%20I%20-%201384-1448%20%281975%29.pdf#page=94) |
+| `hf-0036` | Siret | Ἱέρασον  | c. 150        | Ptolemy III.10.15, [p. 186](https://archive.org/details/claudiiptolemaei01ptol/page/n215/mode/1up), l. 18                                                                                                 |
+| `hf-0037` | Siret | Σέρετος  | c. 950        | Constantine, p. 171 (as for the Prut), l. 13                                                                                                                                                              |
+| `hf-0038` | Siret | Zereth   | 1358          | _Erdélyi okmánytár_ III, no. 1025, p. 360 (PDF page 362 at [REAL-EOD](https://real-eod.mtak.hu/16937/))                                                                                                   |
+| `hf-0039` | Siret | Серетѣ   | 1392          | DRH A I, no. 2, [p. 3](https://archive.org/download/arhive_documente_privind_istoria_romaniei/Documenta%20Romaniae%20Historica%20-%20A.Moldova%20-%20Vol.%20I%20-%201384-1448%20%281975%29.pdf#page=59)   |
+| `hf-0040` | Argeș | Ὀρδησσός | c. 440–425 BC | the same Herodotus page, l. 24                                                                                                                                                                            |
+| `hf-0041` | Argeș | Аргїиши  | 1388          | DRH B I, no. 9, [p. 26](https://archive.org/download/arhive_documente_privind_istoria_romaniei/Documenta-Romaniae-Historica-Seria-B-%C5%A2ara-Romaneasc%C4%83-Volumul-1-1247-1500.pdf#page=86)            |
+
+Points to weigh when rating them:
+
+- **Argeș.** The 1388 words, "на Аргїиши", could also mean the town, and the charter survives only as a register copy. Herodotus's Ordessos rests on Paroń (2021, p. 30).
+- **Siret.** No study that identifies Ptolemy's Hierasos is cited yet. Herodotus's Araros, which Paroń takes as the Siret, has no row.
+- **Cerna.** It has no row, because no form of the river's own name was found. Ptolemy's Δίερνα (III.8.10, p. 180) is the town at its mouth. A charter of 1436 has a village "Chorna" (Pesty, _A Szörényi bánság_ III, p. 31). Pesty and Ortvay's other volumes are the next place to look.
+
+## The public page
+
+[`/river-names/`](../../../src/pages/river-names.astro) lists every form whose locator is `verified`, by river. A `pending` form never appears; a river with none is only named. The derivations are left out. The column `reader_note` holds the short caution readers see, such as a doubted charter.
+
 ## Still to do
 
 **For the author**
@@ -204,10 +235,11 @@ A false lead: _Erdélyi okmánytár_ III, no. 229 (1344, "ad Keresum amnem") is 
 - [x] Check slice 6 on the page and name each river (`hf-0022` to `hf-0025`): done on 28 December 2026.
 - [x] Rate the confidence of `hf-0022` to `hf-0025`: `secure` (28 December 2026).
 - [ ] Find a study that argues what Jordanes's _Aluta_ is (`hf-0007`). Kovács 2022 takes it as the Olt without argument. It stays `possible` and not contested.
-- [ ] Choose the further rivers for the "6–10" (Danube, Siret, Argeș, Jiu, Cerna, or others).
+- [x] Choose the further rivers: Tisa, Prut, Siret, Argeș and Cerna (28 December 2026).
 - [x] Decide on release: the author approved publishing the river names on 28 December 2026. The derivations stay held until their pages are checked.
-- [ ] Choose how to publish. No river has a drawn course, so an Atlas layer would show nothing; a page with a table would work.
-- [ ] Check slice 7 on the page (`hf-0026`, `hf-0027`), name each river and rate it.
+- [x] Choose how to publish: a page with a table for each river, `/river-names/` (28 December 2026).
+- [ ] Check slices 7 and 8 on the page (`hf-0026` to `hf-0041`), name each river and rate it.
+- [ ] Find a dated form of the Cerna.
 
 **Needs WP1 first**
 
