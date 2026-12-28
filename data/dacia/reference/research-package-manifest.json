@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "frozenOn": "2026-08-28",
+  "frozenOn": "2026-12-28",
   "packages": {
     "hiatus_absence_classes": {
       "ticket": "KAN-349",
@@ -27,7 +27,7 @@
         "hs-notarial",
         "hs-fiscal"
       ],
-      "sha256": "8b9ca5d3fc393ff2ce8d2a46b3ec91cd6b38f25aeb866d5f344daec894b2c4cf"
+      "sha256": "1d861d31c011c4bf179b93cc5d7f2fe16ff46f4911fa7c372e96642bb2d79e8e"
     },
     "carta_rubra_sources": {
       "ticket": "KAN-354",
@@ -42,20 +42,21 @@
         "cr-stat-hungary-census-1910",
         "cr-diplomatic-trianon-1920"
       ],
-      "sha256": "ec874654d811a690cb2c3a3da141e5df24ee805823651185440179a17084cf40"
+      "sha256": "c3e1ab13618d388773d0a11b3c02a6a5a2eb589b7671dd559c48128776c4b1be"
     },
     "carta_rubra_claims": {
       "ticket": "KAN-354",
       "path": "reference/carta-rubra-claims.csv",
-      "recordCount": 5,
+      "recordCount": 6,
       "recordIds": [
         "cc-war-office-portfolio",
         "cc-kaba-composition",
         "cc-teleki-density",
+        "cc-apponyi-teleki-1920",
         "cc-demartonne-method",
         "cc-trianon-frontier"
       ],
-      "sha256": "82d7857b1ead8193dabe18d07648f939799ee3cd3956bbe900d2089c05aa36a3"
+      "sha256": "89adade0e19c2d9d7436eccc3ee196a8c74e7bbe936f4bcb1d86744d168f3d1b"
     },
     "borroczyn_seam_sources": {
       "ticket": "KAN-357",

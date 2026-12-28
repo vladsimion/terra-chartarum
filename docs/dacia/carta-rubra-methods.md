@@ -71,13 +71,14 @@ Before it can be used:
 
 ## Found on the way, for the evidence package (KAN-354)
 
-That package is frozen, so these are proposals for its next revision:
+The package was revised on 28 December 2026. It now has the showing in Paris (`cc-apponyi-teleki-1920`) and the date of the first edition. The other
+points are still proposals:
 
 - **Teleki explained his own method in English** in a leaflet of 1919 ([Hungarian Electronic Library](https://www.mek.oszk.hu/10800/10890/10890.pdf)). For
   each county district, "only so many square kilometers were coloured as hundreds of inhabitants are living" there. He wanted to correct maps that worked against
   the "higher civilised and leading element of the country", meaning the towns.
 - **The map was shown at the peace talks.** Dániel Segyevy ([2019](https://doi.org/10.5194/ica-abs-1-328-2019)) writes that Albert Apponyi showed it to the Entente's representatives in
-  Paris on 16 January 1920. `cc-teleki-density` says that this use was not established.
+  Paris on 16 January 1920. Now recorded as `cc-apponyi-teleki-1920`.
 - **The first edition is of 21 February 1919**, not 1920 (the same source). Segyevy counts 12 editions.
 - **A reusable copy exists.** The Boston Public Library's copy, marked 1922, has
   ["no known restrictions on use"](https://ark.digitalcommonwealth.org/ark:/50959/ht250848w). The Illinois copy in the package may be reused only under United States law.

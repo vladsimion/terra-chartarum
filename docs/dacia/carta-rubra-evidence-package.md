@@ -40,10 +40,24 @@ Every high-importance claim names its actor, institution, source, and locator.
 
 The current claims deliberately use `not_established` where catalogue metadata
 or the visible title supports a method/content statement but does not establish
-delegation use or territorial intent. In particular, the Teleki record does not
-by itself prove how the map was used at the Paris Peace Conference. Treaty of
+delegation use or territorial intent. The Teleki record does not by itself prove
+how the map was used at the Paris Peace Conference. That use is a claim of its
+own, `cc-apponyi-teleki-1920`, and rests on Segyevy
+([2019](https://doi.org/10.5194/ica-abs-1-328-2019)): Albert Apponyi showed the
+map in Paris on 16 January 1920. He does not say which edition. Treaty of
 Trianon Article 27(3) is kept as final legal context, not retrofitted as a map
 claim.
+
+## Revision of 28 December 2026
+
+Re-frozen with two changes, both from Segyevy (2019) and both still candidates:
+
+- the new claim `cc-apponyi-teleki-1920`; and
+- a note on `cr-map-teleki-1920` that the 1920 issue is not the first edition,
+  which he dates to 21 February 1919.
+
+Not added: the Boston Public Library copy, reported on KAN-354 as free to reuse.
+Its page blocks automated visits, so the terms could not be checked again.
 
 ## Open review debt
 

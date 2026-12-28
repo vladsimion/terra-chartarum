@@ -12,7 +12,7 @@ Both files are hash-frozen in
 
 | State                |    Period | Source family       | Current class  | Why                                                                                                    |
 | -------------------- | --------: | ------------------- | -------------- | ------------------------------------------------------------------------------------------------------ |
-| `hs-chronicles`      | 1100-1500 | Chronicle           | `not_surveyed` | Editions and recensions are identified but not collated.                                               |
+| `hs-chronicles`      | 1100-1500 | Chronicle           | `not_surveyed` | First reading by AI done; not reviewed. See [the note](hiatus-chronicles-inspection.md).               |
 | `hs-papal-registers` | 1200-1500 | Papal register      | `not_surveyed` | No register/folio sample exists yet.                                                                   |
 | `hs-charters`        | 1300-1526 | Charter             | `not_surveyed` | A calibration object exists; the corpus sample does not.                                               |
 | `hs-notarial`        |      1360 | Notarial/commercial | `not_surveyed` | The edition is bounded, but its acts have not been checked.                                            |
