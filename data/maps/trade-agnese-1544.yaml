@@ -24,6 +24,12 @@ uncertainties:
   - field: date
     question: The Library of Congress dates the atlas "ca. 1544". The year is approximate.
     wouldResolve: A dated colophon or a study placing this copy among the workshop's atlases.
+images:
+  - src: /images/invisible-maps-trade/agnese-black-sea-c1544.jpg
+    alt: Chart of the Black Sea from Battista Agnese's atlas, with coastal names in black and red, the many-armed Danube delta on the left, a central compass rose and eight wind heads around the frame
+    credit: Library of Congress, Geography and Map Division
+    license: Public domain
+    iiif: https://tile.loc.gov/image-services/iiif/service:gmd:gmdatlases:98:68:72:06:98687206:ca000014/info.json
 tags:
   - atlas
   - portolan

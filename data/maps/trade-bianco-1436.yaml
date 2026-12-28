@@ -13,6 +13,8 @@ cartographer: Andrea Bianco
 cartographerId: andrea-bianco
 custody: institutional
 repository: Biblioteca Nazionale Marciana, Venice
+# Tony Campbell's census of portolan charts, no. 112: https://maphistory.info/portolancensus.html
+repositoryId: It. Z. 76 (4783)
 sourceUrl: https://bibliotecanazionalemarciana.cultura.gov.it/patrimonio/patrimonio-librario/
 bibliography:
   - campbell-1987

@@ -4,24 +4,25 @@ What the project's early maps are, who holds them, and what is still missing bef
 can be used as witnesses for Wallachia and Moldavia. The dated reading log is in
 [the archive](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/stage-3/pre-1570-witnesses.md).
 
-**None of the ten records below has been read for what it shows of the Romanian lands.** Only the Ruscelli plate has, further down. The rest need a person
-looking at the image: the Danube mouths, Chilia and Cetatea Albă on the sea charts, Dacia
+**A person has read only one of these maps for what it shows of the Romanian lands: the Ruscelli
+plate, further down.** AI has made a first reading of the Agnese atlas, also below, which nobody has
+checked. The rest need a person looking at the image: the Danube mouths, Chilia and Cetatea Albă on the sea charts, Dacia
 on Ptolemy, the road stations on the Peutinger table, and the lower Danube on Fra Mauro.
 
 ## The ten records
 
-| Record                | Holder and shelfmark                         | Still open                                                                    |
-| --------------------- | -------------------------------------------- | ----------------------------------------------------------------------------- |
-| `ptolemy`             | None named                                   | The image names no manuscript. Replace it with a copy whose holder is known   |
-| `peutinger`           | Austrian National Library, from Commons only | The library's own record and image terms: its site does not answer            |
-| `carta-pisana`        | BnF, GE B-1118 (RES)                         | The date: the catalogue gives both "ca 1270" and about 1275 to 1300           |
-| `trade-vesconte-1311` | Archivio di Stato di Firenze, C.N. 1         | **The image is a modern drawing, not the chart.** A photograph                |
-| `trade-vesconte-1321` | Lyon municipal library, from Commons only    | No catalogue record found. Its image library is offline until the end of 2027 |
-| `trade-loc-portolan`  | Library of Congress, G5672.M4P5 13-- .P6     | Nothing. Dated 1320 to 1350; the record's 1335 is the midpoint                |
-| `trade-bianco-1436`   | Biblioteca Nazionale Marciana                | Shelfmark; an image                                                           |
-| `fra-mauro`           | Biblioteca Nazionale Marciana                | Shelfmark                                                                     |
-| `trade-roselli-1466`  | James Ford Bell Library, from Commons only   | The library's own record: its site refuses automated requests                 |
-| `trade-agnese-1544`   | Library of Congress, G1001 .A4 1544          | An image: the library says the atlas is free to use                           |
+| Record                | Holder and shelfmark                            | Still open                                                                                                             |
+| --------------------- | ----------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| `ptolemy`             | None named                                      | The image names no manuscript. Replace it with a copy whose holder is known                                            |
+| `peutinger`           | Austrian National Library, from Commons only    | The library's own record and image terms: its site does not answer                                                     |
+| `carta-pisana`        | BnF, GE B-1118 (RES)                            | The date: the catalogue gives both "ca 1270" and about 1275 to 1300                                                    |
+| `trade-vesconte-1311` | Archivio di Stato di Firenze, C.N. 1            | **The image is a modern drawing, not the chart.** A photograph                                                         |
+| `trade-vesconte-1321` | Lyon municipal library, MS 175                  | The shelfmark is from Campbell's census; no catalogue record found. Its image library is offline until the end of 2027 |
+| `trade-loc-portolan`  | Library of Congress, G5672.M4P5 13-- .P6        | Nothing. Dated 1320 to 1350; the record's 1335 is the midpoint                                                         |
+| `trade-bianco-1436`   | Biblioteca Nazionale Marciana, It. Z. 76 (4783) | An image                                                                                                               |
+| `fra-mauro`           | Biblioteca Nazionale Marciana                   | Shelfmark                                                                                                              |
+| `trade-roselli-1466`  | James Ford Bell Library, from Commons only      | The library's own record: its site refuses automated requests                                                          |
+| `trade-agnese-1544`   | Library of Congress, G1001 .A4 1544             | A person's check of the reading below                                                                                  |
 
 "From Commons only" means that Wikimedia Commons credits that institution and nobody has
 read the institution's own catalogue.
@@ -62,14 +63,39 @@ credit to Gallica's line.
 
 - **The Carta Pisana may show the Danube mouths.** The BnF catalogue describes its coasts as
   running "jusqu'aux bouches du Danube", with part of the Crimea. Start the reading there.
-- **Bianco's shelfmark** is probably It. Z. 76 (=4783). Campbell's [census](https://maphistory.info/portolancensus.html)
-  lists "Venice, Marciana, It.Z.76 (4783), Bianco, 7-sheet atlas 1436". The record does not have it yet. A Commons gallery gives "Fondo Ant. It.
+- **Bianco's shelfmark** is It. Z. 76 (4783) on the record since 28 December 2026, from one source. Campbell's [census](https://maphistory.info/portolancensus.html)
+  lists "Venice, Marciana, It.Z.76 (4783), Bianco, 7-sheet atlas 1436". A Commons gallery gives "Fondo Ant. It.
   Z.76", and the Marciana lists that number among its digitised manuscripts, without a
   title. Neither is a catalogue record of the atlas.
-- **The Lyon atlas of about 1321 is probably MS 175.** The same census lists, as no. 7, "Lyons, Bib. de la
-  Ville, MS 175. Vesconte, 7-sheet atlas, c.1321". The record does not have it yet.
+- **The Lyon atlas of about 1321** is MS 175 on the record since 28 December 2026. The same census lists, as no. 7, "Lyons, Bib. de la
+  Ville, MS 175. Vesconte, 7-sheet atlas, c.1321". The library's own catalogue has not been seen.
 - **Lyon Ms 179** is a portolan of four charts with no maker named. It does not match the
   1321 atlas, so it was not taken for it.
+
+## Agnese, the Black Sea chart (about 1544): a first reading
+
+**Read by AI on 28 December 2026. No person has checked it.** The chart is
+[image 14](https://www.loc.gov/resource/gmdatlases.98687206/?sp=14) of the Library of Congress
+atlas, numbered 13 in blue on the leaf. The library offers it at 11,978 x 8,626 pixels, and the
+record now shows it.
+
+| Where                  | Names as lettered                                                               |
+| ---------------------- | ------------------------------------------------------------------------------- |
+| Inland, in capitals    | _TRANSILVANIA_ and _VELACHIA_, each twice; _BVRGARI_, north of the Danube       |
+| Dniester to the Danube | _mocastro_ (red), _falconaire_, _saline_                                        |
+| The Danube delta       | _lico stoma_ (red), _solina_, _s. zorzi_, _laspera_, _stravico_                 |
+| South of the delta     | _proslaviza_, _grossea_, _costanza_, _pangalla_, _losilusicho_, _caracla_ (red) |
+
+- **Cetatea Albă is there** as _mocastro_, in the red ink used for some of the names. The
+  identification is ours, from the usual sea-chart name Moncastro.
+- **Chilia is not lettered** by a name of its own. _Lico stoma_ stands at the northern arm.
+- **Neither MOLDAVIA nor DACIA was found** on this chart.
+- **_BVRGARI_ stands north of the river**, above the delta, and _VELACHIA_ is lettered both beside
+  the delta and further south, behind the coast below it. The chart places peoples loosely, so do
+  not read a border from it.
+- **Least certain readings:** _solina_ (it could be _solma_), _stravico_ and _losilusicho_.
+
+The atlas's other charts were not read.
 
 ## Ruscelli, _Tabula Europae IX_ (1561): the BnF copy
 
