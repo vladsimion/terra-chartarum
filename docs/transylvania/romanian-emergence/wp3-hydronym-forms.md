@@ -139,8 +139,8 @@ checked a page, so every locator is `pending` and every row is `possible`.
 
 Four forms from G. D. Teutsch and Fr. Firnhaber, _Urkundenbuch zur Geschichte Siebenbürgens_ I (Vienna, 1857),
 [on the Internet Archive](https://archive.org/details/bub_gb_o8BWZw9iip8C). AI read them on the page images, not only in the
-machine-read text. The author confirmed all four in the edition on 28 December 2026, so every locator is `verified`. Every row stays
-`possible` until the author reviews its confidence.
+machine-read text. The author confirmed all four in the edition on 28 December 2026, so every locator is `verified`. The author also
+rated every row `secure`: each charter places the river clearly. The rating covers which river is meant, not the spelling.
 
 | Row       | Form | Date | Charter and page | Words                                    | How the charter survives, says the edition |
 | --------- | ---- | ---- | ---------------- | ---------------------------------------- | ------------------------------------------ |
