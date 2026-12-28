@@ -79,7 +79,7 @@ Set by the author on 28 December 2026. They cover only which river is meant, not
 The author takes these as the Mureș, Olt, Timiș and Criș. These doubts are why none of them is rated `secure`.
 
 - **`hf-0010`, `hf-0011`:** both authors have the river reach the Danube, but the Mureș joins the Tisza. The author marked `hf-0010` contested.
-- **`hf-0007`:** Jordanes's Aluta divides the Iazyges from the Roxolani. Is it the Olt?
+- **`hf-0007`:** Jordanes's Aluta divides the Iazyges from the Roxolani. Kovács takes it as the Olt; nobody read so far argues the case.
 - **`hf-0008`:** Ptolemy's Tibiskos is Dacia's western boundary, where the Tisza runs. The row is already marked contested, so it stays `possible`.
 - **`hf-0017`:** the charter does not say which of the three rivers called Criș it means.
 - **Herodotus's year:** the title page of this copy has no date. The library catalogue gives "[1908]".
@@ -119,7 +119,14 @@ author set the ratings above with them in view.
   Tibisia, Constantine's form), Criș (p. 313: Grisia, Κρίσος), Mureș (p. 496: Μάρις, Μάρισος, Marisia, Μορήσης) and Olt (p. 536: Ptolemy's name). His
   list for the Olt leaves out Jordanes's Aluta.
 
-**Not found:** a study of Jordanes's Aluta (`hf-0007`). **Not opened:** the _Argesis_ 10 (2001) article and the paperzz copy of a "Revue d'archéologie
+- **Péter Kovács,** _Fontes Sarmatarum in Hungaria habitantium_ (Budapest, 2022), pp. 51–52, [open PDF](https://mek.oszk.hu/23600/23625/23625.pdf):
+  comments on this very passage of Jordanes and names the border river "az Alutát (Olt)". He does not argue the point or discuss the odd geography, but
+  lists earlier work (Alföldi 1940 and 1942, Mócsy 1977, Istvánovits and Kulcsár 2017), not opened here. This supports `hf-0007`.
+- **Richárd Szántó,** "The Carpathian Basin in the Cosmography of the Unknown Ravennese", _Chronica_ 21 (2023), p. 12,
+  [open PDF](https://ojs.bibl.u-szeged.hu/index.php/chronica/article/download/47836/46040): the Ravenna Cosmographer's Flautasis "may be identical to
+  the Aluta, or Olt". His table sets it beside "Flutaus/Aluta?" in Jordanes, with a question mark.
+
+**Not opened:** the _Argesis_ 10 (2001) article and the paperzz copy of a "Revue d'archéologie
 et d'histoire ancienne LVI", whose sites refuse automated visits. By its title the second is probably the _Dacia_ volume above.
 
 ## Are the charters genuine?
