@@ -208,6 +208,25 @@ Saxons lived", and "a single fragile fragment" (stratum VIII) is now "one comple
 - The National Széchényi Library's view of the two editions. The question to ask is now "Borsa or Plihál?"
 - Bartos-Elekes in full.
 
+## Added 28 December 2026 (KAN-365; read by AI, to be confirmed)
+
+**Question: does the print mark Sarmizegetusa (Várhely, in the Hațeg country)?** `att-0005` stays `survival_unknown`. On
+28 December 2026 the author chose to wait for the _Cumidava_ article below before changing it.
+
+- **On the complete print: no name was found.** The district is lettered _HAZEK_, at the bottom edge. The settlement signs
+  near it have no names. Read on the [facsimile of 1898](https://resolver.sub.uni-goettingen.de/purl?PPN517643464)
+  (Vienna: Carl Graeser), which says it was made from the original in Budapest. The rest of the sheet was read at reduced size only.
+- **On the fragments:** Borsa says "Hazek" is gone without trace from the recut southern strip.
+- **The phrase "Vallis Hatzag ubi ..." is on Sambucus's map,** not on this one. The sheet in Ortelius 1570
+  ([Rumsey 10000.095](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~275308~90048457)) reads "Vallis Hatzag Vbi olim
+  ciuitas Sarmisgethusa." and marks a settlement _Varheli_ above it. Neither has an attestation yet.
+- **A chapter hints otherwise.** D. Măndescu and V. Sîrbu, in _Hidden Landscapes_ (Târgoviște: Cetatea de Scaun, 2022), p. 43,
+  offer Honterus 1532 as a possible first record of the town ("if not even"), and quote no label. The passage cites the article below.
+- **To read:** M. Radu and I. Lazăr, "Ţara Haţegului în izvoare cartografice, secolele XIV-XVIII", _Cumidava_ 22-24
+  (1998-2000), pp. 267-286, at p. 268. No open copy was found. Does it read a name on Honterus, or infer the town from _HAZEK_?
+- **If it reads no name,** the proposal is `source_silent`, and _absent_ in the essay's test pit 1. `mapped_unlabelled` would claim
+  that one of the signs is Várhely, which nothing shows.
+
 ## What closes the item
 
 - **Confirmed (about 219 names, German, Romanians generic, Saxon density).**
