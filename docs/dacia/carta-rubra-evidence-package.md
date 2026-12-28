@@ -16,7 +16,7 @@ They are hash-frozen in
 | `cr-map-kaba-1919`            | Map witness               | Primary; LOC/WDL free-use advisory and high-resolution downloads | Sheet transcription pending                      |
 | `cr-map-war-office-1918`      | Map witness               | Fallback; LOC/WDL free-use advisory                              | Sheet and explanatory note review pending        |
 | `cr-map-teleki-1920`          | Map witness               | Research only; no-copyright statement is U.S.-specific           | Global production rights not inferred            |
-| `cr-map-teleki-boston-1922`   | Map witness               | Research only; reuse terms not confirmed                         | Terms and full-size image pending                |
+| `cr-map-teleki-boston-1922`   | Map witness               | Research only for now; no known restrictions, full resolution    | Production role to be decided                    |
 | `cr-map-demartonne-1920`      | Map witness/article       | Research only                                                    | Plate state, scale, and reuse review pending     |
 | `cr-stat-kaba-report-1919`    | Statistical/report source | Research source with free-use advisory                           | Table-to-map derivation review pending           |
 | `cr-stat-hungary-census-1910` | Statistical tables        | Research only; repository permission required                    | Exact table-to-map derivation review pending     |
@@ -58,7 +58,7 @@ Re-frozen with two changes, both from Segyevy (2019) and both still candidates:
   which he dates to 21 February 1919.
 
 Added later the same day: `cr-map-teleki-boston-1922`, the Boston Public
-Library's copy, read from an image supplied by the author.
+Library's copy, read from the library's scan, supplied by the author.
 
 - **It is another issue.** Title and text are in English, and the printer is A
   Magyar Földrajzi Intézet R.T., not Klösz.
@@ -68,10 +68,14 @@ Library's copy, read from an image supplied by the author.
 - **It says what the rule cost.** The people of the largest towns, above all
   Budapest, "had to be spread over the empty spaces of the neighbouring
   districts".
-- **Date: 1922**, confirmed by the author on 28 December 2026. The allowed years
-  for this package now run to 1922 to admit it.
-- **Not confirmed:** the terms "no known restrictions on use", from an earlier
-  note on KAN-354.
+- **Date: 1922**, printed in the lower left corner. The allowed years for this
+  package now run to 1922 to admit it.
+- **Terms:** "No known copyright restrictions. No known restrictions on use."
+  The author read them on the library page on 28 December 2026.
+- **Image:** the library's TIFF, 6342 by 4666 pixels. Its checksum is in the
+  source record; the file is not in the repository.
+- **Still a decision:** whether it takes a production role. It is a later issue,
+  so a caption must say 1922, not 1919 or 1920.
 - **Not shown by the sheet:** which edition Apponyi used in Paris.
 
 ## Open review debt
