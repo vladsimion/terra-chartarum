@@ -6,6 +6,7 @@
  * the public build has no such page. `indexing:validate` checks that.
  */
 import PortalLayout from '../../layouts/PortalLayout.astro';
+import Plate from '../../components/Plate.astro';
 import CartaRubraMethods from '../../components/islands/CartaRubraMethods.astro';
 import { showUnreleased } from '../../lib/release';
 
@@ -21,6 +22,26 @@ export function getStaticPaths() {
 >
   <div class="shell preview-page">
     <h1>Carta Rubra: held figure</h1>
+    <Plate
+      essay="carta-rubra"
+      name="teleki-1922"
+      width={3200}
+      height={2354}
+      widths={[640, 1120, 2200]}
+      alt="Teleki's map of Hungary within its borders before 1920. Red, for Magyars, fills most of the middle. Mauve, for Rumanians, lies in broken patches across the east, with red and orange among them. Large areas, above all the mountains, are left white."
+    >
+      <p slot="caption">
+        Pál Teleki, <cite>Ethnographical Map of Hungary Based on Density of Population</cite>,
+        English issue, Budapest, 1922. One coloured square millimetre stands for 100 people in the
+        census of 1910. White means “uninhabited and relatively uninhabited areas”. Teleki writes on
+        the sheet that the people of Budapest and a few other towns had to be spread over the empty
+        land around them.
+        <a href="https://ark.digitalcommonwealth.org/ark:/50959/ht250848w"
+          >Boston Public Library, Norman B. Leventhal Map & Education Center</a
+        >. No known copyright restrictions.
+        <a href="/images/carta-rubra/teleki-1922.jpg">Open the larger image</a>.
+      </p>
+    </Plate>
     <CartaRubraMethods />
   </div>
 </PortalLayout>

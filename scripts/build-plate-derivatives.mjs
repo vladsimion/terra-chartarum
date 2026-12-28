@@ -220,6 +220,13 @@ const PLATES = [
     fallback: 'jpeg',
     widths: [640, 1120],
   },
+  // Teleki's whole sheet, for the held Carta Rubra preview.
+  {
+    essay: 'carta-rubra',
+    file: 'teleki-1922.jpg',
+    fallback: 'jpeg',
+    widths: [640, 1120, 2200],
+  },
 ];
 
 /**

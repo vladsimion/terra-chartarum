@@ -20,6 +20,17 @@ test('the figure is accessible, fits the screen and says it is unchecked', async
   ).toBeLessThanOrEqual(0);
 });
 
+test('the Teleki map loads, and its caption gives the date and the library', async ({ page }) => {
+  await page.goto(ROUTE);
+  const plate = page.locator('figure.plate');
+  await plate.scrollIntoViewIfNeeded();
+  await expect
+    .poll(() => plate.locator('img').evaluate((img: HTMLImageElement) => img.naturalWidth))
+    .toBeGreaterThan(0);
+  await expect(plate.locator('figcaption')).toContainText('1922');
+  await expect(plate.locator('figcaption')).toContainText('Boston Public Library');
+});
+
 test('no number is cut off by its block', async ({ page }) => {
   await page.goto(ROUTE);
   const cut = await page
