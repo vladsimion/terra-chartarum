@@ -223,7 +223,7 @@ Points weighed in the ratings:
 
 ## Slice 9 (28 December 2026): the first forms from Romanian texts
 
-AI found these and read each on the page image. The author confirmed all eight forms, pages and rivers on 28 December 2026, so every locator is `verified`. The ratings are still `possible`, as AI set them.
+AI found these and read each on the page image. The author confirmed all eight forms, pages and rivers on 28 December 2026, so every locator is `verified`. The author also rated every row `secure`, as AI proposed. The rating covers which river is meant, not the spelling.
 
 | Done | Row       | River | Text            | Copy                    | Edition and page                                                                                                                                                                            | Words to look for                                      |
 | ---- | --------- | ----- | --------------- | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
@@ -275,7 +275,7 @@ AI found these and read each on the page image. The author confirmed all eight f
 - [x] Add a form of the Someș (slice 4). _Samus_ was not found in a classical text.
 - [x] Add the medieval Hungarian-chancery forms still missing: Olt (slice 5) and Timiș (slice 6).
 - [x] Check the first Romanian-language forms, `hf-0043` to `hf-0050` (slice 9), on the page: done by the author on 28 December 2026.
-- [ ] Rate the confidence of `hf-0043` to `hf-0050`. Anonymus waits for the author's choice of edition (WP1).
+- [x] Rate the confidence of `hf-0043` to `hf-0050`: `secure` (28 December 2026). Anonymus waits for the author's choice of edition (WP1).
 
 **Later**
 

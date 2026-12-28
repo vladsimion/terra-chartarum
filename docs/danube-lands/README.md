@@ -155,7 +155,7 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
   both charters; two more, of 1308 and 1332, rest on originals. All 16 derivations are checked.
   The Olt has four, of 1211 to 1291, added on
   28 December 2026 from page images. Still wanted: the derivations by Melich, Kiss,
-  Ivănescu and Schramm. `hf-0001` to `hf-0042` are checked and rated; `hf-0043` to `hf-0050`, the first from Romanian texts, are checked but not yet rated. The author approved release on 28 December 2026: the page `/river-names/` shows the `verified` forms and derivations. The Cerna has one form, `hf-0042` of 1739.
+  Ivănescu and Schramm. `hf-0001` to `hf-0050` are checked and rated; `hf-0043` to `hf-0050` are the first from Romanian texts. The author approved release on 28 December 2026: the page `/river-names/` shows the `verified` forms and derivations. The Cerna has one form, `hf-0042` of 1739.
   The Maris and Ptolemy's Tibiskos are contested. Still wanted too: a study that argues which river Jordanes's Aluta is.
 - **Printing network (KAN-598).** All 18 citations are verified. The 1544 catechism rests
   on the two documents printed in BRV I. Demény and Demény (1986) also discuss it, but the
