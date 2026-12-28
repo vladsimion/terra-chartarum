@@ -52,10 +52,10 @@ Every form was found by Claude in the Internet Archive full text (OCR) of the ed
 | `hf-0005` | Criș  | Grisia (la)                   | the same, p. 87, l. 15                                                      | 551       |
 | `hf-0006` | Timiș | Tibisia (la)                  | _Getica_ §178, p. 104, l. 17, quoting Priscus                               | 551       |
 | `hf-0007` | Olt   | Aluta (la)                    | _Getica_ §74, p. 75, l. 12                                                  | 551       |
-| `hf-0008` | Timiș | Τίβισκος (grc), **contested** | Ptolemy, _Geography_ III.8.1–2, Nobbe 1843, vol. 1, p. 117; `source-000033` | 150~      |
-| `hf-0009` | Olt   | Ἀλούτα (grc, genitive)        | Ptolemy III.8.3, p. 118                                                     | 150~      |
+| `hf-0008` | Timiș | Τίβισκος (grc), **contested** | Ptolemy, _Geography_ III.8.1–2, Nobbe 1843, vol. 1, p. 177; `source-000033` | 150~      |
+| `hf-0009` | Olt   | Ἀλούτα (grc, genitive)        | Ptolemy III.8.3, p. 178                                                     | 150~      |
 
-- **What the OCR could not settle.** The DAI's Greek is garbled at Μορήσης (read as Ἰἤορήσης); the facing Latin (_Moreses_) and Bekker's index confirm the line. The Ptolemy page numbers are read from the running head of the next page.
+- **What the OCR could not settle.** The DAI's Greek is garbled at Μορήσης (read as Ἰἤορήσης); the facing Latin (_Moreses_) and Bekker's index confirm the line. The Ptolemy page numbers were first misread as 117 and 118; the images say 177 and 178.
 - **Why `hf-0008` is contested.** Ptolemy makes the Tibiskos Dacia's western boundary against the Iazyges, which is where the Tisza runs. Whether he means the Timiș is disputed. Each reading becomes Evidence, with its scholars, once their works are in the registry.
 - **Someș has no form yet.** Neither _Samus_ nor a medieval form was found in a text that could be opened from here.
 - **No derivations yet.** None of the toponymy studies is in the registry (WP1), so slice 1 has no `hd-` rows. Slice 3 adds the first.
@@ -67,12 +67,12 @@ The two classical forms that slice 1 could not read. Both were found by Claude i
 | Row       | River | Form (language of the text) | Source and locator                                                                | Date             |
 | --------- | ----- | --------------------------- | --------------------------------------------------------------------------------- | ---------------- |
 | `hf-0010` | Mureș | Μάρις (grc)                 | Herodotus IV.48.4, Hude 1908 (OCT), vol. 1, l. 5 of its page; `source-000035`     | -0439~ to -0424~ |
-| `hf-0011` | Mureș | Μάρισος (grc)               | Strabo VII.3.13, Kramer 1844, vol. 2, p. 29, l. 8 (Casaubon 304); `source-000036` | 0018~ to 0024~   |
+| `hf-0011` | Mureș | Μάρισος (grc)               | Strabo VII.3.13, Kramer 1847, vol. 2, p. 29, l. 8 (Casaubon 304); `source-000036` | 0018~ to 0024~   |
 
 - **The Herodotus page is not read.** The OCR of Hude's text has no page numbers, so the locator gives the chapter, the section by the standard division and the line on its page. A person reads the page number in the images.
 - **Both rivers reach the Danube.** Herodotus has the Maris joining the Ister; Strabo has the Marisos flowing through the Dacians into the Danube. The Mureș joins the Tisza. Neither row is marked `contested`, because the identification with the Mureș is the usual one; whether scholars dispute it is for a person to check, as with Jordanes's _Aluta_.
 - **No variant at Μάρισος.** Kramer's apparatus for that line notes only Δανούβιον in earlier editions. The Μαρίσου conjecture in the same apparatus belongs to VII.5.2 (the Parisos), not to this passage.
-- **Kramer is named from general knowledge.** The Internet Archive record names no editor and the OCR does not show the title page.
+- **Kramer and the year are on the title page:** "Recensuit … Gustavus Kramer", MDCCCXLVII. The Internet Archive record names no editor and says 1844.
 - **The Someș still has no form.** _Samus_ is not in any classical text found here. Its first medieval form (_Zomus_, in Anonymus) waits for the author's choice of edition.
 
 ## Slice 3 (16 December 2026): the first derivations
@@ -161,7 +161,7 @@ rated every row `secure`: each charter places the river clearly. The rating cove
 
 **For the author**
 
-- [ ] Read each form in the page images: confirm the locator, the form as printed, and the composition dates. Then set each locator to `verified` and review its confidence. For `hf-0010`, also read the page number.
+- [ ] Read each form in the page images, using the [page check sheet](wp3-page-checks.md): confirm the locator, the form as printed, and the composition dates. Then set each locator to `verified` and review its confidence. For `hf-0010`, also read the page number.
 - [ ] Decide whether the Maris and Marisos (`hf-0010`, `hf-0011`), which both reach the Danube, are contested identifications of the Mureș.
 - [ ] Decide whether Jordanes's _Aluta_ (`hf-0007`), placed between the Iazyges and the Roxolani, is a contested identification of the Olt.
 - [ ] Choose the further rivers for the "6–10" (Danube, Siret, Argeș, Jiu, Cerna, or others).
