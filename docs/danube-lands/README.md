@@ -4,8 +4,8 @@ Five research datasets that were built in `terra-chartarum-next` and moved here
 when that repository was archived. They serve two programmes: Wallachia and
 Moldavia (KAN-541) and Transylvania (KAN-540).
 
-**Status: held research. A person has checked only 57 citations: all 18 in the
-printing network, all 18 for the corridors and all 21 river-name forms.** Every other locator is `pending`. Most rows were proposed by AI from
+**Status: held research. A person has checked only 61 citations: all 18 in the
+printing network, all 18 for the corridors and all 25 river-name forms.** Every other locator is `pending`. Most rows were proposed by AI from
 machine-read (OCR) text. Some dates and the first
 summaries come from general knowledge, as the notes say. Nothing here is drawn on the
 Atlas, cited by an essay or shown to readers.
@@ -154,7 +154,7 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
   The Olt has four, of 1211 to 1291, added on
   28 December 2026 from page images. Still wanted: the derivations by Melich, Kiss,
   Ivănescu and Schramm. Forms `hf-0001` to `hf-0021` are checked and rated;
-  the Maris and Ptolemy's Tibiskos are contested. `hf-0022` to `hf-0025`, for the Timiș and the Someș, are to be checked on the page. Still wanted too: a study that argues which river Jordanes's Aluta is.
+  the Maris and Ptolemy's Tibiskos are contested. `hf-0022` to `hf-0025`, for the Timiș and the Someș, are checked but not yet rated. Still wanted too: a study that argues which river Jordanes's Aluta is.
 - **Printing network (KAN-598).** All 18 citations are verified. The 1544 catechism rests
   on the two documents printed in BRV I. Demény and Demény (1986) also discuss it, but the
   book has not been reached, so it is no longer cited (`evidence-000021`, dropped by the

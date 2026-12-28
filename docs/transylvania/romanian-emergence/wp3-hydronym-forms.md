@@ -160,8 +160,8 @@ rated every row `secure`: each charter places the river clearly. The rating cove
 
 ## Slice 6 (28 December 2026): the Timiș and sounder forms of the Someș
 
-The author sent a list of leads made with another AI tool. Claude checked each in the edition, on the page image. **No person has checked these pages**,
-so every locator is `pending` and every row is `possible`.
+The author sent a list of leads made with another AI tool. Claude checked each in the edition, on the page image. The author confirmed all four
+pages and rivers on 28 December 2026, so every locator is `verified`. Every row stays `possible` until the author rates it.
 
 | Row       | River | Form      | Date | Edition and page                                                                                                            | How the charter survives, says the edition |
 | --------- | ----- | --------- | ---- | --------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ |
@@ -189,7 +189,8 @@ so every locator is `pending` and every row is `possible`.
 - [x] Read each form in the page images: done by the author for all 21 forms on 28 December 2026 ([page check sheet](wp3-page-checks.md)). Every locator is `verified`; the notes on `pending` in the slices above describe the day they were written.
 - [x] Rate the confidence of `hf-0001` to `hf-0017`: done on 28 December 2026 ([ratings](wp3-page-checks.md#ratings)).
 - [x] Decide whether the Maris and Marisos (`hf-0010`, `hf-0011`) are contested: the Maris is, the Marisos is not (28 December 2026).
-- [ ] Check slice 6 on the page (`hf-0022` to `hf-0025`), name each river and rate it.
+- [x] Check slice 6 on the page and name each river (`hf-0022` to `hf-0025`): done on 28 December 2026.
+- [ ] Rate the confidence of `hf-0022` to `hf-0025`.
 - [ ] Find a study that argues what Jordanes's _Aluta_ is (`hf-0007`). Kovács 2022 takes it as the Olt without argument. It stays `possible` and not contested.
 - [ ] Choose the further rivers for the "6–10" (Danube, Siret, Argeș, Jiu, Cerna, or others).
 - [ ] Decide on release.
