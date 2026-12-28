@@ -269,6 +269,30 @@ notes:
     checked:
       on: '2026-12-27'
       copy: the journal's PDF of the article
+  - claim: Maps, orthophotos and finely detailed aerial recordings are state secrets where they show content relevant to national security
+    source: Romania, Law 182/2002 on the protection of classified information, as amended by Law 167/2015
+    locator: Article 17, letters h and h1
+    url: https://snppc.ro/uploads/blog/upload/230030-Legea-182-2002.pdf
+    confidence: probable
+    checked:
+      on: '2026-12-28'
+      copy: the PDF of the amended law linked here
+  - claim: From 2005 large-scale aerial photographs of Romania were declassified by the Ministry of National Defence before the client received them
+    source: Romania, Government Decision 185/2005, amending the national standards for classified information
+    locator: Article 190, paragraphs 1, 7 and 8
+    url: https://lege5.ro/gratuit/g4ydinrs/hotararea-nr-185-2005-privind-modificarea-standardelor-nationale-de-protectie-a-informatiilor-clasificate-in-romania-aprobate-prin-hotararea-guvernului-nr-585-2002
+    confidence: probable
+    checked:
+      on: '2026-12-28'
+      copy: the Lege5 web page of the decision
+  - claim: A public mapping contract for 20 cm aerial images requires the military zones to be declassified by the authorised institutions
+    source: LAKI II technical specification, Geographic information for environment, climate change and EU integration
+    locator: PDF page 6, section A.1
+    url: https://media.hotnews.ro/assets/document/2015/09/25/20451196-0.pdf
+    confidence: probable
+    checked:
+      on: '2026-12-28'
+      copy: the PDF of the specification linked here
 stillOpen:
   - >-
     The Hereford stone was corrected from Bevan and Phillott's study of 1873. Its inscriptions have
@@ -291,13 +315,21 @@ stillOpen:
     Four VACAT verdicts name no cause yet: Cantemir, the Russian staff map, the Charta and
     the secret century. The essay's text does not say why these maps leave space blank.
   - >-
-    One RASVRA verdict cites no source yet: the present survey 2.5. It describes distortion, but
-    the rule asks for the erasure to be shown.
+    The present survey's RASVRA 2.5 rests on Romanian secrecy law and one mapping contract's
+    specification. They show aerial images withheld until cleared, but not what clearing changes
+    in the picture, and no place in Romania has yet been shown blurred on a public map. A
+    government document of 2016 that appears to rewrite the clearing procedure is still unread.
   - >-
     The secret century's RASVRA 4.5 rests on a geologist's account of the secrecy and a curator's
     report of falsified tourist maps. No Romanian public map has yet been compared here with the
     military sheet of the same ground.
 changelog:
+  - version: v1.25
+    on: '2026-12-28'
+    note: >-
+      The present survey's RASVRA verdict now rests on Romania's secrecy rules for aerial images, with
+      three sources, each checked. The claims of blurred pixels and proprietary tiles are gone,
+      because no source shows them in Romania. The score stays at 2.5.
   - version: v1.24
     on: '2026-12-28'
     note: >-
@@ -548,7 +580,7 @@ place lies outside the map's frame (_outside frame_), its makers never surveyed 
 evidence (_meaningful silence_), or the part that showed it does not survive
 (_non-survival_). Where the essay cannot yet say, the verdict says so. Suppression,
 censorship and classification are not blanks: they are RASVRA, and score above 0 only where
-the erasure is shown. One of those verdicts still lacks a source; it is listed under
+the erasure is shown. What their sources leave unsettled is listed under
 [what is still open](#essay-open).
 
 The brackets come from the Leiden conventions, the epigraphers' shared code: [ ] marks
@@ -1937,8 +1969,8 @@ everywhere and nowhere, in caches, mirrors and tiles, where revision outruns pre
 The present layer barely needs carving. One datum - WGS84 - serves everyone; Sentinel-2
 re-images the country at ten metres every few days; volunteers revise the map faster than
 any censor could redact it. The old readings persist in new forms: _restitutio_ is now
-interpolation and training data, _rasura_ a blurred compound or a proprietary tile,
-_vacat_ nearly extinct.
+interpolation and training data, _rasura_ an aerial image kept secret until the army clears
+it, _vacat_ nearly extinct.
 
 So the stone is left rough - a few orbital scratches, a pin, the coordinates of Cluj.
 Each generation has believed it finally finished the map. The wall knows better, and
@@ -1950,14 +1982,14 @@ _Nota._ The thirteenth stone is left mostly uncarved on purpose: Sentinel-2 re-i
 country every few days, OSM edits the land by the minute, and the wall reserves space for
 whatever instrument comes next.
 
-| Reading    | Score | Verdict                                            |
-| ---------- | ----- | -------------------------------------------------- |
-| ORDINATIO  | 5     | one datum for everyone: WGS84 in every pocket      |
-| LITTERAE   | 5     | every place in every tongue; endonyms by policy    |
-| RESTITVTIO | 4     | restitutio becomes interpolation and training data |
-| CORRECTIO  | 5     | revision outruns the censor - edits by the minute  |
-| RASVRA     | 2.5   | new erasures: blurred pixels, proprietary tiles    |
-| VACAT      | 0.5   | the void is nearly extinct; one almost misses it   |
+| Reading    | Score | Verdict                                                                    |
+| ---------- | ----- | -------------------------------------------------------------------------- |
+| ORDINATIO  | 5     | one datum for everyone: WGS84 in every pocket                              |
+| LITTERAE   | 5     | every place in every tongue; endonyms by policy                            |
+| RESTITVTIO | 4     | restitutio becomes interpolation and training data                         |
+| CORRECTIO  | 5     | revision outruns the censor - edits by the minute                          |
+| RASVRA     | 2.5   | detailed aerial images can be state secrets; blurring in Romania not shown |
+| VACAT      | 0.5   | the void is nearly extinct; one almost misses it                           |
 
 </SqueezeToggle>
 
@@ -2433,7 +2465,7 @@ scored on the Five Seals in the field, surface to bedrock.
 | AVCTORITAS | 2.5   | authority dissolved among states, firms and volunteers |
 | NOMINA     | 5     | five language layers deep on an average Tuesday        |
 | LIMES      | 5     | treaty lines to the centimetre - and disputed pixels   |
-| SILENTIVM  | 2     | openness with deliberate smudges                       |
+| SILENTIVM  | 2     | openness, with some images withheld                    |
 
 **Stratum I · 11.0 cm · Saeculum Secretum**
 
