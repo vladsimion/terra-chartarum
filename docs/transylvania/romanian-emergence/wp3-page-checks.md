@@ -100,5 +100,36 @@ rating changes because of them.
   `hf-0015`, `hf-0016` and `hf-0017`, but does not say which Criș. `hf-0016` is therefore probably a Hungarian name in a Latin text;
   `form_language` records the text, so it stays `la`.
 
+- **Herodotus, the Loeb edition** (vol. II, 1921, [on LacusCurtius](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/4C*.html)): its editor
+  notes that "None of the rivers in this chapter can be certainly identified". The chapter there is 49, which includes the Maris; Hude prints that
+  sentence as 48.4. This supports marking `hf-0010` contested.
+- **Aleksander Paroń,** _The Pechenegs_ (Brill, 2021), p. 30,
+  [open PDF](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/21/01/58/48/2021015848/2021015848.pdf#page=43): the Maris is
+  "usually identified with modern-day Mureș River". He cites Łowmiański, Piskozub, and Asheri, Lloyd and Corcella.
+- **Nicolae Drăganu,** _Românii în veacurile IX–XIV_ (1933), already in the registry, files these forms under the same rivers: Timiș (p. 244: Τίβισκος,
+  Tibisia, Constantine's form), Criș (p. 313: Grisia, Κρίσος), Mureș (p. 496: Μάρις, Μάρισος, Marisia, Μορήσης) and Olt (p. 536: Ptolemy's name). His
+  list for the Olt leaves out Jordanes's Aluta.
+
 **Not found:** a study of Jordanes's Aluta (`hf-0007`). **Not opened:** the _Argesis_ 10 (2001) article and the paperzz copy of a "Revue d'archéologie
 et d'histoire ancienne LVI", whose sites refuse automated visits. By its title the second is probably the _Dacia_ volume above.
+
+## Are the charters genuine?
+
+From Imre Szentpétery, _Az Árpád-házi királyok okleveleinek kritikai jegyzéke_ I (Budapest, 1923),
+[open PDF](https://real-eod.mtak.hu/9329/), the critical register of royal charters. The lead came from a
+[Sighet-online article](https://www.sighet-online.ro/index.php?Itemid=133&catid=37%3Acultura&id=30147%3Apovestiri-din-ara-lui-andrei-anul-1241-partea-ii&option=com_content&view=article)
+the author sent, which also places the bounds of `hf-0012` on the Someș. Read by AI; entries 471 and 618 on the page image. No person has checked them.
+
+| Row                  | Charter                  | No., page        | What Szentpétery says                                                                       |
+| -------------------- | ------------------------ | ---------------- | ------------------------------------------------------------------------------------------- |
+| `hf-0013`            | 1236, Dej                | 618, p. 189      | **A forgery.** Karácsonyi corrects the year to 1256.                                        |
+| `hf-0012`            | 1231, Keykus and Fenteus | 471, p. 152      | **Suspect:** the summary confirmation and the chancellor's name. Known from a copy of 1397. |
+| `hf-0014`, `hf-0015` | 1231, Cenad              | 467, p. 151      | Not doubted here. Andrew's grant is probably older than its confirmation of 1231.           |
+| `hf-0017`            | 1234, Bihor              | 529, p. 168      | Not doubted. Errors probably come from the copy, whose year should be 1242, not 1243.       |
+| `hf-0018`            | 1211, Burzenland         | 261, p. 84       | Not doubted. Also copied by Gregory IX in 1231.                                             |
+| `hf-0019`            | 1223, Cârța              | 395, pp. 130–131 | Not doubted. The original has disappeared from Michelsberg; copies survive from 1359 on.    |
+| `hf-0020`            | 1233, Loystha            | 602, p. 184      | Not doubted. Errors come from the copy.                                                     |
+
+`hf-0016` (1295) and `hf-0021` (1291) are later than this volume, so they have not been checked.
+
+A forged or suspect charter can still name the right river. What it puts in doubt is the date of the form.
