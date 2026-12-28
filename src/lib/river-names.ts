@@ -1,7 +1,7 @@
 /**
  * River names in dated sources (KAN-559). Readers see only forms whose page a
- * person has checked; the rest stay counted, never quoted. Scholars' derivations
- * of the names are held (docs/danube-lands/README.md).
+ * person has checked; the rest stay counted, never quoted. The same holds for
+ * scholars' explanations of how a name reached Romanian.
  */
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -23,16 +23,32 @@ export interface RiverNameForm {
   note: string;
 }
 
+export interface RiverNamePath {
+  id: string;
+  path: string;
+  source: string;
+  sourceUrl: string;
+  locator: string;
+  note: string;
+}
+
 export interface River {
   id: string;
   name: string;
   otherNames: string;
   forms: RiverNameForm[];
   awaitingCheck: number;
+  paths: RiverNamePath[];
 }
 
 const LANGUAGES: Record<string, string> = { grc: 'Greek', la: 'Latin', cu: 'Slavonic' };
 const MODERN: Record<string, string> = { hu: 'Hungarian', de: 'German', uk: 'Ukrainian' };
+
+const PATHS: Record<string, string> = {
+  direct: 'Directly from the ancient name',
+  via_slavic: 'Through Slavic',
+  via_hungarian: 'Through Hungarian',
+};
 
 /** An EDTF year or day; negative years are astronomical, so -0439 is 440 BC. */
 const year = (value: string): number => Number.parseInt(value, 10);
@@ -46,8 +62,40 @@ export function formatSpan(from: string, to: string): string {
   return `${circa}${era}${a === b ? a : `${a}–${b}`}`;
 }
 
-export function buildRivers(forms: Row[], places: Row[], sources: Row[]): River[] {
+export function buildRivers(
+  forms: Row[],
+  places: Row[],
+  sources: Row[],
+  derivations: Row[] = [],
+  evidence: Row[] = [],
+): River[] {
   const sourceById = new Map(sources.map((row) => [row.source_id, row]));
+  const pathsOf = (riverId: string): RiverNamePath[] =>
+    derivations
+      .filter((row) => row.river_id === riverId)
+      .flatMap((row) =>
+        evidence
+          .filter(
+            (item) => item.target_id === row.derivation_id && item.locator_state === 'verified',
+          )
+          .map((item) => {
+            const source = sourceById.get(item.source_id);
+            if (!source) throw new Error(`${item.evidence_id}: unknown source '${item.source_id}'`);
+            // An `other` path has no fixed name: its note opens with one, as "Name. Text".
+            const [opening, ...rest] = row.reader_note.split('. ');
+            const isOther = row.path === 'other';
+            const path = isOther ? opening : PATHS[row.path];
+            if (!path) throw new Error(`${row.derivation_id}: no name for '${row.path}'`);
+            return {
+              id: row.derivation_id,
+              path,
+              source: source.short_title,
+              sourceUrl: source.digital_copy,
+              locator: item.locator,
+              note: isOther ? rest.join('. ') : row.reader_note,
+            };
+          }),
+      );
   return places
     .filter((place) => place.place_type === 'river')
     .map((place) => {
@@ -86,6 +134,7 @@ export function buildRivers(forms: Row[], places: Row[], sources: Row[]): River[
             };
           }),
         awaitingCheck: own.length - checked.length,
+        paths: pathsOf(place.place_id),
       };
     })
     .sort((a, b) => a.name.localeCompare(b.name, 'ro'));
@@ -96,5 +145,11 @@ export function getRivers(): River[] {
     const path = join(process.cwd(), 'data', 'danube-lands', `${name}.csv`);
     return parseCsv(readFileSync(path, 'utf8'), path) as Row[];
   };
-  return buildRivers(read('hydronym-forms'), read('places'), read('sources'));
+  return buildRivers(
+    read('hydronym-forms'),
+    read('places'),
+    read('sources'),
+    read('hydronym-derivations'),
+    read('evidence'),
+  );
 }

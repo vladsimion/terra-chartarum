@@ -43,6 +43,38 @@ describe('river names', () => {
     expect(river.otherNames).toBe('Y in Hungarian');
   });
 
+  it('shows an explanation only once its page is checked', () => {
+    const derivation = {
+      derivation_id: 'hd-1',
+      river_id: 'plc-x',
+      path: 'via_slavic',
+      reader_note: 'N',
+    };
+    const passage = {
+      evidence_id: 'e-1',
+      target_id: 'hd-1',
+      source_id: 'src-a',
+      locator: 'p. 2',
+      locator_state: 'verified',
+    };
+    const build = (state: string) =>
+      buildRivers(
+        [form],
+        [place],
+        [source],
+        [derivation],
+        [{ ...passage, locator_state: state }],
+      )[0].paths.map((entry) => entry.path);
+    expect(build('verified')).toEqual(['Through Slavic']);
+    expect(build('pending')).toEqual([]);
+  });
+
+  it('gives every explanation in the real data a note for readers', () => {
+    for (const entry of getRivers().flatMap((river) => river.paths)) {
+      expect(entry.note, entry.id).toBeTruthy();
+    }
+  });
+
   it('refuses a form whose source is unknown', () => {
     expect(() => buildRivers([form], [place], [])).toThrow(/unknown source/);
   });

@@ -123,7 +123,7 @@ def test_broken_rule_is_reported(data, table, row_id, changes, message):
 
 def test_shifted_row_is_reported(data):
     path = data / "hydronym-derivations.csv"
-    path.write_text(path.read_text(encoding="utf-8") + "hd-0099,plc-mures,direct,one,two\n", encoding="utf-8")
+    path.write_text(path.read_text(encoding="utf-8") + "hd-0099,plc-mures,direct,one,two,three\n", encoding="utf-8")
     assert any("one cell per column" in error for error in errors())
 
 

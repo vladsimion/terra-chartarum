@@ -83,7 +83,7 @@ Every river now has at least one derivation, all from one scholar: Nicolae Drăg
 | --------- | ----- | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | ----------------- |
 | `hd-0001` | Timiș | `direct`        | §94, pp. 244–250: inherited from a Thraco-Dacian _Timiš_, _or_…                                                                            | `evidence-000140` |
 | `hd-0002` | Timiș | `via_slavic`    | …continuing a Slavic _Timiš_ (p. 250). Not from Hungarian _Temes_.                                                                         | `evidence-000141` |
-| `hd-0003` | Criș  | `direct`        | §130, pp. 313–319: the etymon is left open; the Romanian form is older than the Hungarian, so it was not given by the Hungarians (p. 319). | `evidence-000142` |
+| `hd-0003` | Criș  | `other`         | §130, pp. 313–319: the etymon is left open; the Romanian form is older than the Hungarian, so it was not given by the Hungarians (p. 319). | `evidence-000142` |
 | `hd-0004` | Criș  | `via_slavic`    | p. 319: if an intermediary is needed, it is a Slavic _Križ_ or _Kris_.                                                                     | `evidence-000143` |
 | `hd-0005` | Mureș | `via_slavic`    | §215, pp. 496–499: _Mariš_ became Slavic _Moriš_, which gave both Romanian _Mureș_ and Hungarian _Maros_ (p. 498).                         | `evidence-000144` |
 | `hd-0006` | Mureș | `via_hungarian` | p. 498: a re-borrowing from Hungarian, about the 13th century, is "not excluded".                                                          | `evidence-000145` |
@@ -92,7 +92,7 @@ Every river now has at least one derivation, all from one scholar: Nicolae Drăg
 
 - **Two paths from one scholar.** Drăganu leaves two paths open for the Timiș and the Criș, and for the Mureș he allows a second. Each path has its own row and its own Evidence, so neither is promoted over the other in the file. The row's note says which one he prefers, where he says so.
 - **The Olt is `other`.** Drăganu's path is a sequence (inherited, then re-borrowed), and none of the three single paths fits it. The note states the sequence.
-- **Two rows for the editor to judge.** For `hd-0003`, Drăganu says only that the Romanian form came first, not where it came from; whether that is `direct` is for the editor. For `hd-0008`, his preferred reading makes the name Slavic in origin, not an ancient name passed through Slavic. It is still `via_slavic`, and the note says so.
+- **Two rows for the editor to judge.** For `hd-0003`, Drăganu says only that the Romanian form came first, not where it came from; so the author changed it from `direct` to `other` on 28 December 2026. For `hd-0008`, his preferred reading makes the name Slavic in origin, not an ancient name passed through Slavic. It is still `via_slavic`, and the note says so.
 - **Not recorded: the scholars Drăganu argues against.** Drăganu reports that Melich derives all five Romanian names through Hungarian, and the Hungarian forms of the Criș, Mureș and Someș from a Bulgar-Turkic one. Drăganu reports that the usual view (Weigand, Densusianu, Pușcariu, Kisch) has the Olt through Slavic. These are claims of other scholars, quoted by Drăganu, so they are leads, not Evidence. Each becomes a row with its own Evidence once the scholar's work is read. Melich's book and Kniezsa's _Erdély víznevei_ are in the Hungarian Academy's REAL-EOD repository, which refused this session behind a bot challenge.
 - **Tibiskos.** Drăganu (p. 244) lists Ptolemy's Τίβισκος among the old forms of the Timiș without discussing the identification. That is not a reading of `hf-0008`, so it is not recorded.
 
@@ -223,7 +223,7 @@ Points weighed in the ratings:
 
 ## The public page
 
-[`/river-names/`](../../../src/pages/river-names.astro) lists every form whose locator is `verified`, by river. A `pending` form never appears; a river with none is only named. The derivations are left out. The column `reader_note` holds the short caution readers see, such as a doubted charter.
+[`/river-names/`](../../../src/pages/river-names.astro) lists every form whose locator is `verified`, by river. A `pending` form never appears; a river with none is only named. A derivation appears once its citation is `verified`, under "How the name reached Romanian". The column `reader_note` holds what readers see: a short caution on a form, or a summary of a derivation. For an `other` path the note opens with a short name for it, as "Name. Text".
 
 ## Still to do
 
@@ -236,14 +236,15 @@ Points weighed in the ratings:
 - [x] Rate the confidence of `hf-0022` to `hf-0025`: `secure` (28 December 2026).
 - [ ] Find a study that argues what Jordanes's _Aluta_ is (`hf-0007`). Kovács 2022 takes it as the Olt without argument. It stays `possible` and not contested.
 - [x] Choose the further rivers: Tisa, Prut, Siret, Argeș and Cerna (28 December 2026).
-- [x] Decide on release: the author approved publishing the river names on 28 December 2026. The derivations stay held until their pages are checked.
+- [x] Decide on release: the author approved publishing the river names on 28 December 2026. The derivations followed the same day, once their pages were checked.
 - [x] Choose how to publish: a page with a table for each river, `/river-names/` (28 December 2026).
 - [x] Check slices 7 and 8 on the page (`hf-0026` to `hf-0041`), name each river and rate it: done on 28 December 2026.
 - [ ] Find a dated form of the Cerna.
 
 **Needs WP1 first**
 
-- [ ] Check the 14 derivations with the [check sheet](./wp3-derivation-checks.md): confirm each page, set each locator to `verified`, and decide on `hd-0003` (is it `direct`?) and `hd-0008`.
+- [x] Check the 14 derivations with the [check sheet](./wp3-derivation-checks.md): done by the author on 28 December 2026. `hd-0003` is now `other`; `hd-0008` stays `via_slavic`.
+- [ ] Rate the 14 citations: each still says `possible`, the value given before the check.
 - [ ] Record what Drăganu (p. 240) and Kniezsa (p. 64) say about the Cerna.
 - [ ] Add the other toponymy studies to the registry (Melich, _A honfoglaláskori Magyarország_; Kniezsa, _Erdély víznevei_; Kiss, _Földrajzi nevek etimológiai szótára_; Schramm, _Eroberer und Eingesessene_; Iordan; Poghirc), then record each derivation they give as an `hd-` row or as further Evidence on an existing row. Drăganu 1933 is done (slice 3). Melich and Kniezsa are in REAL-EOD, which needs a person's browser.
 - [ ] Record the readings of Ptolemy's Tibiskos (`hf-0008`), each as Evidence citing its scholars.
