@@ -208,6 +208,31 @@ Saxons lived", and "a single fragile fragment" (stratum VIII) is now "one comple
 - The National Széchényi Library's view of the two editions. The question to ask is now "Borsa or Plihál?"
 - Bartos-Elekes in full.
 
+## Added 28 December 2026 (KAN-365; read by AI, to be confirmed)
+
+**Question: does the print mark Sarmizegetusa (Várhely, in the Hațeg country)?** The author chose `source_silent` for `att-0005` on
+28 December 2026. The author supplied the _Cumidava_ article below on 28 December 2026.
+
+- **On the complete print: no name was found.** The district is lettered _HAZEK_, at the bottom edge. The settlement signs
+  near it have no names. Read on the [facsimile of 1898](https://resolver.sub.uni-goettingen.de/purl?PPN517643464)
+  (Vienna: Carl Graeser), which says it was made from the original in Budapest. The rest of the sheet was read at reduced size only.
+- **On the fragments:** Borsa says "Hazek" is gone without trace from the recut southern strip.
+- **The phrase "Vallis Hatzag ubi ..." is on Sambucus's map,** not on this one. The sheet in Ortelius 1570
+  ([Rumsey 10000.095](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~275308~90048457)) reads "Vallis Hatzag Vbi olim
+  ciuitas Sarmisgethusa." and marks a settlement _Varheli_ above it. They are `att-0132` and `att-0131`,
+  which the author checked against the sheet on 28 December 2026.
+- **A chapter hints otherwise.** D. Măndescu and V. Sîrbu, in _Hidden Landscapes_ (Târgoviște: Cetatea de Scaun, 2022), p. 43,
+  offer Honterus 1532 as a possible first record of the town ("if not even"), and quote no label. The passage cites the article below.
+- **The article it cites reads no name either.** M. Radu and I. Lazăr, "Ţara Haţegului în izvoare cartografice, secolele XIV-XVIII",
+  _Cumidava_ 22-24 (1998-2000), pp. 267-286, at p. 268, read on the page image:
+  - The district is named _HAZEK_, with "patru simboluri aparţinând tot atâtor localităţi nenumite": four signs for four unnamed places.
+  - As a hypothesis ("avansăm ipoteza"), the second place from the left might be Ulpia Traiana, because its front could have the shape of
+    an amphitheatre.
+  - Note 20 confirms that the reference to Sarmisgethusa is on Sambucus's map, which it calls inspired by Honterus's.
+- **Decided:** `source_silent`, and _absent_ in the essay's test pit 1 (v1.24), with the hypothesis in the note. The author
+  reviewed the source record and the row on 28 December 2026. `mapped_unlabelled` would need
+  the sign to be identified, and the article only suggests it from the sign's shape.
+
 ## What closes the item
 
 - **Confirmed (about 219 names, German, Romanians generic, Saxon density).**

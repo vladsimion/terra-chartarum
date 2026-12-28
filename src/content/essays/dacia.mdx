@@ -103,6 +103,10 @@ notes:
     checked:
       on: '2026-12-27'
       copy: the Wikimedia Commons image of the sheet
+  - claim: The Honterus map letters the Hațeg district as Hazek and names no town there
+    source: Măriuca Radu and Ioachim Lazăr, Ţara Haţegului în izvoare cartografice, secolele XIV–XVIII, Cumidava 22–24, 1998–2000
+    locator: p. 268
+    confidence: probable
   - claim: The Honterus map gives its place names in German, and the Romanians only two general labels
     source: Zsolt G. Török, Renaissance Cartography in East-Central Europe, ca. 1450–1650, in The History of Cartography, vol. 3, part 2, 2007
     locator: p. 1829
@@ -320,12 +324,18 @@ stillOpen:
     report of falsified tourist maps. No Romanian public map has yet been compared here with the
     military sheet of the same ground.
 changelog:
-  - version: v1.24
+  - version: v1.25
     on: '2026-12-28'
     note: >-
       The present survey's RASVRA verdict now rests on Romania's secrecy rules for aerial images, with
       three sources, each checked. The claims of blurred pixels and proprietary tiles are gone,
       because no source shows them in Romania. The score stays at 2.5.
+  - version: v1.24
+    on: '2026-12-28'
+    note: >-
+      Corrected test pit 1. The complete Honterus print names the Hațeg district, Hazek, but no
+      Várhely, so the town is now absent there and no longer uncertain. Added a source for it,
+      read by AI and not yet checked.
   - version: v1.23
     on: '2026-12-28'
     note: >-
@@ -2662,21 +2672,21 @@ The pit is sunk on the colonia - within sight of Densuș.
 
 <CorpusRef pit="sarmizegetusa" />
 
-| Stratum         | Name found            | Tongue          | Note                                                                   |
-| --------------- | --------------------- | --------------- | ---------------------------------------------------------------------- |
-| 0 · Satelles    | Sarmizegetusa         | Romanian        | the colonia's village keeps the name; Regia is a UNESCO site           |
-| I · Secretum    | Sarmizegetusa         | Romanian, Hung. | the village of Grădiștea (Várhely), formally renamed in 1941           |
-| II · Charta     | _extra muros_         | -               | the Charta covers Wallachia, not Hațeg country                         |
-| III · Russia    | _extra muros_         | -               | the Russian sheets stop at the mountains                               |
-| IV · Iosephina  | Várhely               | Hungarian       | "castle place" over the colonia's ruins                                |
-| V · Cantemir    | _extra muros_         | -               | Moldavia only                                                          |
-| VI · Cantacuz.  | _extra muros_         | -               | Wallachia only                                                         |
-| VII · Ortelius  | Zarmizegethusa regia  | Latin           | restored to the sheet from the ancient authors                         |
-| VIII · Honterus | Várhely _(uncertain)_ | Hungarian       | the village existed; whether the complete print marks it is unverified |
-| IX · Vesconte   | _absent_              | -               | a coastal chart has no use for an inland ruin                          |
-| X · Hereford    | _absent_              | -               | the region is named Dacia; the town is not                             |
-| XI · Peutinger  | Sarmategte            | Latin           | a road station on the Tibiscum line, miles marked                      |
-| XII · Ptolemy   | Zarmizegethousa       | Greek, Dacian   | the royal seat - βασίλειον - of Decebalus                              |
+| Stratum         | Name found           | Tongue          | Note                                                                                  |
+| --------------- | -------------------- | --------------- | ------------------------------------------------------------------------------------- |
+| 0 · Satelles    | Sarmizegetusa        | Romanian        | the colonia's village keeps the name; Regia is a UNESCO site                          |
+| I · Secretum    | Sarmizegetusa        | Romanian, Hung. | the village of Grădiștea (Várhely), formally renamed in 1941                          |
+| II · Charta     | _extra muros_        | -               | the Charta covers Wallachia, not Hațeg country                                        |
+| III · Russia    | _extra muros_        | -               | the Russian sheets stop at the mountains                                              |
+| IV · Iosephina  | Várhely              | Hungarian       | "castle place" over the colonia's ruins                                               |
+| V · Cantemir    | _extra muros_        | -               | Moldavia only                                                                         |
+| VI · Cantacuz.  | _extra muros_        | -               | Wallachia only                                                                        |
+| VII · Ortelius  | Zarmizegethusa regia | Latin           | restored to the sheet from the ancient authors                                        |
+| VIII · Honterus | _absent_             | -               | the print letters the district Hazek, and leaves the settlement signs near it unnamed |
+| IX · Vesconte   | _absent_             | -               | a coastal chart has no use for an inland ruin                                         |
+| X · Hereford    | _absent_             | -               | the region is named Dacia; the town is not                                            |
+| XI · Peutinger  | Sarmategte           | Latin           | a road station on the Tibiscum line, miles marked                                     |
+| XII · Ptolemy   | Zarmizegethousa      | Greek, Dacian   | the royal seat - βασίλειον - of Decebalus                                             |
 
 ### Pit 2 · APVLVM
 

@@ -17,7 +17,6 @@
     ]
   },
   "blockers": [
-    "human_scholarly_review_not_recorded",
     "no_publishable_attestations"
   ],
   "candidate": "cnd-1.0-rc1",
@@ -46,12 +45,10 @@
     },
     "lowConfidence": {
       "excludedIds": [
-        "att-0005",
         "att-0035",
         "att-0044"
       ],
       "recordIds": [
-        "att-0005",
         "att-0035",
         "att-0044"
       ],
@@ -66,11 +63,14 @@
       ],
       "recordIds": [
         "att-0003",
+        "att-0005",
         "att-0014",
         "att-0025",
         "att-0037"
       ],
-      "reviewedIds": []
+      "reviewedIds": [
+        "att-0005"
+      ]
     }
   },
   "evidenceRegimes": {
@@ -136,9 +136,9 @@
   },
   "schemaVersion": 1,
   "scholarlyReview": {
-    "attestationsReviewedOrAbove": 0,
-    "capturesFromWitnessOrEdition": 82,
-    "lowConfidencePendingReview": 3,
+    "attestationsReviewedOrAbove": 3,
+    "capturesFromWitnessOrEdition": 84,
+    "lowConfidencePendingReview": 2,
     "publishableAttestations": 0,
     "reconstructedPlaceGeometry": 0,
     "sourceSilentPendingReview": 4

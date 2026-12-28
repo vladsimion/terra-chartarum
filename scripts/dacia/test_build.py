@@ -86,7 +86,8 @@ def test_v1_candidate_is_complete_but_fail_closed():
     assert "required_evidence_regime_missing" not in qa["blockers"]
     assert "hiatus_authority_reconciliation_pending" not in qa["blockers"]
     assert "scholarly_spot_check_not_recorded" not in qa["blockers"]
-    assert "human_scholarly_review_not_recorded" in qa["blockers"]
+    # Cleared on 2026-12-28 by the first human reviews: att-0005, att-0131, att-0132.
+    assert "human_scholarly_review_not_recorded" not in qa["blockers"]
     assert "no_publishable_attestations" in qa["blockers"]
     assert qa["coverage"]["places"]["current"] >= 120
     assert qa["coverage"]["sources"]["current"] >= 25
@@ -145,7 +146,8 @@ def test_v1_qa_records_the_authority_sample_without_promoting_it():
 def test_v1_qa_enumerates_fail_closed_editorial_work():
     qa = build.v1_qa({name: build.read_table(name) for name in build.TABLES})
     assert len(qa["editorialReview"]["sourceSilent"]["excludedIds"]) == 4
-    assert len(qa["editorialReview"]["lowConfidence"]["excludedIds"]) == 3
+    assert qa["editorialReview"]["sourceSilent"]["reviewedIds"] == ["att-0005"]
+    assert len(qa["editorialReview"]["lowConfidence"]["excludedIds"]) == 2
     assert len(qa["editorialReview"]["editorialReconstruction"]["excludedIds"]) == 0
     assert qa["rights"]["researchOnlyRightsUnknownSourceIds"] == [
         "src-secret-century",
