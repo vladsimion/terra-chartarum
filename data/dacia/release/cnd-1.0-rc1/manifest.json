@@ -224,15 +224,15 @@
     "status": "deferred"
   },
   "inputs": {
-    "data/dacia/attestations.csv": "0b9907370af20dd4cd0d494a60d287dc390532868472fa2d3dd7416738b0c871",
+    "data/dacia/attestations.csv": "9d0e84c69652f36173ad380fb051c5cebfaaf95ae8e5b5f4e4457302915aa654",
     "data/dacia/name-use-edges.csv": "fd92b5651b7686b07951924f50fbd18c091abdbb9bc47744a6d7c0f0f3740d7a",
     "data/dacia/name-uses.csv": "5f0011e5ff640532808c2a60b35f67bc9fcfc261ea3a32adc54cc4319607b18b",
     "data/dacia/places.csv": "f5d57caae97ec4721bab6a364b75eddfabea4a433063e7dec0af04742460c70f",
     "data/dacia/reference/cnd-id-migrations.csv": "d8c4866a8df5db0d02b433bfaa692dad2b246f057658e92e4e074cc468027e5d",
-    "data/dacia/reference/cnd-v1-qa.json": "07a4b66790eea8db7b7c9c0cce1fd07ee5a09ed2b8a97a808d5f57fd14a8de72",
+    "data/dacia/reference/cnd-v1-qa.json": "5df2e7eac2a12aad211519d5c2877f32b1a77f8401f94a52fde820eea3f5ca79",
     "data/dacia/reference/cnd-v1-release.json": "095a857ea0140559741828d513847f2511107083fad3f0f844cb119a6e488761",
     "data/dacia/reference/verification-debt.csv": "39006f3d94979fbce3f08e0587573743ab4f8968acc66b6667a78d36e1925d71",
-    "data/dacia/sources.csv": "e392de16f3aa894b46ded186b4d6a159c8afcf16ba9731bc273bb242069b879a",
+    "data/dacia/sources.csv": "a322b8573889478323c2a11e52071afc30638233f7c7d1cefb0e9e76c449816d",
     "data/dacia/transcriptions.csv": "a4e57f0ad826ed9852b30610b1483e41f40a4f175d54927a40325cdbf111be48"
   },
   "knownLimits": [
@@ -268,20 +268,20 @@
       "sha256": "f02168571c8a41dc645bee6a93a6f1722d2c665dfc421c7630edf29361b8c0f2"
     },
     "data/dacia/release/cnd-1.0-rc1/atlas-research.geojson": {
-      "bytes": 170488,
-      "sha256": "9a15328eb65eafefaefb42d6b9851e532c8837b3d688562076e207b8d391ba59"
+      "bytes": 170486,
+      "sha256": "bfa91cf3a7a9dad89bcdf5014d05c7d3ff7e999731398ca8f549a7b530bc5fcc"
     },
     "data/dacia/release/cnd-1.0-rc1/attestations.csv": {
-      "bytes": 37621,
-      "sha256": "0b9907370af20dd4cd0d494a60d287dc390532868472fa2d3dd7416738b0c871"
+      "bytes": 37635,
+      "sha256": "9d0e84c69652f36173ad380fb051c5cebfaaf95ae8e5b5f4e4457302915aa654"
     },
     "data/dacia/release/cnd-1.0-rc1/attestations.parquet": {
       "bytes": 10493,
-      "sha256": "1dee6e8c27b07c8c1a714661bf38698585d585a6b22578d272b10370cc7498a8"
+      "sha256": "957d1e2fa6b4e1d3b617fb0d96f38a19ad2032187dec2b12d860749c337fad19"
     },
     "data/dacia/release/cnd-1.0-rc1/cnd.jsonld": {
-      "bytes": 315677,
-      "sha256": "351a36478b36ce9b3b8cfc5e4c355bbdec3de0afd79d814db1c453b367077778"
+      "bytes": 315710,
+      "sha256": "14888cdc1bc1a5b11a47fdcfe126d3fa4c2ecf1164c4b8c9dbf64be957bdadfa"
     },
     "data/dacia/release/cnd-1.0-rc1/name-use-edges.csv": {
       "bytes": 7897,
@@ -308,16 +308,16 @@
       "sha256": "6f252f8b643cc9e2a7c0ca93ad30f6b61d306fb25134c5922216d43c23d1d3d9"
     },
     "data/dacia/release/cnd-1.0-rc1/qa.json": {
-      "bytes": 4010,
-      "sha256": "d964fb1359e958984edd2244ae2730975ee4192d85c9d1cf3d0cb0b2108d2570"
+      "bytes": 4016,
+      "sha256": "f6337fe8f1d4d12acc59b973fde79217c62e38050b8bb00356f79f49963d4100"
     },
     "data/dacia/release/cnd-1.0-rc1/sources.csv": {
-      "bytes": 24185,
-      "sha256": "b4f00d070662d34cb6673bb21317ff68e1cf6a8e3bc3cee98c24ed0c72cfd2d3"
+      "bytes": 24204,
+      "sha256": "2089185363c2071dd008eea8a2b9de2afc6240002d02c9f488b2d030fbfbe41a"
     },
     "data/dacia/release/cnd-1.0-rc1/sources.parquet": {
-      "bytes": 16770,
-      "sha256": "52dd6032ccd689a1e65c205466486ec432d5227c01218821533284efc65e3f51"
+      "bytes": 16824,
+      "sha256": "c5367e4a7866bd4f797ec89d7f5f3fa1f40acef7fa5d49eab74e0369fe989ddc"
     },
     "data/dacia/release/cnd-1.0-rc1/transcriptions.csv": {
       "bytes": 23241,
@@ -338,9 +338,9 @@
   "reviews": {
     "attestations": {
       "byState": {
-        "normalized": 82,
+        "normalized": 81,
         "raw": 48,
-        "reviewed": 2
+        "reviewed": 3
       },
       "firstReviewed": "2026-12-28",
       "lastReviewed": "2026-12-28"
@@ -370,11 +370,12 @@
     },
     "sources": {
       "byState": {
-        "normalized": 31,
-        "raw": 1
+        "normalized": 30,
+        "raw": 1,
+        "reviewed": 1
       },
-      "firstReviewed": null,
-      "lastReviewed": null
+      "firstReviewed": "2026-12-28",
+      "lastReviewed": "2026-12-28"
     }
   },
   "rights": {

@@ -195,7 +195,7 @@
       "attestations": 4,
       "dateLabel": "1532",
       "repository": "National Széchényi Library, Budapest",
-      "reviewState": "normalized",
+      "reviewState": "reviewed",
       "sampleAttestation": {
         "attestationClass": "alternative",
         "attestationId": "att-0016",

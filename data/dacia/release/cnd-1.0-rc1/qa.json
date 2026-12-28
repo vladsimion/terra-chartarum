@@ -57,7 +57,6 @@
     "sourceSilent": {
       "excludedIds": [
         "att-0003",
-        "att-0005",
         "att-0014",
         "att-0025",
         "att-0037"
@@ -69,7 +68,9 @@
         "att-0025",
         "att-0037"
       ],
-      "reviewedIds": []
+      "reviewedIds": [
+        "att-0005"
+      ]
     }
   },
   "evidenceRegimes": {
@@ -135,12 +136,12 @@
   },
   "schemaVersion": 1,
   "scholarlyReview": {
-    "attestationsReviewedOrAbove": 2,
+    "attestationsReviewedOrAbove": 3,
     "capturesFromWitnessOrEdition": 84,
     "lowConfidencePendingReview": 2,
     "publishableAttestations": 0,
     "reconstructedPlaceGeometry": 0,
-    "sourceSilentPendingReview": 5
+    "sourceSilentPendingReview": 4
   },
   "stableIdAudit": {
     "migrationRegister": "data/dacia/reference/cnd-id-migrations.csv",

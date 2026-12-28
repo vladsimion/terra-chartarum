@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "geo-fc4e5a4e96e704e0",
+  "release": "geo-5659cd6fcf40dfe4",
   "generatedBy": "scripts/geo-release.mjs",
   "assets": [
     {
@@ -265,10 +265,10 @@
       "source": "Terra Chartarum (compiled) - Corpus Nominum Daciae 1.0 release-candidate research tier, KAN-364",
       "license": "CC BY 4.0",
       "attribution": "Terra Chartarum; each source carries its own rights statement",
-      "bytes": 170489,
-      "sha256": "86f86f9064e219bbfcc9a2c2911ae35656a3bed2da3bfaea88a18c52e8e0e75b",
-      "version": "86f86f9064e2",
-      "url": "/geo/dacia-attestations-research.geojson?v=86f86f9064e2"
+      "bytes": 170487,
+      "sha256": "c9055725dcc6d87ba336bd89f1c380413377b7a89bcd634de4caa17973d92646",
+      "version": "c9055725dcc6",
+      "url": "/geo/dacia-attestations-research.geojson?v=c9055725dcc6"
     },
     {
       "id": "dacia-roman-sites",
