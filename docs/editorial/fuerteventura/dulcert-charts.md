@@ -4,7 +4,9 @@ For the field note _Fuerteventura: From Sea to Land_ (KAN-582). It feeds the cho
 first map in KAN-583.
 
 **Status: drafted by AI, 23 December 2026.** The names were read ✓ on enlarged details
-printed in Quartapelle's articles, not on the charts. A person has to look at the charts.
+printed in Quartapelle's articles. **Update, 28 December 2026:** the author supplied a close view of the 1339 chart from
+[Gallica](https://gallica.bnf.fr/ark:/12148/btv1b52503220z), and AI read all three names on it: _Insula de lanzarotus marocelus_, _[li] vegi marin[i]_ (the start is worn) and _la forte ventura_. The
+outline agrees too. Lobos is a red speck. The London chart has still been seen only in print.
 
 ## Verdict
 
@@ -81,7 +83,7 @@ been read.** As a comparison it shows how much was learned in 36 years.
 
 ## Terms
 
-- **BnF:** non-commercial reuse is free with the line "Source gallica.bnf.fr / BnF".
+- **BnF:** non-commercial reuse, and academic or scientific publication, is free with the line "Source gallica.bnf.fr / BnF".
   Commercial reuse is paid. The project read these terms on 16 December 2026
   ([record](../../danube-lands/pre-1570-witnesses.md)).
 - **British Library:** not found. Two agencies, Bridgeman and Album, sell images of the chart.
@@ -102,6 +104,6 @@ been read.** As a comparison it shows how much was learned in 36 years.
 
 ## For the author
 
-1. Open the 1339 chart on Gallica and confirm the name and outline.
+1. Confirm the names and outline on the [Gallica image](https://gallica.bnf.fr/ark:/12148/btv1b52503220z), which AI has read.
 2. Confirm the shelfmark: sources give B 696, and Gallica's current form was not checked.
 3. Look at the island on the Catalan Atlas, and read how it spells the name.

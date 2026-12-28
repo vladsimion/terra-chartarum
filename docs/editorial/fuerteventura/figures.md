@@ -10,8 +10,11 @@
 | 1   | `torriani-lopez-as-drawn.jpg`                                            | Both maps as they stand on the page                                           | An empty interior, then a full one                    |
 | 2   | `torriani-lopez-north-up.jpg`                                            | Both with north at the top and at the same length. Twelve shared names marked | The names on the coast last for almost 200 years      |
 | 3   | `du-val-sanson.jpg` (in `public/images/fuerteventura-from-sea-to-land/`) | Fuerteventura on Du Val, 1653, and Sanson, 1656. Seven shared names marked    | Shared names in different places, so not a plain copy |
+| 4   | `dulcert-1339.jpg` (same folder)                                         | The chart of 1339, whole, and the three islands enlarged                      | A name and a shape at the edge of a sea chart         |
 
 **Figure 3, added 28 December 2026.** Both scans are from the Instituto Geográfico Nacional, Madrid: Du Val [42-I-25](https://www.ign.es/web/catalogo-cartoteca/resources/html/016515.html), Sanson [42-I-24](https://www.ign.es/web/catalogo-cartoteca/resources/html/016514.html). The IGN describes its licence as [compatible with CC BY 4.0](https://www.ign.es/web/ign/portal/politica-datos). The author downloaded them. Cropped and enlarged, numbers placed by eye. The copies used were reduced on upload, so a crop from the full scans would be sharper.
+
+**Figure 4, added 28 December 2026.** From [Gallica](https://gallica.bnf.fr/ark:/12148/btv1b52503220z), supplied by the author: the whole chart from the library's PDF (1375 pixels wide) and a close view of the islands. Both are cropped and turned 180 degrees, because the chart is drawn with south at the top. The red box was placed by matching the close view to the whole. The credit line "Source gallica.bnf.fr / BnF" must stay in the caption. The shelfmark, B 696, is not in the caption because it was not confirmed on the library's record.
 
 ## The two maps
 
