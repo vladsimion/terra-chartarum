@@ -11,6 +11,10 @@ coords: [7, 40]
 blurb: A western Mediterranean atlas leaf extends Vesconte’s navigational grammar across a second maritime field.
 cartographer: Pietro Vesconte
 cartographerId: pietro-vesconte
+custody: institutional
+repository: Bibliothèque municipale de Lyon
+# Tony Campbell's census of portolan charts, no. 7: https://maphistory.info/portolancensus.html
+repositoryId: MS 175
 bibliography:
   - campbell-1987
 relatedMapIds:
