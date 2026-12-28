@@ -190,6 +190,30 @@ notes:
     checked:
       on: '2026-12-28'
       copy: the Arcanum online edition
+  - claim: The Russian map of 1835 was not made public, and probably only a few copies were printed
+    source: George Vâlsan, O fază în popularea țărilor românești, Buletinul Societății Regale Române de Geografie XXXIII, nos 1–2, 1912
+    locator: pp. 208–211, on the copy in Berlin, corrected to 1853
+    url: https://www.geo-spatial.org/vechi/file_download/29480/Valsan_1912.pdf
+    confidence: probable
+    checked:
+      on: '2026-12-28'
+      copy: the geo-spatial.org scan of the article
+  - claim: The map of the theatre of war in Europe in 1828 and 1829, at 1:420,000, rests on a military survey of Moldavia and Wallachia and prints household counts under the names of villages
+    source: Карта театра войны в Европе 1828 и 1829 годов, engraved at the Military Topographic Depot, 1835
+    locator: National Library of Russia, ten sheets and an index; the title is on sheet III, Bucharest and Craiova on sheet VII
+    url: https://vivaldi.nlr.ru/cm000010606/details
+    confidence: probable
+    checked:
+      on: '2026-12-28'
+      copy: the National Library of Russia's scans of all ten sheets
+  - claim: The Austrian survey of 1855–57 was the first systematic geodetic triangulation in Romania
+    source: Gábor Timár, Activitățile cartografice și geodezice habsburgice în Vechea Românie, geo-spatial.org
+    locator: The introduction, and the section on the triangulation network of Wallachia
+    url: http://geo-spatial.org/vechi/articole/activitatile-cartografice-si-geodezice-habsburgice-in-vechea-romanie
+    confidence: probable
+    checked:
+      on: '2026-12-28'
+      copy: the article's web page
   - claim: Szathmári sheets the southern principality at 1:57,600
     source: Charta României Meridionale, 1864, commonly attributed to Carol Popp de Szathmári
     confidence: possible
@@ -240,8 +264,8 @@ stillOpen:
     VACAT and SILENTIVM were judged again and kept, on the pages of the 1873 study that have been
     read, not on the whole map.
   - >-
-    The Russian General Staff stone has no citation. The 1835 series and its sheet
-    index must be identified before a sheet can be named.
+    How the survey behind the Russian map was controlled is not yet sourced. A Bulgarian study describes a map of twenty sheets at the same
+    scale, published in 1831 and reissued; whether it is the same map is not settled.
   - >-
     The secret-century stone is cited only to its series. The individual firing-plan
     sheet, and the year it was issued, are still to be identified.
@@ -255,14 +279,21 @@ stillOpen:
     Four VACAT verdicts name no cause yet: Cantemir, the Russian staff map, the Charta and
     the secret century. The essay's text does not say why these maps leave space blank.
   - >-
-    Two RASVRA verdicts cite no source yet: the Russian staff map 4 and the present survey 2.5.
-    Each describes secrecy or distortion, but the rule asks for the
-    erasure to be shown.
+    One RASVRA verdict cites no source yet: the present survey 2.5. It describes distortion, but
+    the rule asks for the erasure to be shown.
   - >-
     The secret century's RASVRA 4.5 rests on a geologist's account of the secrecy and a curator's
     report of falsified tourist maps. No Romanian public map has yet been compared here with the
     military sheet of the same ground.
 changelog:
+  - version: v1.22
+    on: '2026-12-28'
+    note: >-
+      Rewrote the Russian stone from the map's own ten sheets and two studies, each checked. They support its restricted
+      access, but not a first triangulation, nor that Romanian mapping was built on it, so both
+      claims are gone from the stone, its drawing, its layer and the Charta, and the Find is new.
+      The drawing's towns are spelled as on the sheets.
+      ORDINATIO and CORRECTIO fall from 4.5 to 3.5, and RASVRA from 4 to 3.5.
   - version: v1.21
     on: '2026-12-28'
     note: >-
@@ -494,7 +525,7 @@ place lies outside the map's frame (_outside frame_), its makers never surveyed 
 evidence (_meaningful silence_), or the part that showed it does not survive
 (_non-survival_). Where the essay cannot yet say, the verdict says so. Suppression,
 censorship and classification are not blanks: they are RASVRA, and score above 0 only where
-the erasure is shown. Two of those verdicts still lack a source; they are listed under
+the erasure is shown. One of those verdicts still lacks a source; it is listed under
 [what is still open](#essay-open).
 
 The brackets come from the Leiden conventions, the epigraphers' shared code: [ ] marks
@@ -1415,8 +1446,8 @@ Holland ([Bibliothèque nationale de France](https://catalogue.bnf.fr/ark:/12148
 
 ### AVLA VI · IMPERIA · THE EMPIRES MEASVRE · 1769 - 1835
 
-Habsburg plane-tables and Russian triangles produce the most accurate maps the land has
-known - and lock them away. Accuracy and secrecy, born twins.
+Habsburg plane-tables and Russian staff surveys produce the most accurate maps the land has
+known - and keep them from public view. Accuracy and secrecy, born twins.
 
 <h4 id="stela-josephine">IX · IOSEPHINA · FIRST MILITARY SVRVEY OF TRANSYLVANIA</h4>
 
@@ -1535,10 +1566,9 @@ measured everything twice, and classified it both times.
 
 <h4 id="stela-russia">X · RVSSIAN GENERAL STAFF · THE PRINCIPALITIES</h4>
 
-_Triangulation gives error a number and a sign._ Surveyed after 1829, published 1835.
-The Russian General Staff under Kiselyov's administration: engraved at 1:420,000, the
-first triangulation of Wallachia and Moldavia. The triangles outlived the occupation by
-half a century.
+_Every village entered, and the map kept back._ Surveyed under the occupation that began in
+1828, engraved 1835. A Russian staff map at 1:420,000 on ten sheets, titled as a map of the
+theatre of war. It was not made public.
 
 <CorpusRef stela="russia" />
 
@@ -1548,84 +1578,92 @@ half a century.
   <svg
     viewBox="0 0 320 240"
     role="img"
-    aria-label="Triangulation network with Cyrillic labels and scale bar"
+    aria-label="Rivers, roads and villages with Cyrillic town labels and scale bar"
   >
     <rect x="8" y="8" width="304" height="224" fill="none" stroke="#2a2218" stroke-width="1.6" />
-    <g stroke="#9e3b2b" stroke-width=".9" fill="none">
-      <path d="M48 190 L110 84 L186 150 Z" />
-      <path d="M110 84 L208 56 L186 150 Z" />
-      <path d="M186 150 L268 104 L208 56 Z" />
-      <path d="M48 190 L150 206 L186 150 Z" />
-      <path d="M150 206 L252 196 L186 150 Z" />
-      <path d="M252 196 L268 104" />
+    <g fill="none" stroke="#5e7a6a" stroke-width="1.1">
+      <path d="M37 87 Q44 122 56 152 Q64 178 62 201" />
+      <path d="M86 59 Q82 104 92 144 Q98 180 114 206" />
+      <path d="M118 101 Q148 142 213 178" />
+      <path d="M150 68 Q160 108 180 118 Q230 124 284 116" />
+      <path d="M196 54 Q214 84 246 84 Q270 80 289 66" />
+    </g>
+    <path d="M10 201 Q90 216 178 192 Q236 176 262 156 Q292 132 287 104 Q286 76 294 46" fill="none" stroke="#5e7a6a" stroke-width="2.4" />
+    <path d="M59 154 L118 101 L186 142 L181 93 L225 73 L288 62" fill="none" stroke="#9e3b2b" stroke-width=".9" stroke-dasharray="4 2" />
+    <g fill="#2a2218">
+      <circle cx="40" cy="112" r="1.2" />
+      <circle cx="48" cy="176" r="1.2" />
+      <circle cx="76" cy="120" r="1.2" />
+      <circle cx="100" cy="170" r="1.2" />
+      <circle cx="108" cy="130" r="1.2" />
+      <circle cx="136" cy="120" r="1.2" />
+      <circle cx="140" cy="160" r="1.2" />
+      <circle cx="152" cy="98" r="1.2" />
+      <circle cx="160" cy="178" r="1.2" />
+      <circle cx="166" cy="130" r="1.2" />
+      <circle cx="206" cy="108" r="1.2" />
+      <circle cx="214" cy="150" r="1.2" />
+      <circle cx="240" cy="132" r="1.2" />
+      <circle cx="236" cy="96" r="1.2" />
+      <circle cx="256" cy="104" r="1.2" />
+      <circle cx="262" cy="76" r="1.2" />
     </g>
     <g fill="#efe9da" stroke="#2a2218" stroke-width="1.2">
-      <circle cx="48" cy="190" r="5" />
-      <circle cx="110" cy="84" r="5" />
-      <circle cx="186" cy="150" r="5" />
-      <circle cx="208" cy="56" r="5" />
-      <circle cx="268" cy="104" r="5" />
-      <circle cx="150" cy="206" r="5" />
-      <circle cx="252" cy="196" r="5" />
-    </g>
-    <g fill="#2a2218">
-      <circle cx="48" cy="190" r="1.5" />
-      <circle cx="110" cy="84" r="1.5" />
-      <circle cx="186" cy="150" r="1.5" />
-      <circle cx="208" cy="56" r="1.5" />
-      <circle cx="268" cy="104" r="1.5" />
-      <circle cx="150" cy="206" r="1.5" />
-      <circle cx="252" cy="196" r="1.5" />
+      <circle cx="59" cy="154" r="3.4" />
+      <circle cx="118" cy="101" r="3.4" />
+      <circle cx="186" cy="142" r="3.4" />
+      <circle cx="181" cy="93" r="3.4" />
+      <circle cx="225" cy="73" r="3.4" />
+      <circle cx="288" cy="62" r="3.4" />
     </g>
     <g font-family="EB Garamond,serif" font-size="8.5" fill="#2a2218">
-      <text x="156" y="222">Бухарестъ</text>
-      <text x="96" y="74">Питешти</text>
-      <text x="214" y="46">Бузеу</text>
-      <text x="274" y="96">Браиловъ</text>
-      <text x="30" y="206">Крайова</text>
-      <text x="192" y="166">Плоешти</text>
+      <text x="68" y="167">Краіова</text>
+      <text x="112" y="97" text-anchor="end">Питешти</text>
+      <text x="192" y="139">Букорестъ</text>
+      <text x="175" y="89" text-anchor="end">Плоешти</text>
+      <text x="219" y="69" text-anchor="end">Бузео</text>
+      <text x="282" y="56" text-anchor="end">Браиловъ</text>
     </g>
-    <path d="M14 224 Q120 232 312 226" fill="none" stroke="#5e7a6a" stroke-width="2" opacity=".7" />
     <g transform="translate(36,28)">
       <line x1="0" y1="0" x2="80" y2="0" stroke="#2a2218" stroke-width="3" />
       <line x1="0" y1="0" x2="40" y2="0" stroke="#efe9da" stroke-width="1.4" />
       <text x="0" y="12" font-family="IBM Plex Mono,monospace" font-size="6.5" fill="#4d4233">МАСШТАБЪ 1:420.000</text>
     </g>
     <text x="246" y="26" font-family="Cinzel,serif" font-size="8" letter-spacing="2" fill="#2a2218">1835</text>
-    <g stroke="#2a2218" stroke-width=".5" opacity=".4" stroke-dasharray="1.5 3">
-      <line x1="110" y1="84" x2="48" y2="190" />
-    </g>
   </svg>
 </figure>
 
-The Treaty of Adrianople left Russia administering the Principalities, and Kiselyov's
-officers did what occupying staffs do: they measured. For the first time Wallachia and
-Moldavia received a triangulation - a network of computed points against which every
-later survey could take residuals. Error finally had a number and a sign.
+Russian troops entered the Principalities in 1828, and Russia administered them until 1834.
+Its officers did what occupying staffs do: they measured. The map that came of it, engraved
+in 1835 at 1:420,000, calls itself a map of the theatre of war in Europe in 1828 and 1829.
+Its margins name the surveyors, Colonel Ditmars on most of the sheets of the Principalities.
 
-Published in 1835 at 1:420,000, with Romanian names re-spelled in Russian Cyrillic, the
-map was a general staff's instrument, shared sparingly. Its triangles, though, proved
-durable: the Romanian state that emerged a generation later built its own cartography on
-an occupier's skeleton.
+The sheets show no campaign. They give rivers, forests, post roads and lanes, and under the
+names of towns and larger villages a number: the households. Craiova has 2,377, Bucharest
+10,074. The geographer George Vâlsan, who described a later copy in Berlin in 1912, took the
+war title for a disguise and the count for a means of raising taxes. Such maps had stayed
+unknown, Vâlsan wrote, because they had not been made public; probably only a few copies were
+printed.
 
-> **Find.** The new state will inherit its geometry from its occupier.
+> **Find.** The occupier maps the country village by village, and does not show it the result.
 
-_Nota._ After Adrianople (1829), Russian officers under Kiselyov ran the first
-triangulation of Wallachia and Moldavia; the 1:420,000 sheet of 1835 underlay Romanian
-mapping for half a century.
+_Nota._ Not everything was kept back. In 1833, on Kiselyov's order, administrative maps of
+Wallachia and Moldavia were printed in Romanian at the same scale. How the survey behind the
+staff map was controlled is not yet sourced; the first systematic triangulation of Wallachia
+was Austrian, in 1855–57.
 
-| Reading    | Score | Verdict                                                |
-| ---------- | ----- | ------------------------------------------------------ |
-| ORDINATIO  | 4.5   | triangulation gives error a number and a sign          |
-| LITTERAE   | 3     | Romanian re-spelled in Russian Cyrillic                |
-| RESTITVTIO | 2     | old roads verified against new triangles               |
-| CORRECTIO  | 4.5   | the first sheet against which residuals could be taken |
-| RASVRA     | 4     | a general staff's product, shared sparingly            |
-| VACAT      | 1.5   | _cause not yet named_: little blank; much restricted   |
+| Reading    | Score | Verdict                                                                                       |
+| ---------- | ----- | --------------------------------------------------------------------------------------------- |
+| ORDINATIO  | 3.5   | one scale and one graticule across ten sheets; its fixed points not yet sourced               |
+| LITTERAE   | 3     | Romanian re-spelled in Russian Cyrillic                                                       |
+| RESTITVTIO | 2     | earlier staff maps corrected more than copied                                                 |
+| CORRECTIO  | 3.5   | surveyed on the ground, the surveyors named; a later copy corrected to 1853                   |
+| RASVRA     | 3.5   | not made public; probably few copies                                                          |
+| VACAT      | 1.5   | _cause not yet named_: the Principalities full; Transylvania and much of Bulgaria nearly bare |
 
 ### AVLA VII · NATIO · THE NATION PRINTS · 1864
 
-A new state prints its name. On the occupiers' geometry, with a freshly decreed
+A new state prints its name. On an occupier's geometry, with a freshly decreed
 alphabet, ROMÂNIA appears in Latin type across its own territory.
 
 <h4 id="stela-szathmari">XI · CHARTA ROMÂNIEI MERIDIONALE</h4>
@@ -1688,8 +1726,8 @@ year after decades of drift. Two years later the young state issued its first gr
 southern Romania at 1:57,600 across some 112 sheets, printed in Vienna, commonly
 attributed to Cuza's court artist Szathmári as editor under military oversight.
 
-The geometry is openly inherited - the Austrian survey of the 1850s beneath, the Russian
-triangles before that - verified and updated in the field. What is new is the writing:
+The geometry is openly inherited - the Austrian survey of the 1850s beneath, verified and
+updated in the field. What is new is the writing:
 ROMÂNIA in Latin type across its own territory, the alphabet changing hands on the sheet
 itself.
 
@@ -1699,14 +1737,14 @@ _Nota._ Szathmári photographed the Danubian front in 1854 - among the first war
 photographers anywhere - and a decade later lithographed his country. The state was named
 România in 1862; the Latin alphabet was decreed the same year.
 
-| Reading    | Score | Verdict                                                           |
-| ---------- | ----- | ----------------------------------------------------------------- |
-| ORDINATIO  | 4     | Austrian triangles become Romanian sheet-lines                    |
-| LITTERAE   | 4.5   | ROMÂNIA set in Latin type, first time on an official sheet        |
-| RESTITVTIO | 3.5   | built openly on the occupiers' surveys - inheritance acknowledged |
-| CORRECTIO  | 3.5   | the borrowed base verified and updated in the field               |
-| RASVRA     | 0     | little struck; this map wants to be seen                          |
-| VACAT      | 1     | _cause not yet named_: dense, public, taught in schools           |
+| Reading    | Score | Verdict                                                          |
+| ---------- | ----- | ---------------------------------------------------------------- |
+| ORDINATIO  | 4     | Austrian triangles become Romanian sheet-lines                   |
+| LITTERAE   | 4.5   | ROMÂNIA set in Latin type, first time on an official sheet       |
+| RESTITVTIO | 3.5   | built openly on the occupier's survey - inheritance acknowledged |
+| CORRECTIO  | 3.5   | the borrowed base verified and updated in the field              |
+| RASVRA     | 0     | little struck; this map wants to be seen                         |
+| VACAT      | 1     | _cause not yet named_: dense, public, taught in schools          |
 
 ### AVLA VIII · SAECVLVM SECRETVM · THE SECRET CENTVRY · 1916 - 1989
 
@@ -2175,7 +2213,7 @@ _On the wall:_ [stela XII](#stela-secret).
 <h4 id="stratum-szathmari">Stratum II · 16.2 cm · Charta României Meridionale</h4>
 
 Bright, well-sorted public layer - the first deposit in centuries laid down to be seen.
-The bedding planes are borrowed (Austrian, and Russian beneath), the inheritance openly
+The bedding planes are borrowed from the Austrian survey, the inheritance openly
 stamped rather than concealed.
 
 _Field note._ A script transition runs through the layer like a colour change in the soil -
@@ -2190,13 +2228,12 @@ _On the wall:_ [stela XI](#stela-szathmari).
 
 <h4 id="stratum-russia">Stratum III · 19.1 cm · Russia</h4>
 
-Thin but structurally decisive layer: the first in the section laid on a computed
-framework. In plan the deposit resolves into a lattice of fixed points; everything
-between them is interpolation, honestly labelled as such.
+Thin, dense layer, packed with settlements: village after village, the larger ones with
+their count of households. It was laid down for a staff, not a public, and lay unremarked until a geographer
+found a copy in Berlin and described it in 1912.
 
 _Field note._ Inclusions carry double markings - Romanian content, Cyrillic casing - the
-second such transliteration veil in the sequence (compare Stratum VI). The lattice itself
-persists into every layer above.
+second such transliteration veil in the sequence (compare Stratum VI).
 
 _On the wall:_ [stela X](#stela-russia).
 
@@ -2396,11 +2433,11 @@ scored on the Five Seals in the field, surface to bedrock.
 
 | Seal       | Score | Reading                                                  |
 | ---------- | ----- | -------------------------------------------------------- |
-| MENSVRA    | 4     | the Principalities' first geodetic skeleton              |
-| AVCTORITAS | 5     | the occupier as geodesist                                |
-| NOMINA     | 3     | Бухарестъ for București - the alphabet of administration |
-| LIMES      | 4     | treaty lines surveyed after Adrianople                   |
-| SILENTIVM  | 4     | made for marching, not for sale                          |
+| MENSVRA    | 4     | 1:420,000, from a military survey                        |
+| AVCTORITAS | 5     | the occupier's staff, first to last                      |
+| NOMINA     | 3     | Букорестъ for București - the alphabet of administration |
+| LIMES      | 4     | county bounds, and the frontier with Moldavia            |
+| SILENTIVM  | 4     | not made public; probably few copies                     |
 
 **Stratum IV · 25.5 cm · Iosephina**
 
