@@ -4,9 +4,8 @@ What the project's early maps are, who holds them, and what is still missing bef
 can be used as witnesses for Wallachia and Moldavia. The dated reading log is in
 [the archive](https://github.com/vladsimion/terra-chartarum-next/blob/f8cd274f0fff38d8b403306fad563a22d7000898/docs/research/stage-3/pre-1570-witnesses.md).
 
-**A person has read only one of these maps for what it shows of the Romanian lands: the Ruscelli
-plate, further down.** AI has made a first reading of the Agnese atlas, also below, which nobody has
-checked. The rest need a person looking at the image: the Danube mouths, Chilia and Cetatea Albă on the sea charts, Dacia
+**A person has confirmed two readings of what these maps show of the Romanian lands: the Ruscelli
+plate and Agnese's Black Sea chart, both further down.** The rest need a person looking at the image: the Danube mouths, Chilia and Cetatea Albă on the sea charts, Dacia
 on Ptolemy, the road stations on the Peutinger table, and the lower Danube on Fra Mauro.
 
 ## The ten records
@@ -22,7 +21,7 @@ on Ptolemy, the road stations on the Peutinger table, and the lower Danube on Fr
 | `trade-bianco-1436`   | Biblioteca Nazionale Marciana, It. Z. 76 (4783) | An image                                                                                                               |
 | `fra-mauro`           | Biblioteca Nazionale Marciana                   | Shelfmark                                                                                                              |
 | `trade-roselli-1466`  | James Ford Bell Library, from Commons only      | The library's own record: its site refuses automated requests                                                          |
-| `trade-agnese-1544`   | Library of Congress, G1001 .A4 1544             | A person's check of the reading below                                                                                  |
+| `trade-agnese-1544`   | Library of Congress, G1001 .A4 1544             | Nothing for the Black Sea chart. Its other charts are unread                                                           |
 
 "From Commons only" means that Wikimedia Commons credits that institution and nobody has
 read the institution's own catalogue.
@@ -72,9 +71,9 @@ credit to Gallica's line.
 - **Lyon Ms 179** is a portolan of four charts with no maker named. It does not match the
   1321 atlas, so it was not taken for it.
 
-## Agnese, the Black Sea chart (about 1544): a first reading
+## Agnese, the Black Sea chart (about 1544)
 
-**Read by AI on 28 December 2026. No person has checked it.** The chart is
+**Reading confirmed by the author on 28 December 2026**, from a first reading by AI. The chart is
 [image 14](https://www.loc.gov/resource/gmdatlases.98687206/?sp=14) of the Library of Congress
 atlas, numbered 13 in blue on the leaf. The library offers it at 11,978 x 8,626 pixels, and the
 record now shows it.
@@ -93,7 +92,8 @@ record now shows it.
 - **_BVRGARI_ stands north of the river**, above the delta, and _VELACHIA_ is lettered both beside
   the delta and further south, behind the coast below it. The chart places peoples loosely, so do
   not read a border from it.
-- **Least certain readings:** _solina_ (it could be _solma_), _stravico_ and _losilusicho_.
+- **Hardest to read:** _solina_ (it could be _solma_), _stravico_ (_stranico_), _losilusicho_ and
+  _caracla_. The author confirmed the names as listed.
 
 The atlas's other charts were not read.
 
