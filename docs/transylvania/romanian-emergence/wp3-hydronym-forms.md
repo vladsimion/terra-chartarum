@@ -112,7 +112,8 @@ checked a page, so every locator is `pending` and every row is `possible`.
 | `hf-0016` | Mureș | Morus    | 1295 | V, p. 131       | Reprinted by Wenzel from an earlier edition |
 | `hf-0017` | Criș  | Crisium  | 1234 | VI, p. 548      | In a confirmation of 1243                   |
 
-- `hf-0013` is the best witness for the Someș: it is the only one of the six printed from the original.
+- **Withdrawn on 28 December 2026:** this note called `hf-0013` the best witness for the Someș. Szentpétery judges its charter a forgery, and that of
+  `hf-0012` suspect ([details](wp3-page-checks.md#are-the-charters-genuine)). The Someș has no form yet from a charter free of doubt.
 - **None for the Timiș.** The Olt had none either until slice 5, below.
 - _Zamus_ (1297) and an ancient _Samum_ (CIL III 7633, of 239) are cited by Kniezsa, p. 31. They are leads: neither edition could be opened.
 
