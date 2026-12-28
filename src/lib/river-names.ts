@@ -41,7 +41,12 @@ export interface River {
   paths: RiverNamePath[];
 }
 
-const LANGUAGES: Record<string, string> = { grc: 'Greek', la: 'Latin', cu: 'Slavonic' };
+const LANGUAGES: Record<string, string> = {
+  grc: 'Greek',
+  la: 'Latin',
+  cu: 'Slavonic',
+  ro: 'Romanian',
+};
 const MODERN: Record<string, string> = { hu: 'Hungarian', de: 'German', uk: 'Ukrainian' };
 
 const PATHS: Record<string, string> = {
