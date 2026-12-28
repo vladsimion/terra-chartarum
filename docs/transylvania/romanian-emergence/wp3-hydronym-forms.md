@@ -223,18 +223,18 @@ Points weighed in the ratings:
 
 ## Slice 9 (28 December 2026): the first forms from Romanian texts
 
-AI found these and read each on the page image. No person has checked them, so every locator is `pending`, every row is `possible`, and none appears on the public page.
+AI found these and read each on the page image. The author confirmed all eight forms, pages and rivers on 28 December 2026, so every locator is `verified`. The ratings are still `possible`, as AI set them.
 
 | Done | Row       | River | Text            | Copy                    | Edition and page                                                                                                                                                                            | Words to look for                                      |
 | ---- | --------- | ----- | --------------- | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
-| ☐    | `hf-0043` | Prut  | 7 August 1684   | The original            | Hurmuzaki XV/2, [p. 1397](https://archive.org/download/arhive_documente_privind_istoria_romaniei/Hurmuzaki%20-%20DIR%20-%20Vol%2015.2%20%28Scrisori%20Ardelene%201601-1825%29.pdf#page=727) | eşir[ă] pre **Prut** trei mii de Leş                   |
-| ☐    | `hf-0044` | Siret | about 1673–1691 | About 1712              | Costin 1914, [p. 39](https://restitutio.bcub.ro/storage/item/2023/Aug/de-neamul-moldovenilor/s9Hc6jifPWmGFLietkuoRdUkJ18MVGfqHFZKk16z.pdf#page=88)                                          | trecând apa **Siretiului**, apoi Prutul, Nistrul       |
-| ☐    | `hf-0045` | Olt   | about 1673–1691 | About 1712              | Costin 1914, [p. 54](https://restitutio.bcub.ro/storage/item/2023/Aug/de-neamul-moldovenilor/s9Hc6jifPWmGFLietkuoRdUkJ18MVGfqHFZKk16z.pdf#page=103)                                         | aşezându-să la **Olt**, pe la Herţeg şi pre la Făgăraş |
-| ☐    | `hf-0046` | Mureș | about 1690      | 1714–1716               | Chronicle 1960, [p. 1](https://archive.org/details/dokumen.tips_istoria-tarii-romanesti-1290-1690-letopisetul-cantacuzinesc/page/n62/mode/1up)                                              | pre apa Oltului şi pre apa **Morăşului**               |
-| ☐    | `hf-0047` | Tisa  | about 1690      | 1714–1716               | Chronicle 1960, [p. 1](https://archive.org/details/dokumen.tips_istoria-tarii-romanesti-1290-1690-letopisetul-cantacuzinesc/page/n62/mode/1up)                                              | pre apa **Tisei** ajungînd şi pînă la Maramurăş        |
-| ☐    | `hf-0048` | Argeș | about 1690      | 1714–1716               | Chronicle 1960, [p. 106](https://archive.org/details/dokumen.tips_istoria-tarii-romanesti-1290-1690-letopisetul-cantacuzinesc/page/n167/mode/1up)                                           | la Negoeşti pre apa **Argeşului**                      |
-| ☐    | `hf-0049` | Timiș | 1717–1723       | Cantemir's revised copy | Cantemir, [p. 145](https://cantemir.asm.md/files/u1/hronicul_vechimei_a_romano_moldo_vlahilor_vol_I.pdf#page=145)                                                                           | agiungând la apa **Timişului**                         |
-| ☐    | `hf-0050` | Criș  | 1727            | Not stated              | Hurmuzaki XV/2, [p. 1617](https://archive.org/download/arhive_documente_privind_istoria_romaniei/Hurmuzaki%20-%20DIR%20-%20Vol%2015.2%20%28Scrisori%20Ardelene%201601-1825%29.pdf#page=947) | protopop Giurge din Pestes, despre **Crişul Repede**   |
+| ☑    | `hf-0043` | Prut  | 7 August 1684   | The original            | Hurmuzaki XV/2, [p. 1397](https://archive.org/download/arhive_documente_privind_istoria_romaniei/Hurmuzaki%20-%20DIR%20-%20Vol%2015.2%20%28Scrisori%20Ardelene%201601-1825%29.pdf#page=727) | eşir[ă] pre **Prut** trei mii de Leş                   |
+| ☑    | `hf-0044` | Siret | about 1673–1691 | About 1712              | Costin 1914, [p. 39](https://restitutio.bcub.ro/storage/item/2023/Aug/de-neamul-moldovenilor/s9Hc6jifPWmGFLietkuoRdUkJ18MVGfqHFZKk16z.pdf#page=88)                                          | trecând apa **Siretiului**, apoi Prutul, Nistrul       |
+| ☑    | `hf-0045` | Olt   | about 1673–1691 | About 1712              | Costin 1914, [p. 54](https://restitutio.bcub.ro/storage/item/2023/Aug/de-neamul-moldovenilor/s9Hc6jifPWmGFLietkuoRdUkJ18MVGfqHFZKk16z.pdf#page=103)                                         | aşezându-să la **Olt**, pe la Herţeg şi pre la Făgăraş |
+| ☑    | `hf-0046` | Mureș | about 1690      | 1714–1716               | Chronicle 1960, [p. 1](https://archive.org/details/dokumen.tips_istoria-tarii-romanesti-1290-1690-letopisetul-cantacuzinesc/page/n62/mode/1up)                                              | pre apa Oltului şi pre apa **Morăşului**               |
+| ☑    | `hf-0047` | Tisa  | about 1690      | 1714–1716               | Chronicle 1960, [p. 1](https://archive.org/details/dokumen.tips_istoria-tarii-romanesti-1290-1690-letopisetul-cantacuzinesc/page/n62/mode/1up)                                              | pre apa **Tisei** ajungînd şi pînă la Maramurăş        |
+| ☑    | `hf-0048` | Argeș | about 1690      | 1714–1716               | Chronicle 1960, [p. 106](https://archive.org/details/dokumen.tips_istoria-tarii-romanesti-1290-1690-letopisetul-cantacuzinesc/page/n167/mode/1up)                                           | la Negoeşti pre apa **Argeşului**                      |
+| ☑    | `hf-0049` | Timiș | 1717–1723       | Cantemir's revised copy | Cantemir, [p. 145](https://cantemir.asm.md/files/u1/hronicul_vechimei_a_romano_moldo_vlahilor_vol_I.pdf#page=145)                                                                           | agiungând la apa **Timişului**                         |
+| ☑    | `hf-0050` | Criș  | 1727            | Not stated              | Hurmuzaki XV/2, [p. 1617](https://archive.org/download/arhive_documente_privind_istoria_romaniei/Hurmuzaki%20-%20DIR%20-%20Vol%2015.2%20%28Scrisori%20Ardelene%201601-1825%29.pdf#page=947) | protopop Giurge din Pestes, despre **Crişul Repede**   |
 
 - **Two dates matter.** Only the letter of 1684 survives in a dated original. The chronicle and Costin's work are known from copies made in the 1710s, which may have changed the spelling.
 - **Costin's date is disputed.** Giurescu argues for 1673–74, against the view that he wrote after 1685. The row spans both, up to his death in 1691.
@@ -274,7 +274,8 @@ AI found these and read each on the page image. No person has checked them, so e
 - [x] Add Herodotus IV.48 (Μάρις) and Strabo VII.3.13 (Μάρισος) from editions whose Greek OCR reads cleanly (slice 2).
 - [x] Add a form of the Someș (slice 4). _Samus_ was not found in a classical text.
 - [x] Add the medieval Hungarian-chancery forms still missing: Olt (slice 5) and Timiș (slice 6).
-- [ ] Check the first Romanian-language forms, `hf-0043` to `hf-0050` (slice 9), on the page. Anonymus waits for the author's choice of edition (WP1).
+- [x] Check the first Romanian-language forms, `hf-0043` to `hf-0050` (slice 9), on the page: done by the author on 28 December 2026.
+- [ ] Rate the confidence of `hf-0043` to `hf-0050`. Anonymus waits for the author's choice of edition (WP1).
 
 **Later**
 
