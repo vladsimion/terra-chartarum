@@ -18,6 +18,7 @@ const ROUTES = [
   { path: '/about/', name: 'about', heading: true },
   { path: '/colophon/', name: 'colophon', heading: true },
   { path: '/bibliography/', name: 'bibliography', heading: true },
+  { path: '/river-names/', name: 'river names', heading: true },
   { path: '/essays/cartography/', name: 'legacy essay', heading: false },
 ];
 
