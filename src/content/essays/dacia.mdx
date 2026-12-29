@@ -269,6 +269,22 @@ notes:
     checked:
       on: '2026-12-27'
       copy: the geo-spatial.org scans
+  - claim: The 1:20,000 sheet of southern Alba Iulia, reprinted in 1953, is printed secret and leaves out the citadel's walls
+    source: Planul Director de Tragere, Alba Iulia (de sud), sheet 2961, Direcția Topografică Militară, reprinted 1953 after the Austrian map at 1:25,000
+    locator: The top margin for the marking, grid squares 442-443 by 619 for the citadel
+    url: http://maps.mapywig.org/m/Balkan_states_maps/series/020K_Rom%C3%A2nia_L-CH_PDdT/jpg/PDdT_20K_2961_Alba_Iulia_(de_sud)_1953_300dpi_eHarta1286.jpg
+    confidence: probable
+    checked:
+      on: '2026-12-29'
+      copy: the eHarta scan in the MAPYWIG archive
+  - claim: Of thirty-five 1:20,000 sheets looked at, none of the nineteen dated 1917 to 1952 is printed secret, though one of 1917 carries a secret stamp, and all sixteen dated 1953 to 1958 are printed secret
+    source: Planurile directoare de tragere, geo-spatial.org's eHarta scans, in the MAPYWIG archive, which gives the dates
+    locator: Not printed secret, sheets 2549, 2670, 2847, 3180, 3252, 3445, 3449, 3537, 3643, 3739, 3746, 3949 (reprint of 1940), 4557, 4776, 4860 (1917, with the stamp), 5171, 5250, 5450 and 5749; printed secret, sheets 2047, 2638, 2655, 2741, 2859, 2961, 2969, 3237, 3258, 3270, 3443, 3464, 3762, 4148, 4768 and 5646
+    url: http://maps.mapywig.org/m/Balkan_states_maps/series/020K_Rom%C3%A2nia_L-CH_PDdT/jpg/
+    confidence: probable
+    checked:
+      on: '2026-12-29'
+      copy: the archive's scans of six of the sheets, 2961, 3949, 4768, 4860, 5646 and 5749
   - claim: Topographic maps were kept secret in communist Romania, and field geologists collected theirs from the local militia
     source: Adrian Stănică, Hărţile secrete, Dilema Veche 364, 3–9 February 2011
     locator: The whole article, one page online
@@ -335,9 +351,6 @@ stillOpen:
     A Bulgarian study describes a Russian map of twenty sheets at the same scale as the staff map
     of 1835, published in 1831 and reissued; whether it is the same map is not settled.
   - >-
-    The secret-century stone is cited only to its series. The individual firing-plan
-    sheet, and the year it was issued, are still to be identified.
-  - >-
     The Josephine and Szathmári notes name the survey and the work, not the individual
     sheet each stone relies on.
   - >-
@@ -345,7 +358,8 @@ stillOpen:
     fragments, is disputed. The library that holds the print has still to be asked.
   - >-
     The secret century's VACAT 0.5 rests on geo-spatial.org's statement that the 1:20,000 series
-    covered the country. No sheet has yet been examined here for blanks.
+    covered the country, and on one sheet. That sheet, Alba Iulia (de sud), leaves out the citadel's
+    walls. Whether the Austrian map it was copied from leaves them out too has not been checked.
   - >-
     The present survey's RASVRA 2.5 rests on Romanian secrecy law and one mapping contract's
     specification. They show aerial images withheld until cleared, but not what clearing changes
@@ -356,6 +370,12 @@ stillOpen:
     report of falsified tourist maps. No Romanian public map has yet been compared here with the
     military sheet of the same ground.
 changelog:
+  - version: v1.30
+    on: '2026-12-29'
+    note: >-
+      Named a sheet for the secret century, Alba Iulia (de sud), reprinted 1953. It is printed secret, as
+      are all the 1:20,000 sheets looked at from 1953 on, and it leaves out the citadel's walls, so the VACAT
+      verdict no longer says that no blank was found. Both sources are checked. No score changes.
   - version: v1.29
     on: '2026-12-29'
     note: >-
@@ -1922,6 +1942,7 @@ War brought the grid. With Berthelot's French mission came the Lambert–Cholesk
 projection and the _planurile directoare de tragere_: 1:20,000 sheets, some 2,118 of them
 by the 1950s, drawn so that artillery arithmetic would land where it was aimed. They were
 made for the army, but geo-spatial.org, which has scanned them, calls them _un produs cartografic public, nesecret_, a public map product and not a secret one ([its account of the series](https://www.geo-spatial.org/vechi/download/planurile-directoare-de-tragere)).
+That holds for the early sheets. Of thirty-five looked at here, none dated up to 1952 is printed secret, though one, Mărășești of 1917, carries an undated secret stamp; all sixteen dated from 1953 are.
 The secrecy came later. After 1951 the Soviet standards took over - Krasovsky ellipsoid, Gauss–Krüger - and the true
 map went into the safe.
 
@@ -1940,14 +1961,14 @@ André-Louis Cholesky, whose decomposition every engineer still uses, computed f
 died on the Western Front in 1918. Stereo 70, decreed 1973, still rides the Krasovsky
 ellipsoid.
 
-| Reading    | Score | Verdict                                                                                      |
-| ---------- | ----- | -------------------------------------------------------------------------------------------- |
-| ORDINATIO  | 5     | Lambert–Cholesky, then Gauss–Krüger, then Stereo 70 - projection as regime                   |
-| LITTERAE   | 4     | a 1964 decree renames hundreds of villages at a stroke                                       |
-| RESTITVTIO | 3     | every prior survey compiled onto one grid                                                    |
-| CORRECTIO  | 5     | error hunted to the decimetre, after 1951 in classified ink                                  |
-| RASVRA     | 4.5   | after 1951, two cartographies: one true and locked, one public, in places reported falsified |
-| VACAT      | 0.5   | the 1:20,000 series covers the whole country; no blank found                                 |
+| Reading    | Score | Verdict                                                                                                            |
+| ---------- | ----- | ------------------------------------------------------------------------------------------------------------------ |
+| ORDINATIO  | 5     | Lambert–Cholesky, then Gauss–Krüger, then Stereo 70 - projection as regime                                         |
+| LITTERAE   | 4     | a 1964 decree renames hundreds of villages at a stroke                                                             |
+| RESTITVTIO | 3     | every prior survey compiled onto one grid                                                                          |
+| CORRECTIO  | 5     | error hunted to the decimetre, after 1951 in classified ink                                                        |
+| RASVRA     | 4.5   | after 1951, two cartographies: one true and locked, one public, in places reported falsified                       |
+| VACAT      | 0.5   | the 1:20,000 series covers the whole country; at Alba Iulia the citadel's walls are left out, the reason not known |
 
 ### AVLA IX · PRAESENS · THE PRESENT SVRVEY · 2026
 
