@@ -6,7 +6,7 @@ first map in KAN-583.
 **Status: drafted by AI, 23 December 2026.** The names were read ✓ on enlarged details
 printed in Quartapelle's articles. **Update, 28 December 2026:** the author supplied a close view of the 1339 chart from
 [Gallica](https://gallica.bnf.fr/ark:/12148/btv1b52503220z), and AI read all three names on it: _Insula de lanzarotus marocelus_, _[li] vegi marin[i]_ (the start is worn) and _la forte ventura_. The
-outline agrees too. Lobos is a red speck. The London chart has still been seen only in print.
+outline agrees too. Lobos is a red speck. The author confirmed the three names on 29 December 2026. The London chart has still been seen only in print.
 
 ## Verdict
 
@@ -16,7 +16,7 @@ its writing is badly worn, and its terms are unknown.
 
 ## The two charts
 
-|                        | Paris, BnF, B 696                                                       | London, British Library, Add. MS 25691                                         |
+|                        | Paris, BnF, GE B-696 (RES)                                              | London, British Library, Add. MS 25691                                         |
 | ---------------------- | ----------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
 | Date                   | Majorca, August 1339, written on the chart                              | None. Campbell: probably 1339 to 1342. Pujades: 1339 to 1350, later about 1340 |
 | Maker                  | Signed. Read as "Dulcert" by Hamy, now usually "Dulceti"                | Attributed to the same maker, or his workshop                                  |
@@ -104,6 +104,6 @@ been read.** As a comparison it shows how much was learned in 36 years.
 
 ## For the author
 
-1. Confirm the names and outline on the [Gallica image](https://gallica.bnf.fr/ark:/12148/btv1b52503220z), which AI has read.
-2. Confirm the shelfmark: sources give B 696, and Gallica's current form was not checked.
+1. **Done, 29 December 2026.** The author confirmed the three names on the 1339 chart.
+2. **Done, 29 December 2026.** The author confirmed the shelfmark, GE B-696 (RES), Département des Cartes et plans.
 3. Look at the island on the Catalan Atlas, and read how it spells the name.

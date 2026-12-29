@@ -14,7 +14,7 @@
 
 **Figure 3, added 28 December 2026.** Both scans are from the Instituto Geográfico Nacional, Madrid: Du Val [42-I-25](https://www.ign.es/web/catalogo-cartoteca/resources/html/016515.html), Sanson [42-I-24](https://www.ign.es/web/catalogo-cartoteca/resources/html/016514.html). The IGN describes its licence as [compatible with CC BY 4.0](https://www.ign.es/web/ign/portal/politica-datos). The author downloaded them. Cropped and enlarged, numbers placed by eye. The copies used were reduced on upload, so a crop from the full scans would be sharper.
 
-**Figure 4, added 28 December 2026.** From [Gallica](https://gallica.bnf.fr/ark:/12148/btv1b52503220z), supplied by the author: the whole chart from the library's PDF (1375 pixels wide) and a close view of the islands. Both are cropped and turned 180 degrees, because the chart is drawn with south at the top. The red box was placed by matching the close view to the whole. The credit line "Source gallica.bnf.fr / BnF" must stay in the caption. The shelfmark, B 696, is not in the caption because it was not confirmed on the library's record.
+**Figure 4, added 28 December 2026.** From [Gallica](https://gallica.bnf.fr/ark:/12148/btv1b52503220z), supplied by the author: the whole chart from the library's PDF (1375 pixels wide) and a close view of the islands. Both are cropped and turned 180 degrees, because the chart is drawn with south at the top. The red box was placed by matching the close view to the whole. The credit line "Source gallica.bnf.fr / BnF" must stay in the caption. The author confirmed the shelfmark, GE B-696 (RES), and the three names on 29 December 2026.
 
 ## The two maps
 
