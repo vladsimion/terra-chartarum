@@ -46,7 +46,7 @@ sections:
     room: border
     secondaryRooms: [city]
 publishedAt: '2025-01-01'
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-29'
 releaseAt: '2025-01-01'
 programme: corpus-chartarum-daciae
 thesis: >-
@@ -166,6 +166,14 @@ notes:
     checked:
       on: '2026-12-27'
       copy: the British Library's scan
+  - claim: Cantemir's map records almost 800 names, rivers included, and in Vâlsan's judgement could not have been made from memory alone
+    source: George Vâlsan, Harta Moldovei de Dimitrie Cantemir, Academia Română, Memoriile Secțiunii Istorice, series III, vol. VI, mem. 9, 1926
+    locator: Page 204 for the names, page 201 for how the map was made (PDF pages 14 and 11)
+    url: https://archive.org/details/g.-valsan-harta-moldovei-de-dimitrie-cantemir-1926
+    confidence: probable
+    checked:
+      on: '2026-12-29'
+      copy: the Internet Archive's PDF
   - claim: The Josephine survey measures Transylvania for the state
     source: Josephinische Landesaufnahme, Siebenbürgen, 1769–1773
     locator: Kriegsarchiv, Vienna, B IX 715
@@ -348,6 +356,11 @@ stillOpen:
     report of falsified tourist maps. No Romanian public map has yet been compared here with the
     military sheet of the same ground.
 changelog:
+  - version: v1.29
+    on: '2026-12-29'
+    note: >-
+      Sourced the count of some 800 names on Cantemir's map to George Vâlsan's study of 1926. The
+      essay no longer says as fact that the map was drawn from memory, which Vâlsan disputed. No score changes.
   - version: v1.28
     on: '2026-12-28'
     note: >-
@@ -1449,8 +1462,8 @@ were set down by the men who collected their tithes.
 
 _A prince's memory of his country, printed in exile._ Drawn c. 1716 for the Descriptio
 Moldaviae, engraved at Amsterdam in 1737. Dimitrie Cantemir, Prince of Moldavia and
-member of the Berlin Academy: an ordered frame with an interior drawn from memory, some
-800 names deep. The manuscript wandered to Russia; the print carried the content.
+member of the Berlin Academy: an ordered frame with an interior no known survey stands behind,
+some 800 names deep. The manuscript wandered to Russia; the print carried the content.
 
 <CorpusRef stela="cantemir" />
 
@@ -1519,7 +1532,7 @@ names, the _ținuturi_ drawn out like a ledger, rivers from the Carpathians to t
 Dniester - the first detailed map of the principality from native knowledge, made to
 accompany the _Descriptio Moldaviae_ he wrote for the Berlin Academy.
 
-No instrument confirms it; the interior bends to memory, and is denser than anything an
+No instrument confirms it; the interior drifts, and is denser than anything an
 instrument had yet produced. He died in 1723. The map appeared at Amsterdam in 1737 -
 _Principatus Moldaviae nova & accurata descriptio_ - a country remembered more thoroughly
 than it had ever been measured.
@@ -1531,10 +1544,12 @@ _Nota._ Drawn c. 1716 to accompany the _Descriptio Moldaviae_ written for the Be
 Academy; printed at Amsterdam in 1737. A handwritten note on the back of the Paris copy says
 that the comte de Thoms, who gave it to the king's library in 1744, had the map engraved in
 Holland ([Bibliothèque nationale de France](https://catalogue.bnf.fr/ark:/12148/cb406547144)).
+George Vâlsan, who published the map in 1926, held that it could not have been made from memory
+alone: Cantemir must have gathered material, maps included, before 1711.
 
 | Reading    | Score | Verdict                                                                                          |
 | ---------- | ----- | ------------------------------------------------------------------------------------------------ |
-| ORDINATIO  | 2.5   | scale and frame ordered; the interior bends to memory                                            |
+| ORDINATIO  | 2.5   | scale and frame ordered; the interior drifts                                                     |
 | LITTERAE   | 4.5   | eight hundred Moldavian names dressed in Latin for Berlin                                        |
 | RESTITVTIO | 1     | borrowed little; the prince was his own archive                                                  |
 | CORRECTIO  | 1.5   | richer than any predecessor, confirmed by no instrument                                          |
@@ -2359,7 +2374,7 @@ _On the wall:_ [stela IX](#stela-josephine).
 
 Rich occupation layer between the Carpathian scarp and the Dniester. Astonishing
 find-density - some eight hundred named inclusions - but the spatial relationships drift,
-as in material redeposited from memory rather than laid down in place.
+as in material redeposited rather than laid down in place.
 
 _Field note._ Primary deposition occurred abroad; the layer reached this trench only in
 1737, fourteen years after its maker's death. The richest pre-instrumental layer in the
@@ -2549,13 +2564,13 @@ scored on the Five Seals in the field, surface to bedrock.
 
 **Stratum V · 28.9 cm · Cantemir**
 
-| Seal       | Score | Reading                                                        |
-| ---------- | ----- | -------------------------------------------------------------- |
-| MENSVRA    | 2     | drawn from a prince's memory, not a plane table                |
-| AVCTORITAS | 3.5   | the author is the sovereign - and the exile                    |
-| NOMINA     | 4.5   | the densest naming yet: counties, rivers, eight hundred places |
-| LIMES      | 3.5   | ținut bounds drawn as if administration were geometry          |
-| SILENTIVM  | 1.5   | exile hides nothing; it remembers everything                   |
+| Seal       | Score | Reading                                                       |
+| ---------- | ----- | ------------------------------------------------------------- |
+| MENSVRA    | 2     | from a prince's own material, not a plane table               |
+| AVCTORITAS | 3.5   | the author is the sovereign - and the exile                   |
+| NOMINA     | 4.5   | the densest naming yet: counties, rivers, eight hundred names |
+| LIMES      | 3.5   | ținut bounds drawn as if administration were geometry         |
+| SILENTIVM  | 1.5   | exile hides nothing; it remembers everything                  |
 
 **Stratum VI · 32.6 cm · Cantacuzino**
 
