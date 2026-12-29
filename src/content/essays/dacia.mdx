@@ -58,6 +58,11 @@ thesis: >-
 # (essay-000001 at f8cd274). Add `checked` to a note only once a person has read
 # the source at that locator.
 notes:
+  - claim: The gravestone at Densuș was set up by Iulia Afrodisia for her husband Gaius Longinius Maximus, who lived 58 years
+    source: Epigraphic Database Heidelberg, HD046990, citing CIL III 1536 and IDR III/2, 426
+    locator: HD046990, transcription
+    url: https://edh.ub.uni-heidelberg.de/edh/inschrift/HD046990
+    confidence: probable
   - claim: Ptolemy places Dacia by coordinate
     source: Klaudios Ptolemaios, Geographia, c. 150
     locator: III.8, the Dacia chapter of the coordinate catalogue
@@ -367,6 +372,12 @@ notes:
       copy: the PDF of the specification linked here
 stillOpen:
   - >-
+    The author saw the Densuș gravestone on display inside the church in 2026 and reads the age as
+    LVIII, 58, as the Heidelberg database does; one website gives 57. Published descriptions make the
+    stone part of one of the pillars that carry the tower. Whether it once was is not settled. The
+    printed corpora have not been opened, and the stone's age in centuries is inferred from the dates
+    of the Roman province, not from a dated reading.
+  - >-
     The Hereford stone was corrected from Bevan and Phillott's study of 1873. Its inscriptions have
     not been compared with Westrem's transcription of 2001. LITTERAE,
     VACAT and SILENTIVM were judged again and kept, on the pages of the 1873 study that have been
@@ -395,6 +406,12 @@ stillOpen:
     The secret century's RASVRA 4.5 rests on a geologist's account of the secrecy and a curator's
     report of falsified tourist maps. Three tourist maps of mountain country, measured here, are not bent. Road maps, city maps and maps of the border have not been measured.
 changelog:
+  - version: v1.34
+    on: '2026-12-29'
+    note: >-
+      Added the author's photographs of the church at Densuș and of the gravestone the opening
+      describes, with its text. The opening now has the stone on display inside, not in a wall,
+      and dates it to some eighteen centuries ago, not seventeen. No score changes.
   - version: v1.33
     on: '2026-12-29'
     note: >-
@@ -611,6 +628,7 @@ metaScores:
 import AdaptiveTimeline from '../../components/islands/AdaptiveTimeline.astro';
 import CompareSlider from '../../components/islands/CompareSlider.astro';
 import CorpusRef from '../../components/CorpusRef.astro';
+import Plate from '../../components/Plate.astro';
 import RadarChart from '../../components/islands/RadarChart.astro';
 import Scrollytelling from '../../components/islands/Scrollytelling.astro';
 import SilenceCause from '../../components/SilenceCause.astro';
@@ -642,11 +660,45 @@ of the evidence.
 
 <Section id="brief" title="The church that is both" rooms={['border', 'theatre']}>
 
-At Densuș, in Hațeg country, stands a small church built almost entirely of older
-stones. Roman altars hold up its tower; a funerary inscription - a wife's farewell to
-her husband, cut seventeen centuries ago - serves as a wall block. Walk around it and
+At Densuș, in Hațeg country, stands a small church built largely of older stones.
+Inside, four pillars of reused Roman stone carry the tower, and a Roman gravestone is on
+display, a wife's farewell to her husband, cut some eighteen centuries ago. Walk around the church and
 you are in a museum; dig beneath it and you are in a trench. The lapidarium and the
 excavation are the same building.
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));column-gap:1.5rem;align-items:start">
+
+<Plate
+  essay="dacia"
+  name="densus-church"
+  width={1932}
+  height={2074}
+  sizes="(min-width: 1200px) 541px, (min-width: 768px) 46vw, 92vw"
+  alt="A small stone church with a stepped tower, seen from one corner under a clear sky. Its walls mix large squared blocks with thin rubble and bands of zigzag brick. In front stands the low, broken wall of a ruined annex, made of big reused blocks and upright shafts."
+>
+  <Fragment slot="caption">
+
+The church at Densuș, with its ruined annex in front. Large reused blocks stand among courses of rubble. Photograph by the author, 2026; cropped.
+
+  </Fragment>
+</Plate>
+
+<Plate
+  essay="dacia"
+  name="densus-longinius-epitaph"
+  width={1932}
+  height={2074}
+  sizes="(min-width: 1200px) 541px, (min-width: 768px) 46vw, 92vw"
+  alt="A pale stone panel in a moulded frame, with seven lines of Roman capitals: D M, G LONGIN, MAXIMO, VIX AN LVIII, IVLIA AFRO, DISIA CONI, B M P. The surface below the last line is blank."
+>
+  <Fragment slot="caption">
+
+"To the spirits of the departed. To Gaius Longinius Maximus, who lived 58 years. Iulia Afrodisia, his wife, set this up; he well deserved it." _CIL_ III 1536. Photograph by the author, 2026; cropped.
+
+  </Fragment>
+</Plate>
+
+</div>
 
 Maps of this land work the same way. Ptolemy's coordinates are reused by Renaissance
 engravers; Austrian military sheets become the skeleton of the Romanian state map; a

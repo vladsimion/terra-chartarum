@@ -305,6 +305,13 @@ const PLATES = [
     fallback: 'jpeg',
     widths: [640, 1120],
   },
+  // The author's photographs of Densuș, side by side in the opening of the anchor essay.
+  ...['densus-church', 'densus-longinius-epitaph'].map((name) => ({
+    essay: 'dacia',
+    file: `${name}.jpg`,
+    fallback: 'jpeg',
+    widths: [640, 1120],
+  })),
   // Teleki's whole sheet, for the held Carta Rubra preview.
   {
     essay: 'carta-rubra',
