@@ -41,3 +41,11 @@ _Casa de la Señora_, _Punta de Gandia_ and _Baixas_. The interior is empty, and
 - **The harbour names are older than both.** Giroldi's chart of 1426 has _p. cabras_, _poço negro_ and _tarafalz_ (the same atlas, p. 9).
 - **The wall is on Sanson's map only.** The line at Du Val's narrows is a river, labelled _Vien de Palme R._
 - **The same names stand in different places** (compared by the author). Pozo Negro is on the north-west shore on Du Val, and on the east, beside the wall, on Sanson. Chabras, Lanagala and the two strongholds differ too. So Sanson did not simply copy Du Val.
+
+## Update, 29 December 2026
+
+- **Du Val took names from the book of 1630.** _Vien de Palme_ is on p. 14 of the _Histoire_, in the text and the margin, and _port des Gardins_ on p. 138, the page with both strongholds. Du Val letters _Vien de Palme R._ and _P. de Gardins_.
+  Page images read by AI. Sanson has neither name on Fuerteventura, so his own route stays open.
+- **Baltarhays became Betancuria**, by Serra and Cioranescu (II, p. 312, n. 7; III, pp. 222-224). So Sanson has the town under its first name.
+- **Richeroque stood near Fuente Roche**, about 4 km from Pozo Negro (III, pp. 219-222 and 225). Both maps put it in the north.
+- **Tarafalz:** Serra places it roughly at Gran Tarajal, and asks whether it might be the _tarhays_ of Baltarhays (III, p. 213). Torriani has Tarajalejo as a separate harbour.

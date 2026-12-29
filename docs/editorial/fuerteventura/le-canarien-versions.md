@@ -145,3 +145,14 @@ through interpreters and the conquerors.
 - [ ] Vol. II: check that its italics, which mark what G lacks, match the "Absent" rows.
 - [ ] Confirm that no king of Fuerteventura appears in G.
 - [ ] Correct W4, and the uses of _Fortuite_, _Maxorata_ and _Jandía_, in the concept page.
+
+## Update, 29 December 2026: checked against Serra and Cioranescu
+
+AI read the author's PDFs of volume II (text B, 1960) and volume III (text G, 1964). A person has to confirm the pages.
+
+- **Size in B:** 17 leagues by 8, not 27. Gravier misread the number (II, p. 246, n. 1). For the springs, the editors read "places" for the text's "leagues" (n. 4).
+- **"Vau ta" in G** is "Vauta/...": the next leaf was torn out (III, p. 123). The editors complete it as Valtarajal, the Spanish form of Baltarhays. Serra suspects that Gadifer had the leaf cut (III, p. 150, n. 1).
+- **Baltarhays is Santa María de Betancuria**, "sin lugar a dudas" (II, p. 312, n. 7). **Richeroque** was near Fuente Roche, inland from Pozo Negro (III, pp. 219-222).
+- **The port of the Gardens** is Pozo Negro in B. In G it must be Puerto de la Peña, on the other coast. Serra thinks that B confused the two (III, pp. 225-227).
+- **Dates:** B's dates after April 1404 are not to be trusted (III, pp. 171-175). Do not date the baptisms or the end of the war from them.
+- **The wall:** B names it straight after the kings' war and castles (II, p. 285), and does not call it a border. Serra does (III, p. 167). B's manuscript has miniatures that show the wall (III, p. 167).

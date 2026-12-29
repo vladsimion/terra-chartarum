@@ -106,3 +106,7 @@ PR prints another useful text straight after it: [Ruiz Cermeño's description of
 
 1. Check the quotations above on the page. Ask for the original of his castle drawing of 1595 too, to compare with f. 28r. Ask Simancas whether the second model came with the report: _Mar y Tierra_, leg. 448.
 2. Ask the archive of the Casa Condal de la Vega Grande whether Casola's plans of the island and the caves survive.
+
+## Update, 29 December 2026
+
+The caves held from about 30 people (Malpaso, the Alcalde's cave) to 700 (Taca or San Diego), by Casola's figures (LC, pp. 33-35). The essay had said "two or three hundred".

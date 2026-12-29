@@ -58,3 +58,9 @@ draws this from comparison with Berber and other herding societies and calls it 
 2. Find the minute of February 1612 in the _Acuerdos_ for 1605-1659.
 3. Decide whether to show the line of 1612 on Torriani's map. It is a herding boundary of the 17th century, so label it as that, and not as a border
    between kingdoms.
+
+## Update, 29 December 2026
+
+- **Correction:** _Le Canarien_ B names the wall straight after the war of the two kings and their castles. "Does not connect them" was too strong. It does not call the wall a border.
+- **Correction:** Cabrera Pérez says that no remains of Abreu's wall exist or have been found, but adds that C. de Arribas, _A través de las Islas Canarias_, reports traces of one below Betancuria (p. 220). He calls this documentary evidence, not archaeological.
+- Serra measured the wall at La Pared at about 1 m or more, and says that most of it survives (_Le Canarien_ II, p. 246, n. 3).
