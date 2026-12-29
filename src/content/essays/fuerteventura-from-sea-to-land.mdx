@@ -61,11 +61,11 @@ sections:
     room: archive
     secondaryRooms: [map]
 publishedAt: '2026-12-24'
-updatedAt: '2026-12-28'
+updatedAt: '2026-12-29'
 # Draft (KAN-591), written by AI. The author raised it from a field note to a full
 # essay on 24 December 2026; its key claims are in docs/editorial/fuerteventura/essay-brief.md.
-# Held until the author has reviewed it, the two
-# marked pictures are in place and a person has checked the readings:
+# Held until the author has reviewed it, the one
+# marked picture is in place and a person has checked the readings:
 # docs/editorial/fuerteventura/.
 releaseAt: '2099-01-01'
 # Provisional: rescore once the draft is approved.
@@ -84,7 +84,7 @@ thesis: >-
 notes:
   - claim: 'The chart dated Majorca, August 1339 names the island la forte ventura and draws nothing inland'
     source: 'Alberto Quartapelle, El redescubrimiento de las Islas Canarias en el anno domini 1339, Revista de Historia Canaria 199 (2017)'
-    locator: 'pp. 17-21; read on the enlarged details printed there, not on the chart'
+    locator: 'pp. 17-21; the name also read on the Gallica image of the chart, and confirmed by the author'
     url: https://riull.ull.es/xmlui/handle/915/6143
     confidence: probable
   - claim: 'A worn, undated chart from the same hand or workshop also names the island'
@@ -235,8 +235,8 @@ notes:
     url: https://www.biodiversitylibrary.org/page/41441666
     confidence: probable
 stillOpen:
-  - 'No person has yet checked the map readings, transcriptions or translations. They were made by AI from online scans and photographs of printed pages.'
-  - 'Picture to come: the chart of 1339, Bibliothèque nationale de France. The library refuses automated downloads, and its terms allow only non-commercial reuse without a fee.'
+  - 'The author has checked the three island names on the chart of 1339. No person has yet checked the other map readings, transcriptions or translations. They were made by AI from online scans and photographs of printed pages.'
+  - 'The picture of the chart of 1339 is free for non-commercial, academic or scientific use only. Any other use needs a paid licence from the Bibliothèque nationale de France.'
   - "Picture to come: the author's own sheet after Sanson, printed in 1705. It has not been photographed or read. The section describes Sanson's map of 1656 instead, and has to change if the later sheet differs."
   - "Whether Sanson used Du Val's map of 1653, and why the two place the same names differently. Both may draw on a map that has not been found."
   - "How much López knew of Borda's work. Webb and Berthelot say that his general chart of 1780 used observations by the two Spanish officers, but that he cites nothing of Borda's chart."
@@ -246,6 +246,9 @@ stillOpen:
   - 'The two versions of the chronicle were read in editions of 1874 and 1896, not in the modern critical edition.'
   - 'The date of the second attack of 1740 is disputed.'
 changelog:
+  - version: v2.2
+    on: '2026-12-29'
+    note: Added the picture of the chart of 1339, whole and in detail, with its shelfmark. The author confirmed the three island names on it.
   - version: v2.1
     on: '2026-12-28'
     note: Added Borda, Coello, and Webb and Berthelot to the ending, with their criticism of López's hills; softened the claim that Coello reduced the survey of the 1740s, added Du Val's map of 1653 as a possible route of the two strongholds to Sanson, dated the engineers' sheet to 1742-43, and set Du Val and Sanson side by side.
@@ -299,7 +302,21 @@ The first map here is a sea chart signed in Majorca in August 1339. Its maker is
 Dulcert, or Dulceti. It gives _la forte ventura_, beside a plain green shape with
 a tail to the south-east. Nothing is drawn inside, and the outline is wrong.
 
-> **Picture to come.** The islands on the chart of 1339, Bibliothèque nationale de France, Paris.
+<Plate
+  essay="fuerteventura-from-sea-to-land"
+  name="dulcert-1339"
+  width={2260}
+  height={820}
+  widths={[1120, 2200]}
+  narrow={{ name: 'dulcert-1339-stacked', width: 1240, height: 2003 }}
+  alt="A sea chart on parchment, crossed by a web of red and green lines, with the Mediterranean in the middle. A red box at the far lower left marks a very small area. The enlarged detail of that area shows a red cross, a red speck below it, and below that a faded green shape with a darker tip at the lower right. Handwritten names stand to the right of each. Nothing is written inside the green shape."
+>
+  <Fragment slot="caption">
+
+The islands at the edge of the chart, and the same place enlarged. From the top: Lanzarote, under a red cross, _Insula de lanzarotus marocelus_; Lobos, a red speck, _[li] vegi marin[i]_; and Fuerteventura, in worn green, _la forte ventura_. Angelino Dulcert, Majorca, August 1339. Source [gallica.bnf.fr](https://gallica.bnf.fr/ark:/12148/btv1b52503220z) / BnF, Cartes et plans, GE B-696 (RES); cropped, turned to put north at the top, red box added. [Open the picture at full size](/images/fuerteventura-from-sea-to-land/dulcert-1339.jpg).
+
+  </Fragment>
+</Plate>
 
 For a pilot this was already useful. The chart says that there is land here, that it has a name, and
 that it lies beside Lanzarote and the small island of seals between them. A second chart, worn and

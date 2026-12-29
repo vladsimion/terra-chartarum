@@ -86,6 +86,6 @@ No `meaningful_silence` was found, and the essay says so.
 ## For the author
 
 1. Approve or change the outline above.
-2. **The two empty places.** The chart of 1339 needs an image from Gallica, which refuses automated downloads. The held sheet of 1705 needs photographs (KAN-585).
+2. **The empty place.** The chart of 1339 was added on 28 December 2026. The held sheet of 1705 needs photographs (KAN-585).
 3. If the held sheet differs from Sanson's map of 1656, the section on the printed map has to change.
 4. Check the key claims first. The page references are in the essay's notes.
