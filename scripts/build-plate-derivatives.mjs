@@ -204,6 +204,18 @@ const PLATES = [
   // Du Val and Sanson side by side; phones get the stacked version.
   {
     essay: 'fuerteventura-from-sea-to-land',
+    file: 'lobos-corralejo.jpg',
+    fallback: 'jpeg',
+    widths: [1120, 2000],
+  },
+  {
+    essay: 'fuerteventura-from-sea-to-land',
+    file: 'lobos-corralejo-narrow.jpg',
+    fallback: 'jpeg',
+    widths: [640, 1120],
+  },
+  {
+    essay: 'fuerteventura-from-sea-to-land',
     file: 'dulcert-1339.jpg',
     fallback: 'jpeg',
     widths: [1120, 2200],
