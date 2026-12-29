@@ -258,6 +258,12 @@ const PLATES = [
   },
   {
     essay: 'fuerteventura-from-sea-to-land',
+    file: 'la-atalayita.jpg',
+    fallback: 'jpeg',
+    widths: [640, 1120, 2000],
+  },
+  {
+    essay: 'fuerteventura-from-sea-to-land',
     file: 'dulcert-1339.jpg',
     fallback: 'jpeg',
     widths: [1120, 2200],
