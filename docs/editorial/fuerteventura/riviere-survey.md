@@ -110,3 +110,7 @@ Read by AI in the author's PDF of Tous Meliá, _Fuerteventura a través de la ca
 - **Makers:** de Lisle, with Manuel Hernández taking part (p. 50).
 - **The sheet is photographed** on pp. 51, 53 and 54. The drawing on p. 52 is a modern copy. The atlas credits the Centro Geográfico del Ejército, Madrid (Can 47, p. 59). The image is not cleared for this site.
 - **Coello:** the atlas says that he used mainly this survey (p. 11), but prints his own note, which names mainly Webb and Berthelot (p. 164). It says that his small inset maps are reductions of the survey's.
+
+## Update, 29 December 2026
+
+The date is **not settled**. The payment of 6 September 1742 supports a survey in 1742, but Capel's review of the 1997 edition gives "mostly 1745". The essay now gives both. The edition is on sale for about £70; the author decided to leave it for now.
