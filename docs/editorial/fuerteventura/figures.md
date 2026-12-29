@@ -16,6 +16,8 @@
 
 **Figure 4, added 28 December 2026.** From [Gallica](https://gallica.bnf.fr/ark:/12148/btv1b52503220z), supplied by the author: the whole chart from the library's PDF (1375 pixels wide) and a close view of the islands. Both are cropped and turned 180 degrees, because the chart is drawn with south at the top. The red box was placed by matching the close view to the whole. The credit line "Source gallica.bnf.fr / BnF" must stay in the caption. The author confirmed the shelfmark, GE B-696 (RES), and the three names on 29 December 2026.
 
+**Photograph, added 29 December 2026.** `lobos-corralejo.jpg`, with a narrower crop of the same picture for phones. The author's photograph IMG_7428, taken on 28 December 2026 from the beach at Corralejo. Modern reference only. Cropped from the copy that reached the project, 2016 pixels wide.
+
 ## The two maps
 
 | Map                                                                       | Date               | Holder and number                                                                       | Rights                                                                                     |
