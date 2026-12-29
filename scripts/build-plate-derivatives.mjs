@@ -228,6 +228,30 @@ const PLATES = [
   },
   {
     essay: 'fuerteventura-from-sea-to-land',
+    file: 'ajuy-caves.jpg',
+    fallback: 'jpeg',
+    widths: [1120, 2000],
+  },
+  {
+    essay: 'fuerteventura-from-sea-to-land',
+    file: 'ajuy-caves-narrow.jpg',
+    fallback: 'jpeg',
+    widths: [640, 1120],
+  },
+  {
+    essay: 'fuerteventura-from-sea-to-land',
+    file: 'betancuria-from-above.jpg',
+    fallback: 'jpeg',
+    widths: [1120, 2000],
+  },
+  {
+    essay: 'fuerteventura-from-sea-to-land',
+    file: 'betancuria-from-above-narrow.jpg',
+    fallback: 'jpeg',
+    widths: [640, 1120],
+  },
+  {
+    essay: 'fuerteventura-from-sea-to-land',
     file: 'dulcert-1339.jpg',
     fallback: 'jpeg',
     widths: [1120, 2200],

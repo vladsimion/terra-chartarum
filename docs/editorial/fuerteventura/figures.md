@@ -20,6 +20,8 @@
 
 **Photograph, added 29 December 2026.** `pozo-negro.jpg`, with a narrower crop for phones. The author's photograph IMG_2689, taken in 2020. The day and the direction of view are still to be added. Modern reference only. Cropped to leave out two walkers.
 
+**Photographs, added 29 December 2026.** `ajuy-caves.jpg` (IMG_2357) and `betancuria-from-above.jpg` (IMG_2199), each with a narrower crop for phones. By the author. The dates are still to be added. Modern reference only. The nearest landing to Betancuria: Serra, _Le Canarien_ III, pp. 225-226. Peña Horadada beside Puerto de la Peña: Cabrera Pérez 1989, p. 220.
+
 ## The two maps
 
 | Map                                                                       | Date               | Holder and number                                                                       | Rights                                                                                     |
