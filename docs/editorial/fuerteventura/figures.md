@@ -24,6 +24,10 @@
 
 **Photograph, added 29 December 2026.** `la-pared.jpg`. The author's photograph IMG_0557, taken at La Pared in 2025. Looking inland, inferred from the hills and the low evening sun on them. Cropped to leave out three walkers. No wall can be seen in it, or in the author's IMG_0558 and IMG_0598. A picture of the remains would be better. "Sandy" is version B: _Le Canarien_ II, p. 247.
 
+**Photograph, added 29 December 2026.** `la-atalayita.jpg`. The author's photograph IMG_7470, taken at La Atalayita in December 2026. Modern reference only. Cropped to leave out the photographer's shadow. The site was reused by shepherds and the heritage page lists restored building among its structures, so the caption does not date the walls. The author's IMG_7458 to IMG_7477 are all from the site or its visitor centre; IMG_7475 shows a child and is not to be used. The walls in IMG_7458 and IMG_7459 are not the wall at La Pared.
+
+**A lead, not used.** Torriani letters _la cueva_ next after _Pozzo negri cala_. Casola describes a cave in the lava near Pozo Negro (Lobo Cabrera, p. 33). Nothing yet shows that they are the same.
+
 ## The two maps
 
 | Map                                                                       | Date               | Holder and number                                                                       | Rights                                                                                     |
