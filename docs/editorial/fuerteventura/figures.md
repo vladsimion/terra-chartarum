@@ -22,6 +22,8 @@
 
 **Photographs, added 29 December 2026.** `ajuy-caves.jpg` (IMG_2357) and `betancuria-from-above.jpg` (IMG_2199), each with a narrower crop for phones. By the author, Ajuy in 2020 and Betancuria in 2024. Modern reference only. The nearest landing to Betancuria: Serra, _Le Canarien_ III, pp. 225-226. Peña Horadada beside Puerto de la Peña: Cabrera Pérez 1989, p. 220.
 
+**Photograph, added 29 December 2026.** `la-pared.jpg`. The author's photograph IMG_0557, taken at La Pared in 2025. Looking inland, inferred from the hills and the low evening sun on them. Cropped to leave out three walkers. No wall can be seen in it, or in the author's IMG_0558 and IMG_0598. A picture of the remains would be better. "Sandy" is version B: _Le Canarien_ II, p. 247.
+
 ## The two maps
 
 | Map                                                                       | Date               | Holder and number                                                                       | Rights                                                                                     |
