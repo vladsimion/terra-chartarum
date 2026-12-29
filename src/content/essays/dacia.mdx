@@ -285,6 +285,11 @@ notes:
     checked:
       on: '2026-12-29'
       copy: the archive's scans of six of the sheets, 2961, 3949, 4768, 4860, 5646 and 5749
+  - claim: The Austrian 1:75,000 map draws the walls of the Alba Iulia citadel in the edition of 1876 and leaves them out in the edition with additions to 1897
+    source: Spezialkarte der österreichisch-ungarischen Monarchie, Zone 21 Col. XXIX (5571), Karlsburg, K.u.k. Militärgeographisches Institut, Vienna
+    locator: The citadel, west of the town; the first copy is stamped by the Library of Congress on 15 December 1876, the second is marked Nachträge 1897 and is on the same server
+    url: http://maps.mapywig.org/m/K.u.K._maps/series/075K/300dpi/ZONE_21_COL_XXIX_(5571)_KARSLBURG_1876_300dpi_LoC_G6480_s75_.A8.jpg
+    confidence: probable
   - claim: Topographic maps were kept secret in communist Romania, and field geologists collected theirs from the local militia
     source: Adrian Stănică, Hărţile secrete, Dilema Veche 364, 3–9 February 2011
     locator: The whole article, one page online
@@ -359,7 +364,9 @@ stillOpen:
   - >-
     The secret century's VACAT 0.5 rests on geo-spatial.org's statement that the 1:20,000 series
     covered the country, and on one sheet. That sheet, Alba Iulia (de sud), leaves out the citadel's
-    walls. Whether the Austrian map it was copied from leaves them out too has not been checked.
+    walls. The Austrian
+    1:75,000 map had already removed them by 1897. Why it did so is not known, and the
+    Austrian 1:25,000 sheet, from which the Romanian one was copied, has not been seen.
   - >-
     The present survey's RASVRA 2.5 rests on Romanian secrecy law and one mapping contract's
     specification. They show aerial images withheld until cleared, but not what clearing changes
@@ -370,6 +377,11 @@ stillOpen:
     report of falsified tourist maps. No Romanian public map has yet been compared here with the
     military sheet of the same ground.
 changelog:
+  - version: v1.31
+    on: '2026-12-29'
+    note: >-
+      Traced the missing walls of the Alba Iulia citadel to the Austrian 1:75,000 map, which draws them
+      by 1876 and has removed them by 1897. The source is added, not yet checked. No score changes.
   - version: v1.30
     on: '2026-12-29'
     note: >-
@@ -1943,6 +1955,7 @@ projection and the _planurile directoare de tragere_: 1:20,000 sheets, some 2,11
 by the 1950s, drawn so that artillery arithmetic would land where it was aimed. They were
 made for the army, but geo-spatial.org, which has scanned them, calls them _un produs cartografic public, nesecret_, a public map product and not a secret one ([its account of the series](https://www.geo-spatial.org/vechi/download/planurile-directoare-de-tragere)).
 That holds for the early sheets. Of thirty-five looked at here, none dated up to 1952 is printed secret, though one, Mărășești of 1917, carries an undated secret stamp; all sixteen dated from 1953 are.
+The gap at Alba Iulia is older than the secrecy. The [Austrian map at 1:75,000](<http://maps.mapywig.org/m/K.u.K._maps/series/075K/300dpi/ZONE_21_COL_XXIX_(5571)_KARSLBURG_1876_300dpi_LoC_G6480_s75_.A8.jpg>) draws the citadel's walls by 1876 and [has removed them by 1897](<http://maps.mapywig.org/m/K.u.K._maps/series/075K/300dpi/ZONE_21_KOL_XXIX_(5571)_KARSLBURG_1897_300dpi_LoC_G6480_s75_.A8.jpg>); the Romanian sheet, copied from an Austrian one, still lacks them in 1953.
 The secrecy came later. After 1951 the Soviet standards took over - Krasovsky ellipsoid, Gauss–Krüger - and the true
 map went into the safe.
 
@@ -1961,14 +1974,14 @@ André-Louis Cholesky, whose decomposition every engineer still uses, computed f
 died on the Western Front in 1918. Stereo 70, decreed 1973, still rides the Krasovsky
 ellipsoid.
 
-| Reading    | Score | Verdict                                                                                                            |
-| ---------- | ----- | ------------------------------------------------------------------------------------------------------------------ |
-| ORDINATIO  | 5     | Lambert–Cholesky, then Gauss–Krüger, then Stereo 70 - projection as regime                                         |
-| LITTERAE   | 4     | a 1964 decree renames hundreds of villages at a stroke                                                             |
-| RESTITVTIO | 3     | every prior survey compiled onto one grid                                                                          |
-| CORRECTIO  | 5     | error hunted to the decimetre, after 1951 in classified ink                                                        |
-| RASVRA     | 4.5   | after 1951, two cartographies: one true and locked, one public, in places reported falsified                       |
-| VACAT      | 0.5   | the 1:20,000 series covers the whole country; at Alba Iulia the citadel's walls are left out, the reason not known |
+| Reading    | Score | Verdict                                                                                                                         |
+| ---------- | ----- | ------------------------------------------------------------------------------------------------------------------------------- |
+| ORDINATIO  | 5     | Lambert–Cholesky, then Gauss–Krüger, then Stereo 70 - projection as regime                                                      |
+| LITTERAE   | 4     | a 1964 decree renames hundreds of villages at a stroke                                                                          |
+| RESTITVTIO | 3     | every prior survey compiled onto one grid                                                                                       |
+| CORRECTIO  | 5     | error hunted to the decimetre, after 1951 in classified ink                                                                     |
+| RASVRA     | 4.5   | after 1951, two cartographies: one true and locked, one public, in places reported falsified                                    |
+| VACAT      | 0.5   | the 1:20,000 series covers the whole country; at Alba Iulia the citadel's walls are left out, as on the Austrian maps from 1897 |
 
 ### AVLA IX · PRAESENS · THE PRESENT SVRVEY · 2026
 
