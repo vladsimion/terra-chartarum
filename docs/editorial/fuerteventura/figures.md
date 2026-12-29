@@ -18,9 +18,9 @@
 
 **Photograph, added 29 December 2026.** `lobos-corralejo.jpg`, with a narrower crop of the same picture for phones. The author's photograph IMG_7428, taken on 28 December 2026 from the beach at Corralejo. Modern reference only. Cropped from the copy that reached the project, 2016 pixels wide.
 
-**Photograph, added 29 December 2026.** `pozo-negro.jpg`, with a narrower crop for phones. The author's photograph IMG_2689, taken in 2020. The day and the direction of view are still to be added. Modern reference only. Cropped to leave out two walkers.
+**Photograph, added 29 December 2026.** `pozo-negro.jpg`, with a narrower crop for phones. The author's photograph IMG_2689, taken in 2020 from the Cuchillos de Vigán natural monument. The direction, roughly north, is inferred from the place and the sea on the right. Modern reference only. Cropped to leave out two walkers.
 
-**Photographs, added 29 December 2026.** `ajuy-caves.jpg` (IMG_2357) and `betancuria-from-above.jpg` (IMG_2199), each with a narrower crop for phones. By the author. The dates are still to be added. Modern reference only. The nearest landing to Betancuria: Serra, _Le Canarien_ III, pp. 225-226. Peña Horadada beside Puerto de la Peña: Cabrera Pérez 1989, p. 220.
+**Photographs, added 29 December 2026.** `ajuy-caves.jpg` (IMG_2357) and `betancuria-from-above.jpg` (IMG_2199), each with a narrower crop for phones. By the author, Ajuy in 2020 and Betancuria in 2024. Modern reference only. The nearest landing to Betancuria: Serra, _Le Canarien_ III, pp. 225-226. Peña Horadada beside Puerto de la Peña: Cabrera Pérez 1989, p. 220.
 
 ## The two maps
 
