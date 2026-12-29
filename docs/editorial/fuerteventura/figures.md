@@ -18,6 +18,8 @@
 
 **Photograph, added 29 December 2026.** `lobos-corralejo.jpg`, with a narrower crop of the same picture for phones. The author's photograph IMG_7428, taken on 28 December 2026 from the beach at Corralejo. Modern reference only. Cropped from the copy that reached the project, 2016 pixels wide.
 
+**Photograph, added 29 December 2026.** `pozo-negro.jpg`, with a narrower crop for phones. The author's photograph IMG_2689, taken in 2020. The day and the direction of view are still to be added. Modern reference only. Cropped to leave out two walkers.
+
 ## The two maps
 
 | Map                                                                       | Date               | Holder and number                                                                       | Rights                                                                                     |
