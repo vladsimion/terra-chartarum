@@ -70,7 +70,7 @@ ri-0068,plc-bucuresti,prs-alexandru-coconul,1626-01-09,1627-11-03,probable,no,
 ri-0069,plc-bucuresti,prs-alexandru-ilias,1628-02-03,1629-10-06,probable,no,
 ri-0070,plc-bucuresti,prs-leon-tomsa,1630-01-08,1632-07-11,probable,no,
 ri-0071,plc-targoviste,prs-leon-tomsa,1631-06-11,1632-01-16,probable,no,
-ri-0072,plc-bucuresti,prs-matei-basarab,1632-10-06,1636-12-21,probable,no,
+ri-0072,plc-bucuresti,prs-matei-basarab,1632-10-06,1653-01-10,probable,no,"Widened from 1636-12-21 on 30 December 2026 (KAN-554), to the last charter of his found at Bucharest. The court was mostly at Târgoviște from 1640 (ri-0095), so this is not an unbroken stay. DRH B XXVI (1637-1638) has not been found."
 ri-0073,plc-pitesti,prs-mihnea-i-cel-rau,1508-06-06,1508-06-06,probable,no,
 ri-0074,plc-pitesti,prs-neagoe-basarab,1516-11-03,1519-07-11,probable,no,
 ri-0075,plc-pitesti,prs-radu-v-de-la-afumati,1528-09-02,1528-09-02,probable,no,
@@ -88,3 +88,9 @@ ri-0086,plc-targsor,prs-radu-vii-paisie,1537-04-22,1540-03-04,probable,no,
 ri-0087,plc-siret,prs-alexandru-ii,1452-09-23,1452-09-23,probable,no,
 ri-0088,plc-slatina,prs-vlad-vii-vintila,1534-05-23,1535-06-05,probable,no,
 ri-0089,plc-slatina,prs-radu-vii-paisie,1541-01-26,1541-01-26,probable,no,
+ri-0090,plc-bucuresti,prs-mihai-viteazul,1593-10-25,1599-08-28,probable,no,"The last bound rests on a charter known only from later translations (evidence-000272). It is dated one day before a charter at Târgoviște (evidence-000274), too close for a court to have moved."
+ri-0091,plc-targoviste,prs-mihai-viteazul,1595-11-12,1599-08-29,probable,no,The first bound rests on a charter known only from translations (evidence-000273).
+ri-0092,plc-gherghita,prs-mihai-viteazul,1595-09-15~,1596-09-23,probable,no,"The editors query the day of the first charter: ""septembrie 15 (?)"". Both bounds are known only from translations."
+ri-0093,plc-targoviste,prs-nicolae-patrascu,1599-12-28,1600-07-09,probable,no,Both bounds are known only from translations.
+ri-0094,plc-targoviste,prs-simion-movila,1600-12-05,1600-12-16,probable,no,The first bound is known only from a copy of a translation; the last is an original.
+ri-0095,plc-targoviste,prs-matei-basarab,1639-11-26,1654-04-01,probable,no,"Overlaps ri-0072: he dated charters at Bucharest too until January 1653. A charter of June 1639 at Târgoviște (DRH B XXVII, no. 143) gives no day and stands alone, so it is not used as a bound."

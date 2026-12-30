@@ -12,8 +12,8 @@ Atlas or cited by an essay. Readers see one part: the checked river-name forms a
 
 | Dataset        | Ticket  | Rows                                       | What a row says                                               |
 | -------------- | ------- | ------------------------------------------ | ------------------------------------------------------------- |
-| Princely seats | KAN-554 | 89 intervals, 169 charters                 | One prince is attested holding court at one seat over a span  |
-| Vlach mentions | KAN-558 | 14 mentions, 15 passages                   | One source places the Vlachs, or Romance speech, at one place |
+| Princely seats | KAN-554 | 95 intervals, 182 charters                 | One prince is attested holding court at one seat over a span  |
+| Vlach mentions | KAN-558 | 14 mentions, 15 passages, 6 readings       | One source places the Vlachs, or Romance speech, at one place |
 | River names    | KAN-559 | 50 forms, 16 derivations with 16 citations | One source writes a river's name in one form, at one date     |
 | Printing       | KAN-595 | 6 editions, 4 printers, 18 citations       | One edition was made at one place, by one printer             |
 | Corridors      | KAN-596 | 5 corridors, 18 citations                  | A route joined these places, in this order                    |
@@ -146,11 +146,16 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
   confirmed. Decide the bounds flagged in the archived plan. Copies of DRH B
   vols. XI (1593 to 1600) and XXVII to XLII (1639 to 1657) were found on 23 December 2026:
   the author approved the six candidate intervals in the [plan](princely-seats-plan.md) on 24
-  December 2026, each to be added once its first and last charters are read on the page. Vols.
-  IX, X, XII to XX and XXVI are still missing.
+  December 2026. AI read their first and last charters on the page images on 30 December 2026
+  and added them as `ri-0090` to `ri-0095`; `ri-0072` (Matei Basarab at Bucharest) now runs to 1653. The author confirms the thirteen charters (`evidence-000271` to `evidence-000283`).
+  Vols. IX, X, XII to XX and XXVI are still missing.
 - **Vlach mentions.** The edition of Anonymus is chosen: Endlicher (1849) for
-  the Latin and Rady (2009) for the English. Add its rows once the author has confirmed the passages. Fill in `form` from the page. Give
-  the towns coordinates from a cited source: no mention has a located place yet.
+  the Latin and Rady (2009) for the English. Add its rows once the author has confirmed the passages. Fill in `form` from the page. Confirm
+  the points proposed for Adrianople, Serres and Didymoteichon (30 December 2026). Prosakon stays
+  unlocated: it stood in the gorge of Demir Kapija, but no source read gives its coordinates.
+  Six scholarly readings of "torna, torna" are filed with `vm-0001`, five of them through
+  Saramandu's survey (2001–2002). Check them, and decide whether Theophanes still counts as
+  derived from Theophylact: Negrău (2024, p. 552) argues that he had another source.
 - **River names.** The Someș has two forms, of 1231 and 1236, but Szentpétery doubts
   both charters; two more, of 1308 and 1332, rest on originals. All 16 derivations are checked.
   The Olt has four, of 1211 to 1291, added on
