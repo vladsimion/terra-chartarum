@@ -558,8 +558,8 @@ Both rows are `probable`. The slice adds three archival Evidence records (`evide
 
 ## Later volumes found: XI, XXVII to XLII
 
-**Status: drafted by AI, 23 December 2026.** Nothing in this section is in the data tables, and
-no person has checked it.
+**Status: drafted by AI, 23 December 2026; no person has checked it.** The six candidate intervals
+below were added to the data tables on 30 December 2026 (see "Added to the tables").
 
 The Nicolae Iorga Institute of History publishes scans of DRH B on its
 [archive page](https://www.iini.ro/ro/arhiva-drh). Beyond the volumes already read, it has
@@ -605,6 +605,29 @@ Nos. 339 and 340 of vol. XI put Mihai at Bucharest on 28 August 1599 and at Târ
 29 August, too far apart for a court to move in a day. No. 339 survives only in later translations. XXVII 143 (June
 1639, Târgoviște) has no day and stands alone in a run of Bucharest charters, so it is not used
 as a bound.
+
+### Added to the tables (30 December 2026)
+
+AI read the first and last charter of each interval on the page images. All the bounds in the table
+above hold, with two changes. The locators are `pending` until the author confirms them.
+
+| Row                 | Seat       | Prince           | First                 | Last                   |
+| ------------------- | ---------- | ---------------- | --------------------- | ---------------------- |
+| `ri-0090`           | Bucharest  | Mihai Viteazul   | XI 5, 1593-10-25      | XI 339, 1599-08-28     |
+| `ri-0091`           | Târgoviște | Mihai Viteazul   | XI 139, 1595-11-12    | XI 340, 1599-08-29     |
+| `ri-0092`           | Gherghița  | Mihai Viteazul   | XI 137, 1595-09-15~   | XI 205, 1596-09-23     |
+| `ri-0093`           | Târgoviște | Nicolae Pătrașcu | XI 354, 1599-12-28    | XI 405, 1600-07-09     |
+| `ri-0094`           | Târgoviște | Simion Movilă    | XI 423, 1600-12-05    | XI 425, 1600-12-16     |
+| `ri-0095`           | Târgoviște | Matei Basarab    | XXVII 242, 1639-11-26 | XXXIX 79, 1654-04-01   |
+| `ri-0072` (widened) | Bucharest  | Matei Basarab    | XXIII 419, 1632-10-06 | XXXVIII 14, 1653-01-10 |
+
+- **XI 5 replaces XI 3**, whose year the editors supply. XI 5 reads October 7101. The editors count
+  that year from January, because Mihai was not yet prince in October 1592. If you prefer a date that needs no such
+  choice, XI 7 (30 October 7102) is five days later.
+- **XI 137** has its day queried by the editors, "15 (?)", so the bound is marked approximate.
+- **Eight of the thirteen charters are known only from translations or copies**: XI 137, 139, 205,
+  339, 354, 405, 423 and XXXVIII 14, which the edition prints from a register (ms. 171). The other
+  five are originals: XI 5, XI 340, XI 425, XXVII 242 and XXXIX 79.
 
 **On the seat itself:**
 
