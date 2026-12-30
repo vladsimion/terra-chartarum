@@ -161,7 +161,7 @@ release. Then the layer needs an asset, a registration and a Handbook record: se
   The Olt has four, of 1211 to 1291, added on
   28 December 2026 from page images. Still wanted: the derivations by Melich, Kiss,
   Ivănescu and Schramm. `hf-0001` to `hf-0050` are checked and rated; `hf-0043` to `hf-0050` are the first from Romanian texts. The author approved release on 28 December 2026: the page `/river-names/` shows the `verified` forms and derivations. The Cerna has one form, `hf-0042` of 1739.
-  The Maris and Ptolemy's Tibiskos are contested. Still wanted too: a study that argues which river Jordanes's Aluta is.
+  The Maris and Ptolemy's Tibiskos are contested. Jordanes's Aluta: Davies (1917, p. 86) doubts that the Iazyges ever reached it, not that it is the Olt; the author decides whether `hf-0007` changes.
 - **Printing network (KAN-598).** All 18 citations are verified. The 1544 catechism rests
   on the two documents printed in BRV I. Demény and Demény (1986) also discuss it, but the
   book has not been reached, so it is no longer cited (`evidence-000021`, dropped by the

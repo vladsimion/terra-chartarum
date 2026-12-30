@@ -69,7 +69,7 @@ monastery first.
 
 | Part     | Data                                                         | State                                                                            |
 | -------- | ------------------------------------------------------------ | -------------------------------------------------------------------------------- |
-| Seat     | 23 residence intervals at Târgoviște, 1421 to 1632 (KAN-554) | Held. The charters were proposed by AI and no page has been verified by a person |
+| Seat     | 27 residence intervals at Târgoviște, 1421 to 1654 (KAN-554) | Held. The charters were proposed by AI and no page has been verified by a person |
 | Press    | Six editions (KAN-595, KAN-598)                              | All 18 citations verified by Vlad Simion on 23 December 2026                     |
 | Frontier | Five corridors (KAN-596, KAN-599)                            | All 18 citations verified by Vlad Simion on 23 December 2026                     |
 
@@ -102,7 +102,8 @@ Vlad Simion checked both.
   scaun") is in 22 of the 47 cited charters from Târgoviște and 23 of the 55 from Bucharest,
   which supports H1. Newly found volumes add Mihai Viteazul (1593 to 1600) and Matei Basarab
   (1639 to 1654), who both dated most of their later charters at Târgoviște: see the
-  [seats plan](../../danube-lands/princely-seats-plan.md).
+  [seats plan](../../danube-lands/princely-seats-plan.md). Their first and last charters were added
+  to the tables on 30 December 2026. The formula was counted before that, so the count stops in 1636.
 - **An office without the prince.** Partly answered. A steward of the seat worked at Bucharest
   in the 1640s while Matei Basarab was at Târgoviște, and another at Craiova. None was found
   for Târgoviște. The draft treats him as a deputy and reports him as evidence against H1. The

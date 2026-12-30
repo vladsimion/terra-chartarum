@@ -256,13 +256,13 @@ AI found these and read each on the page image. The author confirmed all eight f
 - [x] Decide whether the Maris and Marisos (`hf-0010`, `hf-0011`) are contested: the Maris is, the Marisos is not (28 December 2026).
 - [x] Check slice 6 on the page and name each river (`hf-0022` to `hf-0025`): done on 28 December 2026.
 - [x] Rate the confidence of `hf-0022` to `hf-0025`: `secure` (28 December 2026).
-- [ ] Find a study that argues what Jordanes's _Aluta_ is (`hf-0007`). Kovács 2022 takes it as the Olt without argument. It stays `possible` and not contested.
+- [ ] Author: decide whether `hf-0007`, Jordanes's _Aluta_, needs a change. Kovács 2022 takes it as the Olt without argument. On 30 December 2026 AI read G. A. T. Davies, "Trajan's First Dacian War", _JRS_ 7 (1917), [p. 86 and note 1](https://doi.org/10.2307/295582), on a scan. He does not question the river. He doubts that the Iazyges ever reached it, and suggests that Jordanes misunderstood a report of contacts between the two peoples. He quotes the opposite view of Premerstein (_Das Attentat der Konsulare auf Hadrian_, 1908, p. 7), whose book has not been read: the two peoples once met on the Aluta, in the south of Dacia. So the oddity lies in the peoples, not in the name. The row is unchanged: `possible`, not contested. No study that proposes another river was found.
 - [x] Choose the further rivers: Tisa, Prut, Siret, Argeș and Cerna (28 December 2026).
 - [x] Decide on release: the author approved publishing the river names on 28 December 2026. The derivations followed the same day, once their pages were checked.
 - [x] Choose how to publish: a page with a table for each river, `/river-names/` (28 December 2026).
 - [x] Check slices 7 and 8 on the page (`hf-0026` to `hf-0041`), name each river and rate it: done on 28 December 2026.
 - [x] Check `hf-0042`, _Zerna_ (1739), the first dated form of the Cerna: done by the author on 28 December 2026, rated `secure`.
-- [ ] Look for an earlier form of the Cerna, for example in Ortvay 1882.
+- [ ] Look for an earlier form of the Cerna, for example in Ortvay 1882. Pesty's entry on the river ([_A Szörényi bánság_ II, p. 43](https://archive.org/details/szrnyibns02pestuoft)), read in OCR by AI on 30 December 2026, gives none. It says only that Benkő (_Milkovia_ II, p. 414) also calls the river Egregy.
 
 **Needs WP1 first**
 
