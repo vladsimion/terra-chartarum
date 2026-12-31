@@ -26,6 +26,8 @@
 
 **Photograph, added 29 December 2026.** `la-atalayita.jpg`. The author's photograph IMG_7470, taken at La Atalayita in December 2026. Modern reference only. Cropped to leave out the photographer's shadow. The site was reused by shepherds and the heritage page lists restored building among its structures, so the caption does not date the walls. The author's IMG_7458 to IMG_7477 are all from the site or its visitor centre; IMG_7475 shows a child and is not to be used. The walls in IMG_7458 and IMG_7459 are not the wall at La Pared.
 
+**Photograph, added 31 December 2026.** `betancuria-tower.jpg`. The author's photograph IMG_7553, the bell tower of the church of Santa María, Betancuria, December 2026. Modern reference only. The inscription is in IMG_7566. See [the church](betancuria-church.md).
+
 **A lead, not used.** Torriani letters _la cueva_ next after _Pozzo negri cala_. Casola describes a cave in the lava near Pozo Negro (Lobo Cabrera, p. 33). Nothing yet shows that they are the same.
 
 ## The two maps
