@@ -110,3 +110,14 @@ PR prints another useful text straight after it: [Ruiz Cermeño's description of
 ## Update, 29 December 2026
 
 The caves held from about 30 people (Malpaso, the Alcalde's cave) to 700 (Taca or San Diego), by Casola's figures (LC, pp. 33-35). The essay had said "two or three hundred".
+
+## Update, 1 January 2027
+
+Solana Suárez, Lobo Cabrera, Gutiérrez Labory and Bruquetas de Castro, _Anuario de Estudios Atlánticos_ 66 (2020): 066-016, sent by the author. Read by AI as text, without the figures.
+
+- **Casola wrote a short manual of perspective,** nine leaves, kept in the archive of the Casa Condal de la Vega Grande. The authors call it the first known in the Canaries (pp. 1-2, 7).
+- **Its main worked example is a fortress,** drawn on its plan and then raised in perspective (pp. 9, 11-12).
+- He came to the islands with Torriani in 1587, as his assistant, after training in Spannocchi's workshop (pp. 3-4).
+- **What it adds:** it confirms that he could raise a fort in perspective from a plan. It does not show that he drew the view of Betancuria. The manual is not dated in the article. The authors think it was written to teach, first his son, who was born in 1607, so it is probably later than the view.
+- It does not mention the model of the valley.
+- His reports are printed in Lobo Cabrera and Bruquetas de Castro, _El ingeniero militar Próspero Casola y Canarias_ (Cabildo de Gran Canaria). The article dates the book 1994. Lobo Cabrera's own paper gives 2014, and so does a [report of its launch in November 2014](https://blogs.canarias7.es/ventanaverde/2015/01/el-ingeniero-militar-prospero/). **Use 2014.** Not seen. It may hold the three texts on Fuerteventura that we know only at second hand.

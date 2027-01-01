@@ -91,10 +91,11 @@ Checked against the sources that version 2.8 of the essay cites. This section co
 - Bontier and Le Verrier, _Histoire de la premiere descouverte et conqueste des Canaries_, edited by Bergeron (Paris, 1630).
 - Quartapelle, _Revista de Historia Canaria_ 199 (2017): 11-37, and 205 (2023): 323-336.
 - Aznar Vallejo (2002), Cabrera Pérez (1989) and Capel's review (1998), as above.
-- Lobo Cabrera, "El ingeniero militar Próspero Casola y las islas de Lanzarote y Fuerteventura". **Journal and year still to find:** the PDF does not show them on its first page.
+- Lobo Cabrera, "El ingeniero militar Próspero Casola y las islas de Lanzarote y Fuerteventura". A paper of the [XVII Jornadas de Estudios sobre Lanzarote y Fuerteventura](https://datos.bne.es/resource/a6872009), Arrecife, 26-29 September 2017. Two volumes, Cabildo de Lanzarote and Cabildo de Fuerteventura, 2019 (legal deposit 2020). It ends on p. 37. **Still to find:** which volume, and its first page.
 
 **With the author, not cited**
 
+- Solana Suárez, Enrique, Manuel Lobo Cabrera, Elsa Gutiérrez Labory and Fernando Bruquetas de Castro. "Sobre el documento de Próspero Casola (1565-1647). Primer manual sobre construcción perspectiva conocido en las islas Canarias." _Anuario de Estudios Atlánticos_ 66 (2020): 066-016, 1-14. [DOI](https://doi.org/10.36980/10549.9918). See [Casola's reports](casola-1595.md).
 - Castellano Fernández, _Cartografía antigua y toponimia indígena de Fuerteventura_ (Cabildo de Fuerteventura, 2020). Leads only.
 - Baedeker, _The Mediterranean_ (1911). Outside the dates of the essay.
 
