@@ -140,7 +140,17 @@ The author sent screenshots of the fold-out map of Sicily in the same manuscript
 - **Corrected: whose map it is.** The essay called it "the viceroy's own map". The cartouche names the King of Spain, and calls Spannocchi a knight of Jerusalem and the king's "Magistro Supremo" of machines and town walls. So this copy, or at least its cartouche, appears to date from his years in Spain and not from 1578. The essay now says "the map from the viceroy's survey".
 - **It is more than a pilot's chart.** The margins are marked in degrees, 37 to 39, with two scales of fifty miles in view. The title is "Siciliae opulenti regni descriptio", a description of the opulent kingdom of Sicily. The essay does not mention this yet.
 
-Still to see: the title page and the dedication.
+## The title page and the dedication, read 1 January 2027
+
+The author sent screenshots of folios 1 and 2. Transcribed by AI. No person has confirmed the transcription.
+
+- **Corrected: why the interior is empty.** "No se ha puesto en esta descricion lo de dentro de tierra por haver tenido orden de Su Magestad en el tiempo que en ellas andava ocupado de venir a España." The inland part was left out because the king ordered him to Spain while he was working on it. The essay had treated the bare interior as the engineer's choice. Four passages now give his reason.
+- **What this does to the argument.** The coast still looks like a pilot's chart, and the difference of use still holds. The empty interior is no longer evidence for it. It shows an unfinished work.
+- **How he worked.** "He visto a vista de ojos, y passeado con mis pies lo que aqui descrivo": he saw it with his own eyes and walked it. This supports Aymard's "from the land".
+- **For the king and the prince only.** "Obra que solamente a Su Magestad y a Vuestra Alteza se conviene, pues no es materia que se permita comunicar a muchos, ny pretender renombre de impression." This confirms that it was not to be printed.
+- **The commission.** Marco Antonio Colonna gave him the task, against the raids of corsairs and to "sacar descripcion de todo aquel Reino".
+- **Dates.** He says that eighteen years have passed, which fits 1578 and 1596. He also says that he spent three years in Sicily, which may explain Militello's 1575-1578.
+- **The title page** reads MDXCVI. The older date that Cámara saw under it cannot be confirmed from a screenshot.
 
 ## Checks for the pictures
 
@@ -155,5 +165,5 @@ Still to see: the title page and the dedication.
 
 1. Read the corrected passages, and decide whether to correct or retire the older standalone edition.
 2. Look at the scores behind the radar chart. They were set before Spannocchi's island map was read, and his sheet may score too low on the sea and too high on the land. The scores were not changed.
-3. Confirm the transcription of the Taormina pages, and of the map's cartouche, and send the title page and dedication of BNE Ms. 788.
+3. Confirm the transcriptions of the Taormina pages, the map's cartouche and the dedication, all in BNE Ms. 788.
 4. Send the six photographs.
