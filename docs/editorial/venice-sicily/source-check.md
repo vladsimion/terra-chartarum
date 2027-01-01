@@ -6,7 +6,7 @@
 
 ### 1. Spannocchi did not draw the coast "from the land looking out"
 
-The essay says that his atlas was "drawn from the land looking _out_" (section on Sicily, entry for 1578). **The source found says the opposite.** Alicia Cámara Muñoz, reviewing the facsimile
+The essay says that his atlas was "drawn from the land looking _out_" (section on Sicily, entry for 1578). **The source found says otherwise, but see the two articles below: for the journey, a historian does say "from the land".** Alicia Cámara Muñoz, reviewing the facsimile
 ([_Biblio 3W_ 17, 1997](https://www.ub.edu/geocrit/b3w-17.htm)), writes that the towers are shown "tal como las pudo ver Spanoqui desde un barco", as he could see them from a ship. Each city has three views: a map of its
 territory, a view as if approaching it by boat, and a plan with its fortifications.
 
@@ -76,7 +76,7 @@ coast, and an interior with about a dozen names and Etna.
 
 **2. "As an enemy would see it" is not in the sources.** Cámara says a sailor. The word "enemy" came from the AI that proposed the correction.
 
-> Proposed: "drawn as a sailor would see it, from a ship."
+> First changed to "as a sailor would see them, from a ship", then again after the two articles below.
 
 **3. "Hundreds of watchtowers" is too many.** There were 62 towers, and he proposed 123 more (p. 158, citing Polto). In 1579 the parliament granted 10,000 _escudos_ over three years for towers and guards (p. 161).
 
@@ -93,6 +93,31 @@ coast, and an interior with about a dozen names and Etna.
 - **The castle of Taormina.** There is a view of the town from the sea (p. 284), but the book does not reproduce it or mention the castle. Taormina is the only town with a written opinion and no plan (p. 282).
 - **Gastaldi in Venice.** The book says that his map of Iberia was printed there in 1544 (p. 40), and links his Sicily of 1545 to a booklet published there in 1546 (p. 137). It does not say that he worked there.
 
+## Two articles sent by the author, read 1 January 2027
+
+Read by AI. No person has confirmed the page references.
+
+- Paolo Militello, ["Le torri costiere della Sicilia in età moderna"](https://doi.org/10.51829/Drassana.32.724), _Drassana_ 32, pp. 155-179 (CC BY-NC-ND).
+- Ignacio Cabodevilla-Artieda, Irene de la Torre Fornés and Eduardo Baviera Llópez, ["Tiburzio Spannocchi al servicio de Felipe II"](https://doi.org/10.4995/ega.2023.12123), _EGA_ 49 (2023), pp. 90-103.
+
+### The viewpoint: the sources differ
+
+- Maurice Aymard, quoted by Militello (p. 162), says that Spannocchi "percorre la costa dalla terra", goes along the coast from the land, to list resources, fiefs and the income of their lords and so share out the cost. It is Camiliani and Fieschi, he says, who describe Sicily as seen from the sea.
+- Cámara and Aricò say that the views and sketches were drawn from the sea.
+- Both can hold: Aymard writes about the journey and the inventory, Cámara and Aricò about the drawings. So the old phrase "from the land looking _out_" was not baseless, and the first correction went too far.
+- **Read on two views in the _EGA_ article:** Cefalù is seen from the sea. The other looks down from high above a harbour. Its heading is "Saragusa", so it is Syracuse, although the article captions it Messina (fig. 3).
+
+The essay now says that the towns are drawn from the sea or from high above it, and that the inventory was made from the land. **The list of fiefs supports the essay's argument about use.**
+
+### Other points
+
+- **Towers.** 62 standing and 123 proposed, as in Cámara. By 1639-40 there were 110, so 48 had been built (Militello, pp. 161, 164-165).
+- **Camiliani.** His drawings are in the Biblioteca Nazionale Universitaria in Turin (Militello, note 22). Militello spells the name Camilliani, as the essay did, so it was a variant and not a mistake.
+- **Negro and Ventimiglia.** Their two volumes are in the Biblioteca Nacional in Madrid (Militello, p. 163), as the essay says.
+- **Dates of the survey.** Militello gives 1575-1578. Cámara's documents give the order of February 1578, and the _EGA_ article closes the circuit in February 1579. The essay keeps Cámara.
+- **The interior.** On the coastal maps it is "undifferentiated mounds" (_EGA_, p. 99). This agrees with the island map.
+- **Taormina.** The _EGA_ article says that it has as many drawings as Messina. Aricò says that it has no plan. Neither mentions the castle. The manuscript is [online at the Biblioteca Nacional](http://bdh.bne.es/bnesearch/detalle/bdh0000134804), which refused an automated request. A person can open it.
+
 ## Checks for the pictures
 
 | Question                                            | Result                                                                                                                                                                                                                                                                                                                              |
@@ -106,5 +131,5 @@ coast, and an interior with about a dozen names and Etna.
 
 1. Read the corrected passages, and decide whether to correct or retire the older standalone edition.
 2. Look at the scores behind the radar chart. They were set before Spannocchi's island map was read, and his sheet may score too low on the sea and too high on the land. The scores were not changed.
-3. Open BNE Ms. 788 and look at the view of Taormina.
+3. Open [BNE Ms. 788 online](http://bdh.bne.es/bnesearch/detalle/bdh0000134804) and look at the view of Taormina.
 4. Send the six photographs.
