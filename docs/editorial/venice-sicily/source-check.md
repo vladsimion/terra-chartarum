@@ -165,6 +165,17 @@ Alicia Cámara Muñoz, "Tiburzio Spannocchi, ingeniero mayor de los reinos de Es
 - **What he counted.** The manuscript covers wine, oil, cheese, fish, sugar, silk, honey, salt and timber, and the households, guards, castles, towers and costs of every stretch of coast (p. 78). This supports "households, fiefs, guards, towers, costs, harvests and catches".
 - **A possible date for the island map.** He asked for the title of Ingeniero Mayor in 1589 and received it on 15 April 1601 (p. 81). The cartouche calls him the king's "Magistro Supremo" of machines and town walls, and the title page of 1596 does not. If the two titles are the same, the cartouche is from 1601 or later. This is an inference by AI and not a finding of any source. It is not in the essay.
 
+## Coronelli's Sicily, rewritten 1 January 2027
+
+Vlad Simion asked for the section "The one we cannot show" to be replaced. An original print is available to photograph, so the essay should not say that the map cannot be shown.
+
+- **Title.** The essay called it "Regno di Sicilia". The sheet is titled _Trinacria oggidì Sicilia_.
+- **Removed: "under a royal cartouche" and "vallo by vallo".** The [reading made for _The Taste of a Place_](../the-taste-of-a-place/map-corpus.md) records grapes, wheat and fruit on the cartouche. Nobody has checked the _valli_.
+- **Removed: "on the facing page of the same atlas".** No source was found for the lagoon map being there.
+- **Removed: the argument that the missing scan is evidence.** The sheet was printed in Venice and survives in the trade.
+- **What the new text rests on.** The same dealer's photograph, read by AI. It is not a picture that the site may publish.
+- **Open:** the date (sellers give 1690, 1693 and 1696), the parent volume (_Isolario_ or _Atlante Veneto_), and everything in the reading, until the photographs arrive.
+
 ## Checks for the pictures
 
 | Question                                            | Result                                                                                                                                                                                                                                                                                                                              |
@@ -180,3 +191,4 @@ Alicia Cámara Muñoz, "Tiburzio Spannocchi, ingeniero mayor de los reinos de Es
 2. Look at the scores behind the radar chart. They were set before Spannocchi's island map was read, and his sheet may score too low on the sea and too high on the land. The scores were not changed.
 3. Confirm the transcriptions of the Taormina pages, the map's cartouche and the dedication, all in BNE Ms. 788.
 4. Send the six photographs.
+5. Send photographs of Coronelli's Sicily (whole sheet, cartouche, any text at the edges) and of his map of the lagoon.
