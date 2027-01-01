@@ -41,10 +41,15 @@ The credit in the essay calls it _Siciliae descriptio_, which is not its title.
   of the National Library of Israel (public domain). Read on the image: it letters the three _valli_ (Mazzara, Mona, Noto), names the towns of the interior, and says "descripta à Iacobo Castaldo Pedemontano cosmographo".
 - **Gastaldi is now named in the text,** because the panel copies him. That he worked in Venice is general knowledge here and needs a source.
 
+### The slider's label and text
+
+Vlad Simion approved this change on 1 January 2027.
+
+- The label was "La carta del viceré · Madrid". It is now "La carta dell'isola · Anversa", because the map was printed in Antwerp.
+- The text beside it described fiefs measured in _salme_ and a chain of watchtowers. The map shows neither. The new text describes only what can be read on the image.
+
 ### Still wrong, and not changed
 
-- The slider calls the right-hand map "La carta del viceré · Madrid". It is an Antwerp print.
-- The text beside it describes fiefs measured in _salme_ and a chain of watchtowers. The Ortelius map shows neither.
 - The older standalone edition, `public/embed/venice-sicily/index.html`, keeps all the old wording and the old plate. No page links to it.
 
 ## Checks for the pictures
@@ -58,6 +63,6 @@ The credit in the essay calls it _Siciliae descriptio_, which is not its title.
 
 ## For the author
 
-1. Read the corrected passages, and decide on the points still wrong.
+1. Read the corrected passages, and decide whether to correct or retire the older standalone edition.
 2. Open BNE Ms. 788 and look at Taormina, and at the point of view of the drawings.
 3. Send the six photographs.
