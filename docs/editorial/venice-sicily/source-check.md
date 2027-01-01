@@ -69,7 +69,7 @@ the page references.** They are to the printed pages; the PDF page is one higher
 Vlad Simion approved these changes on 1 January 2027. The essay now says that the difference between Venice and Sicily is in the use of the maps, and not always in their look. The text below records the reasons.
 
 **1. Spannocchi's own map of the island looks like a pilot's chart.** It is reproduced on p. 135 (f. 20 of the manuscript). Cámara says that it uses the system "de las cartas de marear". Read on the reproduction: a compass rose, a net of bearing lines over land and sea, place names set at right angles along the
-coast, and an interior with about a dozen names and Etna.
+coast, and an interior with few names and Etna (about twenty places: see the section on the island map below).
 
 - The essay says that on the surveys "the sea carries no routes, no soundings, no winds", and that in Sicily "the interior is the whole subject". For its main Sicilian witness, neither is true.
 - The contrast that survives is of use, not of form. The same kind of drawing serves a pilot who wants to land and a king who wants to stop a landing.
@@ -131,7 +131,16 @@ The author sent screenshots of the manuscript (BNE Ms. 788, view VI, text pages 
 - **Two new towers** are proposed, at Capo Sant'Andrea and Capo San Leo, at 150 scudi each.
 - **The castle of Schisò** is listed with its owner, Don Cesare Statella, and its guns. This is an example of the lords and costs that the essay describes.
 
-Still to see: the island map at folio 20, the title page and the dedication.
+## The island map, read 1 January 2027
+
+The author sent screenshots of the fold-out map of Sicily in the same manuscript. Read by AI. No person has confirmed the reading, and most of the small names cannot be read at this size.
+
+- **The essay's description holds:** a compass rose, a net of bearing lines over land and sea, and names set at right angles to the shore.
+- **Corrected: the number of inland places.** The essay said about a dozen. There are about twenty, many of them close to the coast. Etna ("Mongibello") is drawn as rings.
+- **Corrected: whose map it is.** The essay called it "the viceroy's own map". The cartouche names the King of Spain, and calls Spannocchi a knight of Jerusalem and the king's "Magistro Supremo" of machines and town walls. So this copy, or at least its cartouche, appears to date from his years in Spain and not from 1578. The essay now says "the map from the viceroy's survey".
+- **It is more than a pilot's chart.** The margins are marked in degrees, 37 to 39, with two scales of fifty miles in view. The title is "Siciliae opulenti regni descriptio", a description of the opulent kingdom of Sicily. The essay does not mention this yet.
+
+Still to see: the title page and the dedication.
 
 ## Checks for the pictures
 
@@ -146,5 +155,5 @@ Still to see: the island map at folio 20, the title page and the dedication.
 
 1. Read the corrected passages, and decide whether to correct or retire the older standalone edition.
 2. Look at the scores behind the radar chart. They were set before Spannocchi's island map was read, and his sheet may score too low on the sea and too high on the land. The scores were not changed.
-3. Confirm the transcription of the Taormina pages, and send the island map, title page and dedication of BNE Ms. 788.
+3. Confirm the transcription of the Taormina pages, and of the map's cartouche, and send the title page and dedication of BNE Ms. 788.
 4. Send the six photographs.
