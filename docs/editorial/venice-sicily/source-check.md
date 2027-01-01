@@ -138,7 +138,11 @@ The author sent screenshots of the fold-out map of Sicily in the same manuscript
 - **The essay's description holds:** a compass rose, a net of bearing lines over land and sea, and names set at right angles to the shore.
 - **Corrected: the number of inland places.** The essay said about a dozen. There are about twenty, many of them close to the coast. Etna ("Mongibello") is drawn as rings.
 - **Corrected: whose map it is.** The essay called it "the viceroy's own map". The cartouche names the King of Spain, and calls Spannocchi a knight of Jerusalem and the king's "Magistro Supremo" of machines and town walls. So this copy, or at least its cartouche, appears to date from his years in Spain and not from 1578. The essay now says "the map from the viceroy's survey".
-- **It is more than a pilot's chart.** The margins are marked in degrees, 37 to 39, with two scales of fifty miles in view. The title is "Siciliae opulenti regni descriptio", a description of the opulent kingdom of Sicily. The essay does not mention this yet.
+- **It is more than a pilot's chart.** The margins are marked in degrees, 37 to 39, with two scales of fifty miles in view. The title is "Siciliae opulenti regni descriptio", a description of the opulent kingdom of Sicily. The title is now in the essay.
+
+### The passage on Taormina
+
+Vlad Simion approved adding a passage on 1 January 2027. It follows the entry on Spannocchi and uses three things: the view and text on Taormina, his line about walking the coast, and the title of the island map. Its facts rest on the AI transcriptions in this file, which a person still has to confirm. The English of "passeado con mis pies" is also by AI.
 
 ## The title page and the dedication, read 1 January 2027
 
