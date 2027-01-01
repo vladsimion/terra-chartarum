@@ -24,7 +24,7 @@ The same review quotes his warning that this is not a matter "que se permita com
 | For Philip II                 | Dedicated to **Prince Philip**, the later Philip III                                                                                                  |
 | _Marine del Regno di Sicilia_ | The title of the facsimile of 1993. The manuscript, BNE Ms. 788, is _Descripción de las Marinas de todo el Reino de Sicilia_                          |
 
-That the viceroy Marco Antonio Colonna ordered the survey is stated in [popular accounts](https://it.wikipedia.org/wiki/Tiburzio_Spannocchi) only. It needs a scholarly source.
+That the viceroy Marco Antonio Colonna ordered the survey is stated in [popular accounts](https://it.wikipedia.org/wiki/Tiburzio_Spannocchi) only. Cámara's book of 2018 now confirms it (see below).
 
 > Proposed heading: "1578, finished 1596 · for the Spanish crown, filed in Madrid - Tiburzio Spannocchi, _Descripción de las marinas_."
 
@@ -52,6 +52,45 @@ Vlad Simion approved this change on 1 January 2027.
 
 - The older standalone edition, `public/embed/venice-sicily/index.html`, keeps all the old wording and the old plate. No page links to it.
 
+## Cámara's book on Spannocchi, read 1 January 2027
+
+Alicia Cámara, _Un reino en la mirada de un ingeniero. Tiburzio Spannocchi en Sicilia_, with an afterword by Nicola Aricò (Palermo: Torri del Vento, 2018). The author sent the PDF. Read by AI, in the passages on the manuscript and the journey, not cover to cover. **No person has confirmed
+the page references.** They are to the printed pages; the PDF page is one higher.
+
+### What it confirms
+
+- **The viceroy ordered the survey.** Marco Antonio Colonna commissioned it on 8 February 1578 (p. 120). The main journey ended in Palermo on 23 December 1578 (p. 121). This replaces the popular accounts as the source.
+- **The two dates.** The title page first read MDLXXVIII. That was erased and MDXCVI written over it (p. 110). The Italian pages were made in Sicily, and the Spanish pages and city plans were added about 1596 (pp. 109-113).
+- **The dedication** is to the prince, the future Philip III, and it says that the work was not to be printed (pp. 13, 106).
+- **The view from the sea.** The city views show "lo que un navegante podía ver" (p. 144). Aricò says the views and sketches were all drawn from the sea (p. 284). The fortification plans are not views from a ship.
+
+### What the essay should change
+
+**1. Spannocchi's own map of the island looks like a pilot's chart.** It is reproduced on p. 135 (f. 20 of the manuscript). Cámara says that it uses the system "de las cartas de marear". Read on the reproduction: a compass rose, a net of bearing lines over land and sea, place names set at right angles along the
+coast, and an interior with about a dozen names and Etna.
+
+- The essay says that on the surveys "the sea carries no routes, no soundings, no winds", and that in Sicily "the interior is the whole subject". For its main Sicilian witness, neither is true.
+- The contrast that survives is of use, not of form. The same kind of drawing serves a pilot who wants to land and a king who wants to stop a landing.
+
+**2. "As an enemy would see it" is not in the sources.** Cámara says a sailor. The word "enemy" came from the AI that proposed the correction.
+
+> Proposed: "drawn as a sailor would see it, from a ship."
+
+**3. "Hundreds of watchtowers" is too many.** There were 62 towers, and he proposed 123 more (p. 158, citing Polto). In 1579 the parliament granted 10,000 _escudos_ over three years for towers and guards (p. 161).
+
+> Proposed: "He found 62 watchtowers and asked for 123 more."
+
+**4. "Filed, not published" needs a limit.** It holds for the atlas. But in 1603 the envoy of Mantua took home a manuscript map of Sicily by Spannocchi, and Magini used it to correct his printed map (p. 138; Militello gives 1608, note 278).
+
+**5. The timeline.** Spannocchi left Sicily about the end of August 1579 and reached Spain at the end of 1579 or early in 1580 (pp. 113, 286). "1578, Spannocchi → Madrid" is the date of the survey, not of the move. Cámara thinks he probably carried the atlas himself (pp. 108-109).
+
+**6. Camiliani "to Madrid" is not shown here.** In 1584 three copies were ordered, one of them for Philip II, but it is not known if they were made (p. 109). The essay spells the name Camilliani; the book has Camiliani.
+
+### What it does not settle
+
+- **The castle of Taormina.** There is a view of the town from the sea (p. 284), but the book does not reproduce it or mention the castle. Taormina is the only town with a written opinion and no plan (p. 282).
+- **Gastaldi in Venice.** The book says that his map of Iberia was printed there in 1544 (p. 40), and links his Sicily of 1545 to a booklet published there in 1546 (p. 137). It does not say that he worked there.
+
 ## Checks for the pictures
 
 | Question                                            | Result                                                                                                                                                                                                                                                                                                                              |
@@ -64,5 +103,6 @@ Vlad Simion approved this change on 1 January 2027.
 ## For the author
 
 1. Read the corrected passages, and decide whether to correct or retire the older standalone edition.
-2. Open BNE Ms. 788 and look at Taormina, and at the point of view of the drawings.
-3. Send the six photographs.
+2. Decide on the six changes that Cámara's book calls for. The first one touches the argument of the essay.
+3. Open BNE Ms. 788 and look at the view of Taormina.
+4. Send the six photographs.
