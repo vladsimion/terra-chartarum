@@ -2,7 +2,7 @@
 
 For the field note _Fuerteventura: From Sea to Land_ (KAN-582).
 
-**Status: drafted by AI, 24 December 2026.** Read on the page images of the author's copy of Rumeu de Armas, _Piraterías y ataques navales_, volume III (cited here as
+**Status: drafted by AI, 24 December 2026, updated 1 January 2027.** Read on the page images of the author's copy of Rumeu de Armas, _Piraterías y ataques navales_, volume III (cited here as
 III.1 and III.2 for its two parts). No other full account has been read. A person has to confirm the page references.
 
 ## Verdict
@@ -31,6 +31,16 @@ commander had two towers planned. The date of the second attack is disputed, so 
   The usual date today is [24 November](https://en.wikipedia.org/wiki/Attacks_on_Fuerteventura_in_1740). That page was seen only in search results.
 - **Rumeu de Armas wrote before the main study.** Béthencourt Massieu and Rodríguez's book on the attacks came out in 1965 and used letters from Simancas. Follow it for the
   dates.
+
+### Added on 1 January 2027: Roldán Verdejo
+
+Roberto Roldán Verdejo's introduction to the island council's minutes, [_Acuerdos del Cabildo de Fuerteventura, 1729-1798_](https://hdiecan.org/wp-content/uploads/tainacan-items/5/5955/ROLDAN-1966-Acuerdos-del-Cabildo-de-Fuerteventura-1729-1798.pdf) (La Laguna, 1966), pp. 28-29, follows the book of 1965. Read by AI in the text layer.
+
+- **The attacks were on 13 October and 24 November 1740,** at El Cuchillete and Llano Florido. The English lost 33 dead in the first and all 55 men in the second.
+- **Use 24 November for the second attack.** It is the date of the later study, which used the letters in Simancas. Rumeu de Armas himself doubted 28 October.
+- Privateers also took ships on 10 and 11 October and on 9 and 17 November.
+- **He says that the towers were ordered because of the attacks.** Rumeu de Armas does not. Document 18 (pp. 308-309) is Bonito's order of 19 November 1741 for **three** towers, at Caleta de Fustes, Tarajalejo and Tostón.
+  Two were built and finished in 1743, with two small iron guns each (p. 11).
 
 ## What the field note can use
 

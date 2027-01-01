@@ -1,8 +1,8 @@
 # Hiatus chronicles: first reading of the Hungarian chronicles
 
 First reading for the `hw-chronicles` family (KAN-349), made so that the
-author's review is a check and not a hunt. Read by AI on 28 December 2026.
-**No person has checked it and nothing is promoted:** `hs-chronicles` stays
+author's review is a check and not a hunt. Read by AI on 28 December 2026, and
+continued on 1 January 2027. **No person has checked it and nothing is promoted:** `hs-chronicles` stays
 `candidate` and `not_surveyed`.
 
 ## The question
@@ -31,15 +31,16 @@ chapters. The reading below uses Latin editions instead.
 
 ## Where Dacia and the Dacians are named
 
-All five passages were read on the page image.
+All six passages were read on the page image. The search of 28 December missed the one on p. 13.
 
-| Passage                        | Text                                                                        | What it means there                                                        |
-| ------------------------------ | --------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| _Cronica Hungarorum_ 1, p. 61  | "inde uero Daciam ingrediens"                                               | Denmark: Attila comes from Lithuania and _Scucia_                          |
-| _Cronica Hungarorum_ 1, p. 62  | "in Dacia mare ascendit"                                                    | Denmark: he sails from there to the mouth of the Rhine                     |
-| Thuróczy, before ch. VII, p. 9 | "in eademque parte Scythiæ Alaniam, Gotiam, Daciam, Rhetiam, regna … ponit" | A region of European Scythia, in a list credited to Isidore                |
-| Thuróczy, ch. VII, p. 9        | "Chalybes vero & Dacos à cæteris Scythis crudelitatis immanitate …"         | An ancient people, in a passage that names Solinus and Mela as its sources |
-| Thuróczy, ch. XVII, p. 22      | "super Dacos, Normannos, Frisones, Lituanos, & Prutenos"                    | Probably the Danes, from the company they keep                             |
+| Passage                        | Text                                                                                                                                                                                                     | What it means there                                                                                                                                                          |
+| ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| _Cronica Hungarorum_ 1, p. 61  | "inde uero Daciam ingrediens"                                                                                                                                                                            | Denmark: Attila comes from Lithuania and _Scucia_                                                                                                                            |
+| _Cronica Hungarorum_ 1, p. 62  | "in Dacia mare ascendit"                                                                                                                                                                                 | Denmark: he sails from there to the mouth of the Rhine                                                                                                                       |
+| Thuróczy, before ch. VII, p. 9 | "in eademque parte Scythiæ Alaniam, Gotiam, Daciam, Rhetiam, regna … ponit"                                                                                                                              | A region of European Scythia, in a list credited to Isidore                                                                                                                  |
+| Thuróczy, ch. VII, p. 9        | "Chalybes vero & Dacos à cæteris Scythis crudelitatis immanitate …"                                                                                                                                      | An ancient people, in a passage that names Solinus and Mela as its sources                                                                                                   |
+| Thuróczy, ch. XI, p. 13        | "Nam & Dacorum populus certam eiusdem regionis partem olim inhabitasse: tandem non sine turbatione secessisse: ac relicto pingui Pannoniæ tellure maritima loca Noruegiæ proxima occupasse … perhibetur" | It is said that the Dacians once lived in part of this region, left the rich land of Pannonia, and settled on the coast near Norway. He makes them one people with the Danes |
+| Thuróczy, ch. XVII, p. 22      | "super Dacos, Normannos, Frisones, Lituanos, & Prutenos"                                                                                                                                                 | Probably the Danes, from the company they keep                                                                                                                               |
 
 No form of _Dacia_ or _Daci_ was found in Anonymus, in either edition, or in
 Simon of Kéza.
@@ -52,6 +53,21 @@ Simon of Kéza.
 | Thuróczy | _Erdeleu_                                                        | pp. 31, 32  |
 | Thuróczy | _partes Transalpinæ_, whose people are _Volahi_ or _Walohi_      | p. 124      |
 
+### Chapters read through, 1 January 2027
+
+Read in machine-read text, except p. 39, which was read on the page image.
+
+| Work     | Pages                 | What the lands are called                                                                         |
+| -------- | --------------------- | ------------------------------------------------------------------------------------------------- |
+| Anonymus | §§ 24-27, pp. 24-27   | _terra Ultrasiluana_. Its people are "Blasii et Sclaui", and Gelou is "dux Blacorum"              |
+| Thuróczy | p. 39                 | Year 1002: "totius vltra syluam regni gubernacula … Dicitur autem regnum illud Hungaricæ Erdeeln" |
+| Thuróczy | pp. 86-88             | Charles I's war: _terra Bazarad_, whose people are _Vlachi_                                       |
+| Thuróczy | pp. 93-94             | _partes Transsiluanæ_; Alexander is _Waiuoda Transalpinus_                                        |
+| Thuróczy | pp. 123-124, 132-133  | _Moldauia_, _gentes Transalpinæ_, _Transalpinæ partes_                                            |
+| Thuróczy | pp. 141, 152-153, 175 | Hunyadi is "Transalpinæ gentis"; Drakul is _Wayuoda Transalpinus_; Matthias goes to Moldavia      |
+
+None of these chapters calls the lands _Dacia_.
+
 **The passage that matters most is Thuróczy, p. 32.** The captain Gyula, out
 hunting, found "ciuitatem magnam in Erdeleu … quæ iam pridem à Romanis constructa
 fuerat": a great city in Transylvania, built long ago by the Romans. The text
@@ -61,12 +77,15 @@ may not be Thuróczy's own.
 
 ## What this may support
 
-In Thuróczy the name is present, as an ancient region in a learned list, and is
-not found where he describes Transylvania and Wallachia. The class that fits is
+In Thuróczy the name is present, as an ancient region in a learned list and as an
+ancient people who left. It is not found where he describes Transylvania and Wallachia. The class that fits is
 `named_elsewhere`, whose definition is that the target is "named in another
 passage … but not at the focal locator". `not_named` would be wrong for him.
 Anonymus and Simon of Kéza are possible `not_named` cases, each needing its own
 row, because one row cannot hold two classes.
+
+**Page 13 makes this stronger.** Thuróczy does place Dacians in the region once, and then
+sends them north. He had the link in hand and did not use it for the lands of his own day.
 
 It does not show that the name was unknown, or say anything about who lived
 there.
@@ -74,7 +93,7 @@ there.
 ## Limits
 
 - **A search is not a reading.** The machine-read text of the 1600 print is poor.
-  A form of _Dacia_ that it garbled would have been missed.
+  A form of _Dacia_ that it garbled would have been missed. One was, on p. 13.
 - **The 1600 print is not the 1488 print.** The scan of the 1488 book
   ([`prefatiomagistri00thur`](https://archive.org/details/prefatiomagistri00thur))
   was also searched and gave no hits, but its text is too garbled for that to count.
@@ -84,9 +103,8 @@ there.
 
 ## For the author
 
-- [ ] Read the five passages, and Thuróczy pp. 31-32 and 124, on the page.
-- [ ] Read Anonymus §§ 24-27 and Thuróczy's chapters on Transylvania and Wallachia
-      through, not by search.
+- [ ] Read the six passages, and Thuróczy pp. 31-32, 39 and 124, on the page.
+- [ ] Confirm the chapters read through above. Thuróczy has not been read from end to end.
 - [ ] Choose the edition of Thuróczy to cite. The source record
       `src-gesta-thuroczy-chronicles` still names MEK 10633 as his _Chronica_.
 - [ ] Decide whether `hs-chronicles` becomes one row per work, and give each its class.

@@ -47,14 +47,14 @@ In the held build, in Chromium, at desktop and phone width:
 
 ## Known limits, and what is proposed
 
-| Limit                                                       | Proposal                                                    |
-| ----------------------------------------------------------- | ----------------------------------------------------------- |
-| Coronelli and Schmettau were read from poor images          | Accepted. Better images are wanted and do not block release |
-| The atlas of 1640 in Madrid was not opened                  | **Resolved.** Its general map is now in the essay           |
-| _Vinghiazzi_ as a vineyard name is likely, not proved       | Accepted. Orcel's _Vignazzi_ supports it                    |
-| Who copied the label from whom is not known                 | Accepted. It is listed as open                              |
-| The Donia link rests on one signature and a catalogue entry | Accepted as "possible"                                      |
-| No claim about Marsala                                      | Accepted until a scholarly source is read                   |
+| Limit                                                       | Proposal                                                                                                                                                                |
+| ----------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Coronelli and Schmettau were read from poor images          | Accepted. Better images are wanted and do not block release                                                                                                             |
+| The atlas of 1640 in Madrid was not opened                  | **Resolved.** Its general map is now in the essay                                                                                                                       |
+| _Vinghiazzi_ as a vineyard name is likely, not proved       | Accepted. Orcel's _Vignazzi_ supports it                                                                                                                                |
+| Who copied the label from whom is not known                 | Accepted. It is listed as open                                                                                                                                          |
+| The Donia link rests on one signature and a catalogue entry | Accepted as "possible"                                                                                                                                                  |
+| No claim about Marsala                                      | Accepted until a scholarly source is read. One is, since 1 January 2027: [Cancila](wine-source-chronology.md#marsala). Whether to add a sentence is the author's choice |
 
 **Decided by Vlad Simion on 24 December 2026.**
 

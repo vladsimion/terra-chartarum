@@ -21,6 +21,7 @@
     },
     "knownDiscrepancies": [
       "The county rows give 260 more German speakers and 260 fewer others than the summary table, and one Hungarian speaker fewer.",
+      "German and other are not the raw census columns. For 1880-1910 the compiler moved people of the Jewish religion who declared German as their mother tongue, mostly Yiddish speakers, from German to a Jewish group, which is part of other here (Varga's introduction, p. 28). About 49,000 people are affected in 1910. Proposed by AI; no person has confirmed it.",
       "Printed parts and printed totals differ by one person in rural Maros-Torda and by eight in the towns of Alsó-Fehér. The printed figures are kept, and parts_residual records the gap."
     ]
   },

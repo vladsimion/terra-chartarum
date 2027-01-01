@@ -40,6 +40,10 @@ Both can be true if De Lisle surveyed the island by June 1743 and others finishe
 description and drawings in 1745. That is a guess. Until the edition is read, write
 "in the 1740s".
 
+**A dated document, added on 1 January 2027.** De Lisle's order of **6 September 1742** is printed in full in Roldán Verdejo, [_Acuerdos … 1729-1798_](https://hdiecan.org/wp-content/uploads/tainacan-items/5/5955/ROLDAN-1966-Acuerdos-del-Cabildo-de-Fuerteventura-1729-1798.pdf) (1966), document 14, p. 304.
+It pays 420 _reales de vellón_ "para la satisfación de el barco que me ha asistido a lebantar el mapa de esta Isla". So he was surveying the island's map himself by that date. He still signs on 5 June 1743.
+This supports 1742-43, and the essay's wording. Read by AI in the text layer.
+
 ## Did the attacks of October 1740 cause the survey?
 
 **No, not the survey as a whole.** The commission was appointed on 23 November 1738, almost

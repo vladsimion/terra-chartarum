@@ -46,7 +46,31 @@ Checks made:
 - The rows reach the printed totals: 5,263,282 people and 102,200 square kilometres.
 - Three small faults in the printed source are kept and recorded, the largest of them 260 people.
 
-**Not checked:** the census volume itself. It is on Hungaricana, which refused an automated request.
+**Not checked:** the census volume itself. It is on [Hungaricana](https://library.hungaricana.hu/en/view/NEDA_1910_01/), which refused an automated request.
+
+### German and "other" are not the census figures
+
+Found on 1 January 2027, by AI. A person should confirm it before the figure is used.
+
+Árpád E. Varga gives the 1910 mother tongues for the same land in
+[a separate study](https://mek.oszk.hu/00900/00983/pdf/erdmagy.pdf). Two columns agree with ours and two do not:
+
+| Mother tongue |     Varga | This table | Difference |
+| ------------- | --------: | ---------: | ---------: |
+| Total         | 5,262,896 |  5,263,282 |       +386 |
+| Romanian      | 2,830,177 |  2,829,925 |       -252 |
+| Hungarian     | 1,664,425 |  1,664,323 |       -102 |
+| German        |   565,147 |    515,977 |    -49,170 |
+| Other         |   203,147 |    253,064 |    +49,917 |
+
+**The reason is in the book we used.** Varga's [introduction to Nyárády](https://mek.oszk.hu/04700/04757/pdf/erd-bev3.pdf) (p. 28) says that for 1880-1910
+Nyárády took people of the Jewish religion who had declared German as their mother tongue, most of them speakers of Yiddish, out of the German column and
+counted them as a Jewish nationality. In our table they are inside "other".
+
+- The Romanian and Hungarian shares, 53.8 and 31.6 per cent, do not change.
+- By the census, German would be 10.7 per cent and other 3.9. Ours are 9.8 and 4.8.
+- The census volume should therefore **not** match our German column. Compare Romanian, Hungarian and the totals first.
+- Varga edited both works, so this is a check on the reading, not an independent one.
 
 ## The figure
 
@@ -60,6 +84,7 @@ uses the figure yet.
 Before it can be used:
 
 - [ ] A person checks the table against the census volume.
+- [ ] The author decides about German and "other": keep Nyárády's split and say so on the figure, or go back to the census figures.
 - [ ] The author chooses the essay it belongs to.
 
 ## Rules for any display

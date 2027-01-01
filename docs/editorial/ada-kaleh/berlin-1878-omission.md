@@ -1,6 +1,6 @@
 # Was Ada Kaleh forgotten at Berlin in 1878? (KAN-511)
 
-**Status: drafted by AI, 23 December 2026.** Passages marked ✓ were read on the page image. The rest come
+**Status: drafted by AI, 23 December 2026, updated 1 January 2027 (see the end).** Passages marked ✓ were read on the page image. The rest come
 from machine-read text or web pages, for a person to confirm.
 
 ## Verdict: the claim needs rewording
@@ -77,8 +77,44 @@ If the May occupation is confirmed, add: "By then Austro-Hungarian soldiers were
 
 This keeps the essay's idea that a document made the island's odd status. It drops the claim that anyone forgot.
 
+## Update, 1 January 2027
+
+Three sources are now read, by AI. No person has confirmed them. Where they differ from the sections above, follow this one.
+
+**The verdict is stronger: the island was left out, not forgotten.**
+
+### Balla (1999)
+
+Tibor Balla, "Ada-Kaleh szigete osztrák-magyar fennhatóság alatt 1878-1918", [_Hadtörténelmi Közlemények_ 112, no. 1 (1999): 21-52](https://epa.oszk.hu/00000/00018/00008/pdf/balla.pdf), from archives in Vienna and Budapest. The pages below are the PDF's own, 1 to 32.
+
+| Subject            | What it says                                                                                                                                                                                                                                                                       | PDF page |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| The agreement      | Notes signed in Vienna on **21 May 1878**. The occupation was provisional, and the island was to be given back when the Porte asked                                                                                                                                                | 9-10     |
+| The landing        | Troops reached Orsova on 25 May and began to cross on **26 May** at 3 a.m. Page 1 says 25 May for the occupation                                                                                                                                                                   | 1, 9-10  |
+| Berlin             | By the 8th sitting, **28 June**, the two delegations had agreed a text: "Le fort d'Ada Kaleh sera rasé. Cette île continuera à être occupée par les troupes de l'Autriche-Hongrie qui s'entendra directement avec la Sublime Porte …" It was not debated. He cites Novotny, p. 105 | 10       |
+| The annexation     | Protocol drawn up on the island on **12 May 1913**, printed in note 112. He puts "annexation" in quotation marks                                                                                                                                                                   | 21       |
+| Who decided        | Budapest began it and prepared it with Vienna. Berchtold wrote of it on 3 May. Vienna then denied an annexation                                                                                                                                                                    | 20-23    |
+| Who still governed | The Ottoman _mudir_ stayed until 1918. Islanders voted in Ottoman elections in 1914 and 1917                                                                                                                                                                                       | 20-24    |
+
+- **No occupation from 1877.** Do Paço's date has no support here.
+- **Do Paço's "without the consent of Vienna" (p. 118) is contradicted.** The essay's note now follows Balla. Its text already said only Istanbul.
+
+### Özel (2002)
+
+[The article](https://dergipark.org.tr/tr/download/article-file/9965), pp. 227-250, read in machine-read text.
+
+- He says that Berlin overlooked the island (about p. 230). As far as was read, he does not mention the agreed text that Balla prints.
+- Turkey claimed the island at Lausanne on 8 March 1923 (p. 244). It was debated on **29 April**. Rumbold and Diamandy said that Berlin had forgotten it. **İsmet Pasha answered that it had not been forgotten** (pp. 245-247).
+- The claim was withdrawn on 4 June, in exchange for gains elsewhere (p. 248).
+
+### The French text and the protocols
+
+- [The French text](https://mjp.univ-perp.fr/traites/1878berlin.htm) does not name the island. Article 14 has "Adacali", on the Arda, as in Hertslet.
+- [The protocols](https://archive.org/details/lesprotocolesdu00unkngoog) were searched by machine. The island appears only where San Stefano is printed. At the 8th sitting Austria-Hungary put forward a new draft of Serbia's frontier, and the sentence on the island is not in it.
+- **A point to check.** Article 52 razes the fortresses from the Iron Gates down to the mouths. Balla puts the island about 4 km above the Iron Gates. If so, the article did not reach it at all.
+
 ## Still to do
 
-1. Read Özel in full, above all on 1878 and on the Lausanne minutes.
-2. Find a scholarly source for the occupation of May 1878 and the agreement behind it.
-3. Check the French text of Berlin and the protocols of the Congress for any discussion of the island.
+1. A person confirms Balla, PDF pp. 9-10 and 20-23, and Özel, pp. 244-248.
+2. Read Novotny (1957), p. 105, for the sentence prepared at Berlin.
+3. Decide between 25 and 26 May for the landing. The essay says "before the month was out", which is right for both.
