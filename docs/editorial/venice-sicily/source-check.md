@@ -6,7 +6,7 @@
 
 ### 1. Spannocchi did not draw the coast "from the land looking out"
 
-The essay says that his atlas was "drawn from the land looking _out_" (section on Sicily, entry for 1578). **The source found says the opposite.** Alicia Cámara Muñoz, reviewing the facsimile
+The essay says that his atlas was "drawn from the land looking _out_" (section on Sicily, entry for 1578). **The source found says otherwise, but see the two articles below: for the journey, a historian does say "from the land".** Alicia Cámara Muñoz, reviewing the facsimile
 ([_Biblio 3W_ 17, 1997](https://www.ub.edu/geocrit/b3w-17.htm)), writes that the towers are shown "tal como las pudo ver Spanoqui desde un barco", as he could see them from a ship. Each city has three views: a map of its
 territory, a view as if approaching it by boat, and a plan with its fortifications.
 
@@ -24,7 +24,7 @@ The same review quotes his warning that this is not a matter "que se permita com
 | For Philip II                 | Dedicated to **Prince Philip**, the later Philip III                                                                                                  |
 | _Marine del Regno di Sicilia_ | The title of the facsimile of 1993. The manuscript, BNE Ms. 788, is _Descripción de las Marinas de todo el Reino de Sicilia_                          |
 
-That the viceroy Marco Antonio Colonna ordered the survey is stated in [popular accounts](https://it.wikipedia.org/wiki/Tiburzio_Spannocchi) only. It needs a scholarly source.
+That the viceroy Marco Antonio Colonna ordered the survey is stated in [popular accounts](https://it.wikipedia.org/wiki/Tiburzio_Spannocchi) only. Cámara's book of 2018 now confirms it (see below).
 
 > Proposed heading: "1578, finished 1596 · for the Spanish crown, filed in Madrid - Tiburzio Spannocchi, _Descripción de las marinas_."
 
@@ -52,6 +52,130 @@ Vlad Simion approved this change on 1 January 2027.
 
 - The older standalone edition, `public/embed/venice-sicily/index.html`, keeps all the old wording and the old plate. No page links to it.
 
+## Cámara's book on Spannocchi, read 1 January 2027
+
+Alicia Cámara, _Un reino en la mirada de un ingeniero. Tiburzio Spannocchi en Sicilia_, with an afterword by Nicola Aricò (Palermo: Torri del Vento, 2018). The author sent the PDF. Read by AI, in the passages on the manuscript and the journey, not cover to cover. **No person has confirmed
+the page references.** They are to the printed pages; the PDF page is one higher.
+
+### What it confirms
+
+- **The viceroy ordered the survey.** Marco Antonio Colonna commissioned it on 8 February 1578 (p. 120). The main journey ended in Palermo on 23 December 1578 (p. 121). This replaces the popular accounts as the source.
+- **The two dates.** The title page first read MDLXXVIII. That was erased and MDXCVI written over it (p. 110). The Italian pages were made in Sicily, and the Spanish pages and city plans were added about 1596 (pp. 109-113).
+- **The dedication** is to the prince, the future Philip III, and it says that the work was not to be printed (pp. 13, 106).
+- **The view from the sea.** The city views show "lo que un navegante podía ver" (p. 144). Aricò says the views and sketches were all drawn from the sea (p. 284). The fortification plans are not views from a ship.
+
+### What the essay changed
+
+Vlad Simion approved these changes on 1 January 2027. The essay now says that the difference between Venice and Sicily is in the use of the maps, and not always in their look. The text below records the reasons.
+
+**1. Spannocchi's own map of the island looks like a pilot's chart.** It is reproduced on p. 135 (f. 20 of the manuscript). Cámara says that it uses the system "de las cartas de marear". Read on the reproduction: a compass rose, a net of bearing lines over land and sea, place names set at right angles along the
+coast, and an interior with few names and Etna (about twenty places: see the section on the island map below).
+
+- The essay says that on the surveys "the sea carries no routes, no soundings, no winds", and that in Sicily "the interior is the whole subject". For its main Sicilian witness, neither is true.
+- The contrast that survives is of use, not of form. The same kind of drawing serves a pilot who wants to land and a king who wants to stop a landing.
+
+**2. "As an enemy would see it" is not in the sources.** Cámara says a sailor. The word "enemy" came from the AI that proposed the correction.
+
+> First changed to "as a sailor would see them, from a ship", then again after the two articles below.
+
+**3. "Hundreds of watchtowers" is too many.** There were 62 towers, and he proposed 123 more (p. 158, citing Polto). In 1579 the parliament granted 10,000 _escudos_ over three years for towers and guards (p. 161).
+
+> Proposed: "He found 62 watchtowers and asked for 123 more."
+
+**4. "Filed, not published" needs a limit.** It holds for the atlas. But in 1603 the envoy of Mantua took home a manuscript map of Sicily by Spannocchi, and Magini used it to correct his printed map (p. 138; Militello gives 1608, note 278).
+
+**5. The timeline.** Spannocchi left Sicily about the end of August 1579 and reached Spain at the end of 1579 or early in 1580 (pp. 113, 286). "1578, Spannocchi → Madrid" is the date of the survey, not of the move. Cámara thinks he probably carried the atlas himself (pp. 108-109).
+
+**6. Camiliani "to Madrid" is not shown here.** In 1584 three copies were ordered, one of them for Philip II, but it is not known if they were made (p. 109). The essay spells the name Camilliani; the book has Camiliani.
+
+### What it does not settle
+
+- **The castle of Taormina.** There is a view of the town from the sea (p. 284), but the book does not reproduce it or mention the castle. Taormina is the only town with a written opinion and no plan (p. 282).
+- **Gastaldi in Venice.** The book says that his map of Iberia was printed there in 1544 (p. 40), and links his Sicily of 1545 to a booklet published there in 1546 (p. 137). It does not say that he worked there.
+
+## Two articles sent by the author, read 1 January 2027
+
+Read by AI. No person has confirmed the page references.
+
+- Paolo Militello, ["Le torri costiere della Sicilia in età moderna"](https://doi.org/10.51829/Drassana.32.724), _Drassana_ 32, pp. 155-179 (CC BY-NC-ND).
+- Ignacio Cabodevilla-Artieda, Irene de la Torre Fornés and Eduardo Baviera Llópez, ["Tiburzio Spannocchi al servicio de Felipe II"](https://doi.org/10.4995/ega.2023.12123), _EGA_ 49 (2023), pp. 90-103.
+
+### The viewpoint: the sources differ
+
+- Maurice Aymard, quoted by Militello (p. 162), says that Spannocchi "percorre la costa dalla terra", goes along the coast from the land, to list resources, fiefs and the income of their lords and so share out the cost. It is Camiliani and Fieschi, he says, who describe Sicily as seen from the sea.
+- Cámara and Aricò say that the views and sketches were drawn from the sea.
+- Both can hold: Aymard writes about the journey and the inventory, Cámara and Aricò about the drawings. So the old phrase "from the land looking _out_" was not baseless, and the first correction went too far.
+- **Read on two views in the _EGA_ article:** Cefalù is seen from the sea. The other looks down from high above a harbour. Its heading is "Saragusa", so it is Syracuse, although the article captions it Messina (fig. 3).
+
+The essay now says that the towns are drawn from the sea or from high above it, and that the inventory was made from the land. **The list of fiefs supports the essay's argument about use.**
+
+### Other points
+
+- **Towers.** 62 standing and 123 proposed, as in Cámara. By 1639-40 there were 110, so 48 had been built (Militello, pp. 161, 164-165).
+- **Camiliani.** His drawings are in the Biblioteca Nazionale Universitaria in Turin (Militello, note 22). Militello spells the name Camilliani, as the essay did, so it was a variant and not a mistake.
+- **Negro and Ventimiglia.** Their two volumes are in the Biblioteca Nacional in Madrid (Militello, p. 163), as the essay says.
+- **Dates of the survey.** Militello gives 1575-1578. Cámara's documents give the order of February 1578, and the _EGA_ article closes the circuit in February 1579. The essay keeps Cámara.
+- **The interior.** On the coastal maps it is "undifferentiated mounds" (_EGA_, p. 99). This agrees with the island map.
+- **Taormina.** The _EGA_ article says that it has as many drawings as Messina. Aricò says that it has no plan. Neither mentions the castle. The manuscript is [online at the Biblioteca Nacional](http://bdh.bne.es/bnesearch/detalle/bdh0000134804), which refused an automated request. A person can open it.
+
+## Spannocchi's pages on Taormina, read 1 January 2027
+
+The author sent screenshots of the manuscript (BNE Ms. 788, view VI, text pages VII to VIIII, folios 26 and 27). Transcribed by AI from the images. No person has confirmed the transcription.
+
+- **The castle is there.** The view labels two castles, each on its own peak: "Castillo de Taormina" above the town, and "Castillo de la Mola", higher, to the left. The town lies along the ridge below.
+- **The view is from over the water,** looking up at the cliffs. This agrees with the essay.
+- **The Spanish opinion:** "Ay encima del pueblo una montaña muy alta y aguda donde esta un castillo el qual solia años a guardarse y havia alcaide con cierta renta que todo se ha estinto y no se avita." The castle used to be guarded and had a paid governor; all that has ended and nobody lives there.
+- **Mola:** "otro castillo que se dize la Mola donde se suelen tener presos hombres condenados por graves delitos." It held men condemned for serious crimes, and its site was so strong that nothing needed adding.
+- **Why there is no plan:** the town is open, high, spread out and without a harbour, and nothing obliges anyone to fortify it. This explains Aricò's remark that Taormina has an opinion and no plan.
+- **The Italian text** says that the castle had been a private house for three years ("da tre anni in qua e fatto casa privata"). Before that, four men stood there all year, paid from a city tax on wine. In times of danger the city still sent four men, and the castle fired a shot as a signal.
+- **Two new towers** are proposed, at Capo Sant'Andrea and Capo San Leo, at 150 scudi each.
+- **The castle of Schisò** is listed with its owner, Don Cesare Statella, and its guns. This is an example of the lords and costs that the essay describes.
+
+## The island map, read 1 January 2027
+
+The author sent screenshots of the fold-out map of Sicily in the same manuscript. Read by AI. No person has confirmed the reading, and most of the small names cannot be read at this size.
+
+- **The essay's description holds:** a compass rose, a net of bearing lines over land and sea, and names set at right angles to the shore.
+- **Corrected: the number of inland places.** The essay said about a dozen. There are about twenty, many of them close to the coast. Etna ("Mongibello") is drawn as rings.
+- **Corrected: whose map it is.** The essay called it "the viceroy's own map". The cartouche names the King of Spain, and calls Spannocchi a knight of Jerusalem and the king's "Magistro Supremo" of machines and town walls. So this copy, or at least its cartouche, appears to date from his years in Spain and not from 1578. The essay now says "the map from the viceroy's survey".
+- **It is more than a pilot's chart.** The margins are marked in degrees, 37 to 39, with two scales of fifty miles in view. The title is "Siciliae opulenti regni descriptio", a description of the opulent kingdom of Sicily. The title is now in the essay.
+
+### The passage on Taormina
+
+Vlad Simion approved adding a passage on 1 January 2027. It follows the entry on Spannocchi and uses three things: the view and text on Taormina, his line about walking the coast, and the title of the island map. Its facts rest on the AI transcriptions in this file, which a person still has to confirm. The English of "passeado con mis pies" is also by AI.
+
+## The title page and the dedication, read 1 January 2027
+
+The author sent screenshots of folios 1 and 2. Transcribed by AI. No person has confirmed the transcription.
+
+- **Corrected: why the interior is empty.** "No se ha puesto en esta descricion lo de dentro de tierra por haver tenido orden de Su Magestad en el tiempo que en ellas andava ocupado de venir a España." The inland part was left out because the king ordered him to Spain while he was working on it. The essay had treated the bare interior as the engineer's choice. Four passages now give his reason.
+- **What this does to the argument.** The coast still looks like a pilot's chart, and the difference of use still holds. The empty interior is no longer evidence for it. It shows an unfinished work.
+- **How he worked.** "He visto a vista de ojos, y passeado con mis pies lo que aqui descrivo": he saw it with his own eyes and walked it. This supports Aymard's "from the land".
+- **For the king and the prince only.** "Obra que solamente a Su Magestad y a Vuestra Alteza se conviene, pues no es materia que se permita comunicar a muchos, ny pretender renombre de impression." This confirms that it was not to be printed.
+- **The commission.** Marco Antonio Colonna gave him the task, against the raids of corsairs and to "sacar descripcion de todo aquel Reino".
+- **Dates.** He says that eighteen years have passed, which fits 1578 and 1596. He also says that he spent three years in Sicily, which may explain Militello's 1575-1578.
+- **The title page** reads MDXCVI. The older date that Cámara saw under it cannot be confirmed from a screenshot.
+
+## Cámara's article of 1988, read 1 January 2027
+
+Alicia Cámara Muñoz, "Tiburzio Spannocchi, ingeniero mayor de los reinos de España", _Revista de la Facultad de Geografía e Historia_ 2 (1988), pp. 77-90. The author sent the PDF. Read by AI. No person has confirmed the page references. Most of it is about his work in Spain. **It changes nothing in the essay.**
+
+- **Why the king called him.** In 1578 the viceroy had a letter from the king, asking for someone skilled in fortification, and he sent Spannocchi (pp. 77-78). This is the background to the order in the dedication.
+- **1580 holds.** He was examined in Spain on 15 February 1580 (p. 77), so he had arrived by then.
+- **What he counted.** The manuscript covers wine, oil, cheese, fish, sugar, silk, honey, salt and timber, and the households, guards, castles, towers and costs of every stretch of coast (p. 78). This supports "households, fiefs, guards, towers, costs, harvests and catches".
+- **A possible date for the island map.** He asked for the title of Ingeniero Mayor in 1589 and received it on 15 April 1601 (p. 81). The cartouche calls him the king's "Magistro Supremo" of machines and town walls, and the title page of 1596 does not. If the two titles are the same, the cartouche is from 1601 or later. This is an inference by AI and not a finding of any source. It is not in the essay.
+
+## Coronelli's Sicily, rewritten 1 January 2027
+
+Vlad Simion asked for the section "The one we cannot show" to be replaced. An original print is available to photograph, so the essay should not say that the map cannot be shown.
+
+- **Title.** The essay called it "Regno di Sicilia". The sheet is titled _Trinacria oggidì Sicilia_.
+- **Removed: "under a royal cartouche" and "vallo by vallo".** The [reading made for _The Taste of a Place_](../the-taste-of-a-place/map-corpus.md) records grapes, wheat and fruit on the cartouche. Nobody has checked the _valli_.
+- **Removed: "on the facing page of the same atlas".** No source was found for the lagoon map being there.
+- **Removed: the argument that the missing scan is evidence.** The sheet was printed in Venice and survives in the trade.
+- **What the new text rests on.** The same dealer's photograph, read by AI. It is not a picture that the site may publish.
+- **Open:** the date (sellers give 1690, 1693 and 1696), the parent volume (_Isolario_ or _Atlante Veneto_), and everything in the reading, until the photographs arrive.
+
 ## Checks for the pictures
 
 | Question                                            | Result                                                                                                                                                                                                                                                                                                                              |
@@ -59,10 +183,12 @@ Vlad Simion approved this change on 1 January 2027.
 | Does the inset of Syracuse mark the theatre?        | **No,** and the plate with the inset is no longer in the essay. It names the quarters (Achradina, Tyche, Neapolis, Ortygia), Epipolae, the two harbours and the springs. No theatre is named or drawn, as far as the image shows (1,537 pixels wide). A photograph of the theatre can be set beside _Neapolis_, not beside a symbol |
 | Was Fra Mauro's monastery on Murano?                | It was **San Michele di Murano**, on the island of San Michele, between Venice and Murano. "Murano" alone is loose. The [Museo Galileo](https://mostre.museogalileo.it/framauro/en/reception-m/the-copy-of-the-map-for-the-king-of-portugal.html) says "the monastery of San Michele in Murano". Falchetta has not been read        |
 | A scholarly source for the Greeks of Venice?        | **Not read yet.** Best lead: ["Surviving Exile: Byzantine Families and the Serenissima 1453-1600"](https://www.academia.edu/1851833/_Surviving_Exile_Byzantine_Families_and_the_Serenissima_1453_1600_), which uses the registers of the _scuola_. The essay does not mention the Greeks, so this matters only for a new caption    |
-| Does Spannocchi's view of Taormina show the castle? | **Not seen.** The manuscript has to be opened at the Biblioteca Nacional, or the facsimile found                                                                                                                                                                                                                                    |
+| Does Spannocchi's view of Taormina show the castle? | **Yes**, and it is labelled, with the castle of Mola on a higher peak. See the section above                                                                                                                                                                                                                                        |
 
 ## For the author
 
 1. Read the corrected passages, and decide whether to correct or retire the older standalone edition.
-2. Open BNE Ms. 788 and look at Taormina, and at the point of view of the drawings.
-3. Send the six photographs.
+2. Look at the scores behind the radar chart. They were set before Spannocchi's island map was read, and his sheet may score too low on the sea and too high on the land. The scores were not changed.
+3. Confirm the transcriptions of the Taormina pages, the map's cartouche and the dedication, all in BNE Ms. 788.
+4. Send the six photographs.
+5. Send photographs of Coronelli's Sicily (whole sheet, cartouche, any text at the edges) and of his map of the lagoon.
