@@ -456,7 +456,7 @@ descriptive claim, intended territorial argument, support status, locator, and
 review status in separate fields.
 
 `reference/carta-rubra-census-1910.csv` (KAN-355) has a rural and an urban row for each of 22 units. Numbers are as
-printed, and `parts_residual` is the printed total minus the printed parts. `reference/carta-rubra-methods.json` holds the
+printed, except that `moved_to_german` people are counted under `german` and not `other`, as the census did. `parts_residual` is the printed total minus the printed parts. `reference/carta-rubra-methods.json` holds the
 four mapping rules. `generated/carta-rubra-methods.json` is every rule applied to every unit, with no geometry. See
 [one census, four maps](./carta-rubra-methods.md).
 
