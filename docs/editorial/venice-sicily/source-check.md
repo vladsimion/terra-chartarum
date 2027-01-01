@@ -152,6 +152,15 @@ The author sent screenshots of folios 1 and 2. Transcribed by AI. No person has 
 - **Dates.** He says that eighteen years have passed, which fits 1578 and 1596. He also says that he spent three years in Sicily, which may explain Militello's 1575-1578.
 - **The title page** reads MDXCVI. The older date that Cámara saw under it cannot be confirmed from a screenshot.
 
+## Cámara's article of 1988, read 1 January 2027
+
+Alicia Cámara Muñoz, "Tiburzio Spannocchi, ingeniero mayor de los reinos de España", _Revista de la Facultad de Geografía e Historia_ 2 (1988), pp. 77-90. The author sent the PDF. Read by AI. No person has confirmed the page references. Most of it is about his work in Spain. **It changes nothing in the essay.**
+
+- **Why the king called him.** In 1578 the viceroy had a letter from the king, asking for someone skilled in fortification, and he sent Spannocchi (pp. 77-78). This is the background to the order in the dedication.
+- **1580 holds.** He was examined in Spain on 15 February 1580 (p. 77), so he had arrived by then.
+- **What he counted.** The manuscript covers wine, oil, cheese, fish, sugar, silk, honey, salt and timber, and the households, guards, castles, towers and costs of every stretch of coast (p. 78). This supports "households, fiefs, guards, towers, costs, harvests and catches".
+- **A possible date for the island map.** He asked for the title of Ingeniero Mayor in 1589 and received it on 15 April 1601 (p. 81). The cartouche calls him the king's "Magistro Supremo" of machines and town walls, and the title page of 1596 does not. If the two titles are the same, the cartouche is from 1601 or later. This is an inference by AI and not a finding of any source. It is not in the essay.
+
 ## Checks for the pictures
 
 | Question                                            | Result                                                                                                                                                                                                                                                                                                                              |
