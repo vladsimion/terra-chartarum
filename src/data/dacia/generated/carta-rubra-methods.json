@@ -1,8 +1,8 @@
 {
   "censusShares": {
-    "german": 9.8,
+    "german": 10.7,
     "hungarian": 31.6,
-    "other": 4.8,
+    "other": 3.9,
     "romanian": 53.8
   },
   "frontier": {
@@ -315,9 +315,9 @@
       "historicalUse": "An analytical control. It keeps the weight of area and removes the winner-takes-all rule. It does not copy a named map.",
       "id": "proportional_fill",
       "inkShares": {
-        "german": 9.1,
+        "german": 10.2,
         "hungarian": 32.2,
-        "other": 4.8,
+        "other": 3.7,
         "romanian": 53.8
       },
       "inkUnit": "km2",
@@ -330,9 +330,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 113,
+            "german": 120,
             "hungarian": 643,
-            "other": 69,
+            "other": 62,
             "romanian": 2821
           },
           "largestGroup": "romanian",
@@ -342,9 +342,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 452,
+            "german": 459,
             "hungarian": 1740,
-            "other": 265,
+            "other": 258,
             "romanian": 3548
           },
           "largestGroup": "romanian",
@@ -354,9 +354,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 716,
+            "german": 868,
             "hungarian": 364,
-            "other": 285,
+            "other": 133,
             "romanian": 2968
           },
           "largestGroup": "romanian",
@@ -366,9 +366,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 43,
+            "german": 56,
             "hungarian": 3513,
-            "other": 201,
+            "other": 189,
             "romanian": 4140
           },
           "largestGroup": "romanian",
@@ -378,9 +378,9 @@
           "absoluteMajority": false,
           "ink": {
             "blank": 0,
-            "german": 433,
+            "german": 436,
             "hungarian": 521,
-            "other": 20,
+            "other": 18,
             "romanian": 517
           },
           "largestGroup": "hungarian",
@@ -390,9 +390,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 12,
+            "german": 38,
             "hungarian": 4375,
-            "other": 51,
+            "other": 25,
             "romanian": 627
           },
           "largestGroup": "hungarian",
@@ -402,9 +402,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 78,
+            "german": 83,
             "hungarian": 166,
-            "other": 31,
+            "other": 27,
             "romanian": 2168
           },
           "largestGroup": "romanian",
@@ -414,9 +414,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 15,
+            "german": 16,
             "hungarian": 3244,
-            "other": 27,
+            "other": 26,
             "romanian": 603
           },
           "largestGroup": "hungarian",
@@ -426,9 +426,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 162,
+            "german": 186,
             "hungarian": 1210,
-            "other": 200,
+            "other": 175,
             "romanian": 6237
           },
           "largestGroup": "romanian",
@@ -438,9 +438,9 @@
           "absoluteMajority": false,
           "ink": {
             "blank": 0,
-            "german": 298,
+            "german": 301,
             "hungarian": 518,
-            "other": 82,
+            "other": 79,
             "romanian": 825
           },
           "largestGroup": "romanian",
@@ -450,9 +450,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 126,
+            "german": 146,
             "hungarian": 1946,
-            "other": 118,
+            "other": 97,
             "romanian": 2816
           },
           "largestGroup": "romanian",
@@ -462,9 +462,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 1278,
+            "german": 1324,
             "hungarian": 794,
-            "other": 989,
+            "other": 943,
             "romanian": 8013
           },
           "largestGroup": "romanian",
@@ -474,9 +474,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 69,
+            "german": 630,
             "hungarian": 668,
-            "other": 966,
+            "other": 404,
             "romanian": 1715
           },
           "largestGroup": "romanian",
@@ -486,9 +486,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 126,
+            "german": 159,
             "hungarian": 2568,
-            "other": 133,
+            "other": 100,
             "romanian": 1376
           },
           "largestGroup": "hungarian",
@@ -498,9 +498,9 @@
           "absoluteMajority": false,
           "ink": {
             "blank": 0,
-            "german": 1387,
+            "german": 1395,
             "hungarian": 414,
-            "other": 181,
+            "other": 174,
             "romanian": 1354
           },
           "largestGroup": "german",
@@ -510,9 +510,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 83,
+            "german": 114,
             "hungarian": 2688,
-            "other": 66,
+            "other": 35,
             "romanian": 2037
           },
           "largestGroup": "hungarian",
@@ -522,9 +522,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 1009,
+            "german": 1018,
             "hungarian": 208,
-            "other": 77,
+            "other": 68,
             "romanian": 2325
           },
           "largestGroup": "romanian",
@@ -534,9 +534,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 4,
+            "german": 14,
             "hungarian": 1447,
-            "other": 107,
+            "other": 98,
             "romanian": 2256
           },
           "largestGroup": "romanian",
@@ -546,9 +546,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 40,
+            "german": 131,
             "hungarian": 991,
-            "other": 156,
+            "other": 65,
             "romanian": 3599
           },
           "largestGroup": "romanian",
@@ -558,9 +558,9 @@
           "absoluteMajority": false,
           "ink": {
             "blank": 0,
-            "german": 2814,
+            "german": 2860,
             "hungarian": 1220,
-            "other": 810,
+            "other": 765,
             "romanian": 2468
           },
           "largestGroup": "german",
@@ -570,9 +570,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 4,
+            "german": 12,
             "hungarian": 899,
-            "other": 78,
+            "other": 71,
             "romanian": 2532
           },
           "largestGroup": "romanian",
@@ -582,9 +582,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 50,
+            "german": 52,
             "hungarian": 2803,
-            "other": 18,
+            "other": 16,
             "romanian": 67
           },
           "largestGroup": "hungarian",
@@ -602,9 +602,9 @@
       "historicalUse": "Pál Teleki, Ethnographical map of Hungary based on the density of population (Budapest, 1919). Teleki applied it by county district. This package has only counties.",
       "id": "condensed_density",
       "inkShares": {
-        "german": 9.8,
+        "german": 10.7,
         "hungarian": 31.6,
-        "other": 4.8,
+        "other": 3.9,
         "romanian": 53.8
       },
       "inkUnit": "km2",
@@ -618,9 +618,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 1430,
-            "german": 69,
+            "german": 73,
             "hungarian": 391,
-            "other": 42,
+            "other": 38,
             "romanian": 1715
           },
           "largestGroup": "romanian",
@@ -630,9 +630,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 1814,
-            "german": 316,
+            "german": 320,
             "hungarian": 1214,
-            "other": 185,
+            "other": 180,
             "romanian": 2476
           },
           "largestGroup": "romanian",
@@ -642,9 +642,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 3055,
-            "german": 211,
+            "german": 256,
             "hungarian": 107,
-            "other": 84,
+            "other": 39,
             "romanian": 876
           },
           "largestGroup": "romanian",
@@ -654,9 +654,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 3012,
-            "german": 27,
+            "german": 35,
             "hungarian": 2173,
-            "other": 125,
+            "other": 117,
             "romanian": 2561
           },
           "largestGroup": "romanian",
@@ -666,9 +666,9 @@
           "absoluteMajority": false,
           "ink": {
             "blank": 480,
-            "german": 294,
+            "german": 295,
             "hungarian": 354,
-            "other": 14,
+            "other": 12,
             "romanian": 351
           },
           "largestGroup": "hungarian",
@@ -678,9 +678,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 3607,
-            "german": 3,
+            "german": 11,
             "hungarian": 1259,
-            "other": 15,
+            "other": 7,
             "romanian": 180
           },
           "largestGroup": "hungarian",
@@ -690,9 +690,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 1492,
-            "german": 30,
+            "german": 32,
             "hungarian": 65,
-            "other": 12,
+            "other": 10,
             "romanian": 844
           },
           "largestGroup": "romanian",
@@ -714,9 +714,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 4408,
-            "german": 70,
+            "german": 81,
             "hungarian": 527,
-            "other": 87,
+            "other": 76,
             "romanian": 2717
           },
           "largestGroup": "romanian",
@@ -726,9 +726,9 @@
           "absoluteMajority": false,
           "ink": {
             "blank": 563,
-            "german": 201,
+            "german": 203,
             "hungarian": 349,
-            "other": 56,
+            "other": 53,
             "romanian": 556
           },
           "largestGroup": "romanian",
@@ -738,9 +738,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 2139,
-            "german": 72,
+            "german": 84,
             "hungarian": 1114,
-            "other": 67,
+            "other": 56,
             "romanian": 1613
           },
           "largestGroup": "romanian",
@@ -750,9 +750,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 6392,
-            "german": 540,
+            "german": 560,
             "hungarian": 336,
-            "other": 418,
+            "other": 399,
             "romanian": 3388
           },
           "largestGroup": "romanian",
@@ -762,9 +762,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 1953,
-            "german": 29,
+            "german": 270,
             "hungarian": 286,
-            "other": 414,
+            "other": 173,
             "romanian": 735
           },
           "largestGroup": "romanian",
@@ -774,9 +774,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 2007,
-            "german": 66,
+            "german": 83,
             "hungarian": 1342,
-            "other": 69,
+            "other": 52,
             "romanian": 719
           },
           "largestGroup": "hungarian",
@@ -786,9 +786,9 @@
           "absoluteMajority": false,
           "ink": {
             "blank": 1849,
-            "german": 619,
+            "german": 622,
             "hungarian": 185,
-            "other": 81,
+            "other": 77,
             "romanian": 604
           },
           "largestGroup": "german",
@@ -798,9 +798,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 1782,
-            "german": 53,
+            "german": 73,
             "hungarian": 1706,
-            "other": 42,
+            "other": 22,
             "romanian": 1293
           },
           "largestGroup": "hungarian",
@@ -810,9 +810,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 1850,
-            "german": 493,
+            "german": 498,
             "hungarian": 102,
-            "other": 38,
+            "other": 33,
             "romanian": 1137
           },
           "largestGroup": "romanian",
@@ -822,9 +822,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 1514,
-            "german": 3,
+            "german": 8,
             "hungarian": 873,
-            "other": 65,
+            "other": 59,
             "romanian": 1361
           },
           "largestGroup": "romanian",
@@ -834,9 +834,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 2267,
-            "german": 21,
+            "german": 69,
             "hungarian": 522,
-            "other": 82,
+            "other": 34,
             "romanian": 1894
           },
           "largestGroup": "romanian",
@@ -846,9 +846,9 @@
           "absoluteMajority": false,
           "ink": {
             "blank": 2080,
-            "german": 2014,
+            "german": 2046,
             "hungarian": 873,
-            "other": 580,
+            "other": 547,
             "romanian": 1766
           },
           "largestGroup": "german",
@@ -858,9 +858,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 1770,
-            "german": 2,
+            "german": 6,
             "hungarian": 446,
-            "other": 39,
+            "other": 35,
             "romanian": 1257
           },
           "largestGroup": "romanian",
@@ -870,7 +870,7 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 1696,
-            "german": 21,
+            "german": 22,
             "hungarian": 1185,
             "other": 7,
             "romanian": 28
@@ -890,9 +890,9 @@
       "historicalUse": "John Kaba's map of Bessarabia (1919) used coloured circles for towns. It covers another province. Only the technique is borrowed.",
       "id": "town_circles",
       "inkShares": {
-        "german": 14.3,
+        "german": 15.4,
         "hungarian": 64.7,
-        "other": 3.4,
+        "other": 2.3,
         "romanian": 17.6
       },
       "inkUnit": "people",
@@ -905,9 +905,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 856,
+            "german": 1051,
             "hungarian": 14131,
-            "other": 830,
+            "other": 635,
             "romanian": 11456
           },
           "largestGroup": "hungarian",
@@ -917,9 +917,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 4139,
+            "german": 4395,
             "hungarian": 46085,
-            "other": 2663,
+            "other": 2407,
             "romanian": 10279
           },
           "largestGroup": "hungarian",
@@ -929,9 +929,9 @@
           "absoluteMajority": false,
           "ink": {
             "blank": 0,
-            "german": 5535,
+            "german": 5835,
             "hungarian": 2824,
-            "other": 407,
+            "other": 107,
             "romanian": 4470
           },
           "largestGroup": "german",
@@ -941,9 +941,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 1131,
+            "german": 1416,
             "hungarian": 58421,
-            "other": 1013,
+            "other": 728,
             "romanian": 3604
           },
           "largestGroup": "hungarian",
@@ -953,9 +953,9 @@
           "absoluteMajority": false,
           "ink": {
             "blank": 0,
-            "german": 10741,
+            "german": 10841,
             "hungarian": 17831,
-            "other": 698,
+            "other": 598,
             "romanian": 11786
           },
           "largestGroup": "hungarian",
@@ -965,9 +965,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 60,
+            "german": 160,
             "hungarian": 12140,
-            "other": 207,
+            "other": 107,
             "romanian": 199
           },
           "largestGroup": "hungarian",
@@ -977,9 +977,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 903,
+            "german": 1003,
             "hungarian": 3357,
-            "other": 145,
+            "other": 45,
             "romanian": 2174
           },
           "largestGroup": "hungarian",
@@ -1001,9 +1001,9 @@
           "absoluteMajority": false,
           "ink": {
             "blank": 0,
-            "german": 1743,
+            "german": 1893,
             "hungarian": 11867,
-            "other": 819,
+            "other": 669,
             "romanian": 9541
           },
           "largestGroup": "hungarian",
@@ -1013,9 +1013,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 464,
+            "german": 614,
             "hungarian": 5823,
-            "other": 641,
+            "other": 491,
             "romanian": 1897
           },
           "largestGroup": "hungarian",
@@ -1025,9 +1025,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 1231,
+            "german": 1676,
             "hungarian": 50704,
-            "other": 1311,
+            "other": 866,
             "romanian": 7562
           },
           "largestGroup": "hungarian",
@@ -1037,9 +1037,9 @@
           "absoluteMajority": false,
           "ink": {
             "blank": 0,
-            "german": 8320,
+            "german": 8570,
             "hungarian": 8288,
-            "other": 1066,
+            "other": 816,
             "romanian": 10143
           },
           "largestGroup": "romanian",
@@ -1049,9 +1049,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 157,
+            "german": 1257,
             "hungarian": 17542,
-            "other": 1670,
+            "other": 570,
             "romanian": 2001
           },
           "largestGroup": "hungarian",
@@ -1061,9 +1061,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 3217,
+            "german": 3590,
             "hungarian": 25737,
-            "other": 845,
+            "other": 472,
             "romanian": 3028
           },
           "largestGroup": "hungarian",
@@ -1085,9 +1085,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 474,
+            "german": 886,
             "hungarian": 63007,
-            "other": 679,
+            "other": 267,
             "romanian": 4109
           },
           "largestGroup": "hungarian",
@@ -1097,9 +1097,9 @@
           "absoluteMajority": false,
           "ink": {
             "blank": 0,
-            "german": 18877,
+            "german": 19177,
             "hungarian": 8127,
-            "other": 1185,
+            "other": 885,
             "romanian": 13804
           },
           "largestGroup": "german",
@@ -1121,9 +1121,9 @@
           "absoluteMajority": true,
           "ink": {
             "blank": 0,
-            "german": 145,
+            "german": 635,
             "hungarian": 12621,
-            "other": 751,
+            "other": 261,
             "romanian": 4792
           },
           "largestGroup": "hungarian",
@@ -1133,9 +1133,9 @@
           "absoluteMajority": false,
           "ink": {
             "blank": 0,
-            "german": 29383,
+            "german": 31644,
             "hungarian": 28552,
-            "other": 7054,
+            "other": 4793,
             "romanian": 7566
           },
           "largestGroup": "german",
@@ -1174,13 +1174,15 @@
   "source": {
     "knownDiscrepancies": [
       "The county rows give 260 more German speakers and 260 fewer others than the summary table, and one Hungarian speaker fewer.",
-      "German and other are not the raw census columns. For 1880-1910 the compiler moved people of the Jewish religion who declared German as their mother tongue, mostly Yiddish speakers, from German to a Jewish group, which is part of other here (Varga's introduction, p. 28). About 49,000 people are affected in 1910. Proposed by AI; no person has confirmed it.",
+      "The source moves people of the Jewish religion who declared German as their mother tongue, mostly Yiddish speakers, from German to a Jewish group inside its other column (Varga's introduction, p. 28). The census counted them under German, so they are put back there. The moved_to_german column gives the number for each row; take it from german and add it to other to get the printed figures. publishedTotals are as printed.",
+      "The source prints 49,496 such people in all, and its county and town rows give 49,266. Some town figures are round numbers, so they look like estimates.",
       "Printed parts and printed totals differ by one person in rural Maros-Torda and by eight in the towns of Alsó-Fehér. The printed figures are kept, and parts_residual records the gap."
     ],
     "publishedTotals": {
       "areaKm2": 102200,
       "german": 515717,
       "hungarian": 1664324,
+      "jewishWithinOther": 49496,
       "other": 253316,
       "population": 5263282,
       "romanian": 2829925,
@@ -1199,9 +1201,9 @@
   "units": [
     {
       "all": {
-        "german": 6871,
+        "german": 7269,
         "hungarian": 39107,
-        "other": 4165,
+        "other": 3767,
         "population": 221618,
         "romanian": 171483
       },
@@ -1209,26 +1211,26 @@
       "frontierSplit": false,
       "name": "Alsó-Fehér",
       "rural": {
-        "german": 6015,
+        "german": 6218,
         "hungarian": 24976,
-        "other": 3335,
+        "other": 3132,
         "population": 194353,
         "romanian": 160027
       },
       "unitId": "crc-also-feher",
       "urban": {
-        "german": 856,
+        "german": 1051,
         "hungarian": 14131,
-        "other": 830,
+        "other": 635,
         "population": 27265,
         "romanian": 11456
       }
     },
     {
       "all": {
-        "german": 31566,
+        "german": 32025,
         "hungarian": 121419,
-        "other": 18500,
+        "other": 18041,
         "population": 419120,
         "romanian": 247635
       },
@@ -1236,26 +1238,26 @@
       "frontierSplit": true,
       "name": "Arad-Csanád",
       "rural": {
-        "german": 27427,
+        "german": 27630,
         "hungarian": 75334,
-        "other": 15837,
+        "other": 15634,
         "population": 355954,
         "romanian": 237356
       },
       "unitId": "crc-arad-csanad",
       "urban": {
-        "german": 4139,
+        "german": 4395,
         "hungarian": 46085,
-        "other": 2663,
+        "other": 2407,
         "population": 63166,
         "romanian": 10279
       }
     },
     {
       "all": {
-        "german": 21133,
+        "german": 25609,
         "hungarian": 10737,
-        "other": 8409,
+        "other": 3933,
         "population": 127843,
         "romanian": 87564
       },
@@ -1263,26 +1265,26 @@
       "frontierSplit": false,
       "name": "Beszterce-Naszód",
       "rural": {
-        "german": 15598,
+        "german": 19774,
         "hungarian": 7913,
-        "other": 8002,
+        "other": 3826,
         "population": 114607,
         "romanian": 83094
       },
       "unitId": "crc-beszterce-naszod",
       "urban": {
-        "german": 5535,
+        "german": 5835,
         "hungarian": 2824,
-        "other": 407,
+        "other": 107,
         "population": 13236,
         "romanian": 4470
       }
     },
     {
       "all": {
-        "german": 2686,
+        "german": 3458,
         "hungarian": 217275,
-        "other": 12452,
+        "other": 11680,
         "population": 488465,
         "romanian": 256052
       },
@@ -1290,26 +1292,26 @@
       "frontierSplit": true,
       "name": "Bihar",
       "rural": {
-        "german": 1555,
+        "german": 2042,
         "hungarian": 158854,
-        "other": 11439,
+        "other": 10952,
         "population": 424296,
         "romanian": 252448
       },
       "unitId": "crc-bihar",
       "urban": {
-        "german": 1131,
+        "german": 1416,
         "hungarian": 58421,
-        "other": 1013,
+        "other": 728,
         "population": 64169,
         "romanian": 3604
       }
     },
     {
       "all": {
-        "german": 29360,
+        "german": 29542,
         "hungarian": 35372,
-        "other": 1376,
+        "other": 1194,
         "population": 101199,
         "romanian": 35091
       },
@@ -1317,26 +1319,26 @@
       "frontierSplit": false,
       "name": "Brassó",
       "rural": {
-        "german": 18619,
+        "german": 18701,
         "hungarian": 17541,
-        "other": 678,
+        "other": 596,
         "population": 60143,
         "romanian": 23305
       },
       "unitId": "crc-brasso",
       "urban": {
-        "german": 10741,
+        "german": 10841,
         "hungarian": 17831,
-        "other": 698,
+        "other": 598,
         "population": 41056,
         "romanian": 11786
       }
     },
     {
       "all": {
-        "german": 341,
+        "german": 1080,
         "hungarian": 125888,
-        "other": 1459,
+        "other": 720,
         "population": 145720,
         "romanian": 18032
       },
@@ -1344,26 +1346,26 @@
       "frontierSplit": false,
       "name": "Csík",
       "rural": {
-        "german": 281,
+        "german": 920,
         "hungarian": 113748,
-        "other": 1252,
+        "other": 613,
         "population": 133114,
         "romanian": 17833
       },
       "unitId": "crc-csik",
       "urban": {
-        "german": 60,
+        "german": 160,
         "hungarian": 12140,
-        "other": 207,
+        "other": 107,
         "population": 12606,
         "romanian": 199
       }
     },
     {
       "all": {
-        "german": 3050,
+        "german": 3236,
         "hungarian": 6466,
-        "other": 1222,
+        "other": 1036,
         "population": 95174,
         "romanian": 84436
       },
@@ -1371,26 +1373,26 @@
       "frontierSplit": false,
       "name": "Fogaras",
       "rural": {
-        "german": 2147,
+        "german": 2233,
         "hungarian": 3109,
-        "other": 1077,
+        "other": 991,
         "population": 88595,
         "romanian": 82262
       },
       "unitId": "crc-fogaras",
       "urban": {
-        "german": 903,
+        "german": 1003,
         "hungarian": 3357,
-        "other": 145,
+        "other": 45,
         "population": 6579,
         "romanian": 2174
       }
     },
     {
       "all": {
-        "german": 562,
+        "german": 617,
         "hungarian": 123518,
-        "other": 1037,
+        "other": 982,
         "population": 148080,
         "romanian": 22963
       },
@@ -1398,9 +1400,9 @@
       "frontierSplit": false,
       "name": "Háromszék",
       "rural": {
-        "german": 367,
+        "german": 422,
         "hungarian": 109187,
-        "other": 977,
+        "other": 922,
         "population": 133336,
         "romanian": 22805
       },
@@ -1415,9 +1417,9 @@
     },
     {
       "all": {
-        "german": 7037,
+        "german": 8101,
         "hungarian": 52720,
-        "other": 8703,
+        "other": 7639,
         "population": 340135,
         "romanian": 271675
       },
@@ -1425,26 +1427,26 @@
       "frontierSplit": false,
       "name": "Hunyad",
       "rural": {
-        "german": 5294,
+        "german": 6208,
         "hungarian": 40853,
-        "other": 7884,
+        "other": 6970,
         "population": 316165,
         "romanian": 262134
       },
       "unitId": "crc-hunyad",
       "urban": {
-        "german": 1743,
+        "german": 1893,
         "hungarian": 11867,
-        "other": 819,
+        "other": 669,
         "population": 23970,
         "romanian": 9541
       }
     },
     {
       "all": {
-        "german": 20053,
+        "german": 20272,
         "hungarian": 34902,
-        "other": 5551,
+        "other": 5332,
         "population": 116091,
         "romanian": 55585
       },
@@ -1452,26 +1454,26 @@
       "frontierSplit": false,
       "name": "Kis-Küküllő",
       "rural": {
-        "german": 19589,
+        "german": 19658,
         "hungarian": 29079,
-        "other": 4910,
+        "other": 4841,
         "population": 107266,
         "romanian": 53688
       },
       "unitId": "crc-kis-kukullo",
       "urban": {
-        "german": 464,
+        "german": 614,
         "hungarian": 5823,
-        "other": 641,
+        "other": 491,
         "population": 8825,
         "romanian": 1897
       }
     },
     {
       "all": {
-        "german": 7234,
+        "german": 8386,
         "hungarian": 111439,
-        "other": 6735,
+        "other": 5583,
         "population": 286687,
         "romanian": 161279
       },
@@ -1479,26 +1481,26 @@
       "frontierSplit": false,
       "name": "Kolozs",
       "rural": {
-        "german": 6003,
+        "german": 6710,
         "hungarian": 60735,
-        "other": 5424,
+        "other": 4717,
         "population": 225879,
         "romanian": 153717
       },
       "unitId": "crc-kolozs",
       "urban": {
-        "german": 1231,
+        "german": 1676,
         "hungarian": 50704,
-        "other": 1311,
+        "other": 866,
         "population": 60808,
         "romanian": 7562
       }
     },
     {
       "all": {
-        "german": 54012,
+        "german": 55973,
         "hungarian": 33581,
-        "other": 41819,
+        "other": 39858,
         "population": 468184,
         "romanian": 338772
       },
@@ -1506,26 +1508,26 @@
       "frontierSplit": false,
       "name": "Krassó-Szörény",
       "rural": {
-        "german": 45692,
+        "german": 47403,
         "hungarian": 25293,
-        "other": 40753,
+        "other": 39042,
         "population": 440367,
         "romanian": 328629
       },
       "unitId": "crc-krasso-szoreny",
       "urban": {
-        "german": 8320,
+        "german": 8570,
         "hungarian": 8288,
-        "other": 1066,
+        "other": 816,
         "population": 27817,
         "romanian": 10143
       }
     },
     {
       "all": {
-        "german": 2940,
+        "german": 27006,
         "hungarian": 28631,
-        "other": 41385,
+        "other": 17319,
         "population": 146446,
         "romanian": 73490
       },
@@ -1533,26 +1535,26 @@
       "frontierSplit": true,
       "name": "Máramaros",
       "rural": {
-        "german": 2783,
+        "german": 25749,
         "hungarian": 11089,
-        "other": 39715,
+        "other": 16749,
         "population": 125076,
         "romanian": 71489
       },
       "unitId": "crc-maramaros",
       "urban": {
-        "german": 157,
+        "german": 1257,
         "hungarian": 17542,
-        "other": 1670,
+        "other": 570,
         "population": 21370,
         "romanian": 2001
       }
     },
     {
       "all": {
-        "german": 6587,
+        "german": 8312,
         "hungarian": 134165,
-        "other": 6927,
+        "other": 5202,
         "population": 219589,
         "romanian": 71909
       },
@@ -1560,26 +1562,26 @@
       "frontierSplit": false,
       "name": "Maros-Torda",
       "rural": {
-        "german": 3370,
+        "german": 4722,
         "hungarian": 108428,
-        "other": 6082,
+        "other": 4730,
         "population": 186762,
         "romanian": 68881
       },
       "unitId": "crc-maros-torda",
       "urban": {
-        "german": 3217,
+        "german": 3590,
         "hungarian": 25737,
-        "other": 845,
+        "other": 472,
         "population": 32827,
         "romanian": 3028
       }
     },
     {
       "all": {
-        "german": 61880,
+        "german": 62224,
         "hungarian": 18474,
-        "other": 8091,
+        "other": 7747,
         "population": 148826,
         "romanian": 60381
       },
@@ -1587,9 +1589,9 @@
       "frontierSplit": false,
       "name": "Nagy-Küküllő",
       "rural": {
-        "german": 52528,
+        "german": 52872,
         "hungarian": 14072,
-        "other": 7392,
+        "other": 7048,
         "population": 128613,
         "romanian": 54621
       },
@@ -1604,9 +1606,9 @@
     },
     {
       "all": {
-        "german": 5262,
+        "german": 7251,
         "hungarian": 170572,
-        "other": 4203,
+        "other": 2214,
         "population": 309295,
         "romanian": 129258
       },
@@ -1614,26 +1616,26 @@
       "frontierSplit": true,
       "name": "Szatmár-Ugocsa",
       "rural": {
-        "german": 4788,
+        "german": 6365,
         "hungarian": 107565,
-        "other": 3524,
+        "other": 1947,
         "population": 241026,
         "romanian": 125149
       },
       "unitId": "crc-szatmar-ugocsa",
       "urban": {
-        "german": 474,
+        "german": 886,
         "hungarian": 63007,
-        "other": 679,
+        "other": 267,
         "population": 68269,
         "romanian": 4109
       }
     },
     {
       "all": {
-        "german": 49335,
+        "german": 49757,
         "hungarian": 10159,
-        "other": 3755,
+        "other": 3333,
         "population": 176921,
         "romanian": 113672
       },
@@ -1641,26 +1643,26 @@
       "frontierSplit": false,
       "name": "Szeben",
       "rural": {
-        "german": 30458,
+        "german": 30580,
         "hungarian": 2032,
-        "other": 2570,
+        "other": 2448,
         "population": 134928,
         "romanian": 99868
       },
       "unitId": "crc-szeben",
       "urban": {
-        "german": 18877,
+        "german": 19177,
         "hungarian": 8127,
-        "other": 1185,
+        "other": 885,
         "population": 41993,
         "romanian": 13804
       }
     },
     {
       "all": {
-        "german": 263,
+        "german": 816,
         "hungarian": 87312,
-        "other": 6478,
+        "other": 5925,
         "population": 230140,
         "romanian": 136087
       },
@@ -1668,9 +1670,9 @@
       "frontierSplit": false,
       "name": "Szilágy",
       "rural": {
-        "german": 224,
+        "german": 777,
         "hungarian": 73805,
-        "other": 6365,
+        "other": 5812,
         "population": 215193,
         "romanian": 134799
       },
@@ -1685,9 +1687,9 @@
     },
     {
       "all": {
-        "german": 2095,
+        "german": 6902,
         "hungarian": 52181,
-        "other": 8217,
+        "other": 3410,
         "population": 251936,
         "romanian": 189443
       },
@@ -1695,26 +1697,26 @@
       "frontierSplit": false,
       "name": "Szolnok-Doboka",
       "rural": {
-        "german": 1950,
+        "german": 6267,
         "hungarian": 39560,
-        "other": 7466,
+        "other": 3149,
         "population": 233627,
         "romanian": 184651
       },
       "unitId": "crc-szolnok-doboka",
       "urban": {
-        "german": 145,
+        "german": 635,
         "hungarian": 12621,
-        "other": 751,
+        "other": 261,
         "population": 18309,
         "romanian": 4792
       }
     },
     {
       "all": {
-        "german": 201368,
+        "german": 204629,
         "hungarian": 87317,
-        "other": 57970,
+        "other": 54709,
         "population": 523265,
         "romanian": 176610
       },
@@ -1722,26 +1724,26 @@
       "frontierSplit": true,
       "name": "Temes-Torontál",
       "rural": {
-        "german": 171985,
+        "german": 172985,
         "hungarian": 58765,
-        "other": 50916,
+        "other": 49916,
         "population": 450710,
         "romanian": 169044
       },
       "unitId": "crc-temes-torontal",
       "urban": {
-        "german": 29383,
+        "german": 31644,
         "hungarian": 28552,
-        "other": 7054,
+        "other": 4793,
         "population": 72555,
         "romanian": 7566
       }
     },
     {
       "all": {
-        "german": 215,
+        "german": 576,
         "hungarian": 44630,
-        "other": 3862,
+        "other": 3501,
         "population": 174375,
         "romanian": 125668
       },
@@ -1749,9 +1751,9 @@
       "frontierSplit": false,
       "name": "Torda-Aranyos",
       "rural": {
-        "german": 115,
+        "german": 476,
         "hungarian": 34956,
-        "other": 3570,
+        "other": 3209,
         "population": 160920,
         "romanian": 122279
       },
@@ -1766,9 +1768,9 @@
     },
     {
       "all": {
-        "german": 2127,
+        "german": 2202,
         "hungarian": 118458,
-        "other": 748,
+        "other": 673,
         "population": 124173,
         "romanian": 2840
       },
@@ -1776,9 +1778,9 @@
       "frontierSplit": false,
       "name": "Udvarhely",
       "rural": {
-        "german": 1915,
+        "german": 1990,
         "hungarian": 108570,
-        "other": 719,
+        "other": 644,
         "population": 113929,
         "romanian": 2725
       },

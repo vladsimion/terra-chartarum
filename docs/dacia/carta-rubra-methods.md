@@ -15,11 +15,11 @@ Share of the coloured ink, for the land assigned to Romania in 1920:
 
 | Rule                                     | Romanian | Hungarian | German | Other | Land left white |
 | ---------------------------------------- | -------: | --------: | -----: | ----: | --------------: |
-| _The people themselves_                  |     53.8 |      31.6 |    9.8 |   4.8 |                 |
+| _The people themselves_                  |     53.8 |      31.6 |   10.7 |   3.9 |                 |
 | One colour per county                    |     67.6 |      22.0 |   10.4 |   0.0 |             0.0 |
-| Shares of each county                    |     53.8 |      32.2 |    9.1 |   4.8 |             0.0 |
-| Teleki's rule: 100 people to a square km |     53.8 |      31.6 |    9.8 |   4.8 |            48.5 |
-| Circles for towns only                   |     17.6 |      64.7 |   14.3 |   3.4 |    not measured |
+| Shares of each county                    |     53.8 |      32.2 |   10.2 |   3.7 |             0.0 |
+| Teleki's rule: 100 people to a square km |     53.8 |      31.6 |   10.7 |   3.9 |            48.5 |
+| Circles for towns only                   |     17.6 |      64.7 |   15.4 |   2.3 |    not measured |
 
 What this supports:
 
@@ -48,29 +48,30 @@ Checks made:
 
 **Not checked:** the census volume itself. It is on [Hungaricana](https://library.hungaricana.hu/en/view/NEDA_1910_01/), which refused an automated request.
 
-### German and "other" are not the census figures
+### Yiddish is put back under German
 
-Found on 1 January 2027, by AI. A person should confirm it before the figure is used.
+**Decided by Vlad Simion, 1 January 2027: use the census columns.** The work was done by AI, and a person should check it.
 
-Árpád E. Varga gives the 1910 mother tongues for the same land in
-[a separate study](https://mek.oszk.hu/00900/00983/pdf/erdmagy.pdf). Two columns agree with ours and two do not:
+Nyárády's German and "other" columns are not the census ones. Varga's [introduction to his book](https://mek.oszk.hu/04700/04757/pdf/erd-bev3.pdf) (p. 28) says that for 1880-1910
+he took people of the Jewish religion who had declared German as their mother tongue, most of them speakers of Yiddish, out of the German column and counted them as a Jewish
+nationality inside "other". The census had them under German.
+
+His tables 40 and 42 print that Jewish group for every county and town, so the step can be undone. The column `moved_to_german` in our table gives the number for each row. Take it from German and add it to other to get the
+printed figures again.
+
+The result agrees with the 1910 mother tongues that Árpád E. Varga gives for the same land in [a separate study](https://mek.oszk.hu/00900/00983/pdf/erdmagy.pdf):
 
 | Mother tongue |     Varga | This table | Difference |
 | ------------- | --------: | ---------: | ---------: |
 | Total         | 5,262,896 |  5,263,282 |       +386 |
 | Romanian      | 2,830,177 |  2,829,925 |       -252 |
 | Hungarian     | 1,664,425 |  1,664,323 |       -102 |
-| German        |   565,147 |    515,977 |    -49,170 |
-| Other         |   203,147 |    253,064 |    +49,917 |
+| German        |   565,147 |    565,243 |        +96 |
+| Other         |   203,147 |    203,798 |       +651 |
 
-**The reason is in the book we used.** Varga's [introduction to Nyárády](https://mek.oszk.hu/04700/04757/pdf/erd-bev3.pdf) (p. 28) says that for 1880-1910
-Nyárády took people of the Jewish religion who had declared German as their mother tongue, most of them speakers of Yiddish, out of the German column and
-counted them as a Jewish nationality. In our table they are inside "other".
-
-- The Romanian and Hungarian shares, 53.8 and 31.6 per cent, do not change.
-- By the census, German would be 10.7 per cent and other 3.9. Ours are 9.8 and 4.8.
-- The census volume should therefore **not** match our German column. Compare Romanian, Hungarian and the totals first.
-- Varga edited both works, so this is a check on the reading, not an independent one.
+- No county changes its largest group, and the four conclusions above stand.
+- Nyárády prints 49,496 such people in all. His county and town rows give 49,266. Some of the town figures are round numbers, so they look like estimates.
+- Varga edited both works, so this tests the reading. It is not an independent check of the census.
 
 ## The figure
 
@@ -84,7 +85,7 @@ uses the figure yet.
 Before it can be used:
 
 - [ ] A person checks the table against the census volume.
-- [ ] The author decides about German and "other": keep Nyárády's split and say so on the figure, or go back to the census figures.
+- [x] The author decides about German and "other": the census columns, 1 January 2027.
 - [ ] The author chooses the essay it belongs to.
 
 ## Rules for any display

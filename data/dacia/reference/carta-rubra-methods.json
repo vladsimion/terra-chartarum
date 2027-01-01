@@ -17,11 +17,13 @@
       "hungarian": 1664324,
       "german": 515717,
       "other": 253316,
+      "jewishWithinOther": 49496,
       "areaKm2": 102200
     },
     "knownDiscrepancies": [
       "The county rows give 260 more German speakers and 260 fewer others than the summary table, and one Hungarian speaker fewer.",
-      "German and other are not the raw census columns. For 1880-1910 the compiler moved people of the Jewish religion who declared German as their mother tongue, mostly Yiddish speakers, from German to a Jewish group, which is part of other here (Varga's introduction, p. 28). About 49,000 people are affected in 1910. Proposed by AI; no person has confirmed it.",
+      "The source moves people of the Jewish religion who declared German as their mother tongue, mostly Yiddish speakers, from German to a Jewish group inside its other column (Varga's introduction, p. 28). The census counted them under German, so they are put back there. The moved_to_german column gives the number for each row; take it from german and add it to other to get the printed figures. publishedTotals are as printed.",
+      "The source prints 49,496 such people in all, and its county and town rows give 49,266. Some town figures are round numbers, so they look like estimates.",
       "Printed parts and printed totals differ by one person in rural Maros-Torda and by eight in the towns of Alsó-Fehér. The printed figures are kept, and parts_residual records the gap."
     ]
   },
