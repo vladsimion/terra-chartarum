@@ -118,6 +118,21 @@ The essay now says that the towns are drawn from the sea or from high above it, 
 - **The interior.** On the coastal maps it is "undifferentiated mounds" (_EGA_, p. 99). This agrees with the island map.
 - **Taormina.** The _EGA_ article says that it has as many drawings as Messina. Aricò says that it has no plan. Neither mentions the castle. The manuscript is [online at the Biblioteca Nacional](http://bdh.bne.es/bnesearch/detalle/bdh0000134804), which refused an automated request. A person can open it.
 
+## Spannocchi's pages on Taormina, read 1 January 2027
+
+The author sent screenshots of the manuscript (BNE Ms. 788, view VI, text pages VII to VIIII, folios 26 and 27). Transcribed by AI from the images. No person has confirmed the transcription.
+
+- **The castle is there.** The view labels two castles, each on its own peak: "Castillo de Taormina" above the town, and "Castillo de la Mola", higher, to the left. The town lies along the ridge below.
+- **The view is from over the water,** looking up at the cliffs. This agrees with the essay.
+- **The Spanish opinion:** "Ay encima del pueblo una montaña muy alta y aguda donde esta un castillo el qual solia años a guardarse y havia alcaide con cierta renta que todo se ha estinto y no se avita." The castle used to be guarded and had a paid governor; all that has ended and nobody lives there.
+- **Mola:** "otro castillo que se dize la Mola donde se suelen tener presos hombres condenados por graves delitos." It held men condemned for serious crimes, and its site was so strong that nothing needed adding.
+- **Why there is no plan:** the town is open, high, spread out and without a harbour, and nothing obliges anyone to fortify it. This explains Aricò's remark that Taormina has an opinion and no plan.
+- **The Italian text** says that the castle had been a private house for three years ("da tre anni in qua e fatto casa privata"). Before that, four men stood there all year, paid from a city tax on wine. In times of danger the city still sent four men, and the castle fired a shot as a signal.
+- **Two new towers** are proposed, at Capo Sant'Andrea and Capo San Leo, at 150 scudi each.
+- **The castle of Schisò** is listed with its owner, Don Cesare Statella, and its guns. This is an example of the lords and costs that the essay describes.
+
+Still to see: the island map at folio 20, the title page and the dedication.
+
 ## Checks for the pictures
 
 | Question                                            | Result                                                                                                                                                                                                                                                                                                                              |
@@ -125,11 +140,11 @@ The essay now says that the towns are drawn from the sea or from high above it, 
 | Does the inset of Syracuse mark the theatre?        | **No,** and the plate with the inset is no longer in the essay. It names the quarters (Achradina, Tyche, Neapolis, Ortygia), Epipolae, the two harbours and the springs. No theatre is named or drawn, as far as the image shows (1,537 pixels wide). A photograph of the theatre can be set beside _Neapolis_, not beside a symbol |
 | Was Fra Mauro's monastery on Murano?                | It was **San Michele di Murano**, on the island of San Michele, between Venice and Murano. "Murano" alone is loose. The [Museo Galileo](https://mostre.museogalileo.it/framauro/en/reception-m/the-copy-of-the-map-for-the-king-of-portugal.html) says "the monastery of San Michele in Murano". Falchetta has not been read        |
 | A scholarly source for the Greeks of Venice?        | **Not read yet.** Best lead: ["Surviving Exile: Byzantine Families and the Serenissima 1453-1600"](https://www.academia.edu/1851833/_Surviving_Exile_Byzantine_Families_and_the_Serenissima_1453_1600_), which uses the registers of the _scuola_. The essay does not mention the Greeks, so this matters only for a new caption    |
-| Does Spannocchi's view of Taormina show the castle? | **Not seen.** The manuscript has to be opened at the Biblioteca Nacional, or the facsimile found                                                                                                                                                                                                                                    |
+| Does Spannocchi's view of Taormina show the castle? | **Yes**, and it is labelled, with the castle of Mola on a higher peak. See the section above                                                                                                                                                                                                                                        |
 
 ## For the author
 
 1. Read the corrected passages, and decide whether to correct or retire the older standalone edition.
 2. Look at the scores behind the radar chart. They were set before Spannocchi's island map was read, and his sheet may score too low on the sea and too high on the land. The scores were not changed.
-3. Open [BNE Ms. 788 online](http://bdh.bne.es/bnesearch/detalle/bdh0000134804) and look at the view of Taormina.
+3. Confirm the transcription of the Taormina pages, and send the island map, title page and dedication of BNE Ms. 788.
 4. Send the six photographs.
