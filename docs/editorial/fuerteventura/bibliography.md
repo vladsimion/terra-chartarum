@@ -78,6 +78,23 @@ Most details in the third table come from the Museos de Tenerife
 (2022) and Cerdeña Ruiz's
 [own bibliography](https://racba.es/wp-content/uploads/Academicos/cerdena_ruiz_rosario/Rosario_Cerdea_Ruiz-Bibliografia.pdf).
 
+## Found free online, 1 January 2027
+
+Roldán Verdejo, _Acuerdos del Cabildo de Fuerteventura, 1729-1798_ (1966), is free at [hdiecan.org](https://hdiecan.org/wp-content/uploads/tainacan-items/5/5955/ROLDAN-1966-Acuerdos-del-Cabildo-de-Fuerteventura-1729-1798.pdf).
+An AI read the introduction, pp. 11-19 and 28-29, and documents 14 and 18. The minutes were only searched.
+
+| Subject          | What it gives                                                                                                                           | Page           |
+| ---------------- | --------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
+| The survey       | [De Lisle's order for the boat](riviere-survey.md#the-date), 1742                                                                       | 304            |
+| The attacks      | [Dates and the towers](attacks-1740.md#added-on-1-january-2027-roldán-verdejo)                                                          | 11, 28-29, 308 |
+| Roads            | Only tracks, repaired each year. An act of 1729 lists those that lead out from the Villa                                                | 12-13          |
+| Harbours         | No works. Cargo was loaded from launches. Caleta de Fustes, La Peña and Tostón were the busiest. Puerto de Cabras appears once, in 1749 | 12-13          |
+| Grain and famine | 50,670 _fanegas_ of wheat and 163,120 of barley in 1757. One barren year in three or four, and famine in 1769-71                        | 15-19          |
+
+**For the essay (the author decides):** its note on 6 September 1742 cites Tous Meliá, p. 50. It could cite this printed text as well. Its open question on the second attack could say that the study of 1965 gives 24 November.
+
+**Not found free:** the volumes for 1605-1659 and 1660-1728, and the revised edition of 2008.
+
 ## Update, 1 January 2027
 
 Checked against the sources that version 2.8 of the essay cites. This section corrects the tables above where they differ.

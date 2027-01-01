@@ -46,6 +46,6 @@ From the [shared list](../../essay-definition-of-done.md).
 
 ## What the author has to decide
 
-1. ~~The date of the occupation.~~ **Decided by Vlad Simion, 24 December 2026:** occupied in May 1878, annexed on 12 May 1913. Do Paço's 1877 is in a note. A scholarly source is still to be read (Balla, 1999).
+1. ~~The date of the occupation.~~ **Decided by Vlad Simion, 24 December 2026:** occupied in May 1878, annexed on 12 May 1913. Do Paço's 1877 is in a note. Balla (1999) is now read, by AI, and supports both dates ([update](berlin-1878-omission.md#update-1-january-2027)). It gives no support to 1877.
 2. Whether to wait for the satellite frame of 1968 (KAN-513), or release without it.
 3. The outline, the title, the text and the date.

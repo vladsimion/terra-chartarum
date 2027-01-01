@@ -1,6 +1,6 @@
 # Sicilian wine: sources by date (KAN-532, KAN-534)
 
-**Status: drafted by AI, 23 December 2026.** Passages marked ✓ were read on the page image. The rest
+**Status: drafted by AI, 23 December 2026, updated 1 January 2027.** Passages marked ✓ were read on the page image. The rest
 come from machine-read text, so wording and page are for a person to confirm. This is not
 yet the reviewed bibliography the ticket asks for.
 
@@ -11,8 +11,8 @@ yet the reviewed bibliography the ticket asks for.
    sub-question mention Marsala alone.
 2. **Sestini is an earlier witness than the brief says.** It cites the lectures of 1812. He was already in
    print on Sicily in 1777 and 1789.
-3. **Marsala is still unsourced.** The Woodhouse story of 1773 was found only in popular accounts, and
-   they disagree on how much was shipped. It should not be written until a scholarly source is read.
+3. **Marsala has a scholarly source since 1 January 2027, and its first date is disputed.** See
+   [Marsala](#marsala). No customs figures have been found.
 
 ## Added on 23 December 2026: the buyers' side
 
@@ -36,19 +36,36 @@ archives in Valletta. It changes the picture more than any source above. Read in
 - **Vittoria was settled in 1607**: Sobaler Seco, [_Investigaciones Históricas_ (2021)](https://doi.org/10.24197/ihemc.0.2021.119-152), pp. 140-141, note 52. Earlier plates could not show it.
 - Balsamo (pp. 114-115) also calls Vittoria's the best table wine in Sicily and names _frappato_ among its vines.
 
+## Marsala
+
+Added on 1 January 2027. Orazio Cancila, [_Storia dell'industria in Sicilia_](https://www.storiamediterranea.it/wp-content/uploads/mediterranea/p5778/O_Cancila_Storia_dell_industria_in_Sicilia.pdf)
+(Rome and Bari: Laterza, 1995), pp. 12-13 and note 27. Read by AI; a person should check the pages.
+
+| Date | What it says                                                                                                   |
+| ---- | -------------------------------------------------------------------------------------------------------------- |
+| 1773 | John Woodhouse begins to prepare Marsala wine in the manner of Madeira, with about 2 per cent of alcohol added |
+| 1794 | The first wine establishment, in the old tunny works of Cannizzo                                               |
+| 1798 | Nelson orders a large quantity                                                                                 |
+| 1805 | Balsamo tells his students of Woodhouse's trade to Malta, England and America                                  |
+
+- **The start is disputed.** Note 27 reports Raleigh Trevelyan, _Principi sotto il vulcano_, p. 24: the first Woodhouse came in 1770 and was John's father, and John himself came in 1787.
+- **Safe wording:** "By the end of the eighteenth century the Woodhouse firm was making a fortified wine at Marsala and selling it abroad." Do not give 1773 as a plain fact.
+- It does not displace Vittoria, whose trade with Malta is documented from 1697.
+- Not read: Rosario Lentini, _Sicilie del vino nell'800_ (Palermo University Press, 2019); Nesto and Di Savino (2013), ch. 2; Trevelyan.
+
 ## Chronology
 
-| Date of evidence  | Source                                                                                                                 | What it says                                                                                                | Where                | Safe wording                                                                   | Confidence           |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | -------------------- | ------------------------------------------------------------------------------ | -------------------- |
-| 10th-11th c.      | Drieu and others, [_PNAS_ 118, no. 10 (2021)](https://doi.org/10.1073/pnas.2017983118)                                 | Residues in jars are read as wine made in and shipped from Islamic Sicily                                   | Methods not reviewed | Background only (decision D2). Not evidence for the essay's period             | Not rated            |
-| 1777              | Sestini, [_Descrizione di vari prodotti dell'isola di Sicilia_](https://archive.org/details/bub_gb_h2Kix1sDw5kC)       | The Val Demone is "most abundant in wines", oil and fruit                                                   | Page to find         | A trade writer singled out the province that includes Etna for wine            | Medium               |
-| 1777              | The same                                                                                                               | Wine is sold by the _salma_. Palermo, Messina and Mascali use the same size; Catania's is a quarter smaller | Page to find         | Wine had no single measure across the island                                   | Medium               |
-| 1770s, pr. 1789   | Sestini, [_Lettres_, vol. 2](https://archive.org/details/b28770845_0002)                                               | Vines that yield little are being pulled up to plant lemons                                                 | About p. 150         | Some vineyards were giving way to lemons                                       | Medium               |
-| 1770s, pr. 1789   | The same                                                                                                               | The "much praised" wine of the Faro, near Messina, comes from sandy hills                                   | pp. 288-289          | The Faro had a name for wine                                                   | Medium               |
-| 1792, pr. 1809    | Balsamo, [_Giornale del viaggio fatto in Sicilia_](https://archive.org/details/giornaledelviagg00bals) (Palermo, 1809) | Vittoria's yearly export "for Malta, and other places" was reckoned at over 12,000 Palermo casks            | p. 115 ✓             | By one estimate, Vittoria exported more than 12,000 casks a year in 1792       | High that he says it |
-| c. 1808, pr. 1809 | The same                                                                                                               | The export is believed to have grown since the English in Malta raised demand                               | pp. 115 ✓-116        | He thought British Malta had increased it                                      | High that he says it |
-| c. 1804, pr. 1809 | The same, quoting Jackson, _Reflections on the Commerce of the Mediterranean_ (1804)                                   | Wine, spirits, tartar and raisins are among the island's main exports                                       | About pp. 316-317    | Listed among exports by a British writer                                       | Medium; read Jackson |
-| 1812              | Sestini, _Memorie sui vini siciliani_, ed. Signorelli (Palermo: Sellerio, 1991)                                        | Lectures to the Georgofili in Florence, on Vittoria and Mascali among others                                | Not read             | None yet. Two dates are given for a first lecture, 6 February and 4 March 1812 | Not rated            |
+| Date of evidence  | Source                                                                                                                 | What it says                                                                                                | Where                     | Safe wording                                                                   | Confidence           |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ------------------------- | ------------------------------------------------------------------------------ | -------------------- |
+| 10th-11th c.      | Drieu and others, [_PNAS_ 118, no. 10 (2021)](https://doi.org/10.1073/pnas.2017983118)                                 | Residues in jars are read as wine made in and shipped from Islamic Sicily                                   | Methods not reviewed      | Background only (decision D2). Not evidence for the essay's period             | Not rated            |
+| 1777              | Sestini, [_Descrizione di vari prodotti dell'isola di Sicilia_](https://archive.org/details/bub_gb_h2Kix1sDw5kC)       | The Val Demone "non lascia di essere copiosissima di Vini, di Olj, e di Frutta"                             | p. 9 ✓                    | A trade writer singled out the province that includes Etna for wine            | Medium               |
+| 1777              | The same                                                                                                               | Wine is sold by the _salma_. Palermo, Messina and Mascali use the same size; Catania's is a quarter smaller | Page to find              | Wine had no single measure across the island                                   | Medium               |
+| 1770s, pr. 1789   | Sestini, [_Lettres_, vol. 2](https://archive.org/details/b28770845_0002)                                               | Vines that yield little are being pulled up to plant lemons                                                 | p. 155, end of Letter VII | Some vineyards were giving way to lemons                                       | Medium               |
+| 1770s, pr. 1789   | The same                                                                                                               | The "much praised" wine of the Faro, near Messina, comes from sandy hills                                   | pp. 288-289               | The Faro had a name for wine                                                   | Medium               |
+| 1792, pr. 1809    | Balsamo, [_Giornale del viaggio fatto in Sicilia_](https://archive.org/details/giornaledelviagg00bals) (Palermo, 1809) | Vittoria's yearly export "for Malta, and other places" was reckoned at over 12,000 Palermo casks            | p. 115 ✓                  | By one estimate, Vittoria exported more than 12,000 casks a year in 1792       | High that he says it |
+| c. 1808, pr. 1809 | The same                                                                                                               | The export is believed to have grown since the English in Malta raised demand                               | pp. 115 ✓-116             | He thought British Malta had increased it                                      | High that he says it |
+| c. 1804, pr. 1809 | The same, quoting Jackson, _Reflections on the Commerce of the Mediterranean_ (1804)                                   | Wine, spirits, tartar and raisins are among the island's main exports                                       | About pp. 316-317         | Listed among exports by a British writer                                       | Medium; read Jackson |
+| 1812              | Sestini, _Memorie sui vini siciliani_, ed. Signorelli (Palermo: Sellerio, 1991)                                        | Lectures to the Georgofili in Florence, on Vittoria and Mascali among others                                | Not read                  | None yet. Two dates are given for a first lecture, 6 February and 4 March 1812 | Not rated            |
 
 **Balsamo's figure has limits.** It is a remembered estimate, printed seventeen years later by a
 writer who favoured improvement. It is not a customs return, and the size of the cask has to be checked.
@@ -67,7 +84,7 @@ Read with [the map corpus](map-corpus.md):
 | #        | Now                                                       | Proposed                                                                                                                                                                                                                                                                                                                                                                           |
 | -------- | --------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | C4       | Maps of Sicily 1570/1800 rarely mark viticulture          | In the seventeen maps listed, sixteen of them read in full, only one vineyard district is named, the slope above Catania, on five maps from 1682. A sixth, of about 1674, mentions vines on Etna in its text, and a manuscript map of Etna from 1635 records vineyards lost to lava. A farm name near Modica on the Schmettau map, _Vinghiazzi_, probably comes from vineyards too |
-| C5       | A Marsala export trade developed in the late 18th century | Vittoria was exporting wine to Malta by 1792, by Balsamo's estimate. Marsala: no claim until a source is read                                                                                                                                                                                                                                                                      |
+| C5       | A Marsala export trade developed in the late 18th century | Vittoria was exporting wine to Malta by 1792, by Balsamo's estimate. Marsala: a fortified wine was made and sold abroad by the end of the century (Cancila 1995, pp. 12-13); its first date is disputed                                                                                                                                                                            |
 | C6       | Sestini reported to the Georgofili in 1812                | Keep, and add his printed accounts of 1777 and 1789                                                                                                                                                                                                                                                                                                                                |
 | C9 (new) | -                                                         | The label probably goes back to Fazello (1558). Bellin, Zatta and Cassini probably follow De l'Isle, so they are not separate witnesses                                                                                                                                                                                                                                            |
 
@@ -83,7 +100,7 @@ trade between 1570 and 1800. A light search found none. That is not proof that t
 
 ## Open questions
 
-1. What scholarly source dates and measures the first Marsala shipments? Start with Nesto and Di Savino, ch. 2.
+1. Who was the first Woodhouse at Marsala, and when: 1770, 1773 or 1787? Cancila dates the trade but does not measure it. Next: Lentini (2019).
 2. Do customs records for Scoglitti or Malta confirm Balsamo's 12,000 casks? Debono confirms the trade, not the figure.
 3. How much of Vittoria's wine left through Scoglitti?
 4. What does Sestini say of Vittoria and Mascali in the 1991 edition, and when did he see them?
