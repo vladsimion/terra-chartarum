@@ -64,3 +64,14 @@ draws this from comparison with Berber and other herding societies and calls it 
 - **Correction:** _Le Canarien_ B names the wall straight after the war of the two kings and their castles. "Does not connect them" was too strong. It does not call the wall a border.
 - **Correction:** Cabrera Pérez says that no remains of Abreu's wall exist or have been found, but adds that C. de Arribas, _A través de las Islas Canarias_, reports traces of one below Betancuria (p. 220). He calls this documentary evidence, not archaeological.
 - Serra measured the wall at La Pared at about 1 m or more, and says that most of it survives (_Le Canarien_ II, p. 246, n. 3).
+
+## Update, 1 January 2027
+
+- **Correction:** the essay said that the wall lasted on maps "as a structure, then as a line, and at last as a word". Tous Meliá (2017, p. 122) lists seven maps that draw it: Torriani, Casola, an anonymous map of about 1700, Dámaso Quesada (about 1770), Bolaños (1787), Coello (1849) and Velázquez Curbelo (1883). López is not on that list.
+- **Livestock.** Varela's log of 1776 says that the islanders built it to keep the animals of Jandía from the north (Tous Meliá 2017, p. 90). The [listing of 2006](https://www.gobiernodecanarias.org/boc/2006/132/026.html) reports that several authors see it as a boundary for grazing and water.
+- **Size today.** In the north it is seldom over 80 cm high; its width reaches 1 to 1.5 m in places. Cabrera Pérez's 1.5 m is an older figure. The listing numbers 43 structures, the last of them a modern fence.
+- **Where it can be seen** ([Patrimonio Cultural de Fuerteventura](https://patrimoniofuerteventura.com/la-pared-de-jandia/)): near Laja Blanca, north-west of the village; then from a water tank by the road, south of the houses of La Pared, by the Degollada de Pedro Ponce and the Barranco de los Cuchillos. Little is left at Matas Blancas.
+- **Do not take the wrong thing for it.** A fence put up by Gustav Winter in the 1940s runs close to it.
+- **Protected** by Decree 41/2014.
+- A [page of Fuerte TV](https://tvfuerteventura.com/en/la-pared-wall-fuerteventura/) (October 2026, no author named) led to these sources. It is not cited in the essay.
+- **Photograph wanted:** the author may take one.
