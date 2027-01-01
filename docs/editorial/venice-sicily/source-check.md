@@ -64,7 +64,9 @@ the page references.** They are to the printed pages; the PDF page is one higher
 - **The dedication** is to the prince, the future Philip III, and it says that the work was not to be printed (pp. 13, 106).
 - **The view from the sea.** The city views show "lo que un navegante podía ver" (p. 144). Aricò says the views and sketches were all drawn from the sea (p. 284). The fortification plans are not views from a ship.
 
-### What the essay should change
+### What the essay changed
+
+Vlad Simion approved these changes on 1 January 2027. The essay now says that the difference between Venice and Sicily is in the use of the maps, and not always in their look. The text below records the reasons.
 
 **1. Spannocchi's own map of the island looks like a pilot's chart.** It is reproduced on p. 135 (f. 20 of the manuscript). Cámara says that it uses the system "de las cartas de marear". Read on the reproduction: a compass rose, a net of bearing lines over land and sea, place names set at right angles along the
 coast, and an interior with about a dozen names and Etna.
@@ -103,6 +105,6 @@ coast, and an interior with about a dozen names and Etna.
 ## For the author
 
 1. Read the corrected passages, and decide whether to correct or retire the older standalone edition.
-2. Decide on the six changes that Cámara's book calls for. The first one touches the argument of the essay.
+2. Look at the scores behind the radar chart. They were set before Spannocchi's island map was read, and his sheet may score too low on the sea and too high on the land. The scores were not changed.
 3. Open BNE Ms. 788 and look at the view of Taormina.
 4. Send the six photographs.
