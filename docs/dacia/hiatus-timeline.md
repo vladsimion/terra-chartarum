@@ -10,13 +10,19 @@ Both files are hash-frozen in
 
 ## Current timeline boundary
 
-| State                |    Period | Source family       | Current class  | Why                                                                                                    |
-| -------------------- | --------: | ------------------- | -------------- | ------------------------------------------------------------------------------------------------------ |
-| `hs-chronicles`      | 1100-1500 | Chronicle           | `not_surveyed` | First reading by AI done; not reviewed. See [the note](hiatus-chronicles-inspection.md).               |
-| `hs-papal-registers` | 1200-1500 | Papal register      | `not_surveyed` | No register/folio sample exists yet.                                                                   |
-| `hs-charters`        | 1300-1526 | Charter             | `not_surveyed` | A calibration object exists; the corpus sample does not.                                               |
-| `hs-notarial`        |      1360 | Notarial/commercial | `not_surveyed` | The edition is bounded, but its acts have not been checked.                                            |
-| `hs-fiscal`          | 1546-1619 | Ottoman fiscal      | `not_asked`    | Fiscal scope can answer settlement questions, not the learned macro-regional question at family level. |
+| State                             |    Period | Source family       | Current class  | Why                                                                                                    |
+| --------------------------------- | --------: | ------------------- | -------------- | ------------------------------------------------------------------------------------------------------ |
+| `hs-chronicle-anonymus`           | 1200-1210 | Chronicle           | `not_surveyed` | First reading by AI done; not reviewed. See [the note](hiatus-chronicles-inspection.md).               |
+| `hs-chronicle-cronica-hungarorum` | 1200-1300 | Chronicle           | `not_surveyed` | First reading by AI done; not reviewed. See [the note](hiatus-chronicles-inspection.md).               |
+| `hs-chronicle-keza`               | 1282-1285 | Chronicle           | `not_surveyed` | First reading by AI done; not reviewed. See [the note](hiatus-chronicles-inspection.md).               |
+| `hs-chronicle-thuroczy`           |      1488 | Chronicle           | `not_surveyed` | First reading by AI done; not reviewed. See [the note](hiatus-chronicles-inspection.md).               |
+| `hs-papal-registers`              | 1200-1500 | Papal register      | `not_surveyed` | No register/folio sample exists yet.                                                                   |
+| `hs-charters`                     | 1300-1526 | Charter             | `not_surveyed` | A calibration object exists; the corpus sample does not.                                               |
+| `hs-notarial`                     |      1360 | Notarial/commercial | `not_surveyed` | The edition is bounded, but its acts have not been checked.                                            |
+| `hs-fiscal`                       | 1546-1619 | Ottoman fiscal      | `not_asked`    | Fiscal scope can answer settlement questions, not the learned macro-regional question at family level. |
+
+The chronicles were split into one row per work on 2 January 2027, because one row can hold only one class. They still
+count as one source group. `work`, `work_citation` and `work_url` name the work and its edition.
 
 Each row resolves through `witness_id` to
 [`hiatus-witness-families.csv`](../../data/dacia/reference/hiatus-witness-families.csv),
@@ -40,7 +46,7 @@ is recorded where a lexical event belongs - as `nmu-` rows in
 `src-ortelius-theatrum-1570-rumsey`, plus one place attestation. The absence
 timeline stays an absence timeline, and the essay reads the end of the hiatus off
 the name-use ledger rather than off a survey state. Removing the row is why
-`research-package-manifest.json` was re-frozen on 2026-08-28 at five states.
+`research-package-manifest.json` was re-frozen on 2026-08-28 at five states. It has had eight since 2027-01-02.
 
 ## Absence decisions
 
@@ -58,7 +64,7 @@ it.
 
 ## Open review debt
 
-All five states are candidates. A named researcher still needs to select each
+All eight states are candidates. A named researcher still needs to select each
 sample, inspect the witness or edition, verify its locator and scope, and then
 promote states individually. That work is registered as
 `vd-hiatus-witness-review`; until it is closed, KAN-349 has reached the

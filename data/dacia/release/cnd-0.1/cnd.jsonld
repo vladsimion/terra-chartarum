@@ -5910,15 +5910,15 @@
         "year_to": "1946"
       },
       {
-        "citation": "Gesta Hungarorum, MEK 19808; Johannes de Thurocz, Chronica Hungarorum (1488), MEK 10633",
+        "citation": "Gesta Hungarorum, MEK 19808; Johannes de Thurocz, Chronica Hungarorum (1488), in Rerum Hungaricarum scriptores varii (Frankfurt, 1600)",
         "creator": "Anonymous notary of King Béla; Johannes de Thurócz",
         "date_label": "1100-1500",
         "date_precision": "year_range",
-        "edition_state": "Hungarian Electronic Library editions consulted 2026-08-25",
+        "edition_state": "Juhász 1932 (MEK 19808); Rerum Hungaricarum scriptores varii, Frankfurt 1600, a later print and not the text of 1488",
         "normalization_method": "imported",
         "note": "Canonical source for Hiatus family hw-chronicles. Bibliographic reconciliation does not count as textual witness review.",
-        "repository": "National Széchényi Library, Hungarian Electronic Library",
-        "repository_object_id": "MEK 19808; MEK 10633",
+        "repository": "National Széchényi Library, Hungarian Electronic Library; Internet Archive",
+        "repository_object_id": "MEK 19808; bub_gb_Isyut8pKWeIC",
         "review_date": "",
         "review_state": "normalized",
         "reviewer": "",
@@ -5929,7 +5929,7 @@
         "source_id": "src-gesta-thuroczy-chronicles",
         "title": "Gesta Hungarorum and Chronica Hungarorum",
         "trench_a_stela": "",
-        "witness": "Gesta Hungarorum, MEK 19808; Chronica Hungarorum (1488), MEK 10633",
+        "witness": "Gesta Hungarorum, MEK 19808; Chronica Hungarorum (1488), in the Frankfurt print of 1600",
         "year_from": "1100",
         "year_to": "1500"
       },

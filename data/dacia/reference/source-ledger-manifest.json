@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "frozenOn": "2026-12-28",
+  "frozenOn": "2027-01-02",
   "ledgers": {
     "hiatus_witness_families": {
       "ticket": "KAN-348",
@@ -14,7 +14,7 @@
         "hw-fiscal",
         "hw-late-maps"
       ],
-      "sha256": "33693c55154beca6a5299f286d277c81059705be7f62f9a96572d36ce88ef44d"
+      "sha256": "f06800c22aa847393c602e8ac578ef60321a76b2fd0e25627a25ffad5f10eb82"
     },
     "treaty_frontier_sources": {
       "ticket": "KAN-351",

@@ -82,7 +82,7 @@
       {
         "creator": "Anonymous notary of King Béla; Johannes de Thurócz",
         "id": "src-gesta-thuroczy-chronicles",
-        "repository": "National Széchényi Library, Hungarian Electronic Library",
+        "repository": "National Széchényi Library, Hungarian Electronic Library; Internet Archive",
         "title": "Gesta Hungarorum and Chronica Hungarorum"
       },
       {
@@ -232,7 +232,7 @@
     "data/dacia/reference/cnd-v1-qa.json": "5df2e7eac2a12aad211519d5c2877f32b1a77f8401f94a52fde820eea3f5ca79",
     "data/dacia/reference/cnd-v1-release.json": "095a857ea0140559741828d513847f2511107083fad3f0f844cb119a6e488761",
     "data/dacia/reference/verification-debt.csv": "39006f3d94979fbce3f08e0587573743ab4f8968acc66b6667a78d36e1925d71",
-    "data/dacia/sources.csv": "a322b8573889478323c2a11e52071afc30638233f7c7d1cefb0e9e76c449816d",
+    "data/dacia/sources.csv": "1dbab65eb94ee71d16ab46fac09bd809dbd6d92b1e8137a570205701b88af126",
     "data/dacia/transcriptions.csv": "a4e57f0ad826ed9852b30610b1483e41f40a4f175d54927a40325cdbf111be48"
   },
   "knownLimits": [
@@ -280,8 +280,8 @@
       "sha256": "957d1e2fa6b4e1d3b617fb0d96f38a19ad2032187dec2b12d860749c337fad19"
     },
     "data/dacia/release/cnd-1.0-rc1/cnd.jsonld": {
-      "bytes": 315710,
-      "sha256": "14888cdc1bc1a5b11a47fdcfe126d3fa4c2ecf1164c4b8c9dbf64be957bdadfa"
+      "bytes": 315865,
+      "sha256": "1c6a180465514f6cd9816e6097b1296ec5e5f3098ff53ccbd391bafacd108f98"
     },
     "data/dacia/release/cnd-1.0-rc1/name-use-edges.csv": {
       "bytes": 7897,
@@ -312,12 +312,12 @@
       "sha256": "f6337fe8f1d4d12acc59b973fde79217c62e38050b8bb00356f79f49963d4100"
     },
     "data/dacia/release/cnd-1.0-rc1/sources.csv": {
-      "bytes": 24204,
-      "sha256": "2089185363c2071dd008eea8a2b9de2afc6240002d02c9f488b2d030fbfbe41a"
+      "bytes": 24361,
+      "sha256": "daad6b0d607c8cb9ee0de9836e3293420830de9da163241f1fe29f868fe3a4ea"
     },
     "data/dacia/release/cnd-1.0-rc1/sources.parquet": {
-      "bytes": 16824,
-      "sha256": "c5367e4a7866bd4f797ec89d7f5f3fa1f40acef7fa5d49eab74e0369fe989ddc"
+      "bytes": 16934,
+      "sha256": "af28cbcabadcb6aed6276657dddf275e15d11ff78646b94e98a2d869939eca61"
     },
     "data/dacia/release/cnd-1.0-rc1/transcriptions.csv": {
       "bytes": 23241,

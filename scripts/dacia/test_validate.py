@@ -820,6 +820,15 @@ def test_hiatus_taxonomy_requires_every_absence_class(dataset):
     refuses("missing required classes")
 
 
+def test_hiatus_family_split_by_work_must_name_each_work(dataset):
+    def mutate(rows):
+        row = find(rows, "state_id", "hs-chronicle-keza")
+        row["work"] = row["work_citation"] = row["work_url"] = ""
+
+    edit(dataset, "hiatus_timeline", mutate)
+    refuses("must name each work")
+
+
 def test_hiatus_timeline_cannot_assign_source_silent(dataset):
     def mutate(rows):
         find(rows, "state_id", "hs-charters")["absence_class"] = "source_silent"

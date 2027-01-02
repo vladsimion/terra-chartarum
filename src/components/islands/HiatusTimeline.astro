@@ -33,6 +33,12 @@ const uses = getNameCareers().filter(
 const years = (a: number, b: number) => (a === b ? String(a) : `${a}-${b}`);
 const words = (value: string) => value.replaceAll('_', ' ');
 const arguable = states.filter(isArguable).length;
+// A group read work by work has several bars, but it is still one group.
+const families = [...new Set(states.map((state) => state.sourceFamily))];
+const nameOf = (state: (typeof states)[number]) => {
+  const family = HIATUS_FAMILY_LABELS[state.sourceFamily] ?? words(state.sourceFamily);
+  return state.work ? `${family}: ${state.work}` : family;
+};
 ---
 
 <figure class="hiatus" data-hiatus>
@@ -40,10 +46,10 @@ const arguable = states.filter(isArguable).length;
     <fieldset>
       <legend>Sources</legend>
       {
-        states.map((state) => (
+        families.map((family) => (
           <label>
-            <input type="checkbox" name="family" value={state.sourceFamily} checked />
-            {HIATUS_FAMILY_LABELS[state.sourceFamily] ?? words(state.sourceFamily)}
+            <input type="checkbox" name="family" value={family} checked />
+            {HIATUS_FAMILY_LABELS[family] ?? words(family)}
           </label>
         ))
       }
@@ -79,9 +85,7 @@ const arguable = states.filter(isArguable).length;
         const width = Math.max(at(state.periodTo) - at(state.periodFrom), 1.2);
         return (
           <div class="row" data-family={state.sourceFamily} data-class={state.absenceClass}>
-            <span class="row-name">
-              {HIATUS_FAMILY_LABELS[state.sourceFamily] ?? words(state.sourceFamily)}
-            </span>
+            <span class="row-name">{nameOf(state)}</span>
             <div class="track">
               <i
                 class={`bar mark-${display.mark}`}
@@ -97,10 +101,10 @@ const arguable = states.filter(isArguable).length;
   </div>
 
   <p class="status" role="status" data-hiatus-status>
-    {states.length} source groups shown. {
+    {families.length} source groups shown. {
       arguable === 0
         ? 'None of them can be called silent yet.'
-        : `${arguable} can be called silent.`
+        : `Bars that can be called silent: ${arguable}.`
     }
   </p>
 
@@ -134,8 +138,8 @@ const arguable = states.filter(isArguable).length;
                 <b>{display.letter}</b>
               </span>
               <span>
-                {HIATUS_FAMILY_LABELS[state.sourceFamily] ?? words(state.sourceFamily)},{' '}
-                {years(state.periodFrom, state.periodTo)}: <strong>{display.label}</strong>
+                {nameOf(state)}, {years(state.periodFrom, state.periodTo)}:{' '}
+                <strong>{display.label}</strong>
               </span>
             </summary>
             <p>{state.note}</p>
@@ -171,7 +175,9 @@ const arguable = states.filter(isArguable).length;
       {
         classes.map((entry) => {
           const display = HIATUS_CLASS_DISPLAY[entry.absenceClass];
-          const count = states.filter((s) => s.absenceClass === entry.absenceClass).length;
+          const count = new Set(
+            states.filter((s) => s.absenceClass === entry.absenceClass).map((s) => s.sourceFamily),
+          ).size;
           return (
             <li>
               <span class={`swatch mark-${display.mark}`} aria-hidden="true">
@@ -190,7 +196,8 @@ const arguable = states.filter(isArguable).length;
   <figcaption>
     The word Dacia between {from} and {to}. Diamonds are places where it has been read and
     confirmed. Bars are groups of sources that might use it. A bar shows the years a group covers,
-    and its pattern shows why the group cannot answer yet.
+    and its pattern shows why the group cannot answer yet. The chronicles have a bar for each work,
+    but they count as one group.
   </figcaption>
 </figure>
 
@@ -214,7 +221,8 @@ const arguable = states.filter(isArguable).length;
           !families.has(item.dataset.family ?? '') ||
           (kind.value !== '' && item.dataset.class !== kind.value);
       }
-      const shown = items.filter((item) => item.matches('details') && !item.hidden).length;
+      const shown = new Set(items.filter((item) => !item.hidden).map((item) => item.dataset.family))
+        .size;
       const groups = shown === 1 ? 'source group' : 'source groups';
       status.textContent =
         shown > 0
