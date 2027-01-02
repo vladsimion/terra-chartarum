@@ -20,6 +20,7 @@ from __future__ import annotations
 import csv
 import hashlib
 import json
+import math
 import re
 import sys
 from collections import Counter
@@ -2875,6 +2876,55 @@ def validate_nomen_errans_atlas_states(terms, ranks, name_uses, features, errors
             )
 
 
+ITINERE_DOI = "10.5281/zenodo.17122148"
+ROAD_CERTAINTY = {"certain", "conjectured", "hypothetical"}
+# Segments of one road must touch, and a road must pass each station it names.
+ROAD_JOIN_METRES = 50
+ROAD_STATION_METRES = 1000
+
+
+def _metres(a, b) -> float:
+    """Planar distance, accurate enough at the scale these two checks need."""
+    mean_lat = math.radians((a[1] + b[1]) / 2)
+    return math.hypot((a[0] - b[0]) * 111320 * math.cos(mean_lat), (a[1] - b[1]) * 111320)
+
+
+def _validate_road_course(row, label, segments, points, errors: list[str]) -> None:
+    """A road's line is a chain of Itiner-e segments past its stations, in order."""
+    names = _pipe_set(row["via_segment_ids"])
+    if not names:
+        errors.append(f"{label}: a road needs the segments its course is made of")
+        return
+    if missing := [name for name in names if name not in segments]:
+        errors.append(f"{label}: segments {missing} are not in roman-dacia-roads")
+        return
+    lines = [segments[name]["geometry"]["coordinates"] for name in names]
+    path = list(lines[0])
+    if len(lines) > 1 and min(_metres(path[0], e) for e in (lines[1][0], lines[1][-1])) < min(
+        _metres(path[-1], e) for e in (lines[1][0], lines[1][-1])
+    ):
+        path.reverse()
+    for name, line in zip(names[1:], lines[1:]):
+        if _metres(path[-1], line[-1]) < _metres(path[-1], line[0]):
+            line = line[::-1]
+        if _metres(path[-1], line[0]) > ROAD_JOIN_METRES:
+            errors.append(f"{label}: segment '{name}' does not meet the one before it")
+            return
+        path.extend(line)
+
+    reached = -1
+    for station in _pipe_set(row["via_place_ids"]):
+        point = points.get(station)
+        if point is None:
+            continue
+        distance, position = min((_metres(point, p), i) for i, p in enumerate(path))
+        if distance > ROAD_STATION_METRES:
+            errors.append(f"{label}: the course misses '{station}' by {distance:.0f} m")
+        elif position <= reached:
+            errors.append(f"{label}: the course passes '{station}' out of order")
+        reached = position
+
+
 def validate_roman_dacia(terms, places, errors: list[str]) -> None:
     """KAN-341: a baseline that never authors a coordinate the corpus already holds."""
     rows = _read("roman_dacia", errors)
@@ -2883,6 +2933,22 @@ def validate_roman_dacia(terms, places, errors: list[str]) -> None:
     drawn = {feature.get("id") for feature in payload.get("features", [])}
     drawn_used: set[str] = set()
     types: set[str] = set()
+    roads = _load_gis_geojson("roman-dacia-roads", "roman-dacia-roads-", errors)
+    segments = {feature.get("id"): feature for feature in roads.get("features", [])}
+    segments_used: set[str] = set()
+    points = {
+        row["place_id"]: (float(row["ref_lon"]), float(row["ref_lat"]))
+        for row in _read("places", errors)
+        if row["ref_lon"] and row["ref_lat"]
+    }
+    source = roads.get("metadata", {}).get("source", {})
+    if source.get("doi") != ITINERE_DOI or source.get("licence") != "CC-BY-4.0":
+        errors.append("roman-dacia-roads: must credit Itiner-e by DOI and licence")
+    if not source.get("changes"):
+        errors.append("roman-dacia-roads: CC BY requires the changes made to be stated")
+    for name, feature in segments.items():
+        if feature["properties"].get("certainty") not in ROAD_CERTAINTY:
+            errors.append(f"roman-dacia-roads[{name}]: certainty is not recognised")
 
     for row in rows:
         feature_id = row["feature_id"]
@@ -2931,6 +2997,10 @@ def validate_roman_dacia(terms, places, errors: list[str]) -> None:
                     errors.append(f"{label}: station '{station}' does not resolve")
             if row["place_id"]:
                 errors.append(f"{label}: a road is a sequence of places, not one place")
+            if row["rights_status"] != "cc_by" or ITINERE_DOI not in row["citation"]:
+                errors.append(f"{label}: a road must cite Itiner-e and carry its CC BY licence")
+            segments_used.update(_pipe_set(row["via_segment_ids"]))
+            _validate_road_course(row, label, segments, points, errors)
         elif feature_type == "limes":
             if row["place_id"] or row["via_place_ids"]:
                 errors.append(f"{label}: a frontier corridor is drawn, not joined from places")
@@ -2938,6 +3008,8 @@ def validate_roman_dacia(terms, places, errors: list[str]) -> None:
                 errors.append(f"{label}: no drawn geometry for this corridor")
             drawn_used.add(feature_id)
 
+    for orphan in sorted(set(segments) - segments_used):
+        errors.append(f"roman-dacia-roads: no road uses segment '{orphan}'")
     for orphan in sorted(drawn - drawn_used):
         errors.append(f"roman-dacia-lines: geometry '{orphan}' has no row in roman-dacia.csv")
     for feature in payload.get("features", []):

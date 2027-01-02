@@ -207,7 +207,7 @@
       "yearTo": 271,
       "source": "Terra Chartarum (compiled) - Roman Dacia baseline, KAN-341",
       "license": "CC BY 4.0",
-      "attribution": "Terra Chartarum; roads joined from corpus stations, frontier corridors drawn editorially"
+      "attribution": "Road courses: Itiner-e static version 2024 (de Soto, Pažout, Brughmans et al.), CC BY 4.0, extracted, reprojected and joined; frontier corridors drawn by Terra Chartarum"
     },
     {
       "id": "dacia-principalities",

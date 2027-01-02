@@ -325,7 +325,8 @@ source sheet, so the validator refuses any row claiming `source_geometry` or
 false` with a recorded justification. A Roman site authors no coordinates at all
 
 - it names a `place_id` and inherits the corpus's own location and provenance -
-  and a road authors none either, being an ordered list of those same places.
+  and a road authors none either: it is an ordered list of those same places,
+  with its course taken from Itiner-e segments named in `via_segment_ids`.
 
 A principality phase must begin in the year of the instrument that opened it,
 and two phases of one polity may not overlap. A Josephinian sheet's

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "geo-5659cd6fcf40dfe4",
+  "release": "geo-0769849e65b95dd0",
   "generatedBy": "scripts/geo-release.mjs",
   "assets": [
     {
@@ -302,11 +302,11 @@
       "yearTo": 271,
       "source": "Terra Chartarum (compiled) - Roman Dacia baseline, KAN-341",
       "license": "CC BY 4.0",
-      "attribution": "Terra Chartarum; roads joined from corpus stations, frontier corridors drawn editorially",
-      "bytes": 11841,
-      "sha256": "051ccb832fcd28ac4e46ebe02ed4cd4b99fcdbb08b3787a984427aaa6e1aee1d",
-      "version": "051ccb832fcd",
-      "url": "/geo/dacia-roman-network.geojson?v=051ccb832fcd"
+      "attribution": "Road courses: Itiner-e static version 2024 (de Soto, Pažout, Brughmans et al.), CC BY 4.0, extracted, reprojected and joined; frontier corridors drawn by Terra Chartarum",
+      "bytes": 201255,
+      "sha256": "43f462d92fb625e914a7bfa563099de4f6cb8a7c63e8f205e63339980cfffc8c",
+      "version": "43f462d92fb6",
+      "url": "/geo/dacia-roman-network.geojson?v=43f462d92fb6"
     },
     {
       "id": "dacia-principalities",

@@ -90,7 +90,7 @@ describe('shared Dacia GIS layers (KAN-341, KAN-342, KAN-343)', () => {
     }
   });
 
-  it('separates drawn frontier corridors from roads through attested stations', () => {
+  it('separates drawn frontier corridors from roads with a published course', () => {
     const network = layer('dacia-roman-network');
     const roads = network.filter((feature) => feature.properties.feature_type === 'road');
     const limites = network.filter((feature) => feature.properties.feature_type === 'limes');
@@ -98,7 +98,14 @@ describe('shared Dacia GIS layers (KAN-341, KAN-342, KAN-343)', () => {
     expect(roads.length).toBeGreaterThan(0);
     expect(limites.length).toBeGreaterThan(0);
     // A road is a sequence of corpus places; a corridor is drawn and says so.
-    for (const road of roads) expect(Number(road.properties.stations)).toBeGreaterThanOrEqual(2);
+    for (const road of roads) {
+      expect(Number(road.properties.stations)).toBeGreaterThanOrEqual(2);
+      expect(road.properties.geometry_provenance).toBe('scholarly_reconstruction');
+      expect(road.properties.rights_status).toBe('cc_by');
+      expect(String(road.properties.citation)).toContain('Itiner-e');
+      // Most of every course is conjectured, and the feature says how much is not.
+      expect(Number(road.properties.certain_km)).toBeLessThan(Number(road.properties.length_km));
+    }
     for (const limes of limites) {
       expect(Number(limes.properties.stations)).toBe(0);
       expect(limes.properties.geometry_provenance).toBe('editorial_reconstruction');
