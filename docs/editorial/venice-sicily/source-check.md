@@ -122,12 +122,12 @@ The essay now says that the towns are drawn from the sea or from high above it, 
 
 The author sent screenshots of the manuscript (BNE Ms. 788, view VI, text pages VII to VIIII, folios 26 and 27). Transcribed by AI from the images. No person has confirmed the transcription.
 
-- **The castle is there.** The view labels two castles, each on its own peak: "Castillo de Taormina" above the town, and "Castillo de la Mola", higher, to the left. The town lies along the ridge below.
+- **The castle is there.** The view labels two castles, each on its own peak: "Castillo de Taurmina" above the town, and "Castillo de la Mola", higher, to the left. The town lies along the ridge below.
 - **The view is from over the water,** looking up at the cliffs. This agrees with the essay.
 - **The Spanish opinion:** "Ay encima del pueblo una montaña muy alta y aguda donde esta un castillo el qual solia años a guardarse y havia alcaide con cierta renta que todo se ha estinto y no se avita." The castle used to be guarded and had a paid governor; all that has ended and nobody lives there.
 - **Mola:** "otro castillo que se dize la Mola donde se suelen tener presos hombres condenados por graves delitos." It held men condemned for serious crimes, and its site was so strong that nothing needed adding.
 - **Why there is no plan:** the town is open, high, spread out and without a harbour, and nothing obliges anyone to fortify it. This explains Aricò's remark that Taormina has an opinion and no plan.
-- **The Italian text** says that the castle had been a private house for three years ("da tre anni in qua e fatto casa privata"). Before that, four men stood there all year, paid from a city tax on wine. In times of danger the city still sent four men, and the castle fired a shot as a signal.
+- **The Italian text** says that the castle had been a private house for three years ("da tre anni in qua e fatto casa privata"). Before that, four men stood there all year, paid from a city tax on wine. The city still sends four men there, as unpaid labour duty ("allangara"), and the castle fires a shot as a signal. (Corrected 2 January 2027: this file said that they were sent only in times of danger.)
 - **Two new towers** are proposed, at Capo Sant'Andrea and Capo San Leo, at 150 scudi each.
 - **The castle of Schisò** is listed with its owner, Don Cesare Statella, and its guns. This is an example of the lords and costs that the essay describes.
 
@@ -155,6 +155,21 @@ The author sent screenshots of folios 1 and 2. Transcribed by AI. No person has 
 - **The commission.** Marco Antonio Colonna gave him the task, against the raids of corsairs and to "sacar descripcion de todo aquel Reino".
 - **Dates.** He says that eighteen years have passed, which fits 1578 and 1596. He also says that he spent three years in Sicily, which may explain Militello's 1575-1578.
 - **The title page** reads MDXCVI. The older date that Cámara saw under it cannot be confirmed from a screenshot.
+
+## The transcriptions checked against the full manuscript, 2 January 2027
+
+The author added a PDF of the whole manuscript (206 pages). AI compared the quotations above with enlarged images of the title page, the dedication, folios 5v and 6r, the island map and the Taormina pages. This is a second reading by AI. **No person has confirmed it.**
+
+- **The quotations hold,** with abbreviations written out, modern _v_ and word spacing. Two details in the notes on Taormina were wrong and are corrected above: the spelling of the castle's label, and when the city sends four men.
+- **The horsemen serve in summer.** "Dove la state si tiene per guardia quattro cavallari", at six scudi a month, paid by four villages near the town (read as Graniti, Gaggi, Mongiuffi and Calidori). In times of greater danger the city pays two more. The essay leaves out the season.
+- **The wine tax** is said to bring in about 300 scudi a year. The figure is hard to read.
+- **The two texts disagree about the castle.** The Italian says that it has become a private house. The Spanish opinion says that nobody lives there. The essay follows the Italian.
+- **New: why there are any inland places on the map.** On folio 6r he writes that the inland part was still to be described, "y por esta causa se ponen solamente los lugares que estan a la mar y se apuntan los pocos que desde las marinas se descubrian de los de dentro tierra dichos". He noted only the few inland places that could be seen from the coast. This is about the work as a whole, and it fits the island map.
+- **New: when the order came.** On folio 5v he dates the king's letter to 1578, while he was still at work. The viceroy then chose him to go, "no teniendo aun del todo acabado la visita dicha".
+- **The cartouche has one doubtful word.** It seems to say that the map was drawn "pro D. Tiburcio Spanochio". Strictly this is "for" him and not "by" him, so another hand may have drawn it, or the Latin may be loose. The essay says that Spannocchi "set a title" on the map.
+- **The title page** has paper patches, one of them under the line with the date. Faint letters show beside them, but the older date cannot be read.
+
+Not checked: the small names on the map one by one, the count of 62 and 123 towers, and the viewpoints of the other towns.
 
 ## Cámara's article of 1988, read 1 January 2027
 
@@ -268,19 +283,29 @@ Sent by the author: Josip Faričić and Tome Marelić (eds.), [_Early Modern Nau
 
 **Limits.** The book covers the Adriatic, not the whole Mediterranean. It also describes slow improvement in some maps of the Dalmatian coast by local mapmakers.
 
+## The Greeks of Venice, read 2 January 2027
+
+Ersie Burke, "Surviving exile: Byzantine families and the Serenissima 1453-1600", in Ingela Nilsson and Paul Stephenson (eds.), _Wanted: Byzantium. The Desire for a Lost Empire_ (Uppsala, 2014), pp. 109-132. The author's copy. Read in full by AI. No person has confirmed the page references.
+
+- **Who they were.** At the start of the sixteenth century Venice had one of the largest Greek communities in Italy: mainly artisans, mariners, merchants and fighters. Nobles of Byzantium were a very small part (p. 109). Most were already subjects of Venice, who came for work, for family or to escape the Ottomans (p. 110).
+- **Where they came from.** The Ionian Islands and Venice's own territories, among them Candia, Negroponte, Modon and Coron, Napoli di Romania and Monemvasia (p. 109).
+- **Where they lived.** Mainly in Castello, near the Arsenal and the busiest ports (p. 113, note 6).
+- **Their institutions.** The _scuola_ of San Niccolò dei Greci was founded in 1498 (p. 109). From March 1470 San Biagio was the only church allowed for the Greek rite (p. 117). The leaders of the _stradioti_ asked for a church of their own in 1511 (p. 122), which became San Giorgio dei Greci.
+- **Use for the essay.** The essay uses Modon as a port on the pilot's route. Burke shows that people came to Venice from the same port. This link is by AI and not in Burke.
+
 ## Checks for the pictures
 
 | Question                                            | Result                                                                                                                                                                                                                                                                                                                              |
 | --------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Does the inset of Syracuse mark the theatre?        | **No,** and the plate with the inset is no longer in the essay. It names the quarters (Achradina, Tyche, Neapolis, Ortygia), Epipolae, the two harbours and the springs. No theatre is named or drawn, as far as the image shows (1,537 pixels wide). A photograph of the theatre can be set beside _Neapolis_, not beside a symbol |
 | Was Fra Mauro's monastery on Murano?                | It was **San Michele di Murano**, on the island of San Michele, between Venice and Murano. "Murano" alone is loose. The [Museo Galileo](https://mostre.museogalileo.it/framauro/en/reception-m/the-copy-of-the-map-for-the-king-of-portugal.html) says "the monastery of San Michele in Murano". Falchetta has not been read        |
-| A scholarly source for the Greeks of Venice?        | **Not read yet.** Best lead: ["Surviving Exile: Byzantine Families and the Serenissima 1453-1600"](https://www.academia.edu/1851833/_Surviving_Exile_Byzantine_Families_and_the_Serenissima_1453_1600_), which uses the registers of the _scuola_. The essay does not mention the Greeks, so this matters only for a new caption    |
+| A scholarly source for the Greeks of Venice?        | **Yes: Burke.** See the section below. The essay does not mention the Greeks                                                                                                                                                                                                                                                        |
 | Does Spannocchi's view of Taormina show the castle? | **Yes**, and it is labelled, with the castle of Mola on a higher peak. See the section above                                                                                                                                                                                                                                        |
 
 ## For the author
 
 1. Read the corrected passages, and decide whether to correct or retire the older standalone edition.
 2. Look again at the scores for Coronelli's Sicily once its photographs arrive. See the section on the radar chart.
-3. Confirm the transcriptions of the Taormina pages, the map's cartouche and the dedication, all in BNE Ms. 788.
+3. Confirm the transcriptions from BNE Ms. 788: folios 1, 2, 5v, 6r, 26 and 27, and the cartouche of the island map. AI has read them twice.
 4. Send the six photographs.
 5. Send photographs of Coronelli's Sicily (whole sheet, cartouche, any text at the edges) and of his map of the lagoon.
