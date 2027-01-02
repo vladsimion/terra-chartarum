@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "version": "limes-1.0",
+  "compiledOn": "2027-01-02",
+  "crs": "EPSG:4326",
+  "surveyedGeometry": false,
+  "positionPrecision": "whole arc-minutes, so a point can be about 1 km out",
+  "openGapKm": 40,
+  "source": {
+    "title": "World Heritage List, UNESCO DataHub: component parts of property 1718, Frontiers of the Roman Empire – Dacia",
+    "publisher": "UNESCO",
+    "dataset": "whc001",
+    "url": "https://data.unesco.org/explore/dataset/whc001/",
+    "licence": "CC-BY-SA-4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "recordModified": "2026-12-27",
+    "changes": "194 of the 277 component parts selected; coordinates rounded to five decimal places; each part assigned to a frontier line, marked as on or off it, and put in order along it by Terra Chartarum."
+  },
+  "sectors": [
+    {
+      "id": "porolissensis",
+      "name": "Limes Porolissensis",
+      "latinName": "Limes Porolissensis",
+      "validFrom": 106,
+      "validTo": 271,
+      "note": "The north-western frontier from Bologa along the Meseș ridge and the Someș to Salva. Most of the sites on it are watchtowers, and the forts behind them are shown as points off the line."
+    },
+    {
+      "id": "alutanus",
+      "name": "Limes Alutanus",
+      "latinName": "Limes Alvtanvs",
+      "validFrom": 106,
+      "validTo": 271,
+      "note": "The Olt line from Boița to the Danube. UNESCO lists no site on the river between Buridava and Slăveni, about 110 km, so the line is left open there."
+    },
+    {
+      "id": "transalutanus",
+      "name": "Limes Transalutanus",
+      "latinName": "Limes Transalvtanvs",
+      "validFrom": 106,
+      "validTo": 245,
+      "note": "The forward line east of the Olt, from Râșnov to the Danube plain, abandoned before the province was. The line is left open between Câmpulung and Mareș, about 50 km, where UNESCO lists no site."
+    }
+  ]
+}

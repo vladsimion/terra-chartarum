@@ -150,6 +150,8 @@ describe('grouping supports all three lenses', () => {
     // Treaty lines and campaign assaults are the same theme: both are claims
     // about where force decided a boundary.
     expect(frontiers.layerIds).toEqual([
+      'dacia-limes-sites',
+      'dacia-limes-lines',
       'dacia-treaty-frontiers',
       'crusades-fourth-crusade-events',
     ]);

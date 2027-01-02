@@ -12,6 +12,8 @@ sourcePath: docs/dacia/shared-gis-layers.md
 relatedLayerIds:
   - dacia-roman-sites
   - dacia-roman-network
+  - dacia-limes-sites
+  - dacia-limes-lines
   - dacia-principalities
   - dacia-josephinian-sheets
   - dacia-treaty-frontiers

@@ -202,12 +202,38 @@
       "format": "geojson",
       "crs": "EPSG:4326",
       "geometry": ["LineString"],
-      "featureCount": 9,
+      "featureCount": 6,
       "yearFrom": 106,
       "yearTo": 271,
       "source": "Terra Chartarum (compiled) - Roman Dacia baseline, KAN-341",
       "license": "CC BY 4.0",
-      "attribution": "Road courses: Itiner-e static version 2024 (de Soto, Pažout, Brughmans et al.), CC BY 4.0, extracted, reprojected and joined; frontier corridors drawn by Terra Chartarum"
+      "attribution": "Road courses: Itiner-e static version 2024 (de Soto, Pažout, Brughmans et al.), CC BY 4.0, extracted, reprojected and joined"
+    },
+    {
+      "id": "dacia-limes-sites",
+      "file": "dacia-limes-sites.geojson",
+      "format": "geojson",
+      "crs": "EPSG:4326",
+      "geometry": ["Point"],
+      "featureCount": 194,
+      "yearFrom": 106,
+      "yearTo": 271,
+      "source": "UNESCO DataHub, World Heritage List (whc001), property 1718 - compiled by Terra Chartarum",
+      "license": "CC BY-SA 4.0",
+      "attribution": "UNESCO World Heritage List (data.unesco.org), CC BY-SA 4.0; sites selected, assigned to frontiers and joined by Terra Chartarum"
+    },
+    {
+      "id": "dacia-limes-lines",
+      "file": "dacia-limes-lines.geojson",
+      "format": "geojson",
+      "crs": "EPSG:4326",
+      "geometry": ["MultiLineString"],
+      "featureCount": 3,
+      "yearFrom": 106,
+      "yearTo": 271,
+      "source": "UNESCO DataHub, World Heritage List (whc001), property 1718 - compiled by Terra Chartarum",
+      "license": "CC BY-SA 4.0",
+      "attribution": "UNESCO World Heritage List (data.unesco.org), CC BY-SA 4.0; sites selected, assigned to frontiers and joined by Terra Chartarum"
     },
     {
       "id": "dacia-principalities",

@@ -981,18 +981,16 @@ const RAW: unknown[] = [
   },
   {
     id: 'dacia-roman-network',
-    // Roads and limes travel together in one asset, so the layer is filed by its
-    // dominant claim - circulation - and the limes read through `subcategory`.
     role: 'historical',
     category: 'networks-circulation',
-    subcategory: 'roads-and-frontier-corridors',
-    tags: ['dacia', 'roman', 'roads', 'limes', 'frontier', 'antiquity', 'network'],
+    subcategory: 'roads',
+    tags: ['dacia', 'roman', 'roads', 'antiquity', 'network'],
     sortWeight: 530,
     room: 'road',
     secondaryRooms: ['border', 'map'],
-    title: 'Roman Dacia · roads and frontier corridors',
+    title: 'Roman Dacia · roads',
     description:
-      'The province drawn as a network: roads follow courses published by the Itiner-e project, mostly conjectured, and the limes are corridors this project drew. Nothing here is surveyed, and the dashes say which is which.',
+      'Six roads of the province, along courses published by the Itiner-e project. Almost all of their length is conjectured and none of it is surveyed.',
     kind: 'vector',
     format: 'geojson',
     url: '/geo/dacia-roman-network.geojson',
@@ -1001,7 +999,7 @@ const RAW: unknown[] = [
     source: 'Terra Chartarum (compiled) - Roman Dacia baseline, KAN-341',
     license: 'CC BY 4.0',
     attribution:
-      'Road courses: Itiner-e static version 2024 (de Soto, Pažout, Brughmans et al.), CC BY 4.0, extracted, reprojected and joined; frontier corridors drawn by Terra Chartarum',
+      'Road courses: Itiner-e static version 2024 (de Soto, Pažout, Brughmans et al.), CC BY 4.0, extracted, reprojected and joined',
     documentationLinks: [
       {
         label: 'Shared GIS layers',
@@ -1023,15 +1021,95 @@ const RAW: unknown[] = [
     geometry: 'line',
     color: '#c08a3e',
     perFeatureTime: true,
-    facets: ['feature_type', 'confidence', 'geometry_provenance', 'review_status'],
+    facets: ['confidence', 'geometry_provenance', 'review_status'],
+    width: {
+      field: 'feature_type',
+      widths: { road: 1.8 },
+      fallback: 1.8,
+    },
+    defaultOn: false,
+  },
+  {
+    // The frontier is its own pair of layers because its source is CC BY-SA and
+    // the rest of the Roman baseline is CC BY. Points and lines are separate for
+    // the usual reason: one render hint per layer. Both compile from
+    // data/dacia/gis/limes-sites.csv.
+    id: 'dacia-limes-sites',
+    role: 'historical',
+    category: 'conflict-campaigns-frontiers',
+    subcategory: 'roman-limes',
+    tags: ['dacia', 'roman', 'limes', 'frontier', 'forts', 'watchtowers', 'unesco', 'antiquity'],
+    sortWeight: 532,
+    room: 'border',
+    secondaryRooms: ['map'],
+    title: 'Roman Dacia · frontier sites',
+    description:
+      'Forts, towers and earthworks on three frontiers of the province, from the World Heritage listing of 2024. Positions are rounded to the arc-minute, so a point can be about a kilometre out.',
+    kind: 'vector',
+    format: 'geojson',
+    url: '/geo/dacia-limes-sites.geojson',
+    yearFrom: 106,
+    yearTo: 271,
+    source:
+      'UNESCO DataHub, World Heritage List (whc001), property 1718 - compiled by Terra Chartarum',
+    license: 'CC BY-SA 4.0',
+    attribution:
+      'UNESCO World Heritage List (data.unesco.org), CC BY-SA 4.0; sites selected, assigned to frontiers and joined by Terra Chartarum',
+    essaySlugs: ['dacia'],
+    geometry: 'circle',
+    color: '#8f6bb0',
+    perFeatureTime: true,
+    facets: ['sector', 'position', 'confidence', 'geometry_provenance', 'review_status'],
+    graduate: {
+      field: 'position',
+      radius: { on_line: 3.5, off_line: 5 },
+      fallback: 3.5,
+    },
+    defaultOn: false,
+  },
+  {
+    id: 'dacia-limes-lines',
+    role: 'historical',
+    category: 'conflict-campaigns-frontiers',
+    subcategory: 'roman-limes',
+    tags: ['dacia', 'roman', 'limes', 'frontier', 'unesco', 'antiquity', 'reconstruction'],
+    sortWeight: 534,
+    room: 'border',
+    secondaryRooms: ['map'],
+    title: 'Roman Dacia · frontier lines',
+    description:
+      'The Porolissensis, Alutanus and Transalutanus frontiers, drawn by joining the World Heritage sites in order. The dashed line shows sequence, not a mapped rampart, and gaps longer than 40 km are left open.',
+    kind: 'vector',
+    format: 'geojson',
+    url: '/geo/dacia-limes-lines.geojson',
+    yearFrom: 106,
+    yearTo: 271,
+    source:
+      'UNESCO DataHub, World Heritage List (whc001), property 1718 - compiled by Terra Chartarum',
+    license: 'CC BY-SA 4.0',
+    attribution:
+      'UNESCO World Heritage List (data.unesco.org), CC BY-SA 4.0; sites selected, assigned to frontiers and joined by Terra Chartarum',
+    essaySlugs: ['dacia'],
+    // The Nomen Errans slice opens this layer too, so it carries the way back.
+    essayLinks: [
+      {
+        slug: 'nomen-errans',
+        sectionId: 'careers',
+        label: 'The careers of the word',
+      },
+    ],
+    geometry: 'line',
+    color: '#8f6bb0',
+    perFeatureTime: true,
+    facets: ['sector', 'confidence', 'geometry_provenance', 'review_status'],
     dash: {
       field: 'feature_type',
-      patterns: { road: [], limes: [3, 2] },
+      patterns: { limes: [3, 2] },
     },
     width: {
       field: 'feature_type',
-      widths: { road: 1.8, limes: 2.4 },
-      fallback: 1.2,
+      widths: { limes: 2.4 },
+      fallback: 2.4,
     },
     defaultOn: false,
   },

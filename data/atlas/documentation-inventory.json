@@ -425,6 +425,18 @@
         "note": "As dacia-roman-sites. The editorial-versus-attested distinction is carried by the dash pattern and explained only in the shared document."
       },
       {
+        "layerId": "dacia-limes-sites",
+        "coverage": "covered",
+        "missing": [],
+        "note": "Registered after the KAN-418 cutover with a public Handbook record in place, so it has no legacy documentationLinks to migrate. Covered by /atlas/layers/dacia-limes-sites/ and the shared Dacia GIS method."
+      },
+      {
+        "layerId": "dacia-limes-lines",
+        "coverage": "covered",
+        "missing": [],
+        "note": "Registered after the KAN-418 cutover with a public Handbook record in place, so it has no legacy documentationLinks to migrate. Covered by /atlas/layers/dacia-limes-lines/ and the shared Dacia GIS method."
+      },
+      {
         "layerId": "dacia-principalities",
         "coverage": "partial",
         "missing": ["sources-evidence"],

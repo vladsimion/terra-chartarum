@@ -416,3 +416,25 @@ def test_the_committed_manifests_are_what_the_generator_writes():
         committed = json.loads((directory / "manifest.json").read_bytes())
         assert fresh.pop("outputs").keys() == committed.pop("outputs").keys()
         assert fresh == committed
+
+
+def test_limes_layers_are_current_share_alike_and_outside_the_release():
+    limes = build.build_limes_outputs()
+    for path, payload in limes.items():
+        assert path.read_bytes() == payload, f"{path.name}: run make dacia"
+        assert json.loads(payload)["_ccd"]["licence"] == "CC-BY-SA-4.0"
+    release = json.loads(build.build_manifest(build.build_outputs()))
+    assert not any("limes" in name for name in release["outputs"])
+
+
+def test_limes_leave_long_gaps_open():
+    _, lines = build.limes_features()
+    for line in lines:
+        for stretch in line["geometry"]["coordinates"]:
+            for a, b in zip(stretch, stretch[1:]):
+                assert build._kilometres(a, b) <= 40
+    assert {line["id"]: line["properties"]["open_gaps"] for line in lines} == {
+        "limes-alutanus": 1,
+        "limes-porolissensis": 0,
+        "limes-transalutanus": 1,
+    }

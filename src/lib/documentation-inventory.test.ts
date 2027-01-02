@@ -207,7 +207,8 @@ describe('layer coverage is assessed for the whole registry', () => {
       (row) =>
         row.coverage === 'covered' &&
         !row.layerId.startsWith('antarctica-') &&
-        !row.layerId.startsWith('crusades-'),
+        !row.layerId.startsWith('crusades-') &&
+        !row.layerId.startsWith('dacia-limes-'),
     );
     expect(covered.map((r) => r.layerId)).toEqual(['dacia-treaty-frontiers']);
   });

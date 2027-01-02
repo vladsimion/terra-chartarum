@@ -1,0 +1,5831 @@
+{
+  "_ccd": {
+    "layer": "dacia-limes-sites",
+    "licence": "CC-BY-SA-4.0",
+    "note": "Adapted from the UNESCO World Heritage List (data.unesco.org, whc001, property 1718), CC BY-SA 4.0; frontier, order and joins by Terra Chartarum. Positions are given to whole arc-minutes.",
+    "ticket": "KAN-341"
+  },
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          22.88333,
+          46.88333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-034",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-034",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-034",
+        "name": "Bologa - Grădiște",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-034",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.85,
+          46.86667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-035",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-035",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-035",
+        "name": "Bologa - Măgura Bologii",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-035",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.86667,
+          46.9
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-036",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-036",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-036",
+        "name": "Poieni – Dâmbul Vărădeștilor",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-036",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.86667,
+          46.9
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-037",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-037",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-037",
+        "name": "Poieni - Horhiș",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-037",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.86667,
+          46.9
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-038",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-038",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-038",
+        "name": "Poieni - Cetățea",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-038",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.86667,
+          46.9
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-039",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-039",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-039",
+        "name": "Poieni - Dosu Marcului",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-039",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.88333,
+          46.91667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-040",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-040",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-040",
+        "name": "Poieni - Râmbușoi",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-040",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.88333,
+          46.91667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-041",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-041",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-041",
+        "name": "Poieni - Dealul Bonciului",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-041",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.9,
+          46.93333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-042",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-042",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-042",
+        "name": "Poieni - Cornu Sonului",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-042",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.88333,
+          46.93333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-043",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-043",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-043",
+        "name": "Fildu de Sus - Grebăn",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-043",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.88333,
+          46.95
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-044",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-044",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-044",
+        "name": "Vânători - Dealul Cocinilor",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-044",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.9,
+          46.96667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-045",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-045",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-045",
+        "name": "Hurez - Cornul Vlașinului 1 & 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-045",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.9,
+          46.98333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-046",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-046",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-046",
+        "name": "Hurez - Poic",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-046",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.91667,
+          46.98333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-047",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-047",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-047",
+        "name": "Huta, Hurez - Dealul lui Gyuri",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-047",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.9,
+          47.0
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-048",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-048",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-048",
+        "name": "Huta - Dealul Cozlii",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-048",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.91667,
+          47.0
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-049",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-049",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-049",
+        "name": "Huta - Salhiger",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-049",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.91667,
+          47.0
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-050",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-050",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-050",
+        "name": "Hurez - Dealul Mare",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-050",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.93333,
+          47.0
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-051",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-051",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-051",
+        "name": "Hurez - Între Dealul Mare și Arsură",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-051",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.93333,
+          47.01667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-052",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-052",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-052",
+        "name": "Hurez - Arsură 1 & 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-052",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.93333,
+          47.01667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-053",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-053",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-053",
+        "name": "Hurez - Dealul Boului -Șumanda",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-053",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.93333,
+          47.01667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-054",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-054",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-054",
+        "name": "Sângeorgiu de Meseș, Hurez - Dealul Boului - Măgurița",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-054",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.93333,
+          47.01667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-055",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-055",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-055",
+        "name": "Hurez - Dealul Prislop 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-055",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.95,
+          47.03333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-056",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-056",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-056",
+        "name": "Sângeorgiu de Meseș, Hurez - Dealul Prislop 3",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-056",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.93333,
+          47.03333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-057",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-057",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-057",
+        "name": "Sângeorgiu de Meseș, Hurez - Dealul Prislop 4",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-057",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.93333,
+          47.03333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-058",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-058",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-058",
+        "name": "Hurez - Dealul Prislop 5",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-058",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.93333,
+          47.03333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-059",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-059",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-059",
+        "name": "Hurez - Dealul Boului-La Frapsin",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-059",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.93333,
+          47.03333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-060",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-060",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-060",
+        "name": "Hurez - Dealul Prislop 7",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-060",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.93333,
+          47.03333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-061",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-061",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-061",
+        "name": "Hurez - Dealul Boului – La Frapsin - Coasta Julii",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-061",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.95,
+          47.03333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-062",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-062",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-062",
+        "name": "Hurez - La Frasin 1",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-062",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.95,
+          47.03333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-063",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-063",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-063",
+        "name": "Hurez - La Frasin 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-063",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.95,
+          47.05
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-064",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-064",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-064",
+        "name": "Sângeorgiu de Meseș - Dealul La Frasini 1",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-064",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.95,
+          47.05
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-065",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-065",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-065",
+        "name": "Sângeorgiu de Meseș -Dealul La Frasini 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-065",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.95,
+          47.05
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-066",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-066",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-066",
+        "name": "Hurez - Sub Cornet",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-066",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.96667,
+          47.05
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-067",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-067",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-067",
+        "name": "Hurez - Sub Cornet 1",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-067",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.95,
+          47.05
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-068",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-068",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-068",
+        "name": "Stârciu - Dealul Secuiului",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-068",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.96667,
+          47.05
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-069",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-069",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-069",
+        "name": "Stârciu - Dealul Secuiului",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-069",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.03333,
+          47.03333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-070",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-070",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-070",
+        "name": "Buciumi - Grădiște",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "off_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-070",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.98333,
+          47.06667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-071",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-071",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-071",
+        "name": "Buciumi – Poiana Șeredanilor",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-071",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.98333,
+          47.06667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-072",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-072",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-072",
+        "name": "Buciumi - Pădurea Dosu",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-072",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          22.98333,
+          47.06667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-073",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-073",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-073",
+        "name": "Buciumi - Coasta Ogrăzii 1",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-073",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.0,
+          47.08333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-074",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-074",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-074",
+        "name": "Buciumi - Coasta Ogrăzii 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-074",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.0,
+          47.08333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-075",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-075",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-075",
+        "name": "Buciumi - Groapa Mare",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-075",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.0,
+          47.08333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-076",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-076",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-076",
+        "name": "Buciumi - Dosul Șigăului",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-076",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.0,
+          47.08333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-077",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-077",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-077",
+        "name": "Agrij - Coasta Lată",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-077",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.0,
+          47.1
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-078",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-078",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-078",
+        "name": "Agrij - Osoiul Ciontului 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-078",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.01667,
+          47.1
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-079",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-079",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-079",
+        "name": "Bozna - Osoiul Ciontului 1",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-079",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.01667,
+          47.1
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-080",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-080",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-080",
+        "name": "Treznea-Vârful Obârșiei",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-080",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.01667,
+          47.1
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-081",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-081",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-081",
+        "name": "Meseșenii de Sus – Coasta Ciungii 1",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-081",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.01667,
+          47.1
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-082",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-082",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-082",
+        "name": "Treznea-Coasta Ciungii 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-082",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.03333,
+          47.11667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-083",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-083",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-083",
+        "name": "Meseșenii de Sus – Vârful Ciungii",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-083",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.03333,
+          47.11667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-084",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-084",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-084",
+        "name": "Treznea-Dealul Mănăstirii",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-084",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.05,
+          47.11667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-085",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-085",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-085",
+        "name": "Trezenea - Gura Teghișului",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-085",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.05,
+          47.11667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-086",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-086",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-086",
+        "name": "Treznea, Zalău – La Cărbunari",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-086",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.06667,
+          47.11667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-087",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-087",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-087",
+        "name": "Treznea - Cărbunarea",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-087",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.06667,
+          47.13333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-088",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-088",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-088",
+        "name": "Treznea, Zalău - Sub Păstaie",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-088",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.16667,
+          47.1
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-089",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-089",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-089",
+        "name": "Românași - Largiana / Cetate",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "off_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-089",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.16667,
+          47.1
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-090",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-090",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-090",
+        "name": "Românași – Dealul Hențeșu",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "off_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-090",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.2,
+          47.15
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-091",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-091",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-091",
+        "name": "Brusturi – Certiae / LaTâlhăroasei Ruine",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "off_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-091",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.08333,
+          47.13333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-092",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-092",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-092",
+        "name": "Zalău - Deasupra Șesurilor Tâlhăroasei",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-092",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.1,
+          47.15
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-093",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-093",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-093",
+        "name": "Zalău - Măgura Stânii 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-093",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.1,
+          47.15
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-094",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-094",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-094",
+        "name": "Zalău - Sub Măgura Stânii",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-094",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.1,
+          47.15
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-095",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-095",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-095",
+        "name": "Stâna - La Oroieși",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-095",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.1,
+          47.16667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-096",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-096",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-096",
+        "name": "Stâna - La Balize",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-096",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.11667,
+          47.16667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-097",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-097",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-097",
+        "name": "Moigrad - La Poiana de Sus",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-097",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.15,
+          47.16667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-098",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-098",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-098",
+        "name": "Porolissum",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "off_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-098",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.08333,
+          47.15
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-099",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-099",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-099",
+        "name": "Zalău - La Nord de Pârâul Măgurii",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-099",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.08333,
+          47.16667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-100",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-100",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-100",
+        "name": "Zalău – Poieniță",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-100",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.08333,
+          47.16667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-101",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-101",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-101",
+        "name": "Zalău - Dealul Celor Șase Cai",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-101",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.08333,
+          47.16667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-102",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-102",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-102",
+        "name": "Zalău – Lângă Masa Craiului",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-102",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.1,
+          47.16667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-103",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-103",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-103",
+        "name": "Zalău - Dealul Dojii 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-103",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.1,
+          47.18333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-104",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-104",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-104",
+        "name": "Zalău - Dealul Dojii 1",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-104",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.1,
+          47.18333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-105",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-105",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-105",
+        "name": "Zalău - Pădurea Orașului 1",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-105",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.1,
+          47.18333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-106",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-106",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-106",
+        "name": "Zalău - Pădurea Orașului 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-106",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.1,
+          47.18333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-107",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-107",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-107",
+        "name": "Ortelec - Dealul Clocoțăl",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-107",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.1,
+          47.18333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-108",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-108",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-108",
+        "name": "Ortelec - Dealul Măgurice 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-108",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.11667,
+          47.2
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-109",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-109",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-109",
+        "name": "Ortelec - Dealul Măgurice 1",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-109",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.11667,
+          47.2
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-110",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-110",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-110",
+        "name": "Ortelec – Dealul Măgurice-La Strâmtură 1",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-110",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.13333,
+          47.21667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-111",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-111",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-111",
+        "name": "Mirșid - La Strâmtură 2-Pârâul Lupilor",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-111",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.11667,
+          47.2
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-112",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-112",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-112",
+        "name": "Mirșid - Poguior",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-112",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.15,
+          47.21667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-113",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-113",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-113",
+        "name": "Mirșid - Dealul Mare 1",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-113",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.15,
+          47.21667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-114",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-114",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-114",
+        "name": "Mirșid - Dealul Mare 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-114",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.16667,
+          47.2
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-115",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-115",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-115",
+        "name": "Brebi - Dealul Mare 4",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-115",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.16667,
+          47.21667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-116",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-116",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-116",
+        "name": "Brebi - Dealul Mare 3",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-116",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.16667,
+          47.21667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-117",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-117",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-117",
+        "name": "Popeni - Dealul Racova",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-117",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.18333,
+          47.21667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-118",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-118",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-118",
+        "name": "Brebi - Comorâște",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-118",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.2,
+          47.21667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-119",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-119",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-119",
+        "name": "Popeni – Dealul Mănăstirii",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-119",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.2,
+          47.21667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-120",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-120",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-120",
+        "name": "Popeni - Voievodeasa 3",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-120",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.2,
+          47.21667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-121",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-121",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-121",
+        "name": "Popeni - Dumbravă",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-121",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.21667,
+          47.21667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-122",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-122",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-122",
+        "name": "Ciglean - Vârful Cigleanului 1",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-122",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.23333,
+          47.21667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-123",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-123",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-123",
+        "name": "Ciglean - Vârful Cigleanului 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-123",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.25,
+          47.23333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-124",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-124",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-124",
+        "name": "Prodănești - Pe Șanț",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-124",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.33333,
+          47.23333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-125",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-125",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-125",
+        "name": "Tihău - Grădiște",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-125",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.33333,
+          47.23333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-126",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-126",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-126",
+        "name": "Tihău - Pe Grădiște",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-126",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.26667,
+          47.21667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-127",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-127",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-127",
+        "name": "Var - Dealul Tărăvăilor",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-127",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.3,
+          47.21667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-128",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-128",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-128",
+        "name": "Tihău - Dealul Cucului",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-128",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.35,
+          47.26667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-129",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-129",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-129",
+        "name": "Surduc - Deasupra Văii Hrăii",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-129",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.43333,
+          47.28333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-130",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-130",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-130",
+        "name": "Cliț - Fața Chicerii",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-130",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.43333,
+          47.3
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-131",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-131",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-131",
+        "name": "Preluci - Piatra Prelucilor 1",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-131",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.43333,
+          47.3
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-132",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-132",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-132",
+        "name": "Preluci - Piatra Prelucilor 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-132",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.46667,
+          47.31667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-133",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-133",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-133",
+        "name": "Lozna - Curmăturița 1",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-133",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.46667,
+          47.31667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-134",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-134",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-134",
+        "name": "Lozna - Curmăturița 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-134",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.48333,
+          47.31667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-135",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-135",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-135",
+        "name": "Valea Leșului - Țiclău",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-135",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.48333,
+          47.31667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-136",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-136",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-136",
+        "name": "Valea Leșului – Piciorul Andreichii 1",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-136",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.5,
+          47.33333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-137",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-137",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-137",
+        "name": "Valea Leșului – Piciorul Andreichii 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-137",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.5,
+          47.33333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-138",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-138",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-138",
+        "name": "Cormeniș - Râpa Malului 1",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-138",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.5,
+          47.33333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-139",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-139",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-139",
+        "name": "Cormeniș - Râpa Malului 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-139",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.51667,
+          47.31667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-140",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-140",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-140",
+        "name": "Negreni - Dealul Hoancelor",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-140",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.53333,
+          47.31667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-141",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-141",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-141",
+        "name": "Negreni - Poiana la Arbore",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-141",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.56667,
+          47.33333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-142",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-142",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-142",
+        "name": "Rogna - La Bontauă",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-142",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.6,
+          47.33333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-143",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-143",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-143",
+        "name": "Ileanda - Dealul Ciuha",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-143",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.61667,
+          47.31667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-144",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-144",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-144",
+        "name": "Ileanda - La Căsoi",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-144",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.61667,
+          47.3
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-145",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-145",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-145",
+        "name": "Dăbâceni - Coama Pietrar 1",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-145",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.61667,
+          47.3
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-146",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-146",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-146",
+        "name": "Dăbâceni - Coama Pietrar 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-146",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.63333,
+          47.3
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-147",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-147",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-147",
+        "name": "Glod - Toaca Glodului 1",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-147",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.65,
+          47.3
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-148",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-148",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-148",
+        "name": "Glod - Toaca Glodului 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-148",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.66667,
+          47.28333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-149",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-149",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-149",
+        "name": "Bârsău Mare - Cetate",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-149",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.71667,
+          47.28333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-150",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-150",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-150",
+        "name": "Gâlgău - Șaua Dealul Arsurei",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-150",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.71667,
+          47.28333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-151",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-151",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-151",
+        "name": "Gâlgău - Valea Strâmturei",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-151",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.73333,
+          47.28333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-152",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-152",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-152",
+        "name": "Gâlgău - Casa Popii",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-152",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.73333,
+          47.26667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-153",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-153",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-153",
+        "name": "Căpâlna - Dealul Hanului",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-153",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.75,
+          47.26667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-154",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-154",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-154",
+        "name": "Căpâlna - Hotroapă",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-154",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.75,
+          47.26667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-155",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-155",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-155",
+        "name": "Muncel - Dâmbul lui Golaș",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-155",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.76667,
+          47.26667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-156",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-156",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-156",
+        "name": "Muncel - Cărămidă",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-156",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.76667,
+          47.25
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-157",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-157",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-157",
+        "name": "Muncel - Comorița",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-157",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.78333,
+          47.25
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-158",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-158",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-158",
+        "name": "Muncel – Muchia Poienii Lupului",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-158",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.8,
+          47.25
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-159",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-159",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-159",
+        "name": "Fălcușa - Dealul Muncelului",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-159",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.8,
+          47.25
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-160",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-160",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-160",
+        "name": "Guga - Vârful Țâglii",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-160",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.83333,
+          47.18333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-161",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-161",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-161",
+        "name": "Cășeiu – Cetățele / Samvm Cășeiu –Samum - Cetățele",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "off_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-161",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.83333,
+          47.28333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-162",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-162",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-162",
+        "name": "Chiuiești - Dealul Crucii",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-162",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.85,
+          47.26667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-163",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-163",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-163",
+        "name": "Chiuiești - Dealul Podului",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-163",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.91667,
+          47.28333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-164",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-164",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-164",
+        "name": "Chiuiești – Muncelul Chiuieștiului",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-164",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.93333,
+          47.26667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-165",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-165",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-165",
+        "name": "Ciceu - Corabia-Ponița",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-165",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.93333,
+          47.26667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-166",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-166",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-166",
+        "name": "Dumbrăveni - Măgura",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-166",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.95,
+          47.26667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-167",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-167",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-167",
+        "name": "Dumbrăveni – Dealul Dealul Râpelor",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-167",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.95,
+          47.26667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-168",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-168",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-168",
+        "name": "Dumbrăveni – Dealul Podului 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-168",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.96667,
+          47.26667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-169",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-169",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-169",
+        "name": "Dumbrăveni – Dealul Podului 1",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-169",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          23.98333,
+          47.26667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-170",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-170",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-170",
+        "name": "Dumbrăveni – Vârful Runcului",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-170",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.0,
+          47.28333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-171",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-171",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-171",
+        "name": "Dumbrăveni – Dealul Sflederului 1",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-171",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.01667,
+          47.28333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-172",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-172",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-172",
+        "name": "Dumbrăveni, Negrilești – Dealul Sflederului 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-172",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.03333,
+          47.28333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-173",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-173",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-173",
+        "name": "Negrilești – Dealul Muncelului",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-173",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.05,
+          47.28333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-174",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-174",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-174",
+        "name": "Negrilești - Negru Vodă",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-174",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.05,
+          47.28333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-175",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-175",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-175",
+        "name": "Negrilești - Cornul Malului 1",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-175",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.05,
+          47.28333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-176",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-176",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-176",
+        "name": "Negrilești - Cornul Malului 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-176",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.05,
+          47.3
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-177",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-177",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-177",
+        "name": "Purcărete - Fața Carpenului 1 & 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-177",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.06667,
+          47.3
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-178",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-178",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-178",
+        "name": "Ciceu-Poieni – Fața Carpenului 3",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-178",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.06667,
+          47.3
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-179",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-179",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-179",
+        "name": "Ciceu-Poieni – Strunga Găvojdenilor",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-179",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.08333,
+          47.3
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-180",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-180",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-180",
+        "name": "Ciceu-Poieni – Podul Milcoaiei",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-180",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.08333,
+          47.3
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-181",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-181",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-181",
+        "name": "Ciceu-Poieni – Vârful Osoiului",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-181",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.1,
+          47.3
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-182",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-182",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-182",
+        "name": "Dobricel - Rângoița",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-182",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.11667,
+          47.3
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-183",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-183",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-183",
+        "name": "Dobricel - Vârful Lazului",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-183",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.08333,
+          47.2
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-184",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-184",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-184",
+        "name": "Ilișua – Arcobara / Vicinal",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "off_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-184",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.06667,
+          47.2
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-185",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-185",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-185",
+        "name": "Ilișua - Țibleș",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "off_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-185",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.15,
+          47.3
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-186",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-186",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-186",
+        "name": "Spermezeu - Lazuri",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-186",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.15,
+          47.3
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-187",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-187",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-187",
+        "name": "Spermezeu - Sunătoare",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-187",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.18333,
+          47.31667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-188",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-188",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-188",
+        "name": "Sita - Vârful Sitii",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-188",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.2,
+          47.31667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-189",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-189",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-189",
+        "name": "Sita - Casa Urieșilor",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-189",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.2,
+          47.31667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-190",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-190",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-190",
+        "name": "Perișor - Ponoară în Vârf",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-190",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.2,
+          47.31667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-191",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-191",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-191",
+        "name": "Perișor - Păltiniș",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-191",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.21667,
+          47.31667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-192",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-192",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-192",
+        "name": "Perisor - Corobana",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-192",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.23333,
+          47.31667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-193",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-193",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-193",
+        "name": "Perișor - Vârful Zgăului",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-193",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.25,
+          47.31667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-194",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-194",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-194",
+        "name": "Perișor - Vârful Colnicului",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-194",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.28333,
+          47.31667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-195",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-195",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-195",
+        "name": "Zagra - Dealul Lupului",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-195",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.28333,
+          47.31667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-196",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-196",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-196",
+        "name": "Zagra - Dealul Ciorilor",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-196",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.3,
+          47.31667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-197",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-197",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-197",
+        "name": "Salva - Modruț",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-197",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.35,
+          47.3
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-198",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-198",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-198",
+        "name": "Salva - Roata lui Todoran",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-198",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.38333,
+          47.31667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-199",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-199",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-199",
+        "name": "Salva - Dealul Dumbravă",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-199",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.26667,
+          45.61667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-231",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-231",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-231",
+        "name": "Boița - Caput Stenarum / În Rude",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "alutanus",
+        "sector_name": "Limes Alutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-231",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.36667,
+          45.4
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-232",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-232",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-232",
+        "name": "Titești - Dealul Cazanului",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "off_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "alutanus",
+        "sector_name": "Limes Alutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-232",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.3,
+          45.4
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-233",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-233",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-233",
+        "name": "Racovița - Praetorium II / Cetate",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "alutanus",
+        "sector_name": "Limes Alutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-233",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.3,
+          45.38333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-234",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-234",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-234",
+        "name": "Copăceni - Praetorium I / Cetate",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "alutanus",
+        "sector_name": "Limes Alutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-234",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.43333,
+          45.26667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-235",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-235",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-235",
+        "name": "Rădăcinești - Cetate",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "off_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "alutanus",
+        "sector_name": "Limes Alutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-235",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.3,
+          45.28333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-236",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-236",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-236",
+        "name": "Păușa - Turnul lui Teofil",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "alutanus",
+        "sector_name": "Limes Alutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-236",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.3,
+          45.26667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-237",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-237",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-237",
+        "name": "Păușa - Arutela / Poiana Bivolari",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "alutanus",
+        "sector_name": "Limes Alutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-237",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.3,
+          45.03333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-238",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-238",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-238",
+        "name": "Stolniceni – Buridava Romană",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "alutanus",
+        "sector_name": "Limes Alutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-238",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.38333,
+          44.15
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-239",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-239",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-239",
+        "name": "Reșca - Romula / Cetate",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "off_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "alutanus",
+        "sector_name": "Limes Alutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-239",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.51667,
+          44.06667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-240",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-240",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-240",
+        "name": "Slăveni - La Cetate - auxiliary fort",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "alutanus",
+        "sector_name": "Limes Alutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-240",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.53333,
+          44.06667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-241",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-241",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-241",
+        "name": "Slăveni - La Cetate - necropolis",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "off_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "alutanus",
+        "sector_name": "Limes Alutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-241",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.45,
+          43.75
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-242",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-242",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-242",
+        "name": "Corabia – Sucidava / Celei",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "alutanus",
+        "sector_name": "Limes Alutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-242",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          25.43333,
+          45.61667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-246",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-246",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-246",
+        "name": "Râșnov - Cumidava / La Cetate",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "transalutanus",
+        "sector_name": "Limes Transalutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-246",
+        "valid_from": 106,
+        "valid_to": 245
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          25.28333,
+          45.45
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-247",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-247",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-247",
+        "name": "Moieciu - Drumul Carului",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "transalutanus",
+        "sector_name": "Limes Transalutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-247",
+        "valid_from": 106,
+        "valid_to": 245
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          25.16667,
+          45.38333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-248",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-248",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-248",
+        "name": "Rucăr - Scărișoara",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "transalutanus",
+        "sector_name": "Limes Transalutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-248",
+        "valid_from": 106,
+        "valid_to": 245
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          25.06667,
+          45.28333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-249",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-249",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-249",
+        "name": "Voinești - Măilătoaia",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "transalutanus",
+        "sector_name": "Limes Transalutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-249",
+        "valid_from": 106,
+        "valid_to": 245
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          25.0,
+          45.21667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-250",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-250",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-250",
+        "name": "Câmpulung - Jidova 1",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "transalutanus",
+        "sector_name": "Limes Transalutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-250",
+        "valid_from": 106,
+        "valid_to": 245
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          25.0,
+          45.21667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-251",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-251",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-251",
+        "name": "Câmpulung - Jidova 2",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "transalutanus",
+        "sector_name": "Limes Transalutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-251",
+        "valid_from": 106,
+        "valid_to": 245
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.83333,
+          44.76667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-252",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-252",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-252",
+        "name": "Mareș - La Stadion",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "transalutanus",
+        "sector_name": "Limes Transalutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-252",
+        "valid_from": 106,
+        "valid_to": 245
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.75,
+          44.7
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-253",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-253",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-253",
+        "name": "Mârțești - Cetate",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "transalutanus",
+        "sector_name": "Limes Transalutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-253",
+        "valid_from": 106,
+        "valid_to": 245
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.78333,
+          44.6
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-254",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-254",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-254",
+        "name": "Izbășești - Valea Albă",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "transalutanus",
+        "sector_name": "Limes Transalutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-254",
+        "valid_from": 106,
+        "valid_to": 245
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.75,
+          44.48333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-255",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-255",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-255",
+        "name": "Afrimești - Urluieni",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "transalutanus",
+        "sector_name": "Limes Transalutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-255",
+        "valid_from": 106,
+        "valid_to": 245
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.75,
+          44.3
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-256",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-256",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-256",
+        "name": "Crâmpoia - Reduta Tătarilor",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "transalutanus",
+        "sector_name": "Limes Transalutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-256",
+        "valid_from": 106,
+        "valid_to": 245
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.91667,
+          44.16667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-257",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-257",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-257",
+        "name": "Gresia - La Biserică",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "transalutanus",
+        "sector_name": "Limes Transalutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-257",
+        "valid_from": 106,
+        "valid_to": 245
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.93333,
+          44.05
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-258",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-258",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-258",
+        "name": "Roșiorii de Vede – Valea Urlui",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "transalutanus",
+        "sector_name": "Limes Transalutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-258",
+        "valid_from": 106,
+        "valid_to": 245
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.95,
+          43.93333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-259",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-259",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-259",
+        "name": "Băneasa - La Cetate",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "transalutanus",
+        "sector_name": "Limes Transalutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-259",
+        "valid_from": 106,
+        "valid_to": 245
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.96667,
+          43.73333
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-260",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-260",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-260",
+        "name": "Traian - La Culă",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "transalutanus",
+        "sector_name": "Limes Transalutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-260",
+        "valid_from": 106,
+        "valid_to": 245
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          24.95,
+          43.96667
+        ],
+        "type": "Point"
+      },
+      "id": "ls-1718-261",
+      "properties": {
+        "citation": "UNESCO World Heritage List, component part 1718-261",
+        "confidence": "medium",
+        "feature_type": "limes",
+        "geometry_provenance": "scholarly_reconstruction",
+        "id": "ls-1718-261",
+        "name": "Vallum - Troian",
+        "note": "Position given to whole arc-minutes, so a point can be about 1 km out.",
+        "position": "on_line",
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "transalutanus",
+        "sector_name": "Limes Transalutanus",
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "unesco_ref": "1718-261",
+        "valid_from": 106,
+        "valid_to": 245
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

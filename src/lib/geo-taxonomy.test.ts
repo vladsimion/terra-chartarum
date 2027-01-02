@@ -135,6 +135,8 @@ describe('taxonomy is additive: no stable contract changes', () => {
       'dacia-attestations-research',
       'dacia-roman-sites',
       'dacia-roman-network',
+      'dacia-limes-sites',
+      'dacia-limes-lines',
       'dacia-principalities',
       'dacia-josephinian-sheets',
       'dacia-treaty-frontiers',

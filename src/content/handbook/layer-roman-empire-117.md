@@ -11,6 +11,8 @@ lastReviewed: '2026-08-23'
 relatedLayerIds:
   - dacia-roman-sites
   - dacia-roman-network
+  - dacia-limes-sites
+  - dacia-limes-lines
 relatedCollectionIds:
   - roman-geography
   - corpus-chartarum-daciae

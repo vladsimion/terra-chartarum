@@ -314,8 +314,8 @@ guessed position.
 
 ## `gis/` shared layers (KAN-341, KAN-342, KAN-343)
 
-Three packages that compile to four Atlas layers: `roman-dacia`,
-`principalities` and `josephinian-sheets`. Attributes live in CSV and drawn
+Four packages that compile to six Atlas layers: `roman-dacia`, `limes-sites`
+(CC BY-SA 4.0), `principalities` and `josephinian-sheets`. Attributes live in CSV and drawn
 geometry in a sibling GeoJSON, joined by id.
 
 The column that carries the argument is `geometry_provenance` (and
