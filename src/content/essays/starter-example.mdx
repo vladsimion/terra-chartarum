@@ -68,16 +68,21 @@ comparison against the canonical meta-lens.
 ## The adaptive timeline
 
 `AdaptiveTimeline` compresses ancient centuries with the same square-root scale
-the cross-essay atlas uses, so a millennium-spanning essay stays legible. Events
-with an `href` become focusable links.
+the cross-essay atlas uses, so a millennium-spanning essay stays legible. Every
+event links to a record, a passage or a note, or says why it does not.
 
 <AdaptiveTimeline
   ticks={[1500, 1700, 1850, 2024]}
   caption="Three landmark maps, plotted on a compressed scale."
   events={[
-    { year: 1507, label: 'Waldseemüller world map' },
-    { year: 1569, label: 'Mercator projection' },
-    { year: 1973, label: 'GPS constellation begins', accent: 'var(--gained)' },
+    { year: 1507, label: 'Waldseemüller world map', href: '/collection/waldseemuller/' },
+    { year: 1569, label: 'Mercator projection', href: '/collection/mercator/' },
+    {
+      year: 1973,
+      label: 'GPS constellation begins',
+      unlinked: 'An example of an event with nothing to point to.',
+      accent: 'var(--gained)',
+    },
   ]}
 />
 

@@ -376,7 +376,8 @@ const essayChromeScript = `(function () {
    * property on its wrapper, so it applies to the headings inside that stretch
    * and nowhere else.
    */
-  .native-essay :global(:is(h3, h4)[id]) {
+  .native-essay :global(:is(h3, h4)[id]),
+  .native-essay :global(span:is([id^='note-'], [id^='map-'])) {
     scroll-margin-top: calc(var(--essay-chrome-h) + var(--in-essay-sticky-h, 0px) + 1rem);
   }
   .legacy-hero {

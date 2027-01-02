@@ -8,6 +8,7 @@ import {
 } from './lib/essay-release.mjs';
 import { readMapRecords } from './lib/map-records.mjs';
 import { duplicateHeadlines, mapsTakenOutUnderLiveEssays } from './lib/release-rules.mjs';
+import { timelineLinkProblems } from './lib/timeline-links.mjs';
 import { manifestCoverage } from './lib/manifests.mjs';
 import { ROOM_SLUGS, packageProblems, words } from './lib/package-rules.mjs';
 import { readProgrammes, validateEssayProgrammes, validateProgramme } from './lib/programmes.mjs';
@@ -347,6 +348,20 @@ function validateReleaseState() {
   ].map((message) => `release: ${message}`);
 }
 
+/** Every timeline event links somewhere real, or says why it does not. */
+function validateTimelines() {
+  const mapIds = new Set(readMapRecords().map((map) => map.id));
+  return readEssayReleases()
+    .flatMap((essay) =>
+      timelineLinkProblems(
+        essay.slug,
+        readFileSync(resolve(ROOT, 'src/content/essays', essay.file), 'utf8'),
+        mapIds,
+      ),
+    )
+    .map((message) => `timelines: ${message}`);
+}
+
 assertPreviewIsPrivate();
 
 if (!existsSync(DATA_ROOT)) {
@@ -398,6 +413,7 @@ const errors = [
   ...validateWaveThreeBacklog(),
   ...validateProgrammeStream(),
   ...validateReleaseState(),
+  ...validateTimelines(),
 ];
 if (errors.length) {
   console.error(`Editorial QA failed (${errors.length}):`);

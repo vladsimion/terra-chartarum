@@ -44,26 +44,31 @@ publishedAt: '2026-11-01'
 updatedAt: '2027-01-02'
 releaseAt: '2026-11-01'
 notes:
-  - claim: 'Lambert presented the conformal conic projection in 1772'
+  - id: lambert
+    claim: 'Lambert presented the conformal conic projection in 1772'
     source: 'Snyder, Map Projections: A Working Manual, U.S. Geological Survey Professional Paper 1395 (1987)'
     locator: 'p. 104'
     url: https://doi.org/10.3133/pp1395
     confidence: secure
-  - claim: 'Mollweide presented his equal-area projection in 1805'
+  - id: mollweide
+    claim: 'Mollweide presented his equal-area projection in 1805'
     source: 'Snyder, Map Projections: A Working Manual, U.S. Geological Survey Professional Paper 1395 (1987)'
     locator: 'p. 249'
     url: https://doi.org/10.3133/pp1395
     confidence: secure
-  - claim: 'Goode first interrupted existing projections in 1916, to reduce the distortion of continents or oceans; his Homolosine, which joins two of them, came later and was published in 1925'
+  - id: goode
+    claim: 'Goode first interrupted existing projections in 1916, to reduce the distortion of continents or oceans; his Homolosine, which joins two of them, came later and was published in 1925'
     source: 'Snyder, Map Projections: A Working Manual, U.S. Geological Survey Professional Paper 1395 (1987)'
     locator: 'pp. 247, 249'
     url: https://doi.org/10.3133/pp1395
     confidence: secure
-  - claim: 'The National Geographic Society chose the Robinson projection for its world map in 1988. Robinson had devised it years earlier'
+  - id: robinson
+    claim: 'The National Geographic Society chose the Robinson projection for its world map in 1988. Robinson had devised it years earlier'
     source: 'Deseret News, "Geographic Society unveils map of world that''s more realistic" (14 October 1988)'
     url: https://www.deseret.com/1988/10/14/18781372/geographic-society-unveils-map-of-world-that-s-more-realistic/
     confidence: secure
-  - claim: 'The Equal Earth projection was published online on 7 August 2018, and in print in 2019'
+  - id: equal-earth
+    claim: 'The Equal Earth projection was published online on 7 August 2018, and in print in 2019'
     source: 'Šavrič, Patterson and Jenny, "The Equal Earth map projection", International Journal of Geographical Information Science 33, no. 3 (2019)'
     locator: 'pp. 454-465'
     url: https://doi.org/10.1080/13658816.2018.1504949
@@ -124,13 +129,13 @@ useful because tasks differ.
   ticks={[150, 1000, 1500, 1800, 2020]}
   caption="Dates mark influential formulations and adoptions. No projection makes its predecessors universally obsolete."
   events={[
-    { year: 150, label: 'Ptolemaic methods' },
-    { year: 1569, label: 'Mercator world map' },
-    { year: 1772, label: 'Lambert conformal conic' },
-    { year: 1805, label: 'Mollweide equal-area' },
-    { year: 1916, label: 'Goode interrupted' },
-    { year: 1988, label: 'Robinson adoption' },
-    { year: 2018, label: 'Equal Earth' },
+    { year: 150, label: 'Ptolemaic methods', href: '/collection/ptolemy/' },
+    { year: 1569, label: 'Mercator world map', href: '/collection/mercator/' },
+    { year: 1772, label: 'Lambert conformal conic', href: '#note-lambert' },
+    { year: 1805, label: 'Mollweide equal-area', href: '#note-mollweide' },
+    { year: 1916, label: 'Goode interrupted', href: '#note-goode' },
+    { year: 1988, label: 'Robinson adoption', href: '#note-robinson' },
+    { year: 2018, label: 'Equal Earth', href: '#note-equal-earth' },
   ]}
 />
 

@@ -558,7 +558,9 @@ test.describe('flow: adaptive timeline reflow', () => {
   const TIMELINE_ESSAYS = [
     'dacia',
     'invisible-maps-religion',
+    'invisible-maps-trade',
     'maps-that-age',
+    'projection-and-perspective',
     'the-shape-of-a-civilization',
     'venice-sicily',
   ];
@@ -620,6 +622,37 @@ test.describe('flow: adaptive timeline reflow', () => {
         return out;
       });
       expect(collisions).toEqual([]);
+
+      // No stem runs through another event's label on its way to its own.
+      const crossings = await page.evaluate(() => {
+        const out: string[] = [];
+        for (const el of document.querySelectorAll('.atl-track')) {
+          const nodes = [...el.querySelectorAll('.atl-node')];
+          for (const a of nodes) {
+            const s = a.querySelector('.atl-stem')!.getBoundingClientRect();
+            if (s.height === 0) continue;
+            for (const b of nodes) {
+              if (a === b) continue;
+              const l = b.querySelector('.atl-label')!.getBoundingClientRect();
+              if (s.right > l.left && s.left < l.right && s.bottom > l.top && s.top < l.bottom)
+                out.push(`${a.textContent?.trim()} / ${b.textContent?.trim()}`);
+            }
+          }
+        }
+        return out;
+      });
+      expect(crossings).toEqual([]);
+
+      // Every event is a link, and an in-page one has somewhere to land.
+      const dead = await page.evaluate(() =>
+        [...document.querySelectorAll('.atl-node')]
+          .filter((n) => {
+            const href = n.getAttribute('href');
+            return !href || (href[0] === '#' && !document.getElementById(href.slice(1)));
+          })
+          .map((n) => n.textContent?.trim()),
+      );
+      expect(dead).toEqual([]);
     });
   }
 });
@@ -708,6 +741,28 @@ test.describe('flow: phone chrome', () => {
       }),
     );
     await expect(back).toBeHidden();
+  });
+});
+
+test.describe('flow: timeline events that leave the timeline', () => {
+  test('a followed event offers a way back, whichever way the jump went', async ({ page }) => {
+    await page.goto('/essays/venice-sicily/');
+    const back = page.getByRole('button', { name: 'Back to the timeline' });
+    const sicily = page.locator('.atl').nth(1);
+    await expect(back).toHaveCount(0);
+
+    for (const [href, arrow] of [
+      ['#map-spannocchi', '↓'],
+      ['#note-negro', '↑'],
+    ] as const) {
+      await sicily.locator(`a.atl-node[href="${href}"] .atl-name`).click();
+      await expect(page.locator(href)).toBeInViewport();
+      await expect(back).toHaveCount(1);
+      await expect(back).toContainText(arrow);
+      await back.click();
+      await expect(sicily.locator('.atl-track')).toBeInViewport();
+      await expect(back).toHaveCount(0);
+    }
   });
 });
 

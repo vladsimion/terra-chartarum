@@ -4,24 +4,35 @@
  *
  * Non-linearly compressed timeline for point events, reusing the atlas's
  * square-root compression so ancient centuries don't crush the recent past.
- * Static HTML/CSS. Events with an `href` become focusable links. The only
- * script is the optional "back to the timeline" button (`returnLabel`), for
- * timelines whose stones jump the reader down the page.
+ * Static HTML/CSS. Every event is a link (`href`) or says why it is not
+ * (`unlinked`); `npm run editorial:validate` refuses one that does neither. In
+ * order of preference a link opens the map's collection record, the passage of
+ * the essay about it (`#map-...`), or the essay's sourced note (`#note-...`).
+ *
+ * The only script is the "back to the timeline" button, for timelines whose
+ * events jump the reader elsewhere on the page.
  *
  * Two layouts, chosen by the figure's own width (a container query, so it
  * follows the column rather than the viewport):
  * - wide (≥ 48rem): a horizontal axis. Labels are packed into lanes above and
  *   below it at build time, so close events (1300 / 1311, 1700 / 1716 / 1771)
- *   step out to a further lane on a stem instead of printing over each other.
+ *   step out to a further lane on a stem instead of printing over each other,
+ *   and no stem runs through another event's label (src/lib/timeline-layout.ts).
  *   They used to alternate one row above / one below, which only separated
  *   neighbours, not clusters of three or more.
  * - narrow: a vertical list down a rule, one event per row, spaced by the same
  *   square-root scale. Thirteen labels cannot share one 300px line legibly.
  */
+import { BAND_PX, packLabels } from '../../lib/timeline-layout';
+
 interface Event {
   year: number;
   label: string;
   href?: string;
+  /** What the link opens, for the tooltip, when the label does not name it. */
+  opens?: string;
+  /** Why this event has no link. Required when `href` is missing. */
+  unlinked?: string;
   accent?: string;
 }
 
@@ -35,12 +46,16 @@ interface Props {
   /**
    * Short visible label for a floating "back to the timeline" button, e.g.
    * "Timeline". It shows once the timeline has scrolled off the top while the
-   * reader is still inside the timeline's section. Leave it out for no button.
+   * reader is still inside the timeline's section. When the events point outside
+   * that section, it shows instead once the reader has followed one. Defaults to
+   * "Timeline" if any event links within the page.
    */
   returnLabel?: string;
 }
 
-const { events, from, to, compress = true, ticks, caption, returnLabel } = Astro.props;
+const { events, from, to, compress = true, ticks, caption } = Astro.props;
+const returnLabel =
+  Astro.props.returnLabel ?? (events.some((e) => e.href?.startsWith('#')) ? 'Timeline' : undefined);
 
 const sorted = [...events].sort((a, b) => a.year - b.year);
 const minY = from ?? Math.min(...sorted.map((e) => e.year));
@@ -58,37 +73,49 @@ const fmt = (y: number) => (y < 0 ? `${Math.abs(y)} BC` : `AD ${y}`);
 const tickYears = ticks ?? [minY, maxY];
 
 /*
- * Lane packing for the wide layout, done once at build time against the
- * narrowest band the wide layout can have (48rem container less the 1.5rem
- * gutters = 720px): positions are percentages, so labels only move further
- * apart as the band grows, and a packing that holds at 720px holds above it.
- * Widths are estimated from the label text (names are kept on one line in this
- * layout). 10.5px a character is above the widest measured average for the
+ * Where a link goes. The marks and their key are shown only where a reader
+ * could not guess: in a timeline that mixes destinations, or links to notes.
+ */
+const KINDS = {
+  record: { mark: '↗', key: 'collection record', action: 'Opens the collection record' },
+  passage: { mark: '¶', key: 'passage in this essay', action: 'Goes to the passage in this essay' },
+  note: { mark: '†', key: 'note with its source', action: 'Goes to the note with its source' },
+} as const;
+type Kind = keyof typeof KINDS;
+const kindOf = (href?: string): Kind | undefined =>
+  href?.startsWith('/collection/')
+    ? 'record'
+    : href?.startsWith('#note-')
+      ? 'note'
+      : href?.startsWith('#')
+        ? 'passage'
+        : undefined;
+const used = (Object.keys(KINDS) as Kind[]).filter((k) => sorted.some((e) => kindOf(e.href) === k));
+const marked = used.length > 1 || used.includes('note');
+
+const tooltip = (e: Event) => {
+  const kind = kindOf(e.href);
+  const name = `${e.label} (${fmt(e.year)})`;
+  return kind ? `${name}. ${KINDS[kind].action}${e.opens ? `: ${e.opens}` : ''}` : name;
+};
+
+/*
+ * Label widths are estimated from the text (names are kept on one line in the
+ * wide layout). 10.5px a character is above the widest measured average for the
  * display face at this size, so the estimate errs wide.
  */
-const BAND_PX = 720;
 const CHAR_PX = 10.5;
 const LABEL_PAD_PX = 12;
-const GAP_PX = 10;
-const LANE_ORDER = [0, 1, 2, 3, 4, 5].flatMap((k) => [
-  { side: 'above' as const, lane: k },
-  { side: 'below' as const, lane: k },
-]);
-const placed: Record<string, Array<[number, number]>> = {};
-const layout = sorted.map((e) => {
-  const p = pos(e.year) / 100;
-  const chars = Math.max(e.label.length, fmt(e.year).length * 0.8);
-  const w = Math.min(chars * CHAR_PX + LABEL_PAD_PX, BAND_PX);
-  // Same anchoring as the CSS: the label's left edge sits at p*B - p*W.
-  const left = p * BAND_PX - p * w;
-  const right = left + w;
-  const slot =
-    LANE_ORDER.find(({ side, lane }) =>
-      (placed[`${side}${lane}`] ?? []).every(([l, r]) => right + GAP_PX <= l || left >= r + GAP_PX),
-    ) ?? LANE_ORDER[LANE_ORDER.length - 1];
-  (placed[`${slot.side}${slot.lane}`] ??= []).push([left, right]);
-  return { ...slot, p: pos(e.year) };
-});
+const MARK_CHARS = 2;
+const layout = packLabels(
+  sorted.map((e) => {
+    const chars = Math.max(
+      e.label.length + (marked && kindOf(e.href) ? MARK_CHARS : 0),
+      fmt(e.year).length * 0.8,
+    );
+    return { p: pos(e.year) / 100, width: Math.min(chars * CHAR_PX + LABEL_PAD_PX, BAND_PX) };
+  }),
+).map((slot, i) => ({ ...slot, p: pos(sorted[i]!.year) }));
 const lanesAbove = Math.max(0, ...layout.filter((l) => l.side === 'above').map((l) => l.lane + 1));
 const lanesBelow = Math.max(0, ...layout.filter((l) => l.side === 'below').map((l) => l.lane + 1));
 
@@ -112,24 +139,33 @@ const listGap = (i: number) =>
       </div>
       {
         sorted.map((e, i) => {
-          const { side, lane, p } = layout[i]!;
-          const style = `--p:${p}%; --anchor:-${p}%; --lane:${lane}; --list-gap:${listGap(i)}rem; --accent:${e.accent ?? 'var(--gold)'}`;
+          const { side, lane, anchor, p } = layout[i]!;
+          const kind = kindOf(e.href);
+          const align = anchor === 0 ? 'left' : anchor === 1 ? 'right' : 'center';
+          const style = `--p:${p}%; --anchor:-${anchor * 100}%; --align:${align}; --lane:${lane}; --list-gap:${listGap(i)}rem; --accent:${e.accent ?? 'var(--gold)'}`;
           const inner = (
             <>
               <span class={`atl-stem ${side}`} aria-hidden="true" />
               <span class="atl-dot" />
               <span class={`atl-label ${side}`}>
                 <span class="atl-year">{fmt(e.year)}</span>
-                <span class="atl-name">{e.label}</span>
+                <span class="atl-name">
+                  {e.label}
+                  {marked && kind && (
+                    <span class="atl-mark" aria-hidden="true">
+                      {KINDS[kind].mark}
+                    </span>
+                  )}
+                </span>
               </span>
             </>
           );
           return e.href ? (
-            <a class="atl-node" style={style} href={e.href} title={`${e.label} (${fmt(e.year)})`}>
+            <a class="atl-node" style={style} href={e.href} title={tooltip(e)}>
               {inner}
             </a>
           ) : (
-            <span class="atl-node" style={style} title={`${e.label} (${fmt(e.year)})`}>
+            <span class="atl-node" style={style} title={tooltip(e)}>
               {inner}
             </span>
           );
@@ -137,6 +173,20 @@ const listGap = (i: number) =>
       }
     </div>
   </div>
+  {
+    marked && (
+      <p class="atl-key">
+        {used.map((k) => (
+          <span>
+            <span class="atl-mark" aria-hidden="true">
+              {KINDS[k].mark}
+            </span>{' '}
+            {KINDS[k].key}
+          </span>
+        ))}
+      </p>
+    )
+  }
   {caption && <figcaption>{caption}</figcaption>}
   {
     returnLabel && (
@@ -147,7 +197,9 @@ const listGap = (i: number) =>
         aria-label={`Back to the ${returnLabel.toLowerCase()}`}
         hidden
       >
-        <span aria-hidden="true">↑</span>
+        <span aria-hidden="true" data-atl-arrow>
+          ↑
+        </span>
         {returnLabel}
       </button>
     )
@@ -158,17 +210,30 @@ const listGap = (i: number) =>
   import { prefersReducedMotion } from '../../lib/scrollytelling';
 
   /*
-   * "Back to the timeline". Each stone links down to its stela, so a reader
-   * who follows one lands far below the figure. The button shows while the
-   * timeline is off the top of the screen and the reader is still in the
-   * timeline's own section (the stelae it indexes); outside it, it hides.
+   * "Back to the timeline". An event that links within the page lands the
+   * reader far from the figure. Two cases:
+   * - the timeline indexes its own section (dacia's stones and stelae): the
+   *   button shows while the timeline is off the top of the screen and the
+   *   reader is still in that section;
+   * - its events point elsewhere in the essay, above or below: the button shows
+   *   once one is followed, until the timeline is back on screen. Only the last
+   *   timeline followed shows one, since they share a place on the screen.
    */
+  let followed: HTMLElement | null = null;
+
   function bindReturn(figure: HTMLElement) {
     const button = figure.querySelector<HTMLButtonElement>('[data-atl-return]');
     if (!button || figure.dataset.atlReturnReady) return;
     figure.dataset.atlReturnReady = '1';
     const track = figure.querySelector<HTMLElement>('.atl-track') ?? figure;
-    const scope = figure.closest<HTMLElement>('section') ?? figure.parentElement ?? figure;
+    const section = figure.closest<HTMLElement>('section');
+
+    const arrow = button.querySelector<HTMLElement>('[data-atl-arrow]');
+    const links = [...figure.querySelectorAll<HTMLAnchorElement>('a.atl-node[href^="#"]')];
+    const indexesSection = links.some((a) => {
+      const target = document.getElementById(a.getAttribute('href')!.slice(1));
+      return target !== null && section?.contains(target);
+    });
 
     let queued = false;
     const update = () => {
@@ -178,8 +243,15 @@ const listGap = (i: number) =>
           getComputedStyle(document.documentElement).getPropertyValue('--essay-chrome-h'),
         ) || 0;
       const t = track.getBoundingClientRect();
-      const sc = scope.getBoundingClientRect();
-      button.hidden = !(t.bottom < chrome && sc.bottom > window.innerHeight * 0.4);
+      const above = t.bottom < chrome;
+      const below = t.top > window.innerHeight;
+      if (section && indexesSection) {
+        const sc = section.getBoundingClientRect();
+        button.hidden = !(above && sc.bottom > window.innerHeight * 0.4);
+      } else {
+        button.hidden = !(followed === figure && (above || below));
+      }
+      if (arrow) arrow.textContent = below ? '↓' : '↑';
     };
     const onScroll = () => {
       if (!figure.isConnected) {
@@ -195,6 +267,15 @@ const listGap = (i: number) =>
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll, { passive: true });
     update();
+
+    for (const link of links) {
+      link.addEventListener('click', () => {
+        followed = figure;
+        // The jump scrolls, which redraws every timeline's button; a target
+        // already on screen does not, so redraw here as well.
+        onScroll();
+      });
+    }
 
     button.addEventListener('click', () => {
       track.scrollIntoView({
@@ -376,7 +457,7 @@ const listGap = (i: number) =>
       width: max-content;
       display: grid;
       gap: 0.1rem;
-      text-align: center;
+      text-align: var(--align, center);
       padding: 0 0.2rem;
       background: var(--panel);
     }
@@ -394,6 +475,10 @@ const listGap = (i: number) =>
     }
   }
 
+  /* Two close dots overlap; the one in use comes to the front. */
+  a.atl-node:is(:hover, :focus-visible) {
+    z-index: 1;
+  }
   a.atl-node:hover .atl-dot,
   a.atl-node:focus-visible .atl-dot {
     transform: translate(-50%, -50%) scale(1.4);
@@ -412,6 +497,19 @@ const listGap = (i: number) =>
   a.atl-node:hover .atl-name,
   a.atl-node:focus-visible .atl-name {
     text-decoration-color: var(--accent);
+  }
+  .atl-mark {
+    font-family: var(--font-mono);
+    font-size: 0.75em;
+    color: var(--accent, var(--gold));
+  }
+  .atl-key {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.2rem 1.4rem;
+    margin: 0.7rem 0 0;
+    font-size: var(--step--1);
+    color: var(--ink-muted);
   }
   .atl-track {
     /* The return button lands the timeline below the pinned header + bar. */

@@ -18,6 +18,11 @@ const text = z.string().trim().min(1);
 
 export const NoteSchema = z
   .object({
+    /** Names the note's anchor, `#note-<id>`, so a timeline event can link to it. */
+    id: z
+      .string()
+      .regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/)
+      .optional(),
     claim: text,
     source: text,
     /** Where in the source: a page, folio, sheet, segment or shelfmark. */

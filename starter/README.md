@@ -100,13 +100,18 @@ deliberately deferred (ATLAS-401 spike); these need no runtime.
 <AdaptiveTimeline
   ticks={[1500, 1700, 1850, 2024]}
   events={[
-    { year: 1507, label: 'Waldseemüller world map', href: '/essays/...' },
-    { year: 1569, label: 'Mercator projection' },
+    { year: 1507, label: 'Waldseemüller world map', href: '/collection/waldseemuller/' },
+    { year: 1569, label: 'Mercator projection', href: '#note-mercator' },
   ]}
 />
 ```
 
-- `events: { year, label, href?, accent? }[]`
+- `events: { year, label, href?, opens?, unlinked?, accent? }[]`
+- Link every event. In order of preference: the map's record (`/collection/<id>/`), the
+  passage about it (`#map-<name>`, with `<span id="map-<name>"></span>` at the start of the
+  passage), or the sourced note (`#note-<id>`, from the `id` of a frontmatter note). If
+  there is nothing to point to, say why in `unlinked`. `npm run editorial:validate` checks.
+- `opens` names what the link leads to, for the tooltip, when the label does not.
 - `compress` (default true) applies the shared square-root time scale.
 - `from`/`to`/`ticks` optional.
 

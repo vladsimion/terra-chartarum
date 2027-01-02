@@ -33,13 +33,18 @@ const readable = (value: string) => value.replaceAll('_', ' ');
   </div>
   <p class="hse-timeline__status" aria-live="polite">Showing all {events.length} events.</p>
 
+  {
+    /* The points repeat the links of the list below for a mouse, so they stay out of the tab order. */
+  }
   <div class="hse-timeline__track" aria-hidden="true">
     <span class="hse-timeline__axis"></span>
     <span class="hse-timeline__bound hse-timeline__bound--from">{from}</span>
     <span class="hse-timeline__bound hse-timeline__bound--to">{to}</span>
     {
       events.map((event, index) => (
-        <span
+        <a
+          href={toHanseaticEventAtlasHref(event)}
+          tabindex="-1"
           class:list={['hse-timeline__point', index % 2 === 0 ? 'is-above' : 'is-below']}
           data-event-point={event.id}
           data-event-type={event.event_type}
@@ -204,6 +209,15 @@ const readable = (value: string) => value.replaceAll('_', ' ');
     border-radius: 50%;
     background: var(--surface);
     transform: translate(-50%, -50%);
+  }
+  /* A larger target than the dot it draws. */
+  .hse-timeline__point::after {
+    content: '';
+    position: absolute;
+    inset: -0.35rem;
+  }
+  .hse-timeline__point:hover {
+    background: #9fb8c1;
   }
   .hse-timeline__point.is-above {
     margin-top: -0.85rem;
