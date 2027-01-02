@@ -1,0 +1,40 @@
+# Drafted by AI from the sources cited here, 2 January 2027. No person has
+# checked it yet.
+id: ats-3-earth-1967
+releaseAt: '2027-01-02'
+room: earth
+secondaryRooms:
+  - map
+title: The whole Earth from ATS-3
+year: 1967
+essaySlug: the-shape-of-a-civilization
+region: Global
+coords: [-47, 0]
+blurb: A weather satellite's colour view of the whole Earth, five years before the Blue Marble.
+cartographer: NASA
+medium: Colour picture from a spin-scan camera on a satellite in geosynchronous orbit
+recordScope: object
+custody: institutional
+repository: NASA
+repositoryId: ATS III, 10 Nov 67, 153107Z
+bibliography:
+  - warnecke-sunderlin-1968
+uncertainties:
+  - field: provenance
+    question: The record names the picture by the time printed on its edge. It does not say where the original data or film is kept.
+    wouldResolve: The archive entry for this picture at NASA or at the University of Wisconsin, which ran the camera experiment.
+  - field: edition
+    question: The picture is often called the first colour photograph of the whole Earth. Another satellite, DODGE, is credited with a filtered colour picture earlier in 1967.
+    wouldResolve: A dated publication of the DODGE picture that says how its colour was made.
+relatedMapIds:
+  - blue-marble
+images:
+  - src: https://commons.wikimedia.org/wiki/Special:FilePath/ATSIII%2010NOV67%20153107.jpg?width=1256
+    alt: The whole Earth in colour against black, with South America at the centre, West Africa at the upper right and bands of white cloud over the oceans
+    credit: NASA, ATS-3, 10 November 1967, via Wikimedia Commons
+    license: Public domain
+tags:
+  - satellite
+  - photograph
+  - Earth
+  - weather

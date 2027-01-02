@@ -1,0 +1,38 @@
+# Drafted by AI from the sources cited here, 2 January 2027. No person has
+# checked it yet.
+id: catalan-atlas
+releaseAt: '2027-01-02'
+room: road
+secondaryRooms:
+  - theatre
+title: Catalan Atlas
+year: 1375
+essaySlug: the-shape-of-a-civilization
+region: Majorca
+coords: [2.65, 39.57]
+blurb: A Majorcan sea chart carried across Asia, with rulers, caravans and cities filling the land.
+cartographer: Abraham Cresques or his workshop (attributed)
+dimensions: Six panels, each 64.5 × 24.9 cm
+medium: Illuminated manuscript on parchment, six double leaves glued to five wooden boards and the inside covers
+provenance: In the library of Charles V of France by the inventory of 1380; also in the royal inventories of 1411, 1413 and 1424.
+custody: institutional
+repository: Bibliothèque nationale de France, Département des manuscrits
+repositoryId: Espagnol 30
+sourceUrl: https://catalogue.bnf.fr/ark:/12148/cb40670221g
+# Scan: https://gallica.bnf.fr/ark:/12148/btv1b55002481n. No image here: the
+# copy on Wikimedia Commons is of a twentieth-century reproduction.
+bibliography:
+  - campbell-1987
+uncertainties:
+  - field: date
+    question: The year 1375 is the one in the atlas's opening diagrams. That does not show that the whole atlas was finished in that year.
+    wouldResolve: A study of the manuscript that dates its making apart from the calendar.
+  - field: attribution
+    question: The atlas is unsigned. The Bibliothèque nationale de France attributes it to Abraham Cresques or his workshop.
+    wouldResolve: A document that names the maker of this manuscript.
+tags:
+  - atlas
+  - portolan
+  - Majorca
+  - Asia
+  - trade
