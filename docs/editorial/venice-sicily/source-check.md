@@ -232,6 +232,25 @@ Sent by the author. Read by AI, only in the parts named here. No person has conf
 
 **Also looked at:** _Mediterranea_ 59 has a review of Giuseppe Restifo's _Taormina_ (pp. 661-664), which does not bear on the essay. A search of issues 61, 63 and 64 found nothing on Spannocchi, Camiliani, Coronelli or Schmettau.
 
+## Cristoforo Sorte and the maps that Venice locked away, read 2 January 2027
+
+Sent by the author. Read by AI. No person has confirmed the pages. Nothing in the essay has been changed because of them.
+
+- Francesca Fiorani, "Cycles of Painted Maps in the Renaissance", in _The History of Cartography_, vol. 3, part 1 (Chicago: University of Chicago Press, 2007), ch. 32, pp. 804-830. Read: pp. 804-810, and a search of the rest. It does not mention Sicily.
+- Orietta Selva and Dragan Umek, ["Navigare et Regere"](https://doi.org/10.1007/978-981-96-8046-7_4), in _Early Modern Nautical Charts of the Adriatic Sea_ (2025), pp. 99-121. Read: pp. 99-118.
+- Austrian State Archives, [Sorte's map of Friuli](https://www.oesta.gv.at/veroeffentlichungen/archivale-des-monats/archivalie-des-monats-mai-2019.html), KA/KS, B VII a 167, drawn in 1590.
+- Museo Correr, [a past exhibition with Sorte's five maps](https://archivio-correr.visitmuve.it/en/mostre-en/archivio-mostre-en/the-ancient-image-of-territory/2011/10/4527/percorso-28/): two lent from Vienna, two from a private collection in Venice.
+
+**What they say.** In 1578 the Senate asked Sorte for a large map of the mainland state, to hang in its own hall. The plan was then dropped for security. Fiorani says that in 1582 he was told to make a smaller map, now lost, for a locked closet (pp. 809-810). Selva and Umek say that he was told to make five maps of the provinces, kept secretly in the palace (p. 101).
+
+**What does not agree.** One smaller map or five. Fiorani also cites Sansovino, in a book of 1581, for a "very large painting" in the small room, which is before the change that she dates to 1582.
+
+**What it means for the essay.**
+
+- "Cristoforo Sorte's maps of the mainland are cadastral through and through" looks wrong. These sources describe maps of whole provinces, with rivers, canals, lakes and bridges. None calls them cadastral.
+- The essay says that Venice's maps circulated openly. That holds for its sea charts. Its map of its own land was locked away, as Spannocchi's Sicily was. Both were commissioned in 1578.
+- This supports the argument in "Venice the landlord", with better evidence than the essay has now.
+
 ## Checks for the pictures
 
 | Question                                            | Result                                                                                                                                                                                                                                                                                                                              |
