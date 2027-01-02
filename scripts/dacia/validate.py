@@ -22,6 +22,7 @@ import hashlib
 import json
 import re
 import sys
+from collections import Counter
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
@@ -1793,6 +1794,7 @@ def validate_hiatus_timeline(errors: list[str]) -> None:
     }
     rows = _read("hiatus_timeline", errors)
     _check_unique(rows, "state_id", "hiatus-timeline", errors)
+    per_witness = Counter(row["witness_id"] for row in rows)
     for row in rows:
         state_id = row["state_id"]
         label = f"hiatus-timeline[{state_id}]"
@@ -1822,6 +1824,15 @@ def validate_hiatus_timeline(errors: list[str]) -> None:
             errors.append(f"{label}: confidence '{row['confidence']}' is not recognised")
         if not row["notes"]:
             errors.append(f"{label}: notes are required")
+
+        # A family split by work needs every row to say which work it is.
+        work_fields = [row["work"], row["work_citation"], row["work_url"]]
+        if any(work_fields) != all(work_fields):
+            errors.append(f"{label}: work, work_citation and work_url go together")
+        if row["work_url"]:
+            _check_https(row["work_url"], label, "work_url", errors)
+        if per_witness[row["witness_id"]] > 1 and not row["work"]:
+            errors.append(f"{label}: a family with several rows must name each work")
 
         # A textual omission only becomes evidence after both scope and state
         # have been reviewed. Other classes may record workflow blockers.

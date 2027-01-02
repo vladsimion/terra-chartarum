@@ -130,6 +130,14 @@ test('the Hiatus filters work from the keyboard and never call a gap silence', a
   await expect(figure.locator('#hs-charters')).toBeHidden();
   await page.keyboard.press('Space');
 
+  // Four chronicles, one group: splitting the rows must not add to the count.
+  const chronicles = figure.getByRole('checkbox', { name: 'Chronicles' });
+  await expect(chronicles).toHaveCount(1);
+  await chronicles.uncheck();
+  await expect(status).toContainText('4 source groups shown');
+  await expect(figure.locator('details[data-family="chronicle"]:visible')).toHaveCount(0);
+  await chronicles.check();
+
   await figure.getByLabel('Kind of gap').selectOption('not_asked');
   await expect(status).toContainText('1 source group shown');
   await expect(figure.locator('#hs-fiscal')).toBeVisible();
@@ -155,7 +163,7 @@ test.describe('the Hiatus timeline without script', () => {
   test('shows every bar and panel and no dead controls', async ({ page }) => {
     await page.goto(HIATUS);
     await expect(page.locator('[data-hiatus-filters]')).toBeHidden();
-    await expect(page.locator('[data-hiatus] details')).toHaveCount(5);
-    await expect(page.locator('[data-hiatus] .chart .bar')).toHaveCount(5);
+    await expect(page.locator('[data-hiatus] details')).toHaveCount(8);
+    await expect(page.locator('[data-hiatus] .chart .bar')).toHaveCount(8);
   });
 });

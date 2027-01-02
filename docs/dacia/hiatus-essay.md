@@ -37,7 +37,7 @@ Only `not_named` may be solid. A test holds that rule. All six stay in the key, 
 | ---------------------------------------------------- | ------------------------------------------------------------------------------------------- |
 | Silence, irrelevance, loss and frame look different  | Done                                                                                        |
 | A missing map is never shown as missing evidence     | Done                                                                                        |
-| Filters and panels lead to **reviewed** records      | **Open.** They lead to records. All five are candidates, and each panel says so.            |
+| Filters and panels lead to **reviewed** records      | **Open.** They lead to records. All eight are candidates, and each panel says so.           |
 | Argument, rights, room and cross-links complete      | Drafted. There are no reproductions, so no image rights are needed. Approved by the author. |
 | Keyboard, reduced motion, mobile, Playwright and axe | Checked in the held build, in Chromium only                                                 |
 

@@ -33,6 +33,8 @@ export interface HiatusState {
   witnessCoverage: string;
   /** What may have been lost, left out of a catalogue or never digitised. */
   witnessSurvival: string;
+  /** Set when a family is read work by work; empty otherwise. */
+  work: string;
   witnessCitation: string;
   witnessRepository: string;
   witnessUrl: string;

@@ -53,7 +53,7 @@
     "papal_register"
   ],
   "span": {
-    "from": 1100,
+    "from": 1200,
     "to": 1619
   },
   "states": [
@@ -77,29 +77,100 @@
       "witnessReviewStatus": "candidate",
       "witnessSurvival": "Survival and digitisation are uneven by issuer, archive, period, and series; the online catalogue is not a complete proxy for the surviving diplomatic corpus.",
       "witnessTitle": "Diplomatic Archives (DL-DF), Charter Database",
-      "witnessUrl": "https://archives.hungaricana.hu/en/charters/132571/"
+      "witnessUrl": "https://archives.hungaricana.hu/en/charters/132571/",
+      "work": ""
     },
     {
       "absenceClass": "not_surveyed",
       "confidence": "low",
       "datePrecision": "year_range",
-      "locator": "Anonymus (Endlicher 1849, pp. 1-54; Juhasz 1932, MEK 19808), Simon of Keza (Endlicher 1849, from p. 83) and Thuroczy (Frankfurt 1600, pp. 9, 22, 31-32, 124); machine-searched, not yet reviewed",
-      "note": "First reading by AI, 28 December 2026: docs/dacia/hiatus-chronicles-inspection.md. It proposes named_elsewhere for Thuroczy. The class does not change until a named reviewer has read the passages.",
-      "periodFrom": 1100,
-      "periodTo": 1500,
+      "locator": "Endlicher 1849, pp. 1-54; also Juhasz 1932 (MEK 19808)",
+      "note": "No form of Dacia was found by machine search in either edition. This is not yet a reading to the end, so it is no silence. The date is the usual one, from general knowledge, not checked. First reading by AI, 28 December 2026 and 1 January 2027: docs/dacia/hiatus-chronicles-inspection.md. No person has checked it.",
+      "periodFrom": 1200,
+      "periodTo": 1210,
       "reviewStatus": "candidate",
       "scopeReviewed": false,
       "sourceFamily": "chronicle",
-      "stateId": "hs-chronicles",
-      "witnessCitation": "Gesta Hungarorum, MEK 19808; Johannes de Thurocz, Chronica Hungarorum (1488), MEK 10633",
+      "stateId": "hs-chronicle-anonymus",
+      "witnessCitation": "Anonymus, Gesta Hungarorum, in Endlicher, Rerum Hungaricarum monumenta Arpadiana (1849), pp. 1-54",
       "witnessCoverage": "Latin narrative works with Romanian or Hungarian historical geography, beginning with Gesta Hungarorum and Thuróczy's Chronica Hungarorum; passages and recensions must be sampled explicitly.",
       "witnessId": "hw-chronicles",
       "witnessQuestion": "How do narrative histories name Roman Dacia, the Danubian region, and the medieval polities treated as its successors?",
-      "witnessRepository": "National Széchényi Library, Hungarian Electronic Library",
+      "witnessRepository": "National Széchényi Library, Hungarian Electronic Library; Internet Archive",
       "witnessReviewStatus": "candidate",
       "witnessSurvival": "Late copies, editorial normalisation, variant recensions, and OCR or transcription quality can obscure wording; a searchable edition is not identical to a surviving witness.",
       "witnessTitle": "Gesta Hungarorum and Chronica Hungarorum",
-      "witnessUrl": "https://mek.oszk.hu/10600/10633/10633.htm"
+      "witnessUrl": "https://archive.org/details/rerumhungaricar00endlgoog",
+      "work": "Anonymus, Gesta Hungarorum"
+    },
+    {
+      "absenceClass": "not_surveyed",
+      "confidence": "low",
+      "datePrecision": "year_range",
+      "locator": "Endlicher 1849, pp. 60-82; passages on pp. 61 and 62",
+      "note": "Dacia stands on pp. 61 and 62, where it means Denmark. That is another country with the same name, so it does not count as a use of the name for these lands. The class is left open. The date is the usual one, from general knowledge, not checked. First reading by AI, 28 December 2026 and 1 January 2027: docs/dacia/hiatus-chronicles-inspection.md. No person has checked it.",
+      "periodFrom": 1200,
+      "periodTo": 1300,
+      "reviewStatus": "candidate",
+      "scopeReviewed": false,
+      "sourceFamily": "chronicle",
+      "stateId": "hs-chronicle-cronica-hungarorum",
+      "witnessCitation": "Cronica Hungarorum, in Endlicher, Rerum Hungaricarum monumenta Arpadiana (1849), pp. 60-82",
+      "witnessCoverage": "Latin narrative works with Romanian or Hungarian historical geography, beginning with Gesta Hungarorum and Thuróczy's Chronica Hungarorum; passages and recensions must be sampled explicitly.",
+      "witnessId": "hw-chronicles",
+      "witnessQuestion": "How do narrative histories name Roman Dacia, the Danubian region, and the medieval polities treated as its successors?",
+      "witnessRepository": "National Széchényi Library, Hungarian Electronic Library; Internet Archive",
+      "witnessReviewStatus": "candidate",
+      "witnessSurvival": "Late copies, editorial normalisation, variant recensions, and OCR or transcription quality can obscure wording; a searchable edition is not identical to a surviving witness.",
+      "witnessTitle": "Gesta Hungarorum and Chronica Hungarorum",
+      "witnessUrl": "https://archive.org/details/rerumhungaricar00endlgoog",
+      "work": "Cronica Hungarorum"
+    },
+    {
+      "absenceClass": "not_surveyed",
+      "confidence": "low",
+      "datePrecision": "year_range",
+      "locator": "Endlicher 1849, from p. 83",
+      "note": "No form of Dacia was found by machine search. This is not yet a reading to the end, so it is no silence. The date is the usual one, from general knowledge, not checked. First reading by AI, 28 December 2026 and 1 January 2027: docs/dacia/hiatus-chronicles-inspection.md. No person has checked it.",
+      "periodFrom": 1282,
+      "periodTo": 1285,
+      "reviewStatus": "candidate",
+      "scopeReviewed": false,
+      "sourceFamily": "chronicle",
+      "stateId": "hs-chronicle-keza",
+      "witnessCitation": "Simon of Kéza, Gesta, in Endlicher, Rerum Hungaricarum monumenta Arpadiana (1849), from p. 83",
+      "witnessCoverage": "Latin narrative works with Romanian or Hungarian historical geography, beginning with Gesta Hungarorum and Thuróczy's Chronica Hungarorum; passages and recensions must be sampled explicitly.",
+      "witnessId": "hw-chronicles",
+      "witnessQuestion": "How do narrative histories name Roman Dacia, the Danubian region, and the medieval polities treated as its successors?",
+      "witnessRepository": "National Széchényi Library, Hungarian Electronic Library; Internet Archive",
+      "witnessReviewStatus": "candidate",
+      "witnessSurvival": "Late copies, editorial normalisation, variant recensions, and OCR or transcription quality can obscure wording; a searchable edition is not identical to a surviving witness.",
+      "witnessTitle": "Gesta Hungarorum and Chronica Hungarorum",
+      "witnessUrl": "https://archive.org/details/rerumhungaricar00endlgoog",
+      "work": "Simon of Kéza, Gesta"
+    },
+    {
+      "absenceClass": "not_surveyed",
+      "confidence": "low",
+      "datePrecision": "exact_year",
+      "locator": "Frankfurt 1600, pp. 9, 13, 22, 31-32, 39 and 124",
+      "note": "Dacia and the Dacians are named on pp. 9 and 13, but the passages read on Transylvania and Wallachia use other names. The proposed class is named_elsewhere. The edition is a later print, not the text of 1488. First reading by AI, 28 December 2026 and 1 January 2027: docs/dacia/hiatus-chronicles-inspection.md. No person has checked it.",
+      "periodFrom": 1488,
+      "periodTo": 1488,
+      "reviewStatus": "candidate",
+      "scopeReviewed": false,
+      "sourceFamily": "chronicle",
+      "stateId": "hs-chronicle-thuroczy",
+      "witnessCitation": "Johannes de Thurocz, Chronica Hungarorum (1488), in Rerum Hungaricarum scriptores varii (Frankfurt, 1600)",
+      "witnessCoverage": "Latin narrative works with Romanian or Hungarian historical geography, beginning with Gesta Hungarorum and Thuróczy's Chronica Hungarorum; passages and recensions must be sampled explicitly.",
+      "witnessId": "hw-chronicles",
+      "witnessQuestion": "How do narrative histories name Roman Dacia, the Danubian region, and the medieval polities treated as its successors?",
+      "witnessRepository": "National Széchényi Library, Hungarian Electronic Library; Internet Archive",
+      "witnessReviewStatus": "candidate",
+      "witnessSurvival": "Late copies, editorial normalisation, variant recensions, and OCR or transcription quality can obscure wording; a searchable edition is not identical to a surviving witness.",
+      "witnessTitle": "Gesta Hungarorum and Chronica Hungarorum",
+      "witnessUrl": "https://archive.org/details/bub_gb_Isyut8pKWeIC",
+      "work": "Thuróczy, Chronica Hungarorum"
     },
     {
       "absenceClass": "not_asked",
@@ -121,7 +192,8 @@
       "witnessReviewStatus": "candidate",
       "witnessSurvival": "Only a subset is digitised; fiscal purpose, cataloguing level, language, and coverage vary. Surviving enumeration cannot be generalized beyond the register's stated fiscal scope.",
       "witnessTitle": "Ottoman tax registers (defters) in the Hungarian National Archives",
-      "witnessUrl": "https://www.archivesportaleurope.net/blog/collection-of-ottoman-censuses-on-the-website-of-the-hungarian-national-archives/"
+      "witnessUrl": "https://www.archivesportaleurope.net/blog/collection-of-ottoman-censuses-on-the-website-of-the-hungarian-national-archives/",
+      "work": ""
     },
     {
       "absenceClass": "not_surveyed",
@@ -143,7 +215,8 @@
       "witnessReviewStatus": "candidate",
       "witnessSurvival": "The surviving corpus is edition-mediated and represents one notary, place, and year; archival unit and act-level survival must be checked before any absence claim.",
       "witnessTitle": "Actes de Kilia du notaire Antonio di Ponzo, 1360",
-      "witnessUrl": "https://doi.org/10.1515/9783112319680"
+      "witnessUrl": "https://doi.org/10.1515/9783112319680",
+      "work": ""
     },
     {
       "absenceClass": "not_surveyed",
@@ -165,7 +238,8 @@
       "witnessReviewStatus": "candidate",
       "witnessSurvival": "The series is vast, selectively digitised, and mediated by calendars and editions; non-survival, non-digitisation, and non-selection are distinct from textual silence.",
       "witnessTitle": "Registra Vaticana and related papal register series",
-      "witnessUrl": "https://digi.vatlib.it/mss/?ling=en"
+      "witnessUrl": "https://digi.vatlib.it/mss/?ling=en",
+      "work": ""
     }
   ],
   "trench": "ccd-b"

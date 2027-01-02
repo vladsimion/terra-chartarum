@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "frozenOn": "2026-12-28",
+  "frozenOn": "2027-01-02",
   "packages": {
     "hiatus_absence_classes": {
       "ticket": "KAN-349",
@@ -19,15 +19,18 @@
     "hiatus_timeline": {
       "ticket": "KAN-349",
       "path": "reference/hiatus-timeline.csv",
-      "recordCount": 5,
+      "recordCount": 8,
       "recordIds": [
         "hs-charters",
-        "hs-chronicles",
+        "hs-chronicle-anonymus",
+        "hs-chronicle-cronica-hungarorum",
+        "hs-chronicle-keza",
+        "hs-chronicle-thuroczy",
         "hs-papal-registers",
         "hs-notarial",
         "hs-fiscal"
       ],
-      "sha256": "1d861d31c011c4bf179b93cc5d7f2fe16ff46f4911fa7c372e96642bb2d79e8e"
+      "sha256": "c7c9ecd67e00602bddc0171137b496b7ca59d43060af8cf97157b5bec94f151d"
     },
     "carta_rubra_sources": {
       "ticket": "KAN-354",

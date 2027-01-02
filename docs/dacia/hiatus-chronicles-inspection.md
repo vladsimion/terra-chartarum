@@ -2,17 +2,20 @@
 
 First reading for the `hw-chronicles` family (KAN-349), made so that the
 author's review is a check and not a hunt. Read by AI on 28 December 2026, and
-continued on 1 January 2027. **No person has checked it and nothing is promoted:** `hs-chronicles` stays
-`candidate` and `not_surveyed`.
+continued on 1 January 2027. **No person has checked it and nothing is promoted:** the four
+`hs-chronicle-` rows stay `candidate` and `not_surveyed`.
 
 ## The question
 
 When these Latin histories name Transylvania and the land south of the
 Carpathians, do they call them _Dacia_?
 
-## The recorded edition of Thuróczy cannot answer it
+## The edition of Thuróczy
 
-The witness row cites MEK 10633 for Thuróczy. That file is **László Geréb's
+On 2 January 2027 Vlad Simion chose to cite the Frankfurt print of 1600 [^f]. It is a later print, not the text of 1488.
+The passages should be checked against a modern critical edition before the essay relies on them.
+
+The witness row used to cite MEK 10633. That file is **László Geréb's
 Hungarian translation** (Magyar Helikon, 1957), and it begins with the
 coronation of Queen Mary. It has neither the Latin words nor the early
 chapters. The reading below uses Latin editions instead.
@@ -105,8 +108,9 @@ there.
 
 - [ ] Read the six passages, and Thuróczy pp. 31-32, 39 and 124, on the page.
 - [ ] Confirm the chapters read through above. Thuróczy has not been read from end to end.
-- [ ] Choose the edition of Thuróczy to cite. The source record
-      `src-gesta-thuroczy-chronicles` still names MEK 10633 as his _Chronica_.
-- [ ] Decide whether `hs-chronicles` becomes one row per work, and give each its class.
+- [x] Choose the edition of Thuróczy to cite: the Frankfurt print of 1600 (2 January 2027).
+- [x] Decide whether `hs-chronicles` becomes one row per work: yes, four rows that count as one source group (2 January 2027).
+- [ ] Check the Thuróczy passages against a modern critical edition.
+- [ ] Give each row its class, after the reading.
 - [ ] Then change the sentence in the _Hiatus_ essay that says four of five groups
       are not read. It is right until this review is done.

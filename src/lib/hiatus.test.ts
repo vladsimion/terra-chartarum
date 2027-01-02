@@ -115,6 +115,13 @@ describe('Hiatus timeline display (KAN-350)', () => {
     expect(solid.map(([name]) => name)).toEqual(['not_named']);
   });
 
+  it('reads the chronicles work by work and names each one', () => {
+    const chronicles = filterHiatusStates({ sourceFamilies: ['chronicle'] });
+    expect(new Set(chronicles.map((state) => state.work)).size).toBe(4);
+    expect(chronicles.every((state) => state.work !== '')).toBe(true);
+    expect(getHiatusSourceFamilies()).toHaveLength(5);
+  });
+
   it('gives every bar a name and a source to open', () => {
     for (const state of getHiatusStates()) {
       expect(HIATUS_FAMILY_LABELS[state.sourceFamily]).toBeTruthy();
