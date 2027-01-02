@@ -307,6 +307,24 @@ const RAW: unknown[] = [
       'UNESCO World Heritage Centre. “Bryggen.” World Heritage List no. 59, statement of Outstanding Universal Value.',
     url: 'https://whc.unesco.org/en/list/59',
   },
+  {
+    id: 'yee-1994-reinterpreting',
+    author: 'Yee, Cordell D. K.',
+    year: 1994,
+    title: 'Reinterpreting Traditional Chinese Geographical Maps',
+    citation:
+      'Yee, Cordell D. K. “Reinterpreting Traditional Chinese Geographical Maps.” In The History of Cartography, vol. 2, book 2, 35–70. Chicago: University of Chicago Press, 1994.',
+    url: 'https://press.uchicago.edu/books/HOC/HOC_V2_B2/HOC_VOLUME2_Book2_chapter3.pdf',
+  },
+  {
+    id: 'warnecke-sunderlin-1968',
+    author: 'Warnecke, Guenter; Sunderlin, Wendell S.',
+    year: 1968,
+    title: 'The First Color Picture of the Earth Taken from the ATS-3 Satellite',
+    citation:
+      'Warnecke, Guenter and Wendell S. Sunderlin. “The First Color Picture of the Earth Taken from the ATS-3 Satellite.” Bulletin of the American Meteorological Society 49, no. 2 (1968): 75–83.',
+    url: 'https://bin.ssec.wisc.edu/ABI/misc/BAMS_1968_073_OCR.pdf',
+  },
 ];
 
 export const BIBLIOGRAPHY: BibEntry[] = RAW.map((b) => BibEntrySchema.parse(b));

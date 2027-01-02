@@ -43,8 +43,24 @@ sections:
     room: earth
     secondaryRooms: [archive]
 publishedAt: '2026-07-29'
-updatedAt: '2026-07-29'
+updatedAt: '2027-01-02'
 releaseAt: '2026-07-29'
+notes:
+  - claim: 'The Yu Ji Tu was engraved on stone in 1136, from a map probably drawn somewhat earlier'
+    source: 'Yee, "Reinterpreting Traditional Chinese Geographical Maps", in The History of Cartography, vol. 2, book 2 (1994)'
+    locator: 'pp. 47-48, fig. 3.14'
+    url: https://press.uchicago.edu/books/HOC/HOC_V2_B2/HOC_VOLUME2_Book2_chapter3.pdf
+    confidence: secure
+  - claim: 'The Bibliothèque nationale de France dates the Catalan Atlas to 1375, the date in its opening diagrams, and attributes it to Abraham Cresques or his workshop'
+    source: 'Bibliothèque nationale de France, catalogue record for the Catalan Atlas'
+    locator: 'Département des manuscrits, Espagnol 30'
+    url: https://catalogue.bnf.fr/ark:/12148/cb40670221g
+    confidence: probable
+  - claim: 'The ATS-3 satellite took a colour picture of the whole Earth on 10 November 1967'
+    source: 'Warnecke and Sunderlin, "The first color picture of the Earth taken from the ATS-3 satellite", Bulletin of the American Meteorological Society 49, no. 2 (1968)'
+    locator: 'pp. 75-83'
+    url: https://bin.ssec.wisc.edu/ABI/misc/BAMS_1968_073_OCR.pdf
+    confidence: secure
 metaScores:
   measure: 0.72
   witness: 0.78
@@ -113,18 +129,18 @@ satellite photograph each make a different civilisation visible.
   ticks={[-600, 0, 1000, 1500, 2000]}
   caption="Artifact and publication dates, not a progress scale. Each item defines a different spatial object."
   events={[
-    { year: -600, label: 'Babylonian World Map' },
-    { year: 300, label: 'Peutinger tradition' },
-    { year: 1137, label: 'Yu Ji Tu' },
-    { year: 1375, label: 'Catalan Atlas' },
-    { year: 1570, label: 'Ortelius Theatrum' },
-    { year: 1967, label: 'Earth from space' },
+    { year: -600, label: 'Babylonian World Map', href: '/collection/babylonian/' },
+    { year: 300, label: 'Peutinger tradition', href: '/collection/peutinger/' },
+    { year: 1136, label: 'Yu Ji Tu', href: '/collection/yu-ji-tu/' },
+    { year: 1375, label: 'Catalan Atlas', href: '/collection/catalan-atlas/' },
+    { year: 1570, label: 'Ortelius Theatrum', href: '/collection/ortelius/' },
+    { year: 1967, label: 'Earth from space', href: '/collection/ats-3-earth-1967/' },
   ]}
 />
 
 The Babylonian tablet gathers the world around a known centre and an encircling
 water. The Tabula Peutingeriana stretches routes until connection dominates
-geographic proportion. The 1137 _Yu Ji Tu_ coordinates rivers and coastlines on
+geographic proportion. The 1136 _Yu Ji Tu_ coordinates rivers and coastlines on
 a gridded stone surface. Ortelius binds many regional authorities into the
 format of a modern atlas. The first whole-Earth satellite photographs make
 atmosphere, cloud and ocean newly visible while political boundaries vanish.

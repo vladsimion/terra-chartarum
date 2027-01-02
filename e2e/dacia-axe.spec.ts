@@ -65,7 +65,7 @@ test.describe('native essay: Terra Sigillata', () => {
   });
 
   test('an essay without the apparatus renders none of it', async ({ page }) => {
-    await page.goto('/essays/venice-sicily/');
+    await page.goto('/essays/maps-that-age/');
     await expect(page.locator('article.native-essay')).toBeVisible();
     await expect(page.locator('.essay-thesis, .essay-apparatus')).toHaveCount(0);
   });

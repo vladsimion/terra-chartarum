@@ -1,0 +1,35 @@
+# Drafted by AI from the sources cited here, 2 January 2027. No person has
+# checked it yet.
+id: yu-ji-tu
+releaseAt: '2027-01-02'
+room: earth
+secondaryRooms:
+  - map
+title: Yu Ji Tu (Map of the Tracks of Yu)
+year: 1136
+essaySlug: the-shape-of-a-civilization
+region: China
+coords: [108.95, 34.25]
+blurb: Rivers and coasts of China cut in stone over a square grid, each square standing for 100 li.
+dimensions: 80 × 79 cm
+medium: Map engraved on stone; known also from rubbings on paper
+# This record is the stone, not a rubbing of it. Yee calls the holder the
+# Shaanxi Provincial Museum; the stone is now in the Forest of Stone Steles.
+recordScope: object
+custody: institutional
+repository: Forest of Stone Steles Museum, Xi'an
+# The Library of Congress holds a rubbing: https://www.loc.gov/item/gm71005080/
+bibliography:
+  - yee-1994-reinterpreting
+uncertainties:
+  - field: date
+    question: The stone was engraved in 1136, but the map on it was probably drawn somewhat earlier. Some descriptions date the engraving to 1137.
+    wouldResolve: A published reading of the dated inscription on the stone, with its month converted to the Western calendar.
+  - field: attribution
+    question: The maker is unknown. One scholar has linked the map to Shen Kuo, who died in 1095.
+    wouldResolve: Evidence that connects the map on the stone with the map of the empire that Shen Kuo compiled.
+tags:
+  - China
+  - stone
+  - grid
+  - rivers
