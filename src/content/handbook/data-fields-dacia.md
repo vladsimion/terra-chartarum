@@ -13,6 +13,8 @@ relatedLayerIds:
   - dacia-attestations-research
   - dacia-roman-sites
   - dacia-roman-network
+  - dacia-limes-sites
+  - dacia-limes-lines
   - dacia-principalities
   - dacia-josephinian-sheets
   - dacia-treaty-frontiers
@@ -71,6 +73,15 @@ so, rather than letting the confidence of the fact lend itself to the line.
 These drive dash pattern and line width as well as colour, so the distinction
 survives for readers who do not see the hues. A proposal reads thin and dotted;
 a treaty line solid and heavy.
+
+## Sector and position, on the frontier layers
+
+`sector` names the frontier: `porolissensis`, `alutanus` or `transalutanus`.
+
+| Value      | What it means                                       |
+| ---------- | --------------------------------------------------- |
+| `on_line`  | The site is one the frontier line is drawn through. |
+| `off_line` | The site belongs to the frontier but stands off it. |
 
 ## Attestation class, on the CND layers
 

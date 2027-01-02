@@ -194,6 +194,8 @@ test.describe('shared Dacia GIS layers', () => {
   const GIS_LAYERS = [
     'dacia-roman-sites',
     'dacia-roman-network',
+    'dacia-limes-sites',
+    'dacia-limes-lines',
     'dacia-principalities',
     'dacia-josephinian-sheets',
     'dacia-treaty-frontiers',
@@ -215,13 +217,16 @@ test.describe('shared Dacia GIS layers', () => {
       }
     }
 
-    // Provenance is a declared facet on both layers that carry drawn geometry,
-    // so a reader can filter the editorial lines out of what they are looking at.
+    // Roads and frontiers are separate layers, so a reader can switch the
+    // editorial lines off whole, and filter within each by what varies in it.
     await expect(
-      page.locator(
-        'input[data-facet-layer="dacia-roman-network"][data-facet-field="feature_type"]',
-      ),
+      page.locator('input[data-facet-layer="dacia-roman-network"][data-facet-field="confidence"]'),
     ).not.toHaveCount(0);
+    for (const layer of ['dacia-limes-sites', 'dacia-limes-lines']) {
+      await expect(
+        page.locator(`input[data-facet-layer="${layer}"][data-facet-field="sector"]`),
+      ).toHaveCount(3);
+    }
     await expect(
       page.locator(
         'input[data-facet-layer="dacia-principalities"][data-facet-field="sovereignty"]',

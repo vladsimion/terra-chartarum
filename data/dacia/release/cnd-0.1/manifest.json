@@ -214,7 +214,7 @@
     "data/dacia/name-use-edges.csv": "fd92b5651b7686b07951924f50fbd18c091abdbb9bc47744a6d7c0f0f3740d7a",
     "data/dacia/name-uses.csv": "5f0011e5ff640532808c2a60b35f67bc9fcfc261ea3a32adc54cc4319607b18b",
     "data/dacia/places.csv": "f5d57caae97ec4721bab6a364b75eddfabea4a433063e7dec0af04742460c70f",
-    "data/dacia/reference/verification-debt.csv": "fdbd1ebaaeffb7c9bb21ce78d140c40fc6bd7189681f50215ce16d4862e67fdf",
+    "data/dacia/reference/verification-debt.csv": "9b471b81a72dc093b165b29613cd4e4c5971df2c81627b71c61ea2ab0e69cf9e",
     "data/dacia/sources.csv": "1dbab65eb94ee71d16ab46fac09bd809dbd6d92b1e8137a570205701b88af126",
     "data/dacia/transcriptions.csv": "a4e57f0ad826ed9852b30610b1483e41f40a4f175d54927a40325cdbf111be48"
   },
@@ -254,7 +254,7 @@
     },
     {
       "id": "vd-roman-baseline-geometry",
-      "statement": "The three frontier corridors in the Roman Dacia baseline are drawn by this project at provincial scale; no openly licensed geometry for them has been found. The six roads now follow the Itiner-e dataset (CC BY 4.0), which marks most of their length conjectured."
+      "statement": "The three frontier lines are joined by this project between UNESCO World Heritage sites (CC BY-SA 4.0), whose positions are rounded to the arc-minute. The sites are sourced; the lines between them are not a mapped rampart. The six roads follow the Itiner-e dataset (CC BY 4.0), which marks most of their length conjectured."
     },
     {
       "id": "vd-treaty-frontier-geometry",
@@ -336,8 +336,8 @@
       "sha256": "cf2a3919ee81a2c0a09b93397505828cf5b60f0376896a89b0558362870704dd"
     },
     "public/geo/dacia-roman-network.geojson": {
-      "bytes": 201255,
-      "sha256": "43f462d92fb625e914a7bfa563099de4f6cb8a7c63e8f205e63339980cfffc8c"
+      "bytes": 197024,
+      "sha256": "98b16e98faf61920cc9e7ddfae8a67720d3c191dd7d7f304a228aba4a9414486"
     },
     "public/geo/dacia-roman-sites.geojson": {
       "bytes": 14369,
@@ -364,12 +364,12 @@
       "sha256": "04af4bb877e05444beb8f4559648a1fd152f5ae4405e403ba3c2d0a298d1549a"
     },
     "src/data/dacia/generated/nomen-errans.json": {
-      "bytes": 29690,
-      "sha256": "799ade5c0402d65a52030c0a50d061d69b9f5f6243e29bd214f5cfd8da226523"
+      "bytes": 29700,
+      "sha256": "8a022248a8119e0db60edb703f63bdad1718905c064e351ca340cab3f976576b"
     },
     "src/data/dacia/generated/programme.json": {
-      "bytes": 12549,
-      "sha256": "ffb1f47baec94a34ce657d9f216aa360a8538c9afcc77268ba81f41f900080a3"
+      "bytes": 12569,
+      "sha256": "6894f4dc45a05ca9f0463cb3cb7865d118994cfbd95d6747f4b66c0d6f2a0f65"
     },
     "src/data/dacia/generated/trench-a.json": {
       "bytes": 11551,

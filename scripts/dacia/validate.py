@@ -168,7 +168,7 @@ NOMEN_ERRANS_WITNESS_TYPES = {"map_witness", "object_witness", "text_witness"}
 # from the evidence: a use can be perfectly well attested and still have no
 # layer to open, and the two failures are different failures.
 NOMEN_ERRANS_COVERAGE = {"in_coverage", "out_of_coverage", "no_layer_yet"}
-ROMAN_FEATURE_TYPES = {"site", "road", "limes"}
+ROMAN_FEATURE_TYPES = {"site", "road"}
 PRINCIPALITY_SOVEREIGNTY = {
     "autonomous_tributary",
     "habsburg_administration",
@@ -287,6 +287,7 @@ TABLES = {
     "inventory": f"{PILOT}/trench-a-inventory.csv",
     "pilot_places": f"{PILOT}/pilot-places.csv",
     "roman_dacia": f"{GIS}/roman-dacia.csv",
+    "limes_sites": f"{GIS}/limes-sites.csv",
     "principalities": f"{GIS}/principalities.csv",
     "josephinian_sheets": f"{GIS}/josephinian-sheets.csv",
     "treaty_frontier": f"{GIS}/treaty-frontier.csv",
@@ -2929,9 +2930,6 @@ def validate_roman_dacia(terms, places, errors: list[str]) -> None:
     """KAN-341: a baseline that never authors a coordinate the corpus already holds."""
     rows = _read("roman_dacia", errors)
     _check_unique(rows, "feature_id", "roman-dacia", errors)
-    payload = _load_gis_geojson("roman-dacia-lines", "roman-dacia-lines-", errors)
-    drawn = {feature.get("id") for feature in payload.get("features", [])}
-    drawn_used: set[str] = set()
     types: set[str] = set()
     roads = _load_gis_geojson("roman-dacia-roads", "roman-dacia-roads-", errors)
     segments = {feature.get("id"): feature for feature in roads.get("features", [])}
@@ -3001,34 +2999,59 @@ def validate_roman_dacia(terms, places, errors: list[str]) -> None:
                 errors.append(f"{label}: a road must cite Itiner-e and carry its CC BY licence")
             segments_used.update(_pipe_set(row["via_segment_ids"]))
             _validate_road_course(row, label, segments, points, errors)
-        elif feature_type == "limes":
-            if row["place_id"] or row["via_place_ids"]:
-                errors.append(f"{label}: a frontier corridor is drawn, not joined from places")
-            if feature_id not in drawn:
-                errors.append(f"{label}: no drawn geometry for this corridor")
-            drawn_used.add(feature_id)
 
     for orphan in sorted(set(segments) - segments_used):
         errors.append(f"roman-dacia-roads: no road uses segment '{orphan}'")
-    for orphan in sorted(drawn - drawn_used):
-        errors.append(f"roman-dacia-lines: geometry '{orphan}' has no row in roman-dacia.csv")
-    for feature in payload.get("features", []):
-        geometry = feature.get("geometry", {})
-        if geometry.get("type") != "LineString":
-            errors.append(f"roman-dacia-lines[{feature.get('id')}]: expected a LineString")
-            continue
-        positions = geometry.get("coordinates", [])
-        if len(positions) < 2:
-            errors.append(f"roman-dacia-lines[{feature.get('id')}]: a corridor needs two positions")
-        for lon, lat in positions:
-            if not (LON_RANGE[0] <= lon <= LON_RANGE[1] and LAT_RANGE[0] <= lat <= LAT_RANGE[1]):
-                errors.append(
-                    f"roman-dacia-lines[{feature.get('id')}]: position outside the Dacia window"
-                )
-                break
-
     if missing := ROMAN_FEATURE_TYPES - types:
         errors.append(f"roman-dacia: baseline is missing feature types {sorted(missing)}")
+
+
+LIMES_SECTORS = {"porolissensis", "alutanus", "transalutanus"}
+
+
+def validate_limes(errors: list[str]) -> None:
+    """Three frontiers from UNESCO's component parts, credited and share-alike."""
+    rows = _read("limes_sites", errors)
+    _check_unique(rows, "site_id", "limes-sites", errors)
+    path = DATA / GIS / "limes-sectors.json"
+    if not path.exists():
+        errors.append("missing limes-sectors.json")
+        return
+    config = json.loads(path.read_text(encoding="utf-8"))
+    source = config.get("source", {})
+    if source.get("licence") != "CC-BY-SA-4.0" or not source.get("url") or not source.get("changes"):
+        errors.append("limes-sectors: must credit UNESCO, state CC BY-SA and say what was changed")
+    if config.get("surveyedGeometry") is not False:
+        errors.append("limes-sectors: surveyedGeometry must be explicitly false")
+    if {sector["id"] for sector in config.get("sectors", [])} != LIMES_SECTORS:
+        errors.append(f"limes-sectors: expected exactly {sorted(LIMES_SECTORS)}")
+
+    orders: dict[str, dict[int, tuple[str, str]]] = {name: {} for name in LIMES_SECTORS}
+    for row in rows:
+        label = f"limes-sites[{row['site_id']}]"
+        if not re.fullmatch(r"1718-\d{3}", row["unesco_ref"]):
+            errors.append(f"{label}: unesco_ref must be a component part of property 1718")
+        if row["site_id"] != f"ls-{row['unesco_ref']}" or not row["name"]:
+            errors.append(f"{label}: needs a name, and an id made from its UNESCO reference")
+        if row["sector"] not in LIMES_SECTORS:
+            errors.append(f"{label}: sector '{row['sector']}' is not recognised")
+            continue
+        lon, lat = float(row["lon"]), float(row["lat"])
+        if not (LON_RANGE[0] <= lon <= LON_RANGE[1] and LAT_RANGE[0] <= lat <= LAT_RANGE[1]):
+            errors.append(f"{label}: position outside the Dacia window")
+        if row["position"] not in {"on_line", "off_line"}:
+            errors.append(f"{label}: position must be on_line or off_line")
+        elif (row["position"] == "on_line") != row["line_order"].isdigit():
+            errors.append(f"{label}: a site has a line_order exactly when it is on the line")
+        elif row["line_order"]:
+            held = orders[row["sector"]].setdefault(
+                int(row["line_order"]), (row["lon"], row["lat"])
+            )
+            if held != (row["lon"], row["lat"]):
+                errors.append(f"{label}: two positions share line_order {row['line_order']}")
+    for sector, held in orders.items():
+        if sorted(held) != list(range(1, len(held) + 1)) or len(held) < 2:
+            errors.append(f"limes-sites: line_order on {sector} must run from 1 without a gap")
 
 
 def validate_principalities(terms, errors: list[str]) -> None:
@@ -3323,6 +3346,8 @@ def validate_inputs() -> list[str]:
     compiled_features = attestation_ids | {
         row["feature_id"] for row in _read("roman_dacia", errors)
     } | {
+        row["site_id"] for row in _read("limes_sites", errors)
+    } | {f"limes-{sector}" for sector in LIMES_SECTORS} | {
         row["phase_id"] for row in _read("principalities", errors)
     } | {
         row["sheet_id"] for row in _read("josephinian_sheets", errors)
@@ -3340,6 +3365,7 @@ def validate_inputs() -> list[str]:
     validate_acquisition_dossiers(terms, errors)
     validate_treaty_frontier(terms, errors)
     validate_roman_dacia(terms, places, errors)
+    validate_limes(errors)
     validate_principalities(terms, errors)
     validate_josephinian_sheets(terms, places, place_points, errors)
     validate_in_manibus(errors, sources, attestation_ids)
@@ -3374,6 +3400,7 @@ def readiness_lines() -> list[str]:
     dossiers = _read("acquisition_dossiers", errors)
     frontiers = _read("treaty_frontier", errors)
     roman = _read("roman_dacia", errors)
+    limes = _read("limes_sites", errors)
     phases = _read("principalities", errors)
     sheets = _read("josephinian_sheets", errors)
 
@@ -3419,6 +3446,7 @@ def readiness_lines() -> list[str]:
         f"layer and {len(routes) - routed} recorded as having none",
         f"  shared GIS: {len(roman)} Roman baseline features "
         f"({sum(1 for row in roman if row['feature_type'] == 'site')} joined to CND places), "
+        f"{len(limes)} UNESCO frontier sites on three limes, "
         f"{len(phases)} principality phases across "
         f"{len({row['polity_id'] for row in phases})} polities, "
         f"{len(sheets)} Josephinian sheets, "

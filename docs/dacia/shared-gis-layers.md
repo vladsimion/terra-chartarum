@@ -1,13 +1,14 @@
 # The shared Dacia GIS family
 
-Three packages under [`data/dacia/gis/`](../../data/dacia/gis/), compiled by
-`make dacia` into four Atlas layers. They are shared: no trench owns them, and
+Four packages under [`data/dacia/gis/`](../../data/dacia/gis/), compiled by
+`make dacia` into six Atlas layers. They are shared: no trench owns them, and
 each is meant to be reused by whichever trench needs a baseline, a boundary or a
 sheet footprint.
 
 | Package              | Ticket  | Atlas layers                               |
 | -------------------- | ------- | ------------------------------------------ |
 | `roman-dacia`        | KAN-341 | `dacia-roman-sites`, `dacia-roman-network` |
+| `limes-sites`        | KAN-341 | `dacia-limes-sites`, `dacia-limes-lines`   |
 | `principalities`     | KAN-342 | `dacia-principalities`                     |
 | `josephinian-sheets` | KAN-343 | `dacia-josephinian-sheets`                 |
 
@@ -24,7 +25,7 @@ per layer, not because it is two datasets. Both are compiled from one table.
 
 Nothing in this family is digitised from a source sheet. That is not a caveat in
 prose - the validator rejects any row here that claims `source_geometry` or
-`georeferenced_source`, and the two drawn GeoJSON files must each carry
+`georeferenced_source`, and the road, limes and principality geometry files must each carry
 `surveyedGeometry: false` and a recorded justification. When the first digitised
 layer arrives it will have to come with the change that permits it, which is the
 point: the rule makes an upgrade in confidence a visible edit rather than a
@@ -32,8 +33,8 @@ quiet one.
 
 ## Roman Dacia (KAN-341)
 
-`roman-dacia.csv` holds three kinds of feature, and only one of them has
-geometry of its own.
+`roman-dacia.csv` holds two kinds of feature, and neither has geometry of its
+own.
 
 - A **site** is a CND place. The row names a `place_id` and nothing else
   spatial; the build reads that place's reference location and carries the
@@ -48,27 +49,47 @@ geometry of its own.
   all of this length conjectured, so the class goes no higher. The validator
   checks that the segments meet, that the course passes within a kilometre of
   every station in order, and that the source is credited.
-- A **limes** is the only thing drawn. A frontier system is not a sequence of
-  attested towns, so the three corridors live in `roman-dacia-lines.geojson`,
-  each a schematic line at provincial scale with low confidence. The dash
-  pattern on the Atlas separates them from roads so the two are never read as
-  the same kind of claim.
+  The segments live in `roman-dacia-roads.geojson`, written by
+  `scripts/dacia/import_itinere.py` from the published GeoJSON, which is too large
+  to keep here. To change a route, edit `via_segment_ids`, download the source and
+  rerun the script, then `make dacia`. An `itn-` id is the segment's zero-based
+  position in that exact file, because the source publishes no stable id there; the
+  script refuses any file with a different checksum. The file's coordinates are in
+  EPSG:3395, and the script converts them.
 
-The segments live in `roman-dacia-roads.geojson`, written by
-`scripts/dacia/import_itinere.py` from the published GeoJSON, which is too large
-to keep here. To change a route, edit `via_segment_ids`, download the source and
-rerun the script, then `make dacia`. An `itn-` id is the segment's zero-based
-position in that exact file, because the source publishes no stable id there; the
-script refuses any file with a different checksum. The file's coordinates are in
-EPSG:3395, and the script converts them.
-
-Only the six named roads are imported, not Itiner-e's whole Dacian network. The
-limes have no equivalent source, so `vd-roman-baseline-geometry` stays open for
-them.
+Only the six named roads are imported, not Itiner-e's whole Dacian network.
 
 The identifications follow the Barrington Atlas and TIR L-34/L-35. Those works
 are in copyright; this layer cites them and reproduces nothing from them, which
 is what `rights_status: in_copyright` records.
+
+## The three limes
+
+`limes-sites.csv` holds 194 of the 277 component parts of the World Heritage
+property _Frontiers of the Roman Empire – Dacia_ (no. 1718), and
+`limes-sectors.json` holds the source, the dates and a note for each frontier.
+They compile to two layers, `dacia-limes-sites` and `dacia-limes-lines`.
+
+- **What is UNESCO's:** the reference, name and position of each part. Positions
+  are whole arc-minutes, so about a kilometre at worst.
+  `scripts/dacia/import_limes.py` refreshes them.
+- **What is ours:** `sector`, `position` (on or off the line) and `line_order`.
+  Parts that share a rounded position share a `line_order`.
+- **The lines are `editorial_reconstruction`.** They join sites in order, and a
+  gap longer than `openGapKm` stays open.
+
+**This pair is CC BY-SA 4.0, not CC BY.** The source is share-alike, so the table
+and both layers carry its licence. That is why they are not part of the roads
+layer, and why they are built outside the CND release manifest, which declares
+one CC BY licence for everything in it. The validator refuses a change of
+licence.
+
+`vd-roman-baseline-geometry` stays open: whether sourced sites with editorial
+joins satisfy Terra Sigillata's data gate is an editor's decision.
+
+Two sources were looked at and not used. The Pleiades "Limes Daciae" line is the
+curve of a printed map label. The Ancient World Mapping Center's unlabelled wall
+in Muntenia runs about 7 km from UNESCO's point for the Transalutanus rampart.
 
 ## Principality phases, 1526-1859 (KAN-342)
 

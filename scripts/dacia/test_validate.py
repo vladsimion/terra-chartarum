@@ -1099,38 +1099,56 @@ def test_roman_feature_cannot_claim_it_was_digitised(dataset):
     """Nothing here is traced from a source sheet, and the rule says so."""
 
     def mutate(rows):
-        find(rows, "feature_id", "rd-limes-alutanus")["geometry_provenance"] = "source_geometry"
+        find(rows, "feature_id", "rd-road-olt")["geometry_provenance"] = "source_geometry"
 
     edit(dataset, "roman_dacia", mutate)
     refuses("would claim it is")
 
 
-def test_limes_without_drawn_geometry_is_rejected(dataset):
+def test_roman_road_extract_must_admit_it_is_not_surveyed(dataset):
     edit_geojson(
         dataset,
-        "roman-dacia-lines",
-        lambda payload: payload["features"].clear(),
-    )
-    refuses("no drawn geometry for this corridor")
-
-
-def test_drawn_geometry_without_a_row_is_rejected(dataset):
-    def mutate(payload):
-        orphan = json.loads(json.dumps(payload["features"][0]))
-        orphan["id"] = "rd-limes-invented"
-        payload["features"].append(orphan)
-
-    edit_geojson(dataset, "roman-dacia-lines", mutate)
-    refuses("has no row in roman-dacia.csv")
-
-
-def test_drawn_geometry_must_admit_it_is_not_surveyed(dataset):
-    edit_geojson(
-        dataset,
-        "roman-dacia-lines",
+        "roman-dacia-roads",
         lambda payload: payload["metadata"].update({"surveyedGeometry": True}),
     )
     refuses("surveyedGeometry must be explicitly false")
+
+
+def edit_limes_sectors(dataset: Path, mutate) -> None:
+    path = dataset / "gis" / "limes-sectors.json"
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    mutate(payload)
+    path.write_text(json.dumps(payload), encoding="utf-8")
+
+
+def test_limes_must_keep_the_share_alike_licence(dataset):
+    """The source is CC BY-SA, so the frontier cannot be relicensed as CC BY."""
+    edit_limes_sectors(dataset, lambda p: p["source"].update({"licence": "CC-BY-4.0"}))
+    refuses("state CC BY-SA")
+
+
+def test_limes_site_must_be_a_component_part(dataset):
+    def mutate(rows):
+        find(rows, "site_id", "ls-1718-034")["unesco_ref"] = "Bologa"
+
+    edit(dataset, "limes_sites", mutate)
+    refuses("must be a component part of property 1718")
+
+
+def test_limes_site_off_the_line_has_no_order(dataset):
+    def mutate(rows):
+        find(rows, "site_id", "ls-1718-098")["line_order"] = "40"
+
+    edit(dataset, "limes_sites", mutate)
+    refuses("exactly when it is on the line")
+
+
+def test_limes_order_cannot_skip(dataset):
+    def mutate(rows):
+        find(rows, "site_id", "ls-1718-260")["line_order"] = "99"
+
+    edit(dataset, "limes_sites", mutate)
+    refuses("must run from 1 without a gap")
 
 
 def test_principality_phases_of_one_polity_cannot_overlap(dataset):

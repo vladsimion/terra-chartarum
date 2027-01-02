@@ -419,7 +419,7 @@
       "label": "Attestation projection"
     },
     {
-      "detail": "Sites joined to corpus places; roads and frontier corridors beside them",
+      "detail": "Sites joined to corpus places, with the roads and the three frontiers as layers beside them",
       "href": "/atlas?layers=dacia-roman-sites",
       "id": "dacia-roman-sites",
       "kind": "atlas_layer",

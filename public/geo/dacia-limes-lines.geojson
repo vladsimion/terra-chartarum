@@ -1,0 +1,580 @@
+{
+  "_ccd": {
+    "layer": "dacia-limes-lines",
+    "licence": "CC-BY-SA-4.0",
+    "note": "Adapted from the UNESCO World Heritage List (data.unesco.org, whc001, property 1718), CC BY-SA 4.0; frontier, order and joins by Terra Chartarum. A line joins sites in order and is not a mapped rampart; long gaps are left open.",
+    "ticket": "KAN-341"
+  },
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              24.26667,
+              45.61667
+            ],
+            [
+              24.3,
+              45.4
+            ],
+            [
+              24.3,
+              45.38333
+            ],
+            [
+              24.3,
+              45.28333
+            ],
+            [
+              24.3,
+              45.26667
+            ],
+            [
+              24.3,
+              45.03333
+            ]
+          ],
+          [
+            [
+              24.51667,
+              44.06667
+            ],
+            [
+              24.45,
+              43.75
+            ]
+          ]
+        ],
+        "type": "MultiLineString"
+      },
+      "id": "limes-alutanus",
+      "properties": {
+        "citation": "Joined by Terra Chartarum from World Heritage List, UNESCO DataHub: component parts of property 1718, Frontiers of the Roman Empire – Dacia",
+        "confidence": "low",
+        "feature_type": "limes",
+        "geometry_provenance": "editorial_reconstruction",
+        "id": "limes-alutanus",
+        "latin_name": "Limes Alvtanvs",
+        "name": "Limes Alutanus",
+        "note": "The Olt line from Boița to the Danube. UNESCO lists no site on the river between Buridava and Slăveni, about 110 km, so the line is left open there.",
+        "open_gaps": 1,
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "alutanus",
+        "sector_name": "Limes Alutanus",
+        "sites": 12,
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              22.88333,
+              46.88333
+            ],
+            [
+              22.85,
+              46.86667
+            ],
+            [
+              22.86667,
+              46.9
+            ],
+            [
+              22.88333,
+              46.91667
+            ],
+            [
+              22.88333,
+              46.93333
+            ],
+            [
+              22.9,
+              46.93333
+            ],
+            [
+              22.88333,
+              46.95
+            ],
+            [
+              22.9,
+              46.96667
+            ],
+            [
+              22.9,
+              46.98333
+            ],
+            [
+              22.91667,
+              46.98333
+            ],
+            [
+              22.9,
+              47.0
+            ],
+            [
+              22.91667,
+              47.0
+            ],
+            [
+              22.93333,
+              47.0
+            ],
+            [
+              22.93333,
+              47.01667
+            ],
+            [
+              22.93333,
+              47.03333
+            ],
+            [
+              22.95,
+              47.03333
+            ],
+            [
+              22.95,
+              47.05
+            ],
+            [
+              22.96667,
+              47.05
+            ],
+            [
+              22.98333,
+              47.06667
+            ],
+            [
+              23.0,
+              47.08333
+            ],
+            [
+              23.0,
+              47.1
+            ],
+            [
+              23.01667,
+              47.1
+            ],
+            [
+              23.03333,
+              47.11667
+            ],
+            [
+              23.05,
+              47.11667
+            ],
+            [
+              23.06667,
+              47.11667
+            ],
+            [
+              23.06667,
+              47.13333
+            ],
+            [
+              23.08333,
+              47.13333
+            ],
+            [
+              23.08333,
+              47.15
+            ],
+            [
+              23.1,
+              47.15
+            ],
+            [
+              23.08333,
+              47.16667
+            ],
+            [
+              23.1,
+              47.16667
+            ],
+            [
+              23.11667,
+              47.16667
+            ],
+            [
+              23.1,
+              47.18333
+            ],
+            [
+              23.11667,
+              47.2
+            ],
+            [
+              23.13333,
+              47.21667
+            ],
+            [
+              23.15,
+              47.21667
+            ],
+            [
+              23.16667,
+              47.2
+            ],
+            [
+              23.16667,
+              47.21667
+            ],
+            [
+              23.18333,
+              47.21667
+            ],
+            [
+              23.2,
+              47.21667
+            ],
+            [
+              23.21667,
+              47.21667
+            ],
+            [
+              23.23333,
+              47.21667
+            ],
+            [
+              23.25,
+              47.23333
+            ],
+            [
+              23.26667,
+              47.21667
+            ],
+            [
+              23.3,
+              47.21667
+            ],
+            [
+              23.33333,
+              47.23333
+            ],
+            [
+              23.35,
+              47.26667
+            ],
+            [
+              23.43333,
+              47.28333
+            ],
+            [
+              23.43333,
+              47.3
+            ],
+            [
+              23.46667,
+              47.31667
+            ],
+            [
+              23.48333,
+              47.31667
+            ],
+            [
+              23.5,
+              47.33333
+            ],
+            [
+              23.51667,
+              47.31667
+            ],
+            [
+              23.53333,
+              47.31667
+            ],
+            [
+              23.56667,
+              47.33333
+            ],
+            [
+              23.6,
+              47.33333
+            ],
+            [
+              23.61667,
+              47.31667
+            ],
+            [
+              23.61667,
+              47.3
+            ],
+            [
+              23.63333,
+              47.3
+            ],
+            [
+              23.65,
+              47.3
+            ],
+            [
+              23.66667,
+              47.28333
+            ],
+            [
+              23.71667,
+              47.28333
+            ],
+            [
+              23.73333,
+              47.28333
+            ],
+            [
+              23.73333,
+              47.26667
+            ],
+            [
+              23.75,
+              47.26667
+            ],
+            [
+              23.76667,
+              47.26667
+            ],
+            [
+              23.76667,
+              47.25
+            ],
+            [
+              23.78333,
+              47.25
+            ],
+            [
+              23.8,
+              47.25
+            ],
+            [
+              23.83333,
+              47.28333
+            ],
+            [
+              23.85,
+              47.26667
+            ],
+            [
+              23.91667,
+              47.28333
+            ],
+            [
+              23.93333,
+              47.26667
+            ],
+            [
+              23.95,
+              47.26667
+            ],
+            [
+              23.96667,
+              47.26667
+            ],
+            [
+              23.98333,
+              47.26667
+            ],
+            [
+              24.0,
+              47.28333
+            ],
+            [
+              24.01667,
+              47.28333
+            ],
+            [
+              24.03333,
+              47.28333
+            ],
+            [
+              24.05,
+              47.28333
+            ],
+            [
+              24.05,
+              47.3
+            ],
+            [
+              24.06667,
+              47.3
+            ],
+            [
+              24.08333,
+              47.3
+            ],
+            [
+              24.1,
+              47.3
+            ],
+            [
+              24.11667,
+              47.3
+            ],
+            [
+              24.15,
+              47.3
+            ],
+            [
+              24.18333,
+              47.31667
+            ],
+            [
+              24.2,
+              47.31667
+            ],
+            [
+              24.21667,
+              47.31667
+            ],
+            [
+              24.23333,
+              47.31667
+            ],
+            [
+              24.25,
+              47.31667
+            ],
+            [
+              24.28333,
+              47.31667
+            ],
+            [
+              24.3,
+              47.31667
+            ],
+            [
+              24.35,
+              47.3
+            ],
+            [
+              24.38333,
+              47.31667
+            ]
+          ]
+        ],
+        "type": "MultiLineString"
+      },
+      "id": "limes-porolissensis",
+      "properties": {
+        "citation": "Joined by Terra Chartarum from World Heritage List, UNESCO DataHub: component parts of property 1718, Frontiers of the Roman Empire – Dacia",
+        "confidence": "low",
+        "feature_type": "limes",
+        "geometry_provenance": "editorial_reconstruction",
+        "id": "limes-porolissensis",
+        "latin_name": "Limes Porolissensis",
+        "name": "Limes Porolissensis",
+        "note": "The north-western frontier from Bologa along the Meseș ridge and the Someș to Salva. Most of the sites on it are watchtowers, and the forts behind them are shown as points off the line.",
+        "open_gaps": 0,
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "porolissensis",
+        "sector_name": "Limes Porolissensis",
+        "sites": 166,
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "valid_from": 106,
+        "valid_to": 271
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              25.43333,
+              45.61667
+            ],
+            [
+              25.28333,
+              45.45
+            ],
+            [
+              25.16667,
+              45.38333
+            ],
+            [
+              25.06667,
+              45.28333
+            ],
+            [
+              25.0,
+              45.21667
+            ]
+          ],
+          [
+            [
+              24.83333,
+              44.76667
+            ],
+            [
+              24.75,
+              44.7
+            ],
+            [
+              24.78333,
+              44.6
+            ],
+            [
+              24.75,
+              44.48333
+            ],
+            [
+              24.75,
+              44.3
+            ],
+            [
+              24.91667,
+              44.16667
+            ],
+            [
+              24.93333,
+              44.05
+            ],
+            [
+              24.95,
+              43.96667
+            ],
+            [
+              24.95,
+              43.93333
+            ],
+            [
+              24.96667,
+              43.73333
+            ]
+          ]
+        ],
+        "type": "MultiLineString"
+      },
+      "id": "limes-transalutanus",
+      "properties": {
+        "citation": "Joined by Terra Chartarum from World Heritage List, UNESCO DataHub: component parts of property 1718, Frontiers of the Roman Empire – Dacia",
+        "confidence": "low",
+        "feature_type": "limes",
+        "geometry_provenance": "editorial_reconstruction",
+        "id": "limes-transalutanus",
+        "latin_name": "Limes Transalvtanvs",
+        "name": "Limes Transalutanus",
+        "note": "The forward line east of the Olt, from Râșnov to the Danube plain, abandoned before the province was. The line is left open between Câmpulung and Mareș, about 50 km, where UNESCO lists no site.",
+        "open_gaps": 1,
+        "repository": "UNESCO",
+        "review_status": "candidate",
+        "rights_status": "cc_by_sa",
+        "sector": "transalutanus",
+        "sector_name": "Limes Transalutanus",
+        "sites": 16,
+        "source_url": "https://data.unesco.org/explore/dataset/whc001/",
+        "valid_from": 106,
+        "valid_to": 245
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

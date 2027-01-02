@@ -151,6 +151,8 @@ const RAW: unknown[] = [
       'dacia-attestations-research',
       'dacia-roman-sites',
       'dacia-roman-network',
+      'dacia-limes-sites',
+      'dacia-limes-lines',
       'dacia-principalities',
       'dacia-josephinian-sheets',
       'dacia-treaty-frontiers',
@@ -169,8 +171,14 @@ const RAW: unknown[] = [
     summary:
       'The empire at its greatest reach and one province in detail - the same Roman Dacia layers, read as Roman rather than as Dacian.',
     description:
-      'This collection shares three layers with the Dacia programme and duplicates none of them. A layer belongs to the argument being made about it, and the roads of Roman Dacia are evidence in two arguments at once.',
-    layerIds: ['roman-empire-117', 'dacia-roman-sites', 'dacia-roman-network'],
+      'This collection shares four layers with the Dacia programme and duplicates none of them. A layer belongs to the argument being made about it, and the roads of Roman Dacia are evidence in two arguments at once.',
+    layerIds: [
+      'roman-empire-117',
+      'dacia-roman-sites',
+      'dacia-roman-network',
+      'dacia-limes-sites',
+      'dacia-limes-lines',
+    ],
     defaultLayerIds: ['roman-empire-117'],
     yearFrom: 106,
     yearTo: 271,

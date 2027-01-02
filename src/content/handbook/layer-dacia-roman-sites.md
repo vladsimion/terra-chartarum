@@ -13,6 +13,8 @@ referencesDocIds:
   - data-fields-dacia
 relatedLayerIds:
   - dacia-roman-network
+  - dacia-limes-sites
+  - dacia-limes-lines
   - roman-empire-117
 relatedCollectionIds:
   - corpus-chartarum-daciae

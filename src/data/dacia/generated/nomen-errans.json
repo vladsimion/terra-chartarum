@@ -55,9 +55,10 @@
         "feature": null,
         "layers": [
           "dacia-roman-sites",
-          "dacia-roman-network"
+          "dacia-roman-network",
+          "dacia-limes-lines"
         ],
-        "note": "The Trajanic province is the one career of the word the Atlas already draws, as sites and as the road and frontier network compiled for KAN-341.",
+        "note": "The Trajanic province is the one career of the word the Atlas already draws, as sites, as roads and as the three frontiers.",
         "reviewState": "normalized",
         "year": 150
       },

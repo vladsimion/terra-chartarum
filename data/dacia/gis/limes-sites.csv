@@ -1,0 +1,195 @@
+site_id,unesco_ref,name,sector,position,line_order,lon,lat
+ls-1718-034,1718-034,Bologa - Grădiște,porolissensis,on_line,1,22.88333,46.88333
+ls-1718-035,1718-035,Bologa - Măgura Bologii,porolissensis,on_line,2,22.85,46.86667
+ls-1718-036,1718-036,Poieni – Dâmbul Vărădeștilor,porolissensis,on_line,3,22.86667,46.9
+ls-1718-037,1718-037,Poieni - Horhiș,porolissensis,on_line,3,22.86667,46.9
+ls-1718-038,1718-038,Poieni - Cetățea,porolissensis,on_line,3,22.86667,46.9
+ls-1718-039,1718-039,Poieni - Dosu Marcului,porolissensis,on_line,3,22.86667,46.9
+ls-1718-040,1718-040,Poieni - Râmbușoi,porolissensis,on_line,4,22.88333,46.91667
+ls-1718-041,1718-041,Poieni - Dealul Bonciului,porolissensis,on_line,4,22.88333,46.91667
+ls-1718-042,1718-042,Poieni - Cornu Sonului,porolissensis,on_line,6,22.9,46.93333
+ls-1718-043,1718-043,Fildu de Sus - Grebăn,porolissensis,on_line,5,22.88333,46.93333
+ls-1718-044,1718-044,Vânători - Dealul Cocinilor,porolissensis,on_line,7,22.88333,46.95
+ls-1718-045,1718-045,Hurez - Cornul Vlașinului 1 & 2,porolissensis,on_line,8,22.9,46.96667
+ls-1718-046,1718-046,Hurez - Poic,porolissensis,on_line,9,22.9,46.98333
+ls-1718-047,1718-047,"Huta, Hurez - Dealul lui Gyuri",porolissensis,on_line,10,22.91667,46.98333
+ls-1718-048,1718-048,Huta - Dealul Cozlii,porolissensis,on_line,11,22.9,47.0
+ls-1718-049,1718-049,Huta - Salhiger,porolissensis,on_line,12,22.91667,47.0
+ls-1718-050,1718-050,Hurez - Dealul Mare,porolissensis,on_line,12,22.91667,47.0
+ls-1718-051,1718-051,Hurez - Între Dealul Mare și Arsură,porolissensis,on_line,13,22.93333,47.0
+ls-1718-052,1718-052,Hurez - Arsură 1 & 2,porolissensis,on_line,14,22.93333,47.01667
+ls-1718-053,1718-053,Hurez - Dealul Boului -Șumanda,porolissensis,on_line,14,22.93333,47.01667
+ls-1718-054,1718-054,"Sângeorgiu de Meseș, Hurez - Dealul Boului - Măgurița",porolissensis,on_line,14,22.93333,47.01667
+ls-1718-055,1718-055,Hurez - Dealul Prislop 2,porolissensis,on_line,14,22.93333,47.01667
+ls-1718-056,1718-056,"Sângeorgiu de Meseș, Hurez - Dealul Prislop 3",porolissensis,on_line,16,22.95,47.03333
+ls-1718-057,1718-057,"Sângeorgiu de Meseș, Hurez - Dealul Prislop 4",porolissensis,on_line,15,22.93333,47.03333
+ls-1718-058,1718-058,Hurez - Dealul Prislop 5,porolissensis,on_line,15,22.93333,47.03333
+ls-1718-059,1718-059,Hurez - Dealul Boului-La Frapsin,porolissensis,on_line,15,22.93333,47.03333
+ls-1718-060,1718-060,Hurez - Dealul Prislop 7,porolissensis,on_line,15,22.93333,47.03333
+ls-1718-061,1718-061,Hurez - Dealul Boului – La Frapsin - Coasta Julii,porolissensis,on_line,15,22.93333,47.03333
+ls-1718-062,1718-062,Hurez - La Frasin 1,porolissensis,on_line,16,22.95,47.03333
+ls-1718-063,1718-063,Hurez - La Frasin 2,porolissensis,on_line,16,22.95,47.03333
+ls-1718-064,1718-064,Sângeorgiu de Meseș - Dealul La Frasini 1,porolissensis,on_line,17,22.95,47.05
+ls-1718-065,1718-065,Sângeorgiu de Meseș -Dealul La Frasini 2,porolissensis,on_line,17,22.95,47.05
+ls-1718-066,1718-066,Hurez - Sub Cornet,porolissensis,on_line,17,22.95,47.05
+ls-1718-067,1718-067,Hurez - Sub Cornet 1,porolissensis,on_line,18,22.96667,47.05
+ls-1718-068,1718-068,Stârciu - Dealul Secuiului,porolissensis,on_line,17,22.95,47.05
+ls-1718-069,1718-069,Stârciu - Dealul Secuiului,porolissensis,on_line,18,22.96667,47.05
+ls-1718-070,1718-070,Buciumi - Grădiște,porolissensis,off_line,,23.03333,47.03333
+ls-1718-071,1718-071,Buciumi – Poiana Șeredanilor,porolissensis,on_line,19,22.98333,47.06667
+ls-1718-072,1718-072,Buciumi - Pădurea Dosu,porolissensis,on_line,19,22.98333,47.06667
+ls-1718-073,1718-073,Buciumi - Coasta Ogrăzii 1,porolissensis,on_line,19,22.98333,47.06667
+ls-1718-074,1718-074,Buciumi - Coasta Ogrăzii 2,porolissensis,on_line,20,23.0,47.08333
+ls-1718-075,1718-075,Buciumi - Groapa Mare,porolissensis,on_line,20,23.0,47.08333
+ls-1718-076,1718-076,Buciumi - Dosul Șigăului,porolissensis,on_line,20,23.0,47.08333
+ls-1718-077,1718-077,Agrij - Coasta Lată,porolissensis,on_line,20,23.0,47.08333
+ls-1718-078,1718-078,Agrij - Osoiul Ciontului 2,porolissensis,on_line,21,23.0,47.1
+ls-1718-079,1718-079,Bozna - Osoiul Ciontului 1,porolissensis,on_line,22,23.01667,47.1
+ls-1718-080,1718-080,Treznea-Vârful Obârșiei,porolissensis,on_line,22,23.01667,47.1
+ls-1718-081,1718-081,Meseșenii de Sus – Coasta Ciungii 1,porolissensis,on_line,22,23.01667,47.1
+ls-1718-082,1718-082,Treznea-Coasta Ciungii 2,porolissensis,on_line,22,23.01667,47.1
+ls-1718-083,1718-083,Meseșenii de Sus – Vârful Ciungii,porolissensis,on_line,23,23.03333,47.11667
+ls-1718-084,1718-084,Treznea-Dealul Mănăstirii,porolissensis,on_line,23,23.03333,47.11667
+ls-1718-085,1718-085,Trezenea - Gura Teghișului,porolissensis,on_line,24,23.05,47.11667
+ls-1718-086,1718-086,"Treznea, Zalău – La Cărbunari",porolissensis,on_line,24,23.05,47.11667
+ls-1718-087,1718-087,Treznea - Cărbunarea,porolissensis,on_line,25,23.06667,47.11667
+ls-1718-088,1718-088,"Treznea, Zalău - Sub Păstaie",porolissensis,on_line,26,23.06667,47.13333
+ls-1718-089,1718-089,Românași - Largiana / Cetate,porolissensis,off_line,,23.16667,47.1
+ls-1718-090,1718-090,Românași – Dealul Hențeșu,porolissensis,off_line,,23.16667,47.1
+ls-1718-091,1718-091,Brusturi – Certiae / LaTâlhăroasei Ruine,porolissensis,off_line,,23.2,47.15
+ls-1718-092,1718-092,Zalău - Deasupra Șesurilor Tâlhăroasei,porolissensis,on_line,27,23.08333,47.13333
+ls-1718-093,1718-093,Zalău - Măgura Stânii 2,porolissensis,on_line,29,23.1,47.15
+ls-1718-094,1718-094,Zalău - Sub Măgura Stânii,porolissensis,on_line,29,23.1,47.15
+ls-1718-095,1718-095,Stâna - La Oroieși,porolissensis,on_line,29,23.1,47.15
+ls-1718-096,1718-096,Stâna - La Balize,porolissensis,on_line,31,23.1,47.16667
+ls-1718-097,1718-097,Moigrad - La Poiana de Sus,porolissensis,on_line,32,23.11667,47.16667
+ls-1718-098,1718-098,Porolissum,porolissensis,off_line,,23.15,47.16667
+ls-1718-099,1718-099,Zalău - La Nord de Pârâul Măgurii,porolissensis,on_line,28,23.08333,47.15
+ls-1718-100,1718-100,Zalău – Poieniță,porolissensis,on_line,30,23.08333,47.16667
+ls-1718-101,1718-101,Zalău - Dealul Celor Șase Cai,porolissensis,on_line,30,23.08333,47.16667
+ls-1718-102,1718-102,Zalău – Lângă Masa Craiului,porolissensis,on_line,30,23.08333,47.16667
+ls-1718-103,1718-103,Zalău - Dealul Dojii 2,porolissensis,on_line,31,23.1,47.16667
+ls-1718-104,1718-104,Zalău - Dealul Dojii 1,porolissensis,on_line,33,23.1,47.18333
+ls-1718-105,1718-105,Zalău - Pădurea Orașului 1,porolissensis,on_line,33,23.1,47.18333
+ls-1718-106,1718-106,Zalău - Pădurea Orașului 2,porolissensis,on_line,33,23.1,47.18333
+ls-1718-107,1718-107,Ortelec - Dealul Clocoțăl,porolissensis,on_line,33,23.1,47.18333
+ls-1718-108,1718-108,Ortelec - Dealul Măgurice 2,porolissensis,on_line,33,23.1,47.18333
+ls-1718-109,1718-109,Ortelec - Dealul Măgurice 1,porolissensis,on_line,34,23.11667,47.2
+ls-1718-110,1718-110,Ortelec – Dealul Măgurice-La Strâmtură 1,porolissensis,on_line,34,23.11667,47.2
+ls-1718-111,1718-111,Mirșid - La Strâmtură 2-Pârâul Lupilor,porolissensis,on_line,35,23.13333,47.21667
+ls-1718-112,1718-112,Mirșid - Poguior,porolissensis,on_line,34,23.11667,47.2
+ls-1718-113,1718-113,Mirșid - Dealul Mare 1,porolissensis,on_line,36,23.15,47.21667
+ls-1718-114,1718-114,Mirșid - Dealul Mare 2,porolissensis,on_line,36,23.15,47.21667
+ls-1718-115,1718-115,Brebi - Dealul Mare 4,porolissensis,on_line,37,23.16667,47.2
+ls-1718-116,1718-116,Brebi - Dealul Mare 3,porolissensis,on_line,38,23.16667,47.21667
+ls-1718-117,1718-117,Popeni - Dealul Racova,porolissensis,on_line,38,23.16667,47.21667
+ls-1718-118,1718-118,Brebi - Comorâște,porolissensis,on_line,39,23.18333,47.21667
+ls-1718-119,1718-119,Popeni – Dealul Mănăstirii,porolissensis,on_line,40,23.2,47.21667
+ls-1718-120,1718-120,Popeni - Voievodeasa 3,porolissensis,on_line,40,23.2,47.21667
+ls-1718-121,1718-121,Popeni - Dumbravă,porolissensis,on_line,40,23.2,47.21667
+ls-1718-122,1718-122,Ciglean - Vârful Cigleanului 1,porolissensis,on_line,41,23.21667,47.21667
+ls-1718-123,1718-123,Ciglean - Vârful Cigleanului 2,porolissensis,on_line,42,23.23333,47.21667
+ls-1718-124,1718-124,Prodănești - Pe Șanț,porolissensis,on_line,43,23.25,47.23333
+ls-1718-125,1718-125,Tihău - Grădiște,porolissensis,on_line,46,23.33333,47.23333
+ls-1718-126,1718-126,Tihău - Pe Grădiște,porolissensis,on_line,46,23.33333,47.23333
+ls-1718-127,1718-127,Var - Dealul Tărăvăilor,porolissensis,on_line,44,23.26667,47.21667
+ls-1718-128,1718-128,Tihău - Dealul Cucului,porolissensis,on_line,45,23.3,47.21667
+ls-1718-129,1718-129,Surduc - Deasupra Văii Hrăii,porolissensis,on_line,47,23.35,47.26667
+ls-1718-130,1718-130,Cliț - Fața Chicerii,porolissensis,on_line,48,23.43333,47.28333
+ls-1718-131,1718-131,Preluci - Piatra Prelucilor 1,porolissensis,on_line,49,23.43333,47.3
+ls-1718-132,1718-132,Preluci - Piatra Prelucilor 2,porolissensis,on_line,49,23.43333,47.3
+ls-1718-133,1718-133,Lozna - Curmăturița 1,porolissensis,on_line,50,23.46667,47.31667
+ls-1718-134,1718-134,Lozna - Curmăturița 2,porolissensis,on_line,50,23.46667,47.31667
+ls-1718-135,1718-135,Valea Leșului - Țiclău,porolissensis,on_line,51,23.48333,47.31667
+ls-1718-136,1718-136,Valea Leșului – Piciorul Andreichii 1,porolissensis,on_line,51,23.48333,47.31667
+ls-1718-137,1718-137,Valea Leșului – Piciorul Andreichii 2,porolissensis,on_line,52,23.5,47.33333
+ls-1718-138,1718-138,Cormeniș - Râpa Malului 1,porolissensis,on_line,52,23.5,47.33333
+ls-1718-139,1718-139,Cormeniș - Râpa Malului 2,porolissensis,on_line,52,23.5,47.33333
+ls-1718-140,1718-140,Negreni - Dealul Hoancelor,porolissensis,on_line,53,23.51667,47.31667
+ls-1718-141,1718-141,Negreni - Poiana la Arbore,porolissensis,on_line,54,23.53333,47.31667
+ls-1718-142,1718-142,Rogna - La Bontauă,porolissensis,on_line,55,23.56667,47.33333
+ls-1718-143,1718-143,Ileanda - Dealul Ciuha,porolissensis,on_line,56,23.6,47.33333
+ls-1718-144,1718-144,Ileanda - La Căsoi,porolissensis,on_line,57,23.61667,47.31667
+ls-1718-145,1718-145,Dăbâceni - Coama Pietrar 1,porolissensis,on_line,58,23.61667,47.3
+ls-1718-146,1718-146,Dăbâceni - Coama Pietrar 2,porolissensis,on_line,58,23.61667,47.3
+ls-1718-147,1718-147,Glod - Toaca Glodului 1,porolissensis,on_line,59,23.63333,47.3
+ls-1718-148,1718-148,Glod - Toaca Glodului 2,porolissensis,on_line,60,23.65,47.3
+ls-1718-149,1718-149,Bârsău Mare - Cetate,porolissensis,on_line,61,23.66667,47.28333
+ls-1718-150,1718-150,Gâlgău - Șaua Dealul Arsurei,porolissensis,on_line,62,23.71667,47.28333
+ls-1718-151,1718-151,Gâlgău - Valea Strâmturei,porolissensis,on_line,62,23.71667,47.28333
+ls-1718-152,1718-152,Gâlgău - Casa Popii,porolissensis,on_line,63,23.73333,47.28333
+ls-1718-153,1718-153,Căpâlna - Dealul Hanului,porolissensis,on_line,64,23.73333,47.26667
+ls-1718-154,1718-154,Căpâlna - Hotroapă,porolissensis,on_line,65,23.75,47.26667
+ls-1718-155,1718-155,Muncel - Dâmbul lui Golaș,porolissensis,on_line,65,23.75,47.26667
+ls-1718-156,1718-156,Muncel - Cărămidă,porolissensis,on_line,66,23.76667,47.26667
+ls-1718-157,1718-157,Muncel - Comorița,porolissensis,on_line,67,23.76667,47.25
+ls-1718-158,1718-158,Muncel – Muchia Poienii Lupului,porolissensis,on_line,68,23.78333,47.25
+ls-1718-159,1718-159,Fălcușa - Dealul Muncelului,porolissensis,on_line,69,23.8,47.25
+ls-1718-160,1718-160,Guga - Vârful Țâglii,porolissensis,on_line,69,23.8,47.25
+ls-1718-161,1718-161,Cășeiu – Cetățele / Samvm Cășeiu –Samum - Cetățele,porolissensis,off_line,,23.83333,47.18333
+ls-1718-162,1718-162,Chiuiești - Dealul Crucii,porolissensis,on_line,70,23.83333,47.28333
+ls-1718-163,1718-163,Chiuiești - Dealul Podului,porolissensis,on_line,71,23.85,47.26667
+ls-1718-164,1718-164,Chiuiești – Muncelul Chiuieștiului,porolissensis,on_line,72,23.91667,47.28333
+ls-1718-165,1718-165,Ciceu - Corabia-Ponița,porolissensis,on_line,73,23.93333,47.26667
+ls-1718-166,1718-166,Dumbrăveni - Măgura,porolissensis,on_line,73,23.93333,47.26667
+ls-1718-167,1718-167,Dumbrăveni – Dealul Dealul Râpelor,porolissensis,on_line,74,23.95,47.26667
+ls-1718-168,1718-168,Dumbrăveni – Dealul Podului 2,porolissensis,on_line,74,23.95,47.26667
+ls-1718-169,1718-169,Dumbrăveni – Dealul Podului 1,porolissensis,on_line,75,23.96667,47.26667
+ls-1718-170,1718-170,Dumbrăveni – Vârful Runcului,porolissensis,on_line,76,23.98333,47.26667
+ls-1718-171,1718-171,Dumbrăveni – Dealul Sflederului 1,porolissensis,on_line,77,24.0,47.28333
+ls-1718-172,1718-172,"Dumbrăveni, Negrilești – Dealul Sflederului 2",porolissensis,on_line,78,24.01667,47.28333
+ls-1718-173,1718-173,Negrilești – Dealul Muncelului,porolissensis,on_line,79,24.03333,47.28333
+ls-1718-174,1718-174,Negrilești - Negru Vodă,porolissensis,on_line,80,24.05,47.28333
+ls-1718-175,1718-175,Negrilești - Cornul Malului 1,porolissensis,on_line,80,24.05,47.28333
+ls-1718-176,1718-176,Negrilești - Cornul Malului 2,porolissensis,on_line,80,24.05,47.28333
+ls-1718-177,1718-177,Purcărete - Fața Carpenului 1 & 2,porolissensis,on_line,81,24.05,47.3
+ls-1718-178,1718-178,Ciceu-Poieni – Fața Carpenului 3,porolissensis,on_line,82,24.06667,47.3
+ls-1718-179,1718-179,Ciceu-Poieni – Strunga Găvojdenilor,porolissensis,on_line,82,24.06667,47.3
+ls-1718-180,1718-180,Ciceu-Poieni – Podul Milcoaiei,porolissensis,on_line,83,24.08333,47.3
+ls-1718-181,1718-181,Ciceu-Poieni – Vârful Osoiului,porolissensis,on_line,83,24.08333,47.3
+ls-1718-182,1718-182,Dobricel - Rângoița,porolissensis,on_line,84,24.1,47.3
+ls-1718-183,1718-183,Dobricel - Vârful Lazului,porolissensis,on_line,85,24.11667,47.3
+ls-1718-184,1718-184,Ilișua – Arcobara / Vicinal,porolissensis,off_line,,24.08333,47.2
+ls-1718-185,1718-185,Ilișua - Țibleș,porolissensis,off_line,,24.06667,47.2
+ls-1718-186,1718-186,Spermezeu - Lazuri,porolissensis,on_line,86,24.15,47.3
+ls-1718-187,1718-187,Spermezeu - Sunătoare,porolissensis,on_line,86,24.15,47.3
+ls-1718-188,1718-188,Sita - Vârful Sitii,porolissensis,on_line,87,24.18333,47.31667
+ls-1718-189,1718-189,Sita - Casa Urieșilor,porolissensis,on_line,88,24.2,47.31667
+ls-1718-190,1718-190,Perișor - Ponoară în Vârf,porolissensis,on_line,88,24.2,47.31667
+ls-1718-191,1718-191,Perișor - Păltiniș,porolissensis,on_line,88,24.2,47.31667
+ls-1718-192,1718-192,Perisor - Corobana,porolissensis,on_line,89,24.21667,47.31667
+ls-1718-193,1718-193,Perișor - Vârful Zgăului,porolissensis,on_line,90,24.23333,47.31667
+ls-1718-194,1718-194,Perișor - Vârful Colnicului,porolissensis,on_line,91,24.25,47.31667
+ls-1718-195,1718-195,Zagra - Dealul Lupului,porolissensis,on_line,92,24.28333,47.31667
+ls-1718-196,1718-196,Zagra - Dealul Ciorilor,porolissensis,on_line,92,24.28333,47.31667
+ls-1718-197,1718-197,Salva - Modruț,porolissensis,on_line,93,24.3,47.31667
+ls-1718-198,1718-198,Salva - Roata lui Todoran,porolissensis,on_line,94,24.35,47.3
+ls-1718-199,1718-199,Salva - Dealul Dumbravă,porolissensis,on_line,95,24.38333,47.31667
+ls-1718-231,1718-231,Boița - Caput Stenarum / În Rude,alutanus,on_line,1,24.26667,45.61667
+ls-1718-232,1718-232,Titești - Dealul Cazanului,alutanus,off_line,,24.36667,45.4
+ls-1718-233,1718-233,Racovița - Praetorium II / Cetate,alutanus,on_line,2,24.3,45.4
+ls-1718-234,1718-234,Copăceni - Praetorium I / Cetate,alutanus,on_line,3,24.3,45.38333
+ls-1718-235,1718-235,Rădăcinești - Cetate,alutanus,off_line,,24.43333,45.26667
+ls-1718-236,1718-236,Păușa - Turnul lui Teofil,alutanus,on_line,4,24.3,45.28333
+ls-1718-237,1718-237,Păușa - Arutela / Poiana Bivolari,alutanus,on_line,5,24.3,45.26667
+ls-1718-238,1718-238,Stolniceni – Buridava Romană,alutanus,on_line,6,24.3,45.03333
+ls-1718-239,1718-239,Reșca - Romula / Cetate,alutanus,off_line,,24.38333,44.15
+ls-1718-240,1718-240,Slăveni - La Cetate - auxiliary fort,alutanus,on_line,7,24.51667,44.06667
+ls-1718-241,1718-241,Slăveni - La Cetate - necropolis,alutanus,off_line,,24.53333,44.06667
+ls-1718-242,1718-242,Corabia – Sucidava / Celei,alutanus,on_line,8,24.45,43.75
+ls-1718-246,1718-246,Râșnov - Cumidava / La Cetate,transalutanus,on_line,1,25.43333,45.61667
+ls-1718-247,1718-247,Moieciu - Drumul Carului,transalutanus,on_line,2,25.28333,45.45
+ls-1718-248,1718-248,Rucăr - Scărișoara,transalutanus,on_line,3,25.16667,45.38333
+ls-1718-249,1718-249,Voinești - Măilătoaia,transalutanus,on_line,4,25.06667,45.28333
+ls-1718-250,1718-250,Câmpulung - Jidova 1,transalutanus,on_line,5,25.0,45.21667
+ls-1718-251,1718-251,Câmpulung - Jidova 2,transalutanus,on_line,5,25.0,45.21667
+ls-1718-252,1718-252,Mareș - La Stadion,transalutanus,on_line,6,24.83333,44.76667
+ls-1718-253,1718-253,Mârțești - Cetate,transalutanus,on_line,7,24.75,44.7
+ls-1718-254,1718-254,Izbășești - Valea Albă,transalutanus,on_line,8,24.78333,44.6
+ls-1718-255,1718-255,Afrimești - Urluieni,transalutanus,on_line,9,24.75,44.48333
+ls-1718-256,1718-256,Crâmpoia - Reduta Tătarilor,transalutanus,on_line,10,24.75,44.3
+ls-1718-257,1718-257,Gresia - La Biserică,transalutanus,on_line,11,24.91667,44.16667
+ls-1718-258,1718-258,Roșiorii de Vede – Valea Urlui,transalutanus,on_line,12,24.93333,44.05
+ls-1718-259,1718-259,Băneasa - La Cetate,transalutanus,on_line,14,24.95,43.93333
+ls-1718-260,1718-260,Traian - La Culă,transalutanus,on_line,15,24.96667,43.73333
+ls-1718-261,1718-261,Vallum - Troian,transalutanus,on_line,13,24.95,43.96667

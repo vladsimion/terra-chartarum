@@ -24,6 +24,7 @@ from __future__ import annotations
 
 import csv
 import json
+import math
 import re
 import sys
 from pathlib import Path
@@ -73,6 +74,9 @@ DEBT = REFERENCE / "verification-debt.csv"
 # two assets - points and lines - compiled from one table (KAN-341).
 ROMAN_SITES = "dacia-roman-sites"
 ROMAN_NETWORK = "dacia-roman-network"
+LIMES_SITES = "dacia-limes-sites"
+LIMES_LINES = "dacia-limes-lines"
+LIMES_LICENCE = "CC-BY-SA-4.0"
 PRINCIPALITIES = "dacia-principalities"
 JOSEPHINIAN = "dacia-josephinian-sheets"
 TREATY_FRONTIERS = "dacia-treaty-frontiers"
@@ -662,7 +666,7 @@ def programme_graph(tables: dict[str, list[dict[str, str]]]) -> dict:
                 "id": "dacia-roman-sites",
                 "label": "Roman Dacia baseline",
                 "kind": "atlas_layer",
-                "detail": "Sites joined to corpus places; roads and frontier corridors beside them",
+                "detail": "Sites joined to corpus places, with the roads and the three frontiers as layers beside them",
                 "href": "/atlas?layers=dacia-roman-sites",
             },
             {
@@ -730,18 +734,17 @@ def chain_segments(lines: list[list[list[float]]]) -> list[list[float]]:
 
 
 def roman_dacia_features(places: list[dict[str, str]]) -> tuple[list[dict], list[dict]]:
-    """The Roman baseline: sites from the corpus, roads joining them, limes drawn.
+    """The Roman baseline: sites from the corpus, and roads past them.
 
     Site geometry is never authored here. A site is a CND place, so the layer
     reads that place's reference location and carries its provenance forward -
     which is what stops the baseline becoming a second, drifting copy of
     coordinates the corpus already holds. A road is likewise not authored: it is
     an ordered list of those same places, and its course is a chain of segments
-    taken from the Itiner-e dataset. Only the limes corridors have geometry of their own, because a frontier
-    system is not a sequence of attested towns.
+    taken from the Itiner-e dataset. The limes are a separate pair of layers
+    (`limes_features`), because their source carries a different licence.
     """
     by_place = {row["place_id"]: row for row in places}
-    drawn = read_gis_geometry("roman-dacia-lines")
     segments = read_road_segments()
     sites, network = [], []
 
@@ -786,7 +789,7 @@ def roman_dacia_features(places: list[dict[str, str]]) -> tuple[list[dict], list
             })
             continue
 
-        if row["feature_type"] == "road":
+        else:
             stations = [p for p in row["via_place_ids"].split("|") if p]
             course = [segments[s] for s in row["via_segment_ids"].split("|") if s]
             metres = sum(s["properties"]["length_m"] for s in course)
@@ -805,11 +808,6 @@ def roman_dacia_features(places: list[dict[str, str]]) -> tuple[list[dict], list
                 "length_km": round(metres / 1000, 1),
                 "certain_km": round(certain / 1000, 1),
             }
-        else:
-            geometry = drawn.get(row["feature_id"])
-            if geometry is None:
-                continue
-            extra = {"via_place_ids": "", "stations": 0}
 
         network.append({
             "type": "Feature",
@@ -822,6 +820,121 @@ def roman_dacia_features(places: list[dict[str, str]]) -> tuple[list[dict], list
         sorted(sites, key=lambda f: f["id"]),
         sorted(network, key=lambda f: f["id"]),
     )
+
+
+def _kilometres(a: list[float], b: list[float]) -> float:
+    """Great-circle distance, for deciding which gaps in a frontier stay open."""
+    lon_a, lat_a, lon_b, lat_b = map(math.radians, (*a, *b))
+    h = (
+        math.sin((lat_b - lat_a) / 2) ** 2
+        + math.cos(lat_a) * math.cos(lat_b) * math.sin((lon_b - lon_a) / 2) ** 2
+    )
+    return 2 * 6371.0 * math.asin(math.sqrt(h))
+
+
+def limes_features() -> tuple[list[dict], list[dict]]:
+    """The three frontiers: UNESCO's component parts, and dashed lines joining them.
+
+    The points are evidence and the lines are not. A line only says that these
+    sites follow one another along a frontier, so it is typed editorial, and a
+    gap longer than `openGapKm` is left open rather than drawn across.
+    """
+    config = json.loads((GIS / "limes-sectors.json").read_text(encoding="utf-8"))
+    source = config["source"]
+    rows = read_gis("limes-sites")
+    points, lines = [], []
+    for sector in config["sectors"]:
+        members = [row for row in rows if row["sector"] == sector["id"]]
+        shared = {
+            "feature_type": "limes",
+            "sector": sector["id"],
+            "sector_name": sector["name"],
+            "rights_status": "cc_by_sa",
+            "review_status": "candidate",
+            "valid_from": sector["validFrom"],
+            "valid_to": sector["validTo"],
+        }
+        for row in members:
+            points.append({
+                "type": "Feature",
+                "id": row["site_id"],
+                "geometry": {"type": "Point", "coordinates": [float(row["lon"]), float(row["lat"])]},
+                "properties": {
+                    **shared,
+                    "id": row["site_id"],
+                    "name": row["name"],
+                    "unesco_ref": row["unesco_ref"],
+                    "position": row["position"],
+                    "confidence": "medium",
+                    "geometry_provenance": "scholarly_reconstruction",
+                    "citation": f"UNESCO World Heritage List, component part {row['unesco_ref']}",
+                    "repository": source["publisher"],
+                    "source_url": source["url"],
+                    "note": f"Position given to {config['positionPrecision']}.",
+                },
+            })
+
+        # Several towers can share one rounded position; the line visits it once.
+        path = [
+            [lon, lat]
+            for _, lon, lat in sorted({
+                (int(row["line_order"]), float(row["lon"]), float(row["lat"]))
+                for row in members
+                if row["line_order"]
+            })
+        ]
+        stretches = [[path[0]]]
+        for previous, position in zip(path, path[1:]):
+            if _kilometres(previous, position) > config["openGapKm"]:
+                stretches.append([])
+            stretches[-1].append(position)
+        drawn = [stretch for stretch in stretches if len(stretch) > 1]
+        name = f"limes-{sector['id']}"
+        lines.append({
+            "type": "Feature",
+            "id": name,
+            "geometry": {"type": "MultiLineString", "coordinates": drawn},
+            "properties": {
+                **shared,
+                "id": name,
+                "name": sector["name"],
+                "latin_name": sector["latinName"],
+                "sites": len(members),
+                "open_gaps": len(stretches) - 1,
+                "confidence": "low",
+                "geometry_provenance": "editorial_reconstruction",
+                "citation": f"Joined by Terra Chartarum from {source['title']}",
+                "repository": source["publisher"],
+                "source_url": source["url"],
+                "note": sector["note"],
+            },
+        })
+    return sorted(points, key=lambda f: f["id"]), sorted(lines, key=lambda f: f["id"])
+
+
+def build_limes_outputs() -> dict[Path, bytes]:
+    """The two frontier layers, kept out of the CND release manifest.
+
+    That manifest declares one licence, CC BY, for everything it lists. These are
+    adapted from CC BY-SA data and must stay under it, so they are published
+    beside the release and not as part of it.
+    """
+    points, lines = limes_features()
+    credit = (
+        "Adapted from the UNESCO World Heritage List (data.unesco.org, whc001, property 1718), "
+        "CC BY-SA 4.0; frontier, order and joins by Terra Chartarum."
+    )
+    return {
+        GEO_DIR / f"{LIMES_SITES}.geojson": canonical_json(gis_collection(
+            points, LIMES_SITES, "KAN-341",
+            f"{credit} Positions are given to whole arc-minutes.", LIMES_LICENCE,
+        )),
+        GEO_DIR / f"{LIMES_LINES}.geojson": canonical_json(gis_collection(
+            lines, LIMES_LINES, "KAN-341",
+            f"{credit} A line joins sites in order and is not a mapped rampart; long gaps are "
+            "left open.", LIMES_LICENCE,
+        )),
+    }
 
 
 def principality_features() -> list[dict]:
@@ -976,14 +1089,16 @@ def _read_reference(name: str) -> list[dict[str, str]]:
         return [{k: (v or "").strip() for k, v in row.items()} for row in csv.DictReader(handle)]
 
 
-def gis_collection(features: list[dict], layer: str, ticket: str, note: str) -> dict:
+def gis_collection(
+    features: list[dict], layer: str, ticket: str, note: str, licence: str = LICENCE
+) -> dict:
     return {
         "type": "FeatureCollection",
         "features": features,
         "_ccd": {
             "layer": layer,
             "ticket": ticket,
-            "licence": LICENCE,
+            "licence": licence,
             "note": note,
         },
     }
@@ -1594,7 +1709,7 @@ def build_outputs() -> dict[Path, bytes]:
         network, ROMAN_NETWORK, "KAN-341",
         "Road courses are from Itiner-e static version 2024 (de Soto, Pažout, Brughmans et al., "
         "CC BY 4.0, doi:10.5281/zenodo.17122148), extracted, reprojected and joined; most of "
-        "their length is conjectured. The limes are editorial corridors. No line is surveyed.",
+        "their length is conjectured. No line is surveyed.",
     ))
     outputs[GEO_DIR / f"{PRINCIPALITIES}.geojson"] = canonical_json(gis_collection(
         principality_features(), PRINCIPALITIES, "KAN-342",
@@ -1650,6 +1765,7 @@ def main() -> int:
     v1_outputs = build_v1_outputs()
     v1_outputs[V1_RELEASE_DIR / "manifest.json"] = build_v1_manifest(v1_outputs)
     outputs.update(v1_outputs)
+    outputs.update(build_limes_outputs())
 
     for path, payload in sorted(outputs.items()):
         path.parent.mkdir(parents=True, exist_ok=True)

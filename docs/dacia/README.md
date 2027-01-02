@@ -280,8 +280,8 @@ that failed CI for saying so would be out of CI within a week.
 **Two items that used to block no recorded gate now do.**
 `vd-roman-baseline-geometry` blocks Terra Sigillata's data gate (`ccd-a:data`):
 the roman-dacia baseline is that trench's Roman-era spatial evidence. Its roads
-now follow the Itiner-e dataset, but the three limes are still drawn here, and an
-`editorial_reconstruction` corridor is not yet a passable answer to the gate's
+now follow the Itiner-e dataset, and its three limes join UNESCO's World Heritage sites, but the joins are
+`editorial_reconstruction`, which is not yet a passable answer to the gate's
 question. `vd-principality-envelopes` blocks Dacia Rediviva's data gate
 (`ccd-f:data`): Trench F argues over how antiquity has been used in territorial
 claims, and the principality envelopes are its spatial register for that
