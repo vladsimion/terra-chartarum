@@ -214,7 +214,7 @@
     "data/dacia/name-use-edges.csv": "fd92b5651b7686b07951924f50fbd18c091abdbb9bc47744a6d7c0f0f3740d7a",
     "data/dacia/name-uses.csv": "5f0011e5ff640532808c2a60b35f67bc9fcfc261ea3a32adc54cc4319607b18b",
     "data/dacia/places.csv": "f5d57caae97ec4721bab6a364b75eddfabea4a433063e7dec0af04742460c70f",
-    "data/dacia/reference/verification-debt.csv": "9b471b81a72dc093b165b29613cd4e4c5971df2c81627b71c61ea2ab0e69cf9e",
+    "data/dacia/reference/verification-debt.csv": "b496c4b38e741ccf1640350d33c33ae2c01ca292a7fd9611336e99ec9db0dafa",
     "data/dacia/sources.csv": "1dbab65eb94ee71d16ab46fac09bd809dbd6d92b1e8137a570205701b88af126",
     "data/dacia/transcriptions.csv": "a4e57f0ad826ed9852b30610b1483e41f40a4f175d54927a40325cdbf111be48"
   },
@@ -250,7 +250,7 @@
     },
     {
       "id": "vd-principality-envelopes",
-      "statement": "The principality rings are schematic envelopes, not delimitations. Two known simplifications are recorded: the Budjak and Cetatea Alba are not separated from Moldavia before 1775, and the southern Bessarabian districts returned in 1856 are not drawn as their own phase."
+      "statement": "The principality outlines are compiled from OpenHistoricalMap (CC0) and Natural Earth. The Budjak and southern Bessarabia now have their own phases. Only the line of 1856-57 has been checked against a treaty text. OpenHistoricalMap names no source for much of the rest, and the Budjak line is partly drawn by hand."
     },
     {
       "id": "vd-roman-baseline-geometry",
@@ -332,8 +332,8 @@
       "sha256": "3fe487be35c139ffb7a77a8ed044857d397ec4e6ae000a5a0fac703b64d4379d"
     },
     "public/geo/dacia-principalities.geojson": {
-      "bytes": 22828,
-      "sha256": "cf2a3919ee81a2c0a09b93397505828cf5b60f0376896a89b0558362870704dd"
+      "bytes": 318592,
+      "sha256": "87f8542ef78485481c552d3cdfc924187481cb3d3f3b97299b40b5a3887118f2"
     },
     "public/geo/dacia-roman-network.geojson": {
       "bytes": 197024,

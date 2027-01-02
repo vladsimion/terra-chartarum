@@ -1194,6 +1194,16 @@ def test_principality_geometry_cannot_come_from_modern_borders(dataset):
     refuses("derivedFromModernBorders must be explicitly false")
 
 
+def test_principality_geometry_takes_only_public_domain_sources(dataset):
+    """An ODbL or share-alike input could not be republished under this layer's licence."""
+    edit_geojson(
+        dataset,
+        "principalities",
+        lambda payload: payload["metadata"]["sources"][0].update({"licence": "ODbL-1.0"}),
+    )
+    refuses("is not a public-domain source")
+
+
 def test_principality_ring_must_be_closed(dataset):
     def mutate(payload):
         payload["features"][0]["geometry"]["coordinates"][0].pop()

@@ -67,6 +67,45 @@ describe('shared Dacia GIS layers (KAN-341, KAN-342, KAN-343)', () => {
     expect(at(phases, 1800)).toContain('pp-bukovina-1775');
     expect(at(phases, 1800)).not.toContain('pp-bessarabia-1812');
     expect(at(phases, 1820)).toContain('pp-bessarabia-1812');
+
+    // The Budjak is Ottoman, not Moldavian, until Russia takes it with the rest.
+    expect(at(phases, 1530)).not.toContain('pp-budjak-1538');
+    expect(at(phases, 1700)).toContain('pp-budjak-1538');
+    expect(at(phases, 1820)).not.toContain('pp-budjak-1538');
+
+    // Southern Bessarabia changes hands in 1856, on both sides of the line.
+    expect(at(phases, 1857)).toEqual(
+      expect.arrayContaining(['pp-moldavia-1856', 'pp-bessarabia-1856']),
+    );
+    expect(at(phases, 1857)).not.toContain('pp-bessarabia-1812');
+  });
+
+  it('puts each town in one territory, on the right side of the border', () => {
+    const phases = layer('dacia-principalities');
+    const inside = (ring: number[][], [x, y]: [number, number]) =>
+      ring.reduce((odd, [ax, ay], i) => {
+        const [bx, by] = ring[(i + 1) % ring.length];
+        return ay > y !== by > y && x < ((bx - ax) * (y - ay)) / (by - ay) + ax ? !odd : odd;
+      }, false);
+    const holders = (town: [number, number], year: number) =>
+      phases
+        .filter((f) => at([f], year).length === 1)
+        .filter((f) => inside((f.geometry as { coordinates: number[][][] }).coordinates[0], town))
+        .map((f) => String(f.properties.id));
+
+    const bolgrad: [number, number] = [28.61, 45.68];
+    expect(holders(bolgrad, 1530)).toEqual(['pp-moldavia-1526']);
+    expect(holders(bolgrad, 1700)).toEqual(['pp-budjak-1538']);
+    expect(holders(bolgrad, 1830)).toEqual(['pp-bessarabia-1812']);
+    // The commissioners of 1857 drew the line north of Bolgrad.
+    expect(holders(bolgrad, 1857)).toEqual(['pp-moldavia-1856']);
+
+    expect(holders([30.35, 46.19], 1857)).toEqual(['pp-bessarabia-1856']); // Cetatea Albă
+    expect(holders([26.25, 47.65], 1700)).toEqual(['pp-moldavia-1538']); // Suceava
+    expect(holders([26.25, 47.65], 1800)).toEqual(['pp-bukovina-1775']);
+    expect(holders([23.8, 44.32], 1730)).toEqual(['pp-oltenia-1718']); // Craiova
+    expect(holders([25.6, 45.65], 1730)).toEqual(['pp-transylvania-1699']); // Brașov
+    expect(holders([27.18, 45.7], 1700)).toEqual(['pp-moldavia-1538']); // Focșani
   });
 
   it('gives one polity one extent at any moment', () => {

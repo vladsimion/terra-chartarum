@@ -173,6 +173,7 @@ PRINCIPALITY_SOVEREIGNTY = {
     "autonomous_tributary",
     "habsburg_administration",
     "habsburg_province",
+    "ottoman_administration",
     "russian_province",
     "contested",
 }
@@ -3062,6 +3063,13 @@ def validate_principalities(terms, errors: list[str]) -> None:
     metadata = payload.get("metadata", {})
     if metadata.get("derivedFromModernBorders") is not False:
         errors.append("principalities: derivedFromModernBorders must be explicitly false")
+    # Everything here is republished as CC BY, so only inputs that allow it may be used.
+    sources = metadata.get("sources", [])
+    if not any(source.get("title") == "OpenHistoricalMap" for source in sources):
+        errors.append("principalities: must credit OpenHistoricalMap")
+    for source in sources:
+        if source.get("licence", "Public domain") not in {"CC0-1.0", "Public domain"}:
+            errors.append(f"principalities: {source.get('title')} is not a public-domain source")
     shapes = {feature.get("id"): feature for feature in payload.get("features", [])}
     spans: dict[str, list[tuple[int, int, str]]] = {}
 
@@ -3091,7 +3099,7 @@ def validate_principalities(terms, errors: list[str]) -> None:
         )
         if row["geometry_provenance"] != "editorial_reconstruction":
             errors.append(
-                f"{label}: these envelopes are drawn by this project and must say so"
+                f"{label}: these outlines are compiled by this project and must say so"
             )
         _check_vocab(row["confidence"], "confidence", terms, label, "confidence", errors)
         if row["review_status"] not in SOURCE_LEDGER_REVIEW_STATES:

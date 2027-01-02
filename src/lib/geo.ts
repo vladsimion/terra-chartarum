@@ -1132,7 +1132,7 @@ const RAW: unknown[] = [
     secondaryRooms: ['map'],
     title: 'Principalities and provinces, 1526-1859',
     description:
-      'Wallachia, Moldavia and Transylvania as dated phases rather than as one timeless outline, so that Habsburg Oltenia, Bukovina and Russian Bessarabia appear when they existed and not before. The rings are editorial envelopes, not delimitations.',
+      'Wallachia, Moldavia and Transylvania as dated phases rather than as one timeless outline, so that Habsburg Oltenia, Bukovina, the Ottoman Budjak and Russian Bessarabia appear when they existed and not before. The outlines are approximate and low confidence.',
     kind: 'vector',
     format: 'geojson',
     url: '/geo/dacia-principalities.geojson',
@@ -1140,7 +1140,8 @@ const RAW: unknown[] = [
     yearTo: 1859,
     source: 'Terra Chartarum (compiled) - principality phases 1526-1859, KAN-342',
     license: 'CC BY 4.0',
-    attribution: 'Terra Chartarum; territorial phases after Hertslet, The Map of Europe by Treaty',
+    attribution:
+      'Terra Chartarum; borders adapted from OpenHistoricalMap (CC0), rivers and coast from Natural Earth; territorial phases after Hertslet and Holland',
     documentationLinks: [
       {
         label: 'Shared GIS layers',

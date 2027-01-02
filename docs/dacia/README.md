@@ -284,7 +284,7 @@ now follow the Itiner-e dataset, and its three limes join UNESCO's World Heritag
 `editorial_reconstruction`, which is not yet a passable answer to the gate's
 question. `vd-principality-envelopes` blocks Dacia Rediviva's data gate
 (`ccd-f:data`): Trench F argues over how antiquity has been used in territorial
-claims, and the principality envelopes are its spatial register for that
+claims, and the principality outlines are its spatial register for that
 argument - the same pattern `vd-treaty-frontier-geometry` already set for Carta
 Rubra. Neither debt is resolved; the underlying geometry is still
 `editorial_reconstruction`. What changed is that both now count against a real

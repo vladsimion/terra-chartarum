@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "release": "geo-12c58bd2193b1c67",
+  "release": "geo-fb62982aa0571255",
   "generatedBy": "scripts/geo-release.mjs",
   "assets": [
     {
@@ -354,16 +354,16 @@
       "geometry": [
         "Polygon"
       ],
-      "featureCount": 12,
+      "featureCount": 16,
       "yearFrom": 1526,
       "yearTo": 1859,
       "source": "Terra Chartarum (compiled) - principality phases 1526-1859, KAN-342",
       "license": "CC BY 4.0",
-      "attribution": "Terra Chartarum; territorial phases after Hertslet, The Map of Europe by Treaty",
-      "bytes": 22828,
-      "sha256": "cf2a3919ee81a2c0a09b93397505828cf5b60f0376896a89b0558362870704dd",
-      "version": "cf2a3919ee81",
-      "url": "/geo/dacia-principalities.geojson?v=cf2a3919ee81"
+      "attribution": "Terra Chartarum; borders adapted from OpenHistoricalMap (CC0), rivers and coast from Natural Earth; territorial phases after Hertslet and Holland",
+      "bytes": 318592,
+      "sha256": "87f8542ef78485481c552d3cdfc924187481cb3d3f3b97299b40b5a3887118f2",
+      "version": "87f8542ef784",
+      "url": "/geo/dacia-principalities.geojson?v=87f8542ef784"
     },
     {
       "id": "dacia-josephinian-sheets",

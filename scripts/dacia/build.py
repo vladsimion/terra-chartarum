@@ -1713,8 +1713,9 @@ def build_outputs() -> dict[Path, bytes]:
     ))
     outputs[GEO_DIR / f"{PRINCIPALITIES}.geojson"] = canonical_json(gis_collection(
         principality_features(), PRINCIPALITIES, "KAN-342",
-        "Phases, not one timeless polygon. Every ring is an editorial envelope for temporal "
-        "filtering and none is traced from a modern national boundary.",
+        "Phases, not one timeless polygon. Land borders are adapted from OpenHistoricalMap "
+        "(CC0), rivers and coast from Natural Earth (public domain). No modern border dataset "
+        "was used. The outlines are approximate and not delimitations.",
     ))
     outputs[GEO_DIR / f"{TREATY_FRONTIERS}.geojson"] = canonical_json(gis_collection(
         treaty_frontier_features(), TREATY_FRONTIERS, "KAN-352",

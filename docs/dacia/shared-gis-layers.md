@@ -93,7 +93,7 @@ in Muntenia runs about 7 km from UNESCO's point for the Transalutanus rampart.
 
 ## Principality phases, 1526-1859 (KAN-342)
 
-Twelve phases across six polities. **Change over time is phases, not one
+Sixteen phases across seven polities. **Change over time is phases, not one
 polygon**, and the validator enforces the arithmetic: a phase must begin in the
 year of the instrument that opened it, and two phases of one polity may not
 overlap in time. An overlap means a boundary was moved on one side of a treaty
@@ -110,24 +110,41 @@ The phases exist because the territory moved:
 | Year | Instrument          | What changes                                    |
 | ---- | ------------------- | ----------------------------------------------- |
 | 1526 | Mohács              | Wallachia and Moldavia under Ottoman suzerainty |
+| 1538 | Suleiman's campaign | The Budjak to direct Ottoman rule               |
 | 1541 | Fall of Buda        | Transylvania becomes a principality             |
 | 1699 | Karlowitz           | Transylvania to the Habsburgs                   |
 | 1718 | Passarowitz         | Oltenia to Habsburg administration              |
 | 1739 | Belgrade            | Oltenia restored to Wallachia                   |
 | 1775 | Habsburg annexation | Bukovina detached from Moldavia                 |
 | 1812 | Bucharest           | Bessarabia to Russia                            |
+| 1856 | Paris               | Southern Bessarabia back to Moldavia            |
 
-**Modern national borders are never used as proxies.** That is the failure this
-layer exists to avoid: a 1947 line drawn over 1718 makes Habsburg Oltenia
-invisible, and makes Moldavia-before-the-Prut invisible too. The rings are drawn
-from the territorial record instead, declared `editorial_reconstruction`, given
-low confidence, and the GeoJSON carries `derivedFromModernBorders: false` as a
-checked field. They are envelopes for temporal filtering, not delimitations, and
-no vertex should be read as a claim about where a boundary ran on the ground.
+**Modern national borders are never used as proxies.** A 1947 line drawn over
+1718 makes Habsburg Oltenia invisible. The GeoJSON carries
+`derivedFromModernBorders: false` as a checked field.
 
-Two simplifications are recorded as verification debt rather than hidden: the
-Budjak is not separated from Moldavia before 1775, and the southern Bessarabian
-districts returned in 1856 are not cut as their own phase.
+`scripts/dacia/import_principalities.py` builds the outlines. It assembles each
+border once and cuts the territories from the result, so neighbours share a line
+with no gap or overlap.
+
+- **Land borders** come from OpenHistoricalMap (CC0). The script refuses its
+  rivers, which look like OpenStreetMap's (ODbL), and any way that names a
+  modern-border dataset.
+- **Rivers and coast** come from Natural Earth (public domain).
+- **The Budjak line** from the Yalpug to the Dniester is drawn by hand.
+
+**What was checked.** The line of 1856 passes the landmarks of article XX of the
+Treaty of Paris in order, and leaves Bolgrad to Moldavia, as Holland (1885) says
+the commissioners did. Less than 3% of any land border lies within 1 km of a
+present-day state border. Against all present-day administrative lines the share
+is higher: 72% on Bukovina's outer edge, 64% between Wallachia and the Banat, 43% between Wallachia and
+Transylvania, 32% between Wallachia and Moldavia. Old and new lines may follow the
+same crest, but OpenHistoricalMap names no source for much of it, so tracing cannot be ruled
+out.
+
+The outlines therefore stay `editorial_reconstruction` with low confidence, and
+`vd-principality-envelopes` stays open. Not cut out: Chilia and Cetatea Albă
+before 1538, Hotin from 1713, and Turnu, Giurgiu and Brăila until 1829.
 
 ## Josephinian sheet index (KAN-343)
 
