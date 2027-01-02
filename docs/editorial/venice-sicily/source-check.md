@@ -176,6 +176,98 @@ Vlad Simion asked for the section "The one we cannot show" to be replaced. An or
 - **What the new text rests on.** The same dealer's photograph, read by AI. It is not a picture that the site may publish.
 - **Open:** the date (sellers give 1690, 1693 and 1696), the parent volume (_Isolario_ or _Atlante Veneto_), and everything in the reading, until the photographs arrive.
 
+## The radar chart's scores, changed 2 January 2027
+
+Vlad Simion approved new scores for Spannocchi, and a line of his own on the chart. AI proposed the scores. They are judgements, and half a point either way could be defended. They cover the whole work: map, views and text.
+
+| Axis (0-5)   | Before | Now | Reason                                                                                                        |
+| ------------ | ------ | --- | ------------------------------------------------------------------------------------------------------------- |
+| Mare         | 1.5    | 3.5 | Bearing lines over the sea, a compass rose, ports and landing places noted along the shore. No soundings seen |
+| Terra        | 3.5    | 2.5 | About twenty inland places on the map. The text records fiefs, harvests and incomes                           |
+| Rete         | 1      | 2   | The pilots' net of bearings, used to guard the coast and not to travel it                                     |
+| Confine      | 4      | 4   | The coast is a line to be held: 62 towers, 123 more proposed                                                  |
+| Circolazione | 0.5    | 0.5 | For the king and the prince only                                                                              |
+| Imposizione  | 5      | 5   | Ordered by the viceroy                                                                                        |
+
+The mean of the 11 Sicilian sheets moves from 0.25 to 0.29 (Mare), 0.78 to 0.76 (Terra) and 0.22 to 0.24 (Rete). The other three do not move.
+
+- **Where the other scores are.** Only in the older standalone edition, `public/embed/venice-sicily/index.html`. It was not changed, so it still gives Spannocchi's old scores.
+- **Coronelli's Sicily** is scored 4 for both Terra and Confine. The essay's old description of that map had no source, so the scores need checking against the photographs.
+- **Camiliani's survey** has almost the scores that Spannocchi had. They were raised on the sea and the network after Aymard was read (below).
+
+## Aymard on Spannocchi and Camiliani, read 2 January 2027
+
+Maurice Aymard, "Uno sguardo sulla Sicilia: le coste e i territori", in Marina Scarlata, _L'opera di Camillo Camiliani_ (Rome: Istituto Poligrafico e Zecca dello Stato, 1993), pp. 99-118. Scanned copy sent by the author. Read by AI. No person has confirmed the pages. This is the text that Militello quotes.
+
+- **Spannocchi's towns are mostly seen from the land (p. 101).** "Whenever possible", he draws them from a real or imagined point on land: Palermo from Monte Pellegrino, and also Catania, Syracuse, Augusta, Licata, Mazara, Trapani and Castellammare. Aymard gives Terranova, Sciacca, Girgenti, Termini and Patti as exceptions that face the sea.
+- **His sketches of towers and castles are mostly seen from the sea,** at close range (p. 101).
+- **This contradicts the essay,** which says that the towns are drawn "from the sea or from high above it". It also differs from Cámara and Aricò. Seen here: Taormina and Cefalù from the sea, and Syracuse from high above. Aymard does not place Taormina or Cefalù in either list. Vlad Simion approved new wording on 2 January 2027, which gives both viewpoints.
+- **Camiliani's views are always from the sea side,** from an imagined point a little above the shore (p. 101). He has 43 views and Spannocchi 19 (p. 102).
+- **Camiliani's maps are "inspired by the old technique of the portolans",** on a far more detailed scale, and richer than Spannocchi's on the land behind the coast (p. 99). They show towns, rivers and woods. Joined together, they might cover more than half of the island (p. 107). He also notes how many ships each cove could hide (p. 101).
+- **Dates.** Camiliani's tour ran from July 1583 to the end of 1584. He wrote it up later, in stages (p. 99).
+- **Spannocchi's interior.** On folio 6r he regrets that he had no time to describe it, and says that he could note only the places on the coast and the few inland ones seen from it (p. 101). That may explain the twenty or so inland names on his map. Three promised appendices are missing (p. 100).
+- **Different dangers (pp. 100-101).** In 1578 the fear was the Ottoman fleet. By 1583-84 it was the yearly raids of corsairs.
+
+**The library's page.** The [Biblioteca centrale della Regione Siciliana](http://www.bibliotecaregionalepalermo.it/index.php?it/491/camillo-camilliani-descrizione-delle-marine-di-tutto-il-regno-di-sicilia) shows one opening of an 18th-century copy on parchment, with the entries for Taormina, Iaci, Catania and Lentini. It is text only. The page says that the originals are in the Biblioteca comunale in Palermo. Militello places the drawings in Turin.
+
+**Scores for Camiliani, approved by Vlad Simion on 2 January 2027:** Mare 1.5 to 3.5, Rete 1 to 2, the others unchanged. They rest on Aymard's description, because his drawings have not been seen here. With Spannocchi's new scores, the Sicilian mean is now 0.33 on Mare, 0.76 on Terra and 0.25 on Rete. The older standalone edition keeps the old scores. A short passage on Camiliani follows the one on Taormina.
+
+## Vesco, and two issues of Mediterranea, read 2 January 2027
+
+Sent by the author. Read by AI, only in the parts named here. No person has confirmed the pages.
+
+**Maurizio Vesco, "Engineering and power in Renaissance Sicily"**, in Alicia Cámara Muñoz and Margarita Ana Vázquez Manassero (eds.), _"Ser hechura de"_ (Madrid: Fundación Juanelo Turriano, 2019), pp. 219-242.
+
+- **Spannocchi was the viceroy's man.** Colonna brought him to Sicily when he took office (p. 228). This supports the score for Imposizione.
+- **An engineer's drawings belonged to the state, or might.** Giovanni Antonio Salamone, royal engineer, left Colonna all his "designs and discourses" on the kingdom's fortifications in his will of 16 July 1583. Vesco offers friendship, gratitude, or "reasons of secrecy and state security" (p. 230). His note 57 gives a clearer case: the viceroy of Navarre seized the maps and designs of Paleari Fratino when he died. This supports the low score for Circolazione.
+- **Camiliani was jailed in Palermo in 1585** over missing metal for artillery, a claim of some 500 _onze_, and offered to settle. In 1606 Madrid suspected him of taking money from the works at Licata (p. 230). The jailing came soon after his tour of the coast.
+
+**Paolo Calcagno, "Rotta a Ponente"**, [_Mediterranea_ 56 (2022)](https://doi.org/10.19229/1828-230X/56042022), pp. 591-612, with the introduction to the same dossier by Pierre Niccolò Sofia, pp. 535-541.
+
+- **This goes against a line in the essay.** The section on the sea-state says that "the network was only ever as long as the fortresses that anchored it", and that after Candia fell in 1669 the route "lost the nodes that made it computable at all".
+- Venetian shipping did shrink in the later 17th century. It grew again after the reform of 1736. In the 1740s armed Venetian merchant ships reached Marseille, Cadiz, Lisbon, Amsterdam, London and St Petersburg (pp. 592-593), where Venice held no fortress. Later ones crossed the Atlantic (p. 612).
+- So the line held for the possessions in the Levant, and not for trade as a whole. Vlad Simion approved limiting it on 2 January 2027, and the essay now says both.
+
+**Isabella Cecchini, "Facilitare gli affari"**, in the same issue, p. 566: Coronelli became public cartographer in 1685, and used the title in all his works after that. This agrees with the essay's "cosmographer of the Republic".
+
+**Also looked at:** _Mediterranea_ 59 has a review of Giuseppe Restifo's _Taormina_ (pp. 661-664), which does not bear on the essay. A search of issues 61, 63 and 64 found nothing on Spannocchi, Camiliani, Coronelli or Schmettau.
+
+## Cristoforo Sorte and the maps that Venice locked away, read 2 January 2027
+
+Sent by the author. Read by AI. No person has confirmed the pages. Vlad Simion approved a new "Venice the landlord" paragraph on 2 January 2027, and it is in the essay.
+
+- Francesca Fiorani, "Cycles of Painted Maps in the Renaissance", in _The History of Cartography_, vol. 3, part 1 (Chicago: University of Chicago Press, 2007), ch. 32, pp. 804-830. Read: pp. 804-810, and a search of the rest. It does not mention Sicily.
+- Orietta Selva and Dragan Umek, ["Navigare et Regere"](https://doi.org/10.1007/978-981-96-8046-7_4), in _Early Modern Nautical Charts of the Adriatic Sea_ (2025), pp. 99-121. Read: pp. 99-118.
+- Austrian State Archives, [Sorte's map of Friuli](https://www.oesta.gv.at/veroeffentlichungen/archivale-des-monats/archivalie-des-monats-mai-2019.html), KA/KS, B VII a 167, drawn in 1590.
+- Museo Correr, [a past exhibition with Sorte's five maps](https://archivio-correr.visitmuve.it/en/mostre-en/archivio-mostre-en/the-ancient-image-of-territory/2011/10/4527/percorso-28/): two lent from Vienna, two from a private collection in Venice.
+
+**What they say.** In 1578 the Senate asked Sorte for a large map of the mainland state, to hang in its own hall. The plan was then dropped for security. Fiorani says that in 1582 he was told to make a smaller map, now lost, for a locked closet (pp. 809-810). Selva and Umek say that he was told to make five maps of the provinces, kept secretly in the palace (p. 101).
+
+**What does not agree.** One smaller map or five. Fiorani also cites Sansovino, in a book of 1581, for a "very large painting" in the small room, which is before the change that she dates to 1582.
+
+**What it means for the essay.**
+
+- "Cristoforo Sorte's maps of the mainland are cadastral through and through" looked wrong, and has been replaced. These sources describe maps of whole provinces, with rivers, canals, lakes and bridges. None calls them cadastral.
+- The essay says that Venice's maps circulated openly. That holds for its sea charts. Its map of its own land was locked away, as Spannocchi's Sicily was. Both were commissioned in 1578.
+- This supports the argument in "Venice the landlord", with better evidence than the essay had before. The new wording fits both accounts of what Sorte drew instead.
+
+## Were Venice's charts corrected voyage by voyage? Read 2 January 2027
+
+Sent by the author: Josip Faričić and Tome Marelić (eds.), [_Early Modern Nautical Charts of the Adriatic Sea_](https://doi.org/10.1007/978-981-96-8046-7) (Singapore: Palgrave Macmillan, 2025), open access, CC BY 4.0. Read by AI: most of chapter 1 (pp. 3-11 and 14-23), chapter 4 (above), and a keyword search of the rest. No person has confirmed the pages. Vlad Simion approved new wording on 2 January 2027, and it is in the essay.
+
+**The essay said** in four places that the charts kept improving: "corrected voyage by voyage", "Each crossing of the sea corrected the chart: iterative proofreading by keel", "One government kept correcting its charts for eleven hundred years", and "charts that accumulate, each correcting the last".
+
+**The book says otherwise, for the Adriatic.**
+
+- Charts of 1538, 1570, 1593 and 1679 "hardly differ in their geometry and their geographical content overall" (p. 14). Three of the four were made in Venice.
+- A chart printed in Venice in 1784 and sold as new added only one thing of importance to the late medieval ones, the depth of the sea (pp. 16-18).
+- Giacomo Marieni, who helped to survey the Adriatic in 1818 and 1819, wrote in 1830 that the Venetians had never thought of making a nautical chart of their own coasts. He wondered whether the times were the reason, or the Republic's suspicious nature (p. 19).
+- The earliest known charts were already very accurate, and nobody knows how their measurements were gathered (p. 6).
+
+**Who used them.** Only a small number of the surviving charts seem to have been used at sea. Most seem to have been made for readers on land. The charts used on board are presumed lost, and records confirm that ships carried them (pp. 6-7). The essay's answer to "For whom?" is still "anyone who sails", and it now adds this.
+
+**Limits.** The book covers the Adriatic, not the whole Mediterranean. It also describes slow improvement in some maps of the Dalmatian coast by local mapmakers.
+
 ## Checks for the pictures
 
 | Question                                            | Result                                                                                                                                                                                                                                                                                                                              |
@@ -188,7 +280,7 @@ Vlad Simion asked for the section "The one we cannot show" to be replaced. An or
 ## For the author
 
 1. Read the corrected passages, and decide whether to correct or retire the older standalone edition.
-2. Look at the scores behind the radar chart. They were set before Spannocchi's island map was read, and his sheet may score too low on the sea and too high on the land. The scores were not changed.
+2. Look again at the scores for Coronelli's Sicily once its photographs arrive. See the section on the radar chart.
 3. Confirm the transcriptions of the Taormina pages, the map's cartouche and the dedication, all in BNE Ms. 788.
 4. Send the six photographs.
 5. Send photographs of Coronelli's Sicily (whole sheet, cartouche, any text at the edges) and of his map of the lagoon.
