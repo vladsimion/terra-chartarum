@@ -6,3 +6,4 @@
 # The standalone edition of La Rotta e il Catasto was retired on 2 January 2027.
 # No page loads this address in an iframe, so the rule breaks no legacy essay.
 /embed/venice-sicily/* /essays/venice-sicily/ 301
+/embed/venice-sicily /essays/venice-sicily/ 301
