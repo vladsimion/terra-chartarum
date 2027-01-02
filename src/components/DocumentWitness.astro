@@ -5,12 +5,14 @@ interface Props {
   alt: string;
   width: number;
   height: number;
+  /** Show the image at a reduced, centred width when it illustrates rather than needs reading. */
+  compact?: boolean;
 }
 
-const { sourceUrl, imageUrl, alt, width, height } = Astro.props;
+const { sourceUrl, imageUrl, alt, width, height, compact = false } = Astro.props;
 ---
 
-<figure class="document-witness">
+<figure class:list={['document-witness', compact && 'is-compact']}>
   <a href={sourceUrl}>
     <img src={imageUrl} {alt} loading="lazy" {width} {height} />
   </a>
@@ -28,6 +30,11 @@ const { sourceUrl, imageUrl, alt, width, height } = Astro.props;
     border-radius: var(--radius);
     overflow: hidden;
     background: var(--panel);
+  }
+
+  .document-witness.is-compact a {
+    max-width: 20rem;
+    margin-inline: auto;
   }
 
   .document-witness img {
