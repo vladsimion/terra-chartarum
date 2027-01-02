@@ -193,7 +193,7 @@ The mean of the 11 Sicilian sheets moves from 0.25 to 0.29 (Mare), 0.78 to 0.76 
 
 - **Where the other scores are.** Only in the older standalone edition, `public/embed/venice-sicily/index.html`. It was not changed, so it still gives Spannocchi's old scores.
 - **Coronelli's Sicily** is scored 4 for both Terra and Confine. The essay's old description of that map had no source, so the scores need checking against the photographs.
-- **Camiliani's survey** has almost the scores that Spannocchi had. The scores are unchanged, but see Aymard below: they look too low on the sea.
+- **Camiliani's survey** has almost the scores that Spannocchi had. They were raised on the sea and the network after Aymard was read (below).
 
 ## Aymard on Spannocchi and Camiliani, read 2 January 2027
 
@@ -201,7 +201,7 @@ Maurice Aymard, "Uno sguardo sulla Sicilia: le coste e i territori", in Marina S
 
 - **Spannocchi's towns are mostly seen from the land (p. 101).** "Whenever possible", he draws them from a real or imagined point on land: Palermo from Monte Pellegrino, and also Catania, Syracuse, Augusta, Licata, Mazara, Trapani and Castellammare. Aymard gives Terranova, Sciacca, Girgenti, Termini and Patti as exceptions that face the sea.
 - **His sketches of towers and castles are mostly seen from the sea,** at close range (p. 101).
-- **This contradicts the essay,** which says that the towns are drawn "from the sea or from high above it". It also differs from Cámara and Aricò. Seen here: Taormina and Cefalù from the sea, and Syracuse from high above. Aymard does not place Taormina or Cefalù in either list. The sentence has not been changed.
+- **This contradicts the essay,** which says that the towns are drawn "from the sea or from high above it". It also differs from Cámara and Aricò. Seen here: Taormina and Cefalù from the sea, and Syracuse from high above. Aymard does not place Taormina or Cefalù in either list. Vlad Simion approved new wording on 2 January 2027, which gives both viewpoints.
 - **Camiliani's views are always from the sea side,** from an imagined point a little above the shore (p. 101). He has 43 views and Spannocchi 19 (p. 102).
 - **Camiliani's maps are "inspired by the old technique of the portolans",** on a far more detailed scale, and richer than Spannocchi's on the land behind the coast (p. 99). They show towns, rivers and woods. Joined together, they might cover more than half of the island (p. 107). He also notes how many ships each cove could hide (p. 101).
 - **Dates.** Camiliani's tour ran from July 1583 to the end of 1584. He wrote it up later, in stages (p. 99).
@@ -210,11 +210,11 @@ Maurice Aymard, "Uno sguardo sulla Sicilia: le coste e i territori", in Marina S
 
 **The library's page.** The [Biblioteca centrale della Regione Siciliana](http://www.bibliotecaregionalepalermo.it/index.php?it/491/camillo-camilliani-descrizione-delle-marine-di-tutto-il-regno-di-sicilia) shows one opening of an 18th-century copy on parchment, with the entries for Taormina, Iaci, Catania and Lentini. It is text only. The page says that the originals are in the Biblioteca comunale in Palermo. Militello places the drawings in Turin.
 
-**Scores proposed for Camiliani, not applied:** Mare 1.5 to 3.5, Rete 1 to 2, the others unchanged. The Sicilian mean would become 0.33 on Mare and 0.25 on Rete.
+**Scores for Camiliani, approved by Vlad Simion on 2 January 2027:** Mare 1.5 to 3.5, Rete 1 to 2, the others unchanged. They rest on Aymard's description, because his drawings have not been seen here. With Spannocchi's new scores, the Sicilian mean is now 0.33 on Mare, 0.76 on Terra and 0.25 on Rete. The older standalone edition keeps the old scores. A short passage on Camiliani follows the one on Taormina.
 
 ## Vesco, and two issues of Mediterranea, read 2 January 2027
 
-Sent by the author. Read by AI, only in the parts named here. No person has confirmed the pages. Nothing in the essay has been changed because of them.
+Sent by the author. Read by AI, only in the parts named here. No person has confirmed the pages.
 
 **Maurizio Vesco, "Engineering and power in Renaissance Sicily"**, in Alicia Cámara Muñoz and Margarita Ana Vázquez Manassero (eds.), _"Ser hechura de"_ (Madrid: Fundación Juanelo Turriano, 2019), pp. 219-242.
 
@@ -226,7 +226,7 @@ Sent by the author. Read by AI, only in the parts named here. No person has conf
 
 - **This goes against a line in the essay.** The section on the sea-state says that "the network was only ever as long as the fortresses that anchored it", and that after Candia fell in 1669 the route "lost the nodes that made it computable at all".
 - Venetian shipping did shrink in the later 17th century. It grew again after the reform of 1736. In the 1740s armed Venetian merchant ships reached Marseille, Cadiz, Lisbon, Amsterdam, London and St Petersburg (pp. 592-593), where Venice held no fortress. Later ones crossed the Atlantic (p. 612).
-- So the line holds for the possessions in the Levant, and not for trade as a whole.
+- So the line held for the possessions in the Levant, and not for trade as a whole. Vlad Simion approved limiting it on 2 January 2027, and the essay now says both.
 
 **Isabella Cecchini, "Facilitare gli affari"**, in the same issue, p. 566: Coronelli became public cartographer in 1685, and used the title in all his works after that. This agrees with the essay's "cosmographer of the Republic".
 
