@@ -56,10 +56,21 @@ const point = (i: number, v: number) => ({
   x: cx + r * v * Math.cos(angle(i)),
   y: cy + r * v * Math.sin(angle(i)),
 });
-const labelPos = (i: number) => ({
-  x: cx + (r + pad * 0.55) * Math.cos(angle(i)),
-  y: cy + (r + pad * 0.55) * Math.sin(angle(i)),
-});
+/** Width of one `.axis-label` character in viewBox units: 0.66rem mono, letter-spaced. */
+const LABEL_CHAR = 7.1;
+/**
+ * Labels sit outside their vertex and grow away from the chart. A long one would
+ * leave the viewBox, and on a phone the screen, so it slides back until it fits.
+ */
+const labelPos = (i: number) => {
+  const x = cx + (r + pad * 0.55) * Math.cos(angle(i));
+  const y = cy + (r + pad * 0.55) * Math.sin(angle(i));
+  const width = axes[i].length * LABEL_CHAR;
+  if (Math.abs(x - cx) < 4) return { x, y, anchor: 'middle' };
+  return x > cx
+    ? { x: Math.min(x, size - width), y, anchor: 'start' }
+    : { x: Math.max(x, width), y, anchor: 'end' };
+};
 
 const ringLevels = Array.from({ length: rings }, (_, k) => (k + 1) / rings);
 
@@ -107,11 +118,10 @@ const ariaLabel =
       axes.map((ax, i) => {
         const outer = point(i, 1);
         const lp = labelPos(i);
-        const anchor = Math.abs(lp.x - cx) < 4 ? 'middle' : lp.x > cx ? 'start' : 'end';
         return (
           <>
             <line class="spoke" x1={cx} y1={cy} x2={outer.x} y2={outer.y} />
-            <text class="axis-label" x={lp.x} y={lp.y} text-anchor={anchor} dominant-baseline="middle">
+            <text class="axis-label" x={lp.x} y={lp.y} text-anchor={lp.anchor} dominant-baseline="middle">
               {ax}
             </text>
           </>
