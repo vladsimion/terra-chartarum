@@ -660,7 +660,7 @@ hyphenated slug.
 
 Set accurate metadata, including a canonical room and release date. New essays
 remain held by default. Negative years represent BC. `publishedAt` is the
-editorial date of record; `updatedAt` records revision; `releaseAt` controls the
+editorial date of record, and for a scheduled essay it is the release date; `updatedAt` records revision; `releaseAt` controls the
 build gate.
 
 ### 4. Build the editorial package

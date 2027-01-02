@@ -254,6 +254,15 @@ test.describe('the migration map and relationship gate', () => {
     expect(crossings).toEqual([]);
   });
 
+  test('the whole flow diagram fits a desktop column without scrolling', async ({ page }) => {
+    await page.setViewportSize({ width: 1024, height: 800 });
+    await page.goto(ESSAY);
+    const overflow = await page
+      .locator(`${MIGRATION} .nm-flow-scroll`)
+      .evaluate((node) => node.scrollWidth - node.clientWidth);
+    expect(overflow).toBeLessThanOrEqual(1);
+  });
+
   test('fate and confidence remain explicit without colour', async ({ page }) => {
     await page.goto(ESSAY);
     const steps = page.locator(MIGRATION_STEPS);
@@ -283,6 +292,8 @@ test.describe('the page works on a phone', () => {
   });
 
   test('the migration figure fits while its flow diagram scrolls internally', async ({ page }) => {
+    // At desktop width the whole diagram fits, so only a phone has anything to scroll.
+    await page.setViewportSize({ width: 393, height: 851 });
     await page.goto(ESSAY);
     const viewport = page.viewportSize()!.width;
     const box = await page.locator(MIGRATION).boundingBox();
