@@ -234,7 +234,7 @@ Sent by the author. Read by AI, only in the parts named here. No person has conf
 
 ## Cristoforo Sorte and the maps that Venice locked away, read 2 January 2027
 
-Sent by the author. Read by AI. No person has confirmed the pages. Nothing in the essay has been changed because of them.
+Sent by the author. Read by AI. No person has confirmed the pages. Vlad Simion approved a new "Venice the landlord" paragraph on 2 January 2027, and it is in the essay.
 
 - Francesca Fiorani, "Cycles of Painted Maps in the Renaissance", in _The History of Cartography_, vol. 3, part 1 (Chicago: University of Chicago Press, 2007), ch. 32, pp. 804-830. Read: pp. 804-810, and a search of the rest. It does not mention Sicily.
 - Orietta Selva and Dragan Umek, ["Navigare et Regere"](https://doi.org/10.1007/978-981-96-8046-7_4), in _Early Modern Nautical Charts of the Adriatic Sea_ (2025), pp. 99-121. Read: pp. 99-118.
@@ -247,9 +247,9 @@ Sent by the author. Read by AI. No person has confirmed the pages. Nothing in th
 
 **What it means for the essay.**
 
-- "Cristoforo Sorte's maps of the mainland are cadastral through and through" looks wrong. These sources describe maps of whole provinces, with rivers, canals, lakes and bridges. None calls them cadastral.
+- "Cristoforo Sorte's maps of the mainland are cadastral through and through" looked wrong, and has been replaced. These sources describe maps of whole provinces, with rivers, canals, lakes and bridges. None calls them cadastral.
 - The essay says that Venice's maps circulated openly. That holds for its sea charts. Its map of its own land was locked away, as Spannocchi's Sicily was. Both were commissioned in 1578.
-- This supports the argument in "Venice the landlord", with better evidence than the essay has now.
+- This supports the argument in "Venice the landlord", with better evidence than the essay had before. The new wording fits both accounts of what Sorte drew instead.
 
 ## Checks for the pictures
 
