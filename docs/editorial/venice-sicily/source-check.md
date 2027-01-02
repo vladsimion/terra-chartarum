@@ -180,20 +180,37 @@ Vlad Simion asked for the section "The one we cannot show" to be replaced. An or
 
 Vlad Simion approved new scores for Spannocchi, and a line of his own on the chart. AI proposed the scores. They are judgements, and half a point either way could be defended. They cover the whole work: map, views and text.
 
-| Axis (0-5)   | Before | Now | Reason                                                                                          |
-| ------------ | ------ | --- | ----------------------------------------------------------------------------------------------- |
-| Mare         | 1.5    | 3.5 | Bearing lines over the sea, a compass rose, towns often drawn from the water. No soundings seen |
-| Terra        | 3.5    | 2.5 | About twenty inland places on the map. The text records fiefs, harvests and incomes             |
-| Rete         | 1      | 2   | The pilots' net of bearings, used to guard the coast and not to travel it                       |
-| Confine      | 4      | 4   | The coast is a line to be held: 62 towers, 123 more proposed                                    |
-| Circolazione | 0.5    | 0.5 | For the king and the prince only                                                                |
-| Imposizione  | 5      | 5   | Ordered by the viceroy                                                                          |
+| Axis (0-5)   | Before | Now | Reason                                                                                                        |
+| ------------ | ------ | --- | ------------------------------------------------------------------------------------------------------------- |
+| Mare         | 1.5    | 3.5 | Bearing lines over the sea, a compass rose, ports and landing places noted along the shore. No soundings seen |
+| Terra        | 3.5    | 2.5 | About twenty inland places on the map. The text records fiefs, harvests and incomes                           |
+| Rete         | 1      | 2   | The pilots' net of bearings, used to guard the coast and not to travel it                                     |
+| Confine      | 4      | 4   | The coast is a line to be held: 62 towers, 123 more proposed                                                  |
+| Circolazione | 0.5    | 0.5 | For the king and the prince only                                                                              |
+| Imposizione  | 5      | 5   | Ordered by the viceroy                                                                                        |
 
 The mean of the 11 Sicilian sheets moves from 0.25 to 0.29 (Mare), 0.78 to 0.76 (Terra) and 0.22 to 0.24 (Rete). The other three do not move.
 
 - **Where the other scores are.** Only in the older standalone edition, `public/embed/venice-sicily/index.html`. It was not changed, so it still gives Spannocchi's old scores.
 - **Coronelli's Sicily** is scored 4 for both Terra and Confine. The essay's old description of that map had no source, so the scores need checking against the photographs.
-- **Camiliani's survey** has almost the scores that Spannocchi had. His drawings have not been seen here, so they stay as they are.
+- **Camiliani's survey** has almost the scores that Spannocchi had. The scores are unchanged, but see Aymard below: they look too low on the sea.
+
+## Aymard on Spannocchi and Camiliani, read 2 January 2027
+
+Maurice Aymard, "Uno sguardo sulla Sicilia: le coste e i territori", in Marina Scarlata, _L'opera di Camillo Camiliani_ (Rome: Istituto Poligrafico e Zecca dello Stato, 1993), pp. 99-118. Scanned copy sent by the author. Read by AI. No person has confirmed the pages. This is the text that Militello quotes.
+
+- **Spannocchi's towns are mostly seen from the land (p. 101).** "Whenever possible", he draws them from a real or imagined point on land: Palermo from Monte Pellegrino, and also Catania, Syracuse, Augusta, Licata, Mazara, Trapani and Castellammare. Aymard gives Terranova, Sciacca, Girgenti, Termini and Patti as exceptions that face the sea.
+- **His sketches of towers and castles are mostly seen from the sea,** at close range (p. 101).
+- **This contradicts the essay,** which says that the towns are drawn "from the sea or from high above it". It also differs from Cámara and Aricò. Seen here: Taormina and Cefalù from the sea, and Syracuse from high above. Aymard does not place Taormina or Cefalù in either list. The sentence has not been changed.
+- **Camiliani's views are always from the sea side,** from an imagined point a little above the shore (p. 101). He has 43 views and Spannocchi 19 (p. 102).
+- **Camiliani's maps are "inspired by the old technique of the portolans",** on a far more detailed scale, and richer than Spannocchi's on the land behind the coast (p. 99). They show towns, rivers and woods. Joined together, they might cover more than half of the island (p. 107). He also notes how many ships each cove could hide (p. 101).
+- **Dates.** Camiliani's tour ran from July 1583 to the end of 1584. He wrote it up later, in stages (p. 99).
+- **Spannocchi's interior.** On folio 6r he regrets that he had no time to describe it, and says that he could note only the places on the coast and the few inland ones seen from it (p. 101). That may explain the twenty or so inland names on his map. Three promised appendices are missing (p. 100).
+- **Different dangers (pp. 100-101).** In 1578 the fear was the Ottoman fleet. By 1583-84 it was the yearly raids of corsairs.
+
+**The library's page.** The [Biblioteca centrale della Regione Siciliana](http://www.bibliotecaregionalepalermo.it/index.php?it/491/camillo-camilliani-descrizione-delle-marine-di-tutto-il-regno-di-sicilia) shows one opening of an 18th-century copy on parchment, with the entries for Taormina, Iaci, Catania and Lentini. It is text only. The page says that the originals are in the Biblioteca comunale in Palermo. Militello places the drawings in Turin.
+
+**Scores proposed for Camiliani, not applied:** Mare 1.5 to 3.5, Rete 1 to 2, the others unchanged. The Sicilian mean would become 0.33 on Mare and 0.25 on Rete.
 
 ## Checks for the pictures
 
