@@ -2,3 +2,7 @@
 # Links made in that month still reach the essay.
 /essays/dacia-lapidarium/ /essays/dacia/ 301
 /essays/dacia-lapidarium /essays/dacia/ 301
+
+# The standalone edition of La Rotta e il Catasto was retired on 2 January 2027.
+# No page loads this address in an iframe, so the rule breaks no legacy essay.
+/embed/venice-sicily/* /essays/venice-sicily/ 301
