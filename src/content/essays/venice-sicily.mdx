@@ -50,7 +50,7 @@ sections:
     room: theatre
     secondaryRooms: [map]
 publishedAt: '2025-01-01'
-updatedAt: '2027-01-01'
+updatedAt: '2027-01-02'
 releaseAt: '2025-01-01'
 programme: venetian-maritime-network
 metaScores:
@@ -530,8 +530,7 @@ of survival is itself evidence.
 Twenty-two sheets - ten working and commissioned maps, twelve from the print trade - all
 score the same six axes, so any chart is comparable to any survey. Below, the two whole
 traditions are averaged against each other: the mean Venetian sheet against the mean
-Sicilian one, each axis normalized 0–1. The two silhouettes are almost mirror images. A
-mean hides its exceptions, though, and Spannocchi's map of the island is a large one.
+Sicilian one, each axis normalized 0–1. The two silhouettes are almost mirror images. A mean hides its exceptions, though, and Spannocchi is a large one, so he has a line of his own. He comes close to Venice on the sea and matches Sicily on boundary. On circulation and commission he stands even further from Venice than the Sicilian mean does. The scores are judgements, not measurements.
 
 <RadarChart
   interactive
@@ -540,11 +539,16 @@ mean hides its exceptions, though, and Spannocchi's map of the island is a large
     { label: 'Venezia (mean of 11 sheets)', values: [0.79, 0.25, 0.83, 0.16, 0.89, 0.19] },
     {
       label: 'Sicilia (mean of 11 sheets)',
-      values: [0.25, 0.78, 0.22, 0.8, 0.59, 0.52],
+      values: [0.29, 0.76, 0.24, 0.8, 0.59, 0.52],
       color: 'var(--sacrificed)',
     },
+    {
+      label: 'Spannocchi, one of the 11',
+      values: [0.7, 0.5, 0.4, 0.8, 0.1, 1],
+      color: 'var(--gained)',
+    },
   ]}
-  caption="Hover a legend item to emphasize its tradition. Means computed over the essay's 22 scored sheets."
+  caption="Hover a legend item to emphasize its line. Means computed over the essay's 22 scored sheets. Spannocchi's own scores are also counted in the Sicilian mean."
 />
 
 **Il metodo - what the axes measure.** _Mare_: detail invested in the sea - harbors,

@@ -176,6 +176,25 @@ Vlad Simion asked for the section "The one we cannot show" to be replaced. An or
 - **What the new text rests on.** The same dealer's photograph, read by AI. It is not a picture that the site may publish.
 - **Open:** the date (sellers give 1690, 1693 and 1696), the parent volume (_Isolario_ or _Atlante Veneto_), and everything in the reading, until the photographs arrive.
 
+## The radar chart's scores, changed 2 January 2027
+
+Vlad Simion approved new scores for Spannocchi, and a line of his own on the chart. AI proposed the scores. They are judgements, and half a point either way could be defended. They cover the whole work: map, views and text.
+
+| Axis (0-5)   | Before | Now | Reason                                                                                          |
+| ------------ | ------ | --- | ----------------------------------------------------------------------------------------------- |
+| Mare         | 1.5    | 3.5 | Bearing lines over the sea, a compass rose, towns often drawn from the water. No soundings seen |
+| Terra        | 3.5    | 2.5 | About twenty inland places on the map. The text records fiefs, harvests and incomes             |
+| Rete         | 1      | 2   | The pilots' net of bearings, used to guard the coast and not to travel it                       |
+| Confine      | 4      | 4   | The coast is a line to be held: 62 towers, 123 more proposed                                    |
+| Circolazione | 0.5    | 0.5 | For the king and the prince only                                                                |
+| Imposizione  | 5      | 5   | Ordered by the viceroy                                                                          |
+
+The mean of the 11 Sicilian sheets moves from 0.25 to 0.29 (Mare), 0.78 to 0.76 (Terra) and 0.22 to 0.24 (Rete). The other three do not move.
+
+- **Where the other scores are.** Only in the older standalone edition, `public/embed/venice-sicily/index.html`. It was not changed, so it still gives Spannocchi's old scores.
+- **Coronelli's Sicily** is scored 4 for both Terra and Confine. The essay's old description of that map had no source, so the scores need checking against the photographs.
+- **Camiliani's survey** has almost the scores that Spannocchi had. His drawings have not been seen here, so they stay as they are.
+
 ## Checks for the pictures
 
 | Question                                            | Result                                                                                                                                                                                                                                                                                                                              |
@@ -188,7 +207,7 @@ Vlad Simion asked for the section "The one we cannot show" to be replaced. An or
 ## For the author
 
 1. Read the corrected passages, and decide whether to correct or retire the older standalone edition.
-2. Look at the scores behind the radar chart. They were set before Spannocchi's island map was read, and his sheet may score too low on the sea and too high on the land. The scores were not changed.
+2. Look again at the scores for Coronelli's Sicily once its photographs arrive. See the section on the radar chart.
 3. Confirm the transcriptions of the Taormina pages, the map's cartouche and the dedication, all in BNE Ms. 788.
 4. Send the six photographs.
 5. Send photographs of Coronelli's Sicily (whole sheet, cartouche, any text at the edges) and of his map of the lagoon.
