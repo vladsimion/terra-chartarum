@@ -101,7 +101,9 @@ No `_redirects` file ships, and none is required for launch:
   `/essays/<slug>/index.html` embed convention. Astro already emits each essay
   at `/essays/<slug>/` (i.e. `/essays/<slug>/index.html`), so that path resolves
   natively - a redirect would be redundant.
-- **Do not** add a redirect for anything under `/embed/`. Every legacy essay
+- **Do not** add a redirect for a legacy essay's path under `/embed/` while the
+  essay uses it. The one rule there, for `/embed/venice-sicily/`, covers an
+  edition that was retired. Every legacy essay
   iframes its preserved HTML directly from `/embed/<slug>/index.html`;
   redirecting that path would break the embeds.
 

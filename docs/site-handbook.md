@@ -908,8 +908,9 @@ of truth.
 
 ### Redirects
 
-No `_redirects` file is currently required. Never redirect `/embed/` paths;
-legacy essay wrappers load them directly. If a real historical URL surfaces,
+`public/_redirects` holds the current rules. Never redirect an `/embed/` path
+that a legacy essay still uses; its wrapper loads it directly. A retired
+edition, such as `/embed/venice-sicily/`, may have a rule. If a real historical URL surfaces,
 add a narrow permanent rule under `public/_redirects`, verify it does not touch
 embed assets, and rerun the full pipeline.
 

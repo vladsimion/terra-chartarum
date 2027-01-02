@@ -50,7 +50,7 @@ Vlad Simion approved this change on 1 January 2027.
 
 ### Still wrong, and not changed
 
-- The older standalone edition, `public/embed/venice-sicily/index.html`, keeps all the old wording and the old plate. No page links to it.
+- Nothing. The older standalone edition kept the old wording and the old plate until it was retired on 2 January 2027. See the section on it below.
 
 ## Cámara's book on Spannocchi, read 1 January 2027
 
@@ -120,7 +120,7 @@ The essay now says that the towns are drawn from the sea or from high above it, 
 
 ## Spannocchi's pages on Taormina, read 1 January 2027
 
-The author sent screenshots of the manuscript (BNE Ms. 788, view VI, text pages VII to VIIII, folios 26 and 27). Transcribed by AI from the images. No person has confirmed the transcription.
+The author sent screenshots of the manuscript (BNE Ms. 788, view VI, text pages VII to VIIII, folios 26 and 27). Transcribed by AI from the images. **Transcription confirmed by Vlad Simion, 2 January 2027.**
 
 - **The castle is there.** The view labels two castles, each on its own peak: "Castillo de Taurmina" above the town, and "Castillo de la Mola", higher, to the left. The town lies along the ridge below.
 - **The view is from over the water,** looking up at the cliffs. This agrees with the essay.
@@ -133,7 +133,7 @@ The author sent screenshots of the manuscript (BNE Ms. 788, view VI, text pages 
 
 ## The island map, read 1 January 2027
 
-The author sent screenshots of the fold-out map of Sicily in the same manuscript. Read by AI. No person has confirmed the reading, and most of the small names cannot be read at this size.
+The author sent screenshots of the fold-out map of Sicily in the same manuscript. Read by AI. **The cartouche was confirmed by Vlad Simion on 2 January 2027.** The rest of the reading has not been confirmed, and most of the small names cannot be read at this size.
 
 - **The essay's description holds:** a compass rose, a net of bearing lines over land and sea, and names set at right angles to the shore.
 - **Corrected: the number of inland places.** The essay said about a dozen. There are about twenty, many of them close to the coast. Etna ("Mongibello") is drawn as rings.
@@ -142,11 +142,11 @@ The author sent screenshots of the fold-out map of Sicily in the same manuscript
 
 ### The passage on Taormina
 
-Vlad Simion approved adding a passage on 1 January 2027. It follows the entry on Spannocchi and uses three things: the view and text on Taormina, his line about walking the coast, and the title of the island map. Its facts rest on the AI transcriptions in this file, which a person still has to confirm. The English of "passeado con mis pies" is also by AI.
+Vlad Simion approved adding a passage on 1 January 2027. It follows the entry on Spannocchi and uses three things: the view and text on Taormina, his line about walking the coast, and the title of the island map. Its facts rest on the AI transcriptions in this file, which Vlad Simion confirmed on 2 January 2027. The English of "passeado con mis pies" is also by AI.
 
 ## The title page and the dedication, read 1 January 2027
 
-The author sent screenshots of folios 1 and 2. Transcribed by AI. No person has confirmed the transcription.
+The author sent screenshots of folios 1 and 2. Transcribed by AI. **Transcription confirmed by Vlad Simion, 2 January 2027.**
 
 - **Corrected: why the interior is empty.** "No se ha puesto en esta descricion lo de dentro de tierra por haver tenido orden de Su Magestad en el tiempo que en ellas andava ocupado de venir a España." The inland part was left out because the king ordered him to Spain while he was working on it. The essay had treated the bare interior as the engineer's choice. Four passages now give his reason.
 - **What this does to the argument.** The coast still looks like a pilot's chart, and the difference of use still holds. The empty interior is no longer evidence for it. It shows an unfinished work.
@@ -158,7 +158,7 @@ The author sent screenshots of folios 1 and 2. Transcribed by AI. No person has 
 
 ## The transcriptions checked against the full manuscript, 2 January 2027
 
-The author added a PDF of the whole manuscript (206 pages). AI compared the quotations above with enlarged images of the title page, the dedication, folios 5v and 6r, the island map and the Taormina pages. This is a second reading by AI. **No person has confirmed it.**
+The author added a PDF of the whole manuscript (206 pages). AI compared the quotations above with enlarged images of the title page, the dedication, folios 5v and 6r, the island map and the Taormina pages. This is a second reading by AI. **Vlad Simion confirmed the transcriptions on 2 January 2027:** folios 1, 2, 5v, 6r, 26 and 27, and the cartouche.
 
 - **The quotations hold,** with abbreviations written out, modern _v_ and word spacing. Two details in the notes on Taormina were wrong and are corrected above: the spelling of the castle's label, and when the city sends four men.
 - **The horsemen serve in summer.** "Dove la state si tiene per guardia quattro cavallari", at six scudi a month, paid by four villages near the town (read as Graniti, Gaggi, Mongiuffi and Calidori). In times of greater danger the city pays two more. The essay now gives the season.
@@ -206,7 +206,7 @@ Vlad Simion approved new scores for Spannocchi, and a line of his own on the cha
 
 The mean of the 11 Sicilian sheets moves from 0.25 to 0.29 (Mare), 0.78 to 0.76 (Terra) and 0.22 to 0.24 (Rete). The other three do not move.
 
-- **Where the other scores are.** Only in the older standalone edition, `public/embed/venice-sicily/index.html`. It was not changed, so it still gives Spannocchi's old scores.
+- **Where the other scores are.** In the table under "The older standalone edition, retired" below.
 - **Coronelli's Sicily** is scored 4 for both Terra and Confine. The essay's old description of that map had no source, so the scores need checking against the photographs.
 - **Camiliani's survey** has almost the scores that Spannocchi had. They were raised on the sea and the network after Aymard was read (below).
 
@@ -225,7 +225,7 @@ Maurice Aymard, "Uno sguardo sulla Sicilia: le coste e i territori", in Marina S
 
 **The library's page.** The [Biblioteca centrale della Regione Siciliana](http://www.bibliotecaregionalepalermo.it/index.php?it/491/camillo-camilliani-descrizione-delle-marine-di-tutto-il-regno-di-sicilia) shows one opening of an 18th-century copy on parchment, with the entries for Taormina, Iaci, Catania and Lentini. It is text only. The page says that the originals are in the Biblioteca comunale in Palermo. Militello places the drawings in Turin.
 
-**Scores for Camiliani, approved by Vlad Simion on 2 January 2027:** Mare 1.5 to 3.5, Rete 1 to 2, the others unchanged. They rest on Aymard's description, because his drawings have not been seen here. With Spannocchi's new scores, the Sicilian mean is now 0.33 on Mare, 0.76 on Terra and 0.25 on Rete. The older standalone edition keeps the old scores. A short passage on Camiliani follows the one on Taormina.
+**Scores for Camiliani, approved by Vlad Simion on 2 January 2027:** Mare 1.5 to 3.5, Rete 1 to 2, the others unchanged. They rest on Aymard's description, because his drawings have not been seen here. With Spannocchi's new scores, the Sicilian mean is now 0.33 on Mare, 0.76 on Terra and 0.25 on Rete. A short passage on Camiliani follows the one on Taormina.
 
 ## Vesco, and two issues of Mediterranea, read 2 January 2027
 
@@ -293,6 +293,37 @@ Ersie Burke, "Surviving exile: Byzantine families and the Serenissima 1453-1600"
 - **Their institutions.** The _scuola_ of San Niccolò dei Greci was founded in 1498 (p. 109). From March 1470 San Biagio was the only church allowed for the Greek rite (p. 117). The leaders of the _stradioti_ asked for a church of their own in 1511 (p. 122), which became San Giorgio dei Greci.
 - **Use in the essay.** Vlad Simion approved these changes on 2 January 2027. A short passage after Crete in the harbour section says that Venice's Greeks came from places such as Modon, Coron and Candia. Setting them beside the pilot's route is the essay's link and not Burke's.
 
+## The older standalone edition, retired 2 January 2027
+
+Vlad Simion decided to retire it. The file `public/embed/venice-sicily/index.html` and its README are removed, and the old address now leads to the essay. Both files stay in the Git history.
+
+It held the only copy of the 22 scores behind the radar chart, so they are kept here, out of 5. Spannocchi and Camiliani have their new scores. The names and dates are as the old edition gave them, so they include points corrected since, such as the title of Coronelli's Sicily.
+
+| Tradition | Sheet                                               | Year               | Mare | Terra | Rete | Confine | Circolazione | Imposizione |
+| --------- | --------------------------------------------------- | ------------------ | ---- | ----- | ---- | ------- | ------------ | ----------- |
+| Venice    | Pietro Vesconte, signed portolan charts             | 1311               | 5    | 0.5   | 5    | 0.5     | 5            | 0.5         |
+| Venice    | Fra Mauro, mappamondo                               | c. 1450            | 4    | 3.5   | 4.5  | 1       | 1.5          | 2.5         |
+| Venice    | Benedetto Bordone, Isolario                         | 1528               | 4.5  | 1     | 5    | 1       | 5            | 0.5         |
+| Venice    | Battista Agnese, portolan atlases                   | c. 1545            | 5    | 1     | 4.5  | 0.5     | 4            | 1.5         |
+| Venice    | Vincenzo Coronelli, Isolario / Atlante Veneto       | 1696               | 4.5  | 2.5   | 4    | 2       | 5            | 1           |
+| Sicily    | Al-Idrisi, Tabula Rogeriana                         | 1154               | 2.5  | 4     | 3    | 3.5     | 1.5          | 5           |
+| Sicily    | Tiburzio Spannocchi, Marine del Regno di Sicilia    | 1578               | 3.5  | 2.5   | 2    | 4       | 0.5          | 5           |
+| Sicily    | Camillo Camiliani, descrizione of the coasts        | 1584               | 3.5  | 3.5   | 2    | 4       | 0.5          | 4.5         |
+| Sicily    | Negro & Ventimiglia, atlas of cities and fortresses | c. 1640            | 1    | 4     | 0.5  | 4.5     | 0.5          | 5           |
+| Sicily    | Samuel von Schmettau, topographic survey            | 1719–21            | 0.5  | 5     | 1.5  | 4.5     | 0.5          | 5           |
+| Venice    | Jacopo de’ Barbari, Venetie MD                      | 1500 · stampa      | 3.5  | 0.5   | 4    | 0.5     | 4            | 1.5         |
+| Venice    | Sebastian Münster, La cità de Venetia               | c. 1550 · stampa   | 3    | 1     | 3.5  | 0.5     | 5            | 0.5         |
+| Venice    | Pietro Bertelli, Venetia                            | 1599 · stampa      | 3    | 0.5   | 3.5  | 0.5     | 4.5          | 0.5         |
+| Venice    | Matthäus Merian, Venetia                            | 1635 · stampa      | 3.5  | 0.5   | 3.5  | 0.5     | 5            | 0.5         |
+| Venice    | Frederik de Wit, plan of Venice                     | c. 1700 · stampa   | 3.5  | 1     | 4    | 1       | 5            | 0.5         |
+| Venice    | Coronelli, the lagoon plates                        | 1696–1708 · stampa | 4    | 1.5   | 4    | 1       | 5            | 1           |
+| Sicily    | Sebastian Münster, Sicilia                          | c. 1550 · stampa   | 1    | 3.5   | 1    | 3       | 5            | 0.5         |
+| Sicily    | Donato Bertelli, Isola di Sicilia                   | c. 1565 · stampa   | 1.5  | 3.5   | 1    | 3.5     | 4.5          | 0.5         |
+| Sicily    | Abraham Ortelius, Siciliae descriptio               | 1570–84 · stampa   | 1    | 4     | 1    | 4       | 5            | 0.5         |
+| Sicily    | Frederik de Wit, Regnum Siciliæ                     | c. 1680 · stampa   | 1    | 4     | 0.5  | 4.5     | 5            | 0.5         |
+| Sicily    | Jaillot / Mortier, Le Royaume de Sicile             | c. 1692 · stampa   | 1    | 4     | 0.5  | 4.5     | 4.5          | 1           |
+| Sicily    | Coronelli, Regno di Sicilia                         | 1696 · stampa      | 1.5  | 4     | 1    | 4       | 5            | 1           |
+
 ## Checks for the pictures
 
 | Question                                            | Result                                                                                                                                                                                                                                                                                                                              |
@@ -304,8 +335,7 @@ Ersie Burke, "Surviving exile: Byzantine families and the Serenissima 1453-1600"
 
 ## For the author
 
-1. Read the corrected passages, and decide whether to correct or retire the older standalone edition.
+1. Read the corrected passages.
 2. Look again at the scores for Coronelli's Sicily once its photographs arrive. See the section on the radar chart.
-3. Confirm the transcriptions from BNE Ms. 788: folios 1, 2, 5v, 6r, 26 and 27, and the cartouche of the island map. AI has read them twice.
-4. Send the six photographs.
-5. Send photographs of Coronelli's Sicily (whole sheet, cartouche, any text at the edges) and of his map of the lagoon.
+3. Send the six photographs.
+4. Send photographs of Coronelli's Sicily (whole sheet, cartouche, any text at the edges) and of his map of the lagoon.
