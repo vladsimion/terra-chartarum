@@ -251,6 +251,23 @@ Sent by the author. Read by AI. No person has confirmed the pages. Vlad Simion a
 - The essay says that Venice's maps circulated openly. That holds for its sea charts. Its map of its own land was locked away, as Spannocchi's Sicily was. Both were commissioned in 1578.
 - This supports the argument in "Venice the landlord", with better evidence than the essay had before. The new wording fits both accounts of what Sorte drew instead.
 
+## Were Venice's charts corrected voyage by voyage? Read 2 January 2027
+
+Sent by the author: Josip Faričić and Tome Marelić (eds.), [_Early Modern Nautical Charts of the Adriatic Sea_](https://doi.org/10.1007/978-981-96-8046-7) (Singapore: Palgrave Macmillan, 2025), open access, CC BY 4.0. Read by AI: most of chapter 1 (pp. 3-11 and 14-23), chapter 4 (above), and a keyword search of the rest. No person has confirmed the pages. Nothing in the essay has been changed because of it.
+
+**The essay says** in four places that the charts kept improving: "corrected voyage by voyage", "Each crossing of the sea corrected the chart: iterative proofreading by keel", "One government kept correcting its charts for eleven hundred years", and "charts that accumulate, each correcting the last".
+
+**The book says otherwise, for the Adriatic.**
+
+- Charts of 1538, 1570, 1593 and 1679 "hardly differ in their geometry and their geographical content overall" (p. 14). Three of the four were made in Venice.
+- A chart printed in Venice in 1784 and sold as new added only one thing of importance to the late medieval ones, the depth of the sea (pp. 16-18).
+- Giacomo Marieni, who helped to survey the Adriatic in 1818 and 1819, wrote in 1830 that the Venetians had never thought of making a nautical chart of their own coasts. He wondered whether the times were the reason, or the Republic's suspicious nature (p. 19).
+- The earliest known charts were already very accurate, and nobody knows how their measurements were gathered (p. 6).
+
+**Who used them.** Only a small number of the surviving charts seem to have been used at sea. Most seem to have been made for readers on land. The charts used on board are presumed lost, and records confirm that ships carried them (pp. 6-7). The essay's answer to "For whom?" is "anyone who sails".
+
+**Limits.** The book covers the Adriatic, not the whole Mediterranean. It also describes slow improvement in some maps of the Dalmatian coast by local mapmakers.
+
 ## Checks for the pictures
 
 | Question                                            | Result                                                                                                                                                                                                                                                                                                                              |
