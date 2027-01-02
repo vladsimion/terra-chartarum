@@ -992,7 +992,7 @@ const RAW: unknown[] = [
     secondaryRooms: ['border', 'map'],
     title: 'Roman Dacia · roads and frontier corridors',
     description:
-      'The province drawn as a network: roads are lines through attested stations, and the limes are corridors this project drew. Nothing here is digitised from a survey, and the dashes say which is which.',
+      'The province drawn as a network: roads follow courses published by the Itiner-e project, mostly conjectured, and the limes are corridors this project drew. Nothing here is surveyed, and the dashes say which is which.',
     kind: 'vector',
     format: 'geojson',
     url: '/geo/dacia-roman-network.geojson',
@@ -1001,7 +1001,7 @@ const RAW: unknown[] = [
     source: 'Terra Chartarum (compiled) - Roman Dacia baseline, KAN-341',
     license: 'CC BY 4.0',
     attribution:
-      'Terra Chartarum; roads joined from corpus stations, frontier corridors drawn editorially',
+      'Road courses: Itiner-e static version 2024 (de Soto, Pažout, Brughmans et al.), CC BY 4.0, extracted, reprojected and joined; frontier corridors drawn by Terra Chartarum',
     documentationLinks: [
       {
         label: 'Shared GIS layers',

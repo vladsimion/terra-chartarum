@@ -701,6 +701,34 @@ def read_gis_geometry(name: str) -> dict[str, dict]:
     return {feature["id"]: feature["geometry"] for feature in payload["features"]}
 
 
+def read_road_segments() -> dict[str, dict]:
+    payload = json.loads((GIS / "roman-dacia-roads.geojson").read_text(encoding="utf-8"))
+    return {feature["id"]: feature for feature in payload["features"]}
+
+
+def _squared(a: list[float], b: list[float]) -> float:
+    return (a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2
+
+
+def chain_segments(lines: list[list[list[float]]]) -> list[list[float]]:
+    """Join segments listed in travel order into one line.
+
+    The source digitised each segment in whichever direction suited its author,
+    so each is turned to meet the one before it. The validator has already
+    refused a list whose neighbours do not touch.
+    """
+    joined = list(lines[0])
+    if len(lines) > 1:
+        ends = (lines[1][0], lines[1][-1])
+        if min(_squared(joined[0], e) for e in ends) < min(_squared(joined[-1], e) for e in ends):
+            joined.reverse()
+    for line in lines[1:]:
+        if _squared(joined[-1], line[-1]) < _squared(joined[-1], line[0]):
+            line = line[::-1]
+        joined.extend(line[1:] if line[0] == joined[-1] else line)
+    return joined
+
+
 def roman_dacia_features(places: list[dict[str, str]]) -> tuple[list[dict], list[dict]]:
     """The Roman baseline: sites from the corpus, roads joining them, limes drawn.
 
@@ -708,12 +736,13 @@ def roman_dacia_features(places: list[dict[str, str]]) -> tuple[list[dict], list
     reads that place's reference location and carries its provenance forward -
     which is what stops the baseline becoming a second, drifting copy of
     coordinates the corpus already holds. A road is likewise not authored: it is
-    an ordered list of those same places, and the line is what you get by joining
-    them. Only the limes corridors have geometry of their own, because a frontier
+    an ordered list of those same places, and its course is a chain of segments
+    taken from the Itiner-e dataset. Only the limes corridors have geometry of their own, because a frontier
     system is not a sequence of attested towns.
     """
     by_place = {row["place_id"]: row for row in places}
     drawn = read_gis_geometry("roman-dacia-lines")
+    segments = read_road_segments()
     sites, network = [], []
 
     for row in read_gis("roman-dacia"):
@@ -759,15 +788,23 @@ def roman_dacia_features(places: list[dict[str, str]]) -> tuple[list[dict], list
 
         if row["feature_type"] == "road":
             stations = [p for p in row["via_place_ids"].split("|") if p]
-            coords = [
-                [coordinate(by_place[p]["ref_lon"]), coordinate(by_place[p]["ref_lat"])]
-                for p in stations
-                if p in by_place and by_place[p]["location_status"] == "located"
-            ]
-            if len(coords) < 2:
-                continue
-            geometry = {"type": "LineString", "coordinates": coords}
-            extra = {"via_place_ids": "|".join(stations), "stations": len(coords)}
+            course = [segments[s] for s in row["via_segment_ids"].split("|") if s]
+            metres = sum(s["properties"]["length_m"] for s in course)
+            certain = sum(
+                s["properties"]["length_m"]
+                for s in course
+                if s["properties"]["certainty"] == "certain"
+            )
+            geometry = {
+                "type": "LineString",
+                "coordinates": chain_segments([s["geometry"]["coordinates"] for s in course]),
+            }
+            extra = {
+                "via_place_ids": "|".join(stations),
+                "stations": len(stations),
+                "length_km": round(metres / 1000, 1),
+                "certain_km": round(certain / 1000, 1),
+            }
         else:
             geometry = drawn.get(row["feature_id"])
             if geometry is None:
@@ -1555,8 +1592,9 @@ def build_outputs() -> dict[Path, bytes]:
     ))
     outputs[GEO_DIR / f"{ROMAN_NETWORK}.geojson"] = canonical_json(gis_collection(
         network, ROMAN_NETWORK, "KAN-341",
-        "Roads are lines through attested stations and the limes are editorial corridors. "
-        "No segment here is digitised from a survey.",
+        "Road courses are from Itiner-e static version 2024 (de Soto, Pažout, Brughmans et al., "
+        "CC BY 4.0, doi:10.5281/zenodo.17122148), extracted, reprojected and joined; most of "
+        "their length is conjectured. The limes are editorial corridors. No line is surveyed.",
     ))
     outputs[GEO_DIR / f"{PRINCIPALITIES}.geojson"] = canonical_json(gis_collection(
         principality_features(), PRINCIPALITIES, "KAN-342",

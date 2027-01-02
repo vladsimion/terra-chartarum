@@ -1042,6 +1042,59 @@ def test_roman_road_needs_two_stations(dataset):
     refuses("a road needs at least two stations")
 
 
+def test_roman_road_segments_must_join(dataset):
+    def mutate(rows):
+        row = find(rows, "feature_id", "rd-road-imperial")
+        row["via_segment_ids"] = row["via_segment_ids"].replace("itn-4618|", "")
+
+    edit(dataset, "roman_dacia", mutate)
+    refuses("does not meet the one before it")
+
+
+def test_roman_road_must_pass_its_stations(dataset):
+    """The inland road by Pelendava is not the Danube bank road."""
+
+    def mutate(rows):
+        find(rows, "feature_id", "rd-road-olt")["via_place_ids"] = "plc-sucidava|plc-drobeta"
+
+    edit(dataset, "roman_dacia", mutate)
+    refuses("the course misses 'plc-drobeta'")
+
+
+def test_roman_road_must_pass_its_stations_in_order(dataset):
+    def mutate(rows):
+        find(rows, "feature_id", "rd-road-olt")["via_place_ids"] = "plc-romula|plc-sucidava"
+
+    edit(dataset, "roman_dacia", mutate)
+    refuses("out of order")
+
+
+def test_roman_road_must_credit_its_source(dataset):
+    def mutate(rows):
+        find(rows, "feature_id", "rd-road-olt")["rights_status"] = "in_copyright"
+
+    edit(dataset, "roman_dacia", mutate)
+    refuses("must cite Itiner-e")
+
+
+def test_roman_road_extract_must_state_its_changes(dataset):
+    edit_geojson(
+        dataset,
+        "roman-dacia-roads",
+        lambda payload: payload["metadata"]["source"].pop("changes"),
+    )
+    refuses("requires the changes made to be stated")
+
+
+def test_unused_road_segment_is_rejected(dataset):
+    def mutate(rows):
+        row = find(rows, "feature_id", "rd-road-olt")
+        row["via_segment_ids"] = row["via_segment_ids"].removesuffix("|itn-4572")
+
+    edit(dataset, "roman_dacia", mutate)
+    refuses("no road uses segment 'itn-4572'")
+
+
 def test_roman_feature_cannot_claim_it_was_digitised(dataset):
     """Nothing here is traced from a source sheet, and the rule says so."""
 

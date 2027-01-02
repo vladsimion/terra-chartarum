@@ -41,16 +41,30 @@ geometry of its own.
   the baseline from becoming a second, drifting copy of coordinates the corpus
   already holds, and it is why the validator refuses a site whose `place_id`
   does not resolve.
-- A **road** is an ordered list of those same places. The line is what you get
-  by joining them, and it is declared `editorial_reconstruction` because that is
-  what it is: the route is well attested, the drawn segments are not. Every road
-  note says which one it is - `rd-road-danube` is straight between crossings
-  while the real road follows the river.
+- A **road** is an ordered list of those same places (`via_place_ids`) and a
+  chain of segments (`via_segment_ids`) from
+  [Itiner-e static version 2024](https://doi.org/10.5281/zenodo.17122148), v1.3,
+  CC BY 4.0. It is declared `scholarly_reconstruction`. Itiner-e marks almost
+  all of this length conjectured, so the class goes no higher. The validator
+  checks that the segments meet, that the course passes within a kilometre of
+  every station in order, and that the source is credited.
 - A **limes** is the only thing drawn. A frontier system is not a sequence of
   attested towns, so the three corridors live in `roman-dacia-lines.geojson`,
   each a schematic line at provincial scale with low confidence. The dash
   pattern on the Atlas separates them from roads so the two are never read as
   the same kind of claim.
+
+The segments live in `roman-dacia-roads.geojson`, written by
+`scripts/dacia/import_itinere.py` from the published GeoJSON, which is too large
+to keep here. To change a route, edit `via_segment_ids`, download the source and
+rerun the script, then `make dacia`. An `itn-` id is the segment's zero-based
+position in that exact file, because the source publishes no stable id there; the
+script refuses any file with a different checksum. The file's coordinates are in
+EPSG:3395, and the script converts them.
+
+Only the six named roads are imported, not Itiner-e's whole Dacian network. The
+limes have no equivalent source, so `vd-roman-baseline-geometry` stays open for
+them.
 
 The identifications follow the Barrington Atlas and TIR L-34/L-35. Those works
 are in copyright; this layer cites them and reproduces nothing from them, which

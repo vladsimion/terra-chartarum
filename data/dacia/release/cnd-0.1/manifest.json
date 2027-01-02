@@ -214,7 +214,7 @@
     "data/dacia/name-use-edges.csv": "fd92b5651b7686b07951924f50fbd18c091abdbb9bc47744a6d7c0f0f3740d7a",
     "data/dacia/name-uses.csv": "5f0011e5ff640532808c2a60b35f67bc9fcfc261ea3a32adc54cc4319607b18b",
     "data/dacia/places.csv": "f5d57caae97ec4721bab6a364b75eddfabea4a433063e7dec0af04742460c70f",
-    "data/dacia/reference/verification-debt.csv": "39006f3d94979fbce3f08e0587573743ab4f8968acc66b6667a78d36e1925d71",
+    "data/dacia/reference/verification-debt.csv": "fdbd1ebaaeffb7c9bb21ce78d140c40fc6bd7189681f50215ce16d4862e67fdf",
     "data/dacia/sources.csv": "1dbab65eb94ee71d16ab46fac09bd809dbd6d92b1e8137a570205701b88af126",
     "data/dacia/transcriptions.csv": "a4e57f0ad826ed9852b30610b1483e41f40a4f175d54927a40325cdbf111be48"
   },
@@ -254,7 +254,7 @@
     },
     {
       "id": "vd-roman-baseline-geometry",
-      "statement": "No line in the Roman Dacia baseline is digitised from a survey or an open licensed dataset. Roads are straight joins between attested stations and the three frontier corridors are drawn by this project at provincial scale."
+      "statement": "The three frontier corridors in the Roman Dacia baseline are drawn by this project at provincial scale; no openly licensed geometry for them has been found. The six roads now follow the Itiner-e dataset (CC BY 4.0), which marks most of their length conjectured."
     },
     {
       "id": "vd-treaty-frontier-geometry",
@@ -336,8 +336,8 @@
       "sha256": "cf2a3919ee81a2c0a09b93397505828cf5b60f0376896a89b0558362870704dd"
     },
     "public/geo/dacia-roman-network.geojson": {
-      "bytes": 11841,
-      "sha256": "051ccb832fcd28ac4e46ebe02ed4cd4b99fcdbb08b3787a984427aaa6e1aee1d"
+      "bytes": 201255,
+      "sha256": "43f462d92fb625e914a7bfa563099de4f6cb8a7c63e8f205e63339980cfffc8c"
     },
     "public/geo/dacia-roman-sites.geojson": {
       "bytes": 14369,
