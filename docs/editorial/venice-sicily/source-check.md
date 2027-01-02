@@ -212,6 +212,26 @@ Maurice Aymard, "Uno sguardo sulla Sicilia: le coste e i territori", in Marina S
 
 **Scores proposed for Camiliani, not applied:** Mare 1.5 to 3.5, Rete 1 to 2, the others unchanged. The Sicilian mean would become 0.33 on Mare and 0.25 on Rete.
 
+## Vesco, and two issues of Mediterranea, read 2 January 2027
+
+Sent by the author. Read by AI, only in the parts named here. No person has confirmed the pages. Nothing in the essay has been changed because of them.
+
+**Maurizio Vesco, "Engineering and power in Renaissance Sicily"**, in Alicia Cámara Muñoz and Margarita Ana Vázquez Manassero (eds.), _"Ser hechura de"_ (Madrid: Fundación Juanelo Turriano, 2019), pp. 219-242.
+
+- **Spannocchi was the viceroy's man.** Colonna brought him to Sicily when he took office (p. 228). This supports the score for Imposizione.
+- **An engineer's drawings belonged to the state, or might.** Giovanni Antonio Salamone, royal engineer, left Colonna all his "designs and discourses" on the kingdom's fortifications in his will of 16 July 1583. Vesco offers friendship, gratitude, or "reasons of secrecy and state security" (p. 230). His note 57 gives a clearer case: the viceroy of Navarre seized the maps and designs of Paleari Fratino when he died. This supports the low score for Circolazione.
+- **Camiliani was jailed in Palermo in 1585** over missing metal for artillery, a claim of some 500 _onze_, and offered to settle. In 1606 Madrid suspected him of taking money from the works at Licata (p. 230). The jailing came soon after his tour of the coast.
+
+**Paolo Calcagno, "Rotta a Ponente"**, [_Mediterranea_ 56 (2022)](https://doi.org/10.19229/1828-230X/56042022), pp. 591-612, with the introduction to the same dossier by Pierre Niccolò Sofia, pp. 535-541.
+
+- **This goes against a line in the essay.** The section on the sea-state says that "the network was only ever as long as the fortresses that anchored it", and that after Candia fell in 1669 the route "lost the nodes that made it computable at all".
+- Venetian shipping did shrink in the later 17th century. It grew again after the reform of 1736. In the 1740s armed Venetian merchant ships reached Marseille, Cadiz, Lisbon, Amsterdam, London and St Petersburg (pp. 592-593), where Venice held no fortress. Later ones crossed the Atlantic (p. 612).
+- So the line holds for the possessions in the Levant, and not for trade as a whole.
+
+**Isabella Cecchini, "Facilitare gli affari"**, in the same issue, p. 566: Coronelli became public cartographer in 1685, and used the title in all his works after that. This agrees with the essay's "cosmographer of the Republic".
+
+**Also looked at:** _Mediterranea_ 59 has a review of Giuseppe Restifo's _Taormina_ (pp. 661-664), which does not bear on the essay. A search of issues 61, 63 and 64 found nothing on Spannocchi, Camiliani, Coronelli or Schmettau.
+
 ## Checks for the pictures
 
 | Question                                            | Result                                                                                                                                                                                                                                                                                                                              |
