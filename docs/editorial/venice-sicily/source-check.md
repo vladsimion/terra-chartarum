@@ -253,9 +253,9 @@ Sent by the author. Read by AI. No person has confirmed the pages. Vlad Simion a
 
 ## Were Venice's charts corrected voyage by voyage? Read 2 January 2027
 
-Sent by the author: Josip Faričić and Tome Marelić (eds.), [_Early Modern Nautical Charts of the Adriatic Sea_](https://doi.org/10.1007/978-981-96-8046-7) (Singapore: Palgrave Macmillan, 2025), open access, CC BY 4.0. Read by AI: most of chapter 1 (pp. 3-11 and 14-23), chapter 4 (above), and a keyword search of the rest. No person has confirmed the pages. Nothing in the essay has been changed because of it.
+Sent by the author: Josip Faričić and Tome Marelić (eds.), [_Early Modern Nautical Charts of the Adriatic Sea_](https://doi.org/10.1007/978-981-96-8046-7) (Singapore: Palgrave Macmillan, 2025), open access, CC BY 4.0. Read by AI: most of chapter 1 (pp. 3-11 and 14-23), chapter 4 (above), and a keyword search of the rest. No person has confirmed the pages. Vlad Simion approved new wording on 2 January 2027, and it is in the essay.
 
-**The essay says** in four places that the charts kept improving: "corrected voyage by voyage", "Each crossing of the sea corrected the chart: iterative proofreading by keel", "One government kept correcting its charts for eleven hundred years", and "charts that accumulate, each correcting the last".
+**The essay said** in four places that the charts kept improving: "corrected voyage by voyage", "Each crossing of the sea corrected the chart: iterative proofreading by keel", "One government kept correcting its charts for eleven hundred years", and "charts that accumulate, each correcting the last".
 
 **The book says otherwise, for the Adriatic.**
 
@@ -264,7 +264,7 @@ Sent by the author: Josip Faričić and Tome Marelić (eds.), [_Early Modern Nau
 - Giacomo Marieni, who helped to survey the Adriatic in 1818 and 1819, wrote in 1830 that the Venetians had never thought of making a nautical chart of their own coasts. He wondered whether the times were the reason, or the Republic's suspicious nature (p. 19).
 - The earliest known charts were already very accurate, and nobody knows how their measurements were gathered (p. 6).
 
-**Who used them.** Only a small number of the surviving charts seem to have been used at sea. Most seem to have been made for readers on land. The charts used on board are presumed lost, and records confirm that ships carried them (pp. 6-7). The essay's answer to "For whom?" is "anyone who sails".
+**Who used them.** Only a small number of the surviving charts seem to have been used at sea. Most seem to have been made for readers on land. The charts used on board are presumed lost, and records confirm that ships carried them (pp. 6-7). The essay's answer to "For whom?" is still "anyone who sails", and it now adds this.
 
 **Limits.** The book covers the Adriatic, not the whole Mediterranean. It also describes slow improvement in some maps of the Dalmatian coast by local mapmakers.
 
