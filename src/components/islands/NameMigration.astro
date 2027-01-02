@@ -150,14 +150,23 @@ const COVERAGE_LABELS = {
   out_of_coverage: 'Outside the Dacia Atlas extent',
 } as const;
 
-const FLOW_WIDTH = Math.max(960, careers.length * 180);
+// The diagram is drawn at roughly its displayed size, so the whole sequence fits
+// the essay column and its type stays legible instead of being scaled down.
+const FLOW_WIDTH = Math.max(960, careers.length * 120);
+const NODE_WIDTH = 98;
+const NODE_HEIGHT = 72;
+const HALF_WIDTH = NODE_WIDTH / 2;
+const HALF_HEIGHT = NODE_HEIGHT / 2;
+const FLOW_MARGIN = HALF_WIDTH + 12;
+const LANE_TOP = 92;
+const LANE_GAP = 112;
 const fateClasses = [...new Set(careers.map((career) => career.fateClass))];
-const lane = new Map(fateClasses.map((fate, index) => [fate, 76 + index * 92]));
-const FLOW_HEIGHT = Math.max(250, 122 + fateClasses.length * 92);
+const lane = new Map(fateClasses.map((fate, index) => [fate, LANE_TOP + index * LANE_GAP]));
+const FLOW_HEIGHT = LANE_TOP + (fateClasses.length - 1) * LANE_GAP + HALF_HEIGHT + 16;
 const flowNodes = careers.map((career, index) => ({
   career,
-  x: 90 + index * ((FLOW_WIDTH - 180) / Math.max(1, careers.length - 1)),
-  y: lane.get(career.fateClass) ?? 76,
+  x: FLOW_MARGIN + index * ((FLOW_WIDTH - FLOW_MARGIN * 2) / Math.max(1, careers.length - 1)),
+  y: lane.get(career.fateClass) ?? LANE_TOP,
 }));
 const flowNodeById = new Map(flowNodes.map((node) => [node.career.id, node]));
 const flowEdges = relations.flatMap((relation) => {
@@ -165,7 +174,7 @@ const flowEdges = relations.flatMap((relation) => {
   const to = flowNodeById.get(relation.to);
   if (!from || !to) return [];
   const direction = to.x >= from.x ? 1 : -1;
-  const endX = to.x - direction * 72;
+  const endX = to.x - direction * HALF_WIDTH;
   // A line must never pass behind a third node: it comes out the other side and
   // reads as a link to a use the ledger does not connect. So a line that changes
   // lane leaves from the foot of its box, and one that skips a neighbour in its
@@ -174,7 +183,7 @@ const flowEdges = relations.flatMap((relation) => {
     return [
       {
         relation,
-        d: `M${from.x} ${from.y + 26} C${from.x} ${to.y}, ${(from.x + endX) / 2} ${to.y}, ${endX} ${to.y}`,
+        d: `M${from.x} ${from.y + HALF_HEIGHT} C${from.x} ${to.y}, ${(from.x + endX) / 2} ${to.y}, ${endX} ${to.y}`,
       },
     ];
   }
@@ -183,7 +192,7 @@ const flowEdges = relations.flatMap((relation) => {
       node.y === from.y && node.x > Math.min(from.x, to.x) && node.x < Math.max(from.x, to.x),
   );
   if (skipsNode) {
-    const top = from.y - 26;
+    const top = from.y - HALF_HEIGHT;
     return [
       {
         relation,
@@ -191,11 +200,28 @@ const flowEdges = relations.flatMap((relation) => {
       },
     ];
   }
-  return [{ relation, d: `M${from.x + direction * 72} ${from.y} L${endX} ${to.y}` }];
+  return [{ relation, d: `M${from.x + direction * HALF_WIDTH} ${from.y} L${endX} ${to.y}` }];
 });
 
-const shortLabel = (label: string): string =>
-  label.length > 24 ? `${label.slice(0, 23)}…` : label;
+// SVG text does not wrap, so break each label into the few lines its box holds.
+// The full label stays in the node's <title> and in the step list above.
+const LABEL_LINE_LENGTH = 17;
+const LABEL_MAX_LINES = 3;
+const labelLines = (label: string): string[] => {
+  const lines: string[] = [];
+  for (const word of label.split(' ')) {
+    const last = lines.at(-1);
+    if (last !== undefined && `${last} ${word}`.length <= LABEL_LINE_LENGTH) {
+      lines[lines.length - 1] = `${last} ${word}`;
+    } else {
+      lines.push(word);
+    }
+  }
+  if (lines.length <= LABEL_MAX_LINES) return lines;
+  const kept = lines.slice(0, LABEL_MAX_LINES);
+  kept[LABEL_MAX_LINES - 1] = `${kept[LABEL_MAX_LINES - 1].replace(/[,;:]$/, '')}…`;
+  return kept;
+};
 ---
 
 <figure class="migration" data-name-migration>
@@ -372,11 +398,9 @@ const shortLabel = (label: string): string =>
         class="nm-flow"
         viewBox={`0 0 ${FLOW_WIDTH} ${FLOW_HEIGHT}`}
         role="img"
-        aria-labelledby="nm-flow-title nm-flow-desc"
+        aria-label={`Reviewed referents and relationships for ${NOMEN_ERRANS_FORM}`}
+        aria-describedby="nm-flow-desc"
       >
-        <title id="nm-flow-title">
-          Reviewed referents and relationships for {NOMEN_ERRANS_FORM}
-        </title>
         <desc id="nm-flow-desc">
           {careers.length} reviewed referent nodes arranged chronologically. {relations.length} relationship
           lines have passed human review; {withheldRelations.length} recorded lines remain withheld.
@@ -398,7 +422,7 @@ const shortLabel = (label: string): string =>
           fateClasses.map((fate) => (
             <g class="nm-lane">
               <line x1="20" x2={FLOW_WIDTH - 20} y1={lane.get(fate)} y2={lane.get(fate)} />
-              <text x="20" y={(lane.get(fate) ?? 0) - 34}>
+              <text x="20" y={(lane.get(fate) ?? 0) - HALF_HEIGHT - 10}>
                 {careers.find((career) => career.fateClass === fate)?.fateClassLabel}
               </text>
             </g>
@@ -428,12 +452,22 @@ const shortLabel = (label: string): string =>
               data-flow-node={career.id}
               data-fate={career.fateClass}
             >
-              <rect x={x - 72} y={y - 26} width="144" height="52" rx="8" />
-              <text class="nm-flow-period" x={x} y={y - 5}>
+              <rect
+                x={x - HALF_WIDTH}
+                y={y - HALF_HEIGHT}
+                width={NODE_WIDTH}
+                height={NODE_HEIGHT}
+                rx="8"
+              />
+              <text class="nm-flow-period" x={x} y={y - 17}>
                 {career.periodLabel}
               </text>
-              <text class="nm-flow-label" x={x} y={y + 14}>
-                {shortLabel(career.referentLabel)}
+              <text class="nm-flow-label">
+                {labelLines(career.referentLabel).map((line, lineIndex) => (
+                  <tspan x={x} y={y + lineIndex * 13}>
+                    {line}
+                  </tspan>
+                ))}
               </text>
               <title>
                 {career.referentLabel}. {career.fateClassLabel}. {career.confidenceLabel}{' '}
@@ -781,7 +815,7 @@ const shortLabel = (label: string): string =>
   }
   .nm-flow {
     display: block;
-    width: max(100%, 60rem);
+    width: max(100%, 48rem);
     height: auto;
   }
   .nm-lane line {
@@ -798,7 +832,7 @@ const shortLabel = (label: string): string =>
   .nm-flow-edge {
     fill: none;
     stroke: var(--gold);
-    stroke-width: 2.5;
+    stroke-width: 2;
   }
   .nm-flow-edge.is-homonym_only {
     stroke-dasharray: 5 5;
