@@ -750,6 +750,8 @@ test.describe('flow: timeline events that leave the timeline', () => {
     const back = page.getByRole('button', { name: 'Back to the timeline' });
     const sicily = page.locator('.atl').nth(1);
     await expect(back).toHaveCount(0);
+    // A picture that holds no space pushes the target away once it loads.
+    await expect(page.locator('article.native-essay img:not([width][height])')).toHaveCount(0);
 
     for (const [href, arrow] of [
       ['#map-spannocchi', '↓'],

@@ -21,15 +21,31 @@ interface Props {
   image?: string;
   src: string;
   alt: string;
+  /**
+   * The size of `src`, for the space held before it loads. Without it a late
+   * image pushes the page down, and Safari loses the place of a reader who
+   * followed a link to somewhere below.
+   */
+  width?: number;
+  height?: number;
   credit?: string;
   license?: string;
 }
-const { tileSource, image, src, alt, credit, license } = Astro.props;
+const { tileSource, image, src, alt, width, height, credit, license } = Astro.props;
 ---
 
 <figure class="dzv" data-dzv data-tilesource={tileSource} data-image={image}>
   <div class="dzv-stage">
-    <img class="dzv-img" src={src} alt={alt} loading="lazy" decoding="async" />
+    <img
+      class="dzv-img"
+      src={src}
+      alt={alt}
+      width={width}
+      height={height}
+      style={width && height ? `aspect-ratio: ${width} / ${height}` : undefined}
+      loading="lazy"
+      decoding="async"
+    />
     <div class="dzv-viewer" data-dzv-viewer aria-label={`High-resolution view of ${alt}`} hidden>
     </div>
     <div class="dzv-controls" data-dzv-controls role="group" aria-label="Zoom" hidden>
@@ -156,6 +172,7 @@ const { tileSource, image, src, alt, credit, license } = Astro.props;
   }
   .dzv-img {
     width: 100%;
+    height: auto;
     display: block;
     cursor: zoom-in;
   }
